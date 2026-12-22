@@ -1,0 +1,2249 @@
+{
+  "questions": [
+    {
+      "id": "v-comice",
+      "track": "vocab",
+      "topic": "societe",
+      "level": "C1",
+      "type": "sens",
+      "word": "comice",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Que ces comices soient pour vous comme des arènes pacifiques où le vainqueur, en en sortant, tendra la main au vaincu et fraternisera avec lui, dans l’espoir d’un succès meilleur!",
+          "form": "comices"
+        },
+        {
+          "text": "Plein d’imagination pour tout ce qui concernait ses intérêts, il avait découvert ce moyen de tirer parti des comices; et son idée lui réussissait, car il ne savait plus auquel entendre.",
+          "form": "comices"
+        },
+        {
+          "text": "Et, tout en se moquant des comices, Rodolphe, pour circuler plus à l’aise, montrait au gendarme sa pancarte bleue, et même il s’arrêtait parfois devant quelque beau sujet, que madame Bovary n’admirait guère.",
+          "form": "comices"
+        }
+      ],
+      "options": [
+        "Procession religieuse organisée pour bénir les récoltes",
+        "Réunion politique tenue en plein air devant les électeurs",
+        "Fête agricole avec concours d'animaux et remise de prix",
+        "Foire annuelle où l'on vend des étoffes et des bijoux"
+      ],
+      "answers": [
+        "Fête agricole avec concours d'animaux et remise de prix"
+      ],
+      "explanation": "Réunion organisée par une société d'agriculture pour encourager le progrès agricole, avec exposition, concours et distribution de prix (le plus souvent au pluriel : les comices agricoles).",
+      "synonym": "foire agricole",
+      "translation": "feira agrícola"
+    },
+    {
+      "id": "v-plate-bande",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C1",
+      "type": "sens",
+      "word": "plate-bande",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Alors ils firent le tour d’une plate-bande, et allèrent s’asseoir près de la terrasse, sur la margelle du mur.",
+          "form": "plate-bande"
+        },
+        {
+          "text": "Il y avait au milieu un cadran solaire en ardoise, sur un piédestal de maçonnerie; quatre plates-bandes garnies d’églantiers maigres entouraient symétriquement le carré plus utile des végétations sérieuses.",
+          "form": "plates-bandes"
+        },
+        {
+          "text": "Pas un poil ne dépassait la ligne de son collier blond, qui, contournant la mâchoire, encadrait comme la bordure d’une plate-bande sa longue figure terne, dont les yeux étaient petits et le nez busqué.",
+          "form": "plate-bande"
+        }
+      ],
+      "options": [
+        "Bande de terre cultivée bordant une allée ou un mur",
+        "Banc de pierre adossé au mur d'un jardin",
+        "Petit bassin d'ornement au milieu d'une pelouse",
+        "Allée couverte de treillages et de plantes grimpantes"
+      ],
+      "answers": [
+        "Bande de terre cultivée bordant une allée ou un mur"
+      ],
+      "explanation": "Bande de terre plus ou moins étroite, garnie de fleurs ou d'arbustes, qui borde une allée, un carré de jardin ou un mur.",
+      "synonym": "parterre",
+      "translation": "canteiro"
+    },
+    {
+      "id": "v-guipure",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C2",
+      "type": "sens",
+      "word": "guipure",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Puis il la rappela, pour lui montrer trois aunes de guipure qu’il avait trouvées dernièrement «dans une vendue».",
+          "form": "guipure"
+        },
+        {
+          "text": "La rosée avait laissé sur les choux des guipures d’argent avec de longs fils clairs qui s’étendaient de l’un à l’autre.",
+          "form": "guipures"
+        }
+      ],
+      "options": [
+        "Broderie d'or appliquée sur du velours",
+        "Ruban de soie servant à border les robes",
+        "Toile de lin très fine pour les mouchoirs",
+        "Dentelle à grands motifs, sans fond de mailles"
+      ],
+      "answers": [
+        "Dentelle à grands motifs, sans fond de mailles"
+      ],
+      "explanation": "Dentelle sans fond, dont les motifs, souvent en relief, sont reliés entre eux par des brides ; par métaphore, tout réseau léger et ajouré.",
+      "synonym": "dentelle",
+      "translation": "renda guipure"
+    },
+    {
+      "id": "v-calembour",
+      "track": "vocab",
+      "topic": "societe",
+      "level": "C1",
+      "type": "sens",
+      "word": "calembour",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Il répondit médiocrement aux pointes, calembours, mots à double entente, compliments et gaillardises que l’on se fit un devoir de lui décocher dès le potage.",
+          "form": "calembours"
+        },
+        {
+          "text": "Il causait avec l’aubergiste et même racontait des anecdotes entremêlées de plaisanteries, de calembours qu’Hippolyte ne comprenait pas.",
+          "form": "calembours"
+        },
+        {
+          "text": "Emma pleurait, et il s’efforçait de la consoler, enjolivant de calembours ses protestations.",
+          "form": "calembours"
+        }
+      ],
+      "options": [
+        "Récit bref et amusant d'un fait réel",
+        "Jeu de mots fondé sur une ressemblance de sons",
+        "Compliment exagéré adressé à une femme",
+        "Chanson grivoise reprise en chœur à table"
+      ],
+      "answers": [
+        "Jeu de mots fondé sur une ressemblance de sons"
+      ],
+      "explanation": "Jeu de mots fondé sur la similitude de sons entre des mots de sens différent.",
+      "synonym": "jeu de mots",
+      "translation": "trocadilho"
+    },
+    {
+      "id": "v-levrette",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C1",
+      "type": "sens",
+      "word": "levrette",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Un accident l’avait retardé: la levrette de madame Bovary s’était enfuie à travers champs.",
+          "form": "levrette"
+        },
+        {
+          "text": "Sa pensée, sans but d’abord, vagabondait au hasard, comme sa levrette, qui faisait des cercles dans la campagne, jappait après les papillons jaunes, donnait la chasse aux musaraignes ou mordillait les coquelicots sur le bord d’une pièce de blé.",
+          "form": "levrette"
+        },
+        {
+          "text": "Elle faisait bien des confidences à sa levrette!",
+          "form": "levrette"
+        }
+      ],
+      "options": [
+        "Chienne de berger de grande taille",
+        "Petite chienne de manchon au poil long",
+        "Femelle du lévrier, chienne fine et élancée",
+        "Femelle du basset, chienne courte sur pattes"
+      ],
+      "answers": [
+        "Femelle du lévrier, chienne fine et élancée"
+      ],
+      "explanation": "Femelle du lévrier ; par extension, petit lévrier d'Italie, chien d'agrément mince, élancé et rapide.",
+      "synonym": "lévrier",
+      "translation": "galga"
+    },
+    {
+      "id": "v-nankin",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C2",
+      "type": "sens",
+      "word": "nankin",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Il portait un habit noir, un pantalon de nankin, des souliers de castor, et par extraordinaire un chapeau, — un chapeau bas de forme.",
+          "form": "nankin"
+        },
+        {
+          "text": "Ainsi sa chemise de batiste à manchettes plissées bouffait au hasard du vent, dans l’ouverture de son gilet, qui était de coutil gris, et son pantalon à larges raies découvrait aux chevilles ses bottines de nankin, claquées de cuir verni.",
+          "form": "nankin"
+        },
+        {
+          "text": "Léon se promenait dans la chambre; il lui semblait étrange de voir cette belle dame en robe de nankin, tout au milieu de cette misère.",
+          "form": "nankin"
+        }
+      ],
+      "options": [
+        "Soie légère à reflets changeants",
+        "Étoffe de laine noire, épaisse et lustrée",
+        "Cuir souple de chevreau, teint en gris",
+        "Toile de coton serrée, d'un jaune chamois"
+      ],
+      "answers": [
+        "Toile de coton serrée, d'un jaune chamois"
+      ],
+      "explanation": "Toile de coton, fabriquée à l'origine à Nankin, de couleur jaune clair, très en vogue au XIXe siècle pour les pantalons et les robes d'été.",
+      "synonym": "",
+      "translation": "nanquim (tecido)"
+    },
+    {
+      "id": "v-batiste",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C1",
+      "type": "sens",
+      "word": "batiste",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Elle portait une petite cravate de soie bleue, qui tenait droit comme une fraise un col de batiste tuyauté; et, selon les mouvements de tête qu’elle faisait, le bas de son visage s’enfonçait dans le linge ou en sortait avec douceur.",
+          "form": "batiste"
+        },
+        {
+          "text": "Ainsi sa chemise de batiste à manchettes plissées bouffait au hasard du vent, dans l’ouverture de son gilet, qui était de coutil gris, et son pantalon à larges raies découvrait aux chevilles ses bottines de nankin, claquées de cuir verni.",
+          "form": "batiste"
+        },
+        {
+          "text": "Il y avait un nœud aux cordons de la chemise; elle resta quelques minutes à remuer ses doigts légers dans le cou du jeune garçon; ensuite elle versa du vinaigre sur son mouchoir de batiste; elle lui en mouillait les tempes à petits coups et elle soufflait dessus, délicatement.",
+          "form": "batiste"
+        }
+      ],
+      "options": [
+        "Gros drap de laine pour l'hiver",
+        "Toile de lin très fine et légère",
+        "Velours de coton à côtes",
+        "Toile cirée imperméable"
+      ],
+      "answers": [
+        "Toile de lin très fine et légère"
+      ],
+      "explanation": "Toile de lin d'une grande finesse, employée pour le linge délicat, les mouchoirs, les cols et les chemises.",
+      "synonym": "",
+      "translation": "cambraia"
+    },
+    {
+      "id": "v-coutil",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C2",
+      "type": "sens",
+      "word": "coutil",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Ainsi sa chemise de batiste à manchettes plissées bouffait au hasard du vent, dans l’ouverture de son gilet, qui était de coutil gris, et son pantalon à larges raies découvrait aux chevilles ses bottines de nankin, claquées de cuir verni.",
+          "form": "coutil"
+        },
+        {
+          "text": "Opéra..., etc.» Il faisait beau; on avait chaud; la sueur coulait dans les frisures, tous les mouchoirs tirés épongeaient les fronts rouges; et parfois un vent tiède, qui soufflait de la rivière, agitait mollement la bordure des tentes en coutil suspendues à la porte des estaminets.",
+          "form": "coutil"
+        }
+      ],
+      "options": [
+        "Crin tissé, raide et brillant, pour les sièges",
+        "Toile serrée et résistante, de coton",
+        "Laine fine et souple, d'une grande douceur",
+        "Soie brochée à motifs de fleurs dorées"
+      ],
+      "answers": [
+        "Toile serrée et résistante, de coton"
+      ],
+      "explanation": "Toile de fil ou de coton, croisée et très serrée, utilisée pour les vêtements d'été ou de travail, les matelas et les tentes.",
+      "synonym": "toile",
+      "translation": "brim"
+    },
+    {
+      "id": "v-estaminet",
+      "track": "vocab",
+      "topic": "societe",
+      "level": "C1",
+      "type": "sens",
+      "word": "estaminet",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Bovary père, qui, méprisant au fond tout ce monde-là, était venu simplement avec une redingote à un rang de boutons d’une coupe militaire, il débitait des galanteries d’estaminet à une jeune paysanne blonde.",
+          "form": "estaminet"
+        },
+        {
+          "text": "C’est le quartier du théâtre, des estaminets et des filles.",
+          "form": "estaminets"
+        },
+        {
+          "text": "Opéra..., etc.» Il faisait beau; on avait chaud; la sueur coulait dans les frisures, tous les mouchoirs tirés épongeaient les fronts rouges; et parfois un vent tiède, qui soufflait de la rivière, agitait mollement la bordure des tentes en coutil suspendues à la porte des estaminets.",
+          "form": "estaminets"
+        }
+      ],
+      "options": [
+        "Petit café populaire où l'on boit et fume",
+        "Auberge où les voyageurs passent la nuit",
+        "Maison de jeu clandestine",
+        "Salle de bal fréquentée par les ouvriers"
+      ],
+      "answers": [
+        "Petit café populaire où l'on boit et fume"
+      ],
+      "explanation": "Vieilli ou régional (Nord, Belgique) : petit café, débit de boissons populaire, autrefois lieu où l'on venait fumer.",
+      "synonym": "bistrot",
+      "translation": "botequim"
+    },
+    {
+      "id": "v-benitier",
+      "track": "vocab",
+      "topic": "societe",
+      "level": "C1",
+      "type": "sens",
+      "word": "bénitier",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Par esprit de contradiction, elle accrocha même au chevet du malade un bénitier tout plein, avec une branche de buis.",
+          "form": "bénitier"
+        },
+        {
+          "text": "La nef se mirait dans les bénitiers pleins, avec le commencement des ogives et quelques portions de vitrail.",
+          "form": "bénitiers"
+        },
+        {
+          "text": "Vivant donc sans jamais sortir de la tiède atmosphère des classes et parmi ces femmes au teint blanc portant des chapelets à croix de cuivre, elle s’assoupit doucement à la langueur mystique qui s’exhale des parfums de l’autel, de la fraîcheur des bénitiers et du rayonnement des cierges.",
+          "form": "bénitiers"
+        }
+      ],
+      "options": [
+        "Chandelier à plusieurs branches",
+        "Vasque contenant l'eau bénite",
+        "Coffret où l'on garde les hosties",
+        "Tronc pour les offrandes des fidèles"
+      ],
+      "answers": [
+        "Vasque contenant l'eau bénite"
+      ],
+      "explanation": "Récipient, vasque ou coquille contenant l'eau bénite, placé à l'entrée d'une église ou suspendu au chevet d'un lit.",
+      "synonym": "",
+      "translation": "pia de água benta"
+    },
+    {
+      "id": "v-mancenillier",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C2",
+      "type": "sens",
+      "word": "mancenillier",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Moi non plus, je n’y avais pas réfléchi d’abord, et je me reposais à l’ombre de ce bonheur idéal, comme à celle du mancenillier, sans prévoir les conséquences.»",
+          "form": "mancenillier"
+        },
+        {
+          "text": "Il étalait son érudition, il citait pêle-mêle les cantharides, l’upas, le mancenillier, la vipère.",
+          "form": "mancenillier"
+        }
+      ],
+      "options": [
+        "Palmier dont l'ombre passe pour bienfaisante",
+        "Plante grimpante aux fleurs parfumées",
+        "Arbre tropical dont la sève est un poison",
+        "Saule pleureur des bords de rivière"
+      ],
+      "answers": [
+        "Arbre tropical dont la sève est un poison"
+      ],
+      "explanation": "Arbre des Antilles dont le suc laiteux est très toxique ; une légende voulait qu'on meure de s'endormir à son ombre.",
+      "synonym": "",
+      "translation": "mancenilheira"
+    },
+    {
+      "id": "v-sous-pied",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C2",
+      "type": "sens",
+      "word": "sous-pied",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Maître Hareng, boutonné dans un mince habit noir, en cravate blanche, et portant des sous-pieds fort tendus, répétait de temps à autre:",
+          "form": "sous-pieds"
+        },
+        {
+          "text": "— Les sous-pieds vont me gêner pour danser, dit-il.",
+          "form": "sous-pieds"
+        }
+      ],
+      "options": [
+        "Bande sous la chaussure tendant le pantalon",
+        "Guêtre de cuir boutonnée sur la cheville",
+        "Bretelle retenant le pantalon à la taille",
+        "Semelle intérieure de la botte, garnie de feutre"
+      ],
+      "answers": [
+        "Bande sous la chaussure tendant le pantalon"
+      ],
+      "explanation": "Bande d'étoffe ou de cuir qui passe sous la chaussure et s'attache au bas du pantalon pour le maintenir tendu.",
+      "synonym": "",
+      "translation": "presilha de calça"
+    },
+    {
+      "id": "v-patelin",
+      "track": "vocab",
+      "topic": "caractere",
+      "level": "C2",
+      "type": "sens",
+      "word": "patelin",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Et Charles se sentit soulagé par cette réflexion pateline, qui donnait à sa faiblesse les apparences flatteuses d’une préoccupation supérieure.",
+          "form": "pateline"
+        },
+        {
+          "text": "Il s’avança vers Léon, et, avec ce sourire de bénignité pateline que prennent les ecclésiastiques lorsqu’ils interrogent les enfants:",
+          "form": "pateline"
+        }
+      ],
+      "options": [
+        "Doucereux et flatteur, d'une douceur hypocrite",
+        "Naïf et candide, sans arrière-pensée",
+        "Sévère et froid, plein de reproche",
+        "Brusque et maladroit, sans délicatesse"
+      ],
+      "answers": [
+        "Doucereux et flatteur, d'une douceur hypocrite"
+      ],
+      "explanation": "Littéraire : qui use de manières doucereuses et insinuantes pour tromper ou séduire (du personnage de la farce de Maître Pathelin). À distinguer du nom familier « patelin », village.",
+      "synonym": "mielleux",
+      "translation": "melífluo"
+    },
+    {
+      "id": "v-eglantier",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C1",
+      "type": "sens",
+      "word": "églantier",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Ils étaient en fleur et les véroniques aussi, les églantiers, les orties, et les ronces légères qui s’élançaient des buissons.",
+          "form": "églantiers"
+        },
+        {
+          "text": "Il y avait au milieu un cadran solaire en ardoise, sur un piédestal de maçonnerie; quatre plates-bandes garnies d’églantiers maigres entouraient symétriquement le carré plus utile des végétations sérieuses.",
+          "form": "églantiers"
+        }
+      ],
+      "options": [
+        "Jeune chêne au feuillage persistant",
+        "Lierre grimpant sur les murs",
+        "Arbuste à baies noires comestibles",
+        "Rosier sauvage des haies"
+      ],
+      "answers": [
+        "Rosier sauvage des haies"
+      ],
+      "explanation": "Rosier sauvage, arbuste épineux des haies et des buissons, dont la fleur est l'églantine.",
+      "synonym": "rosier sauvage",
+      "translation": "roseira-brava"
+    },
+    {
+      "id": "v-bourriche",
+      "track": "vocab",
+      "topic": "maison",
+      "level": "C2",
+      "type": "sens",
+      "word": "bourriche",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Quelques bourgeois d’Yonville arrivèrent sur la place; ils parlaient tous à la fois, demandant des nouvelles, des explications et des bourriches; Hivert ne savait auquel répondre.",
+          "form": "bourriches"
+        },
+        {
+          "text": "Mais, la prochaine fois, par changement, je vous donnerai un coq, à moins que vous ne teniez de préférence aux picots; et renvoyez-moi la bourriche, s’il vous plaît, avec les deux anciennes.",
+          "form": "bourriche"
+        }
+      ],
+      "options": [
+        "Petit tonneau de cidre ou de vin blanc",
+        "Lettre cachetée confiée au cocher de la diligence",
+        "Panier sans anse pour gibier ou poisson",
+        "Sac de toile cirée pour le courrier"
+      ],
+      "answers": [
+        "Panier sans anse pour gibier ou poisson"
+      ],
+      "explanation": "Panier oblong, sans anse, servant à expédier du gibier, du poisson, des huîtres ou des volailles ; son contenu.",
+      "synonym": "panier",
+      "translation": "cesto (de vime)"
+    },
+    {
+      "id": "v-cruchon",
+      "track": "vocab",
+      "topic": "maison",
+      "level": "C1",
+      "type": "sens",
+      "word": "cruchon",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Bovary l’invitait à se rafraîchir, et il s’entendait parfaitement à déboucher les cruchons.",
+          "form": "cruchons"
+        },
+        {
+          "text": "— Donc, reprit celle-ci faisant une révérence, si ce n’était pas trop vous demander..., — elle salua encore une fois, — quand vous voudrez, — et son regard suppliait, — un cruchon d’eau-de-vie, dit-elle enfin, et j’en frotterai les pieds de votre petite, qui les a tendres comme la langue.",
+          "form": "cruchon"
+        }
+      ],
+      "options": [
+        "Gobelet d'étain à anse",
+        "Petite cruche, souvent en grès",
+        "Tonnelet cerclé de fer",
+        "Flacon de verre taillé"
+      ],
+      "answers": [
+        "Petite cruche, souvent en grès"
+      ],
+      "explanation": "Petite cruche, récipient de grès ou de terre à anse et à col étroit, pour le cidre, l'eau-de-vie, etc.",
+      "synonym": "petite cruche",
+      "translation": "jarrinha de barro"
+    },
+    {
+      "id": "v-parement",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C1",
+      "type": "sens",
+      "word": "parement",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Le père Rouault, un chapeau de soie neuf sur la tête et les parements de son habit noir lui couvrant les mains jusqu’aux ongles, donnait le bras à madame Bovary mère.",
+          "form": "parements"
+        },
+        {
+          "text": "Quoiqu’il ne fût pas large des épaules, son habit-veste de drap vert à boutons noirs devait le gêner aux entournures et laissait voir, par la fente des parements, des poignets rouges habitués à être nus.",
+          "form": "parements"
+        }
+      ],
+      "options": [
+        "Pan arrière d'une redingote",
+        "Doublure intérieure du gilet",
+        "Revers au bas de la manche",
+        "Bouton de métal d'un habit"
+      ],
+      "answers": [
+        "Revers au bas de la manche"
+      ],
+      "explanation": "Revers qui orne le bas des manches d'un habit ou d'une veste, souvent d'une autre étoffe ou d'une autre couleur.",
+      "synonym": "revers",
+      "translation": "punho da manga"
+    },
+    {
+      "id": "v-babiole",
+      "track": "vocab",
+      "topic": "maison",
+      "level": "C1",
+      "type": "sens",
+      "word": "babiole",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Ils commencèrent par le cabinet de Bovary et n’inscrivirent point la tête phrénologique, qui fut considérée comme instrument de sa profession; mais ils comptèrent dans la cuisine les plats, les marmites, les chaises, les flambeaux, et, dans sa chambre à coucher, toutes les babioles de l’étagère.",
+          "form": "babioles"
+        }
+      ],
+      "options": [
+        "Pièce de linge brodée",
+        "Petit objet de peu de valeur",
+        "Livre relié de petit format",
+        "Ustensile de cuisine en cuivre"
+      ],
+      "answers": [
+        "Petit objet de peu de valeur"
+      ],
+      "explanation": "Objet de peu de valeur, bibelot ; par extension, chose sans importance.",
+      "synonym": "bibelot",
+      "translation": "bugiganga"
+    },
+    {
+      "id": "v-claire-voie",
+      "track": "vocab",
+      "topic": "maison",
+      "level": "C2",
+      "type": "sens",
+      "word": "claire-voie",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Enfin, les maisons de briques se rapprochaient, la terre résonnait sous les roues, l’Hirondelle glissait entre des jardins où l’on apercevait, par une claire-voie, des statues, un vignot, des ifs taillés et une escarpolette.",
+          "form": "claire-voie"
+        },
+        {
+          "text": "Puis, à travers une claire-voie, apparaît une maison blanche au delà d’un rond de gazon que décore un Amour, le doigt posé sur la bouche; deux vases en fonte sont à chaque bout du perron; des panonceaux brillent à la porte; c’est la maison du notaire, et la plus belle du pays.",
+          "form": "claire-voie"
+        }
+      ],
+      "options": [
+        "Porte cochère en bois plein",
+        "Clôture ajourée, à barreaux espacés",
+        "Haie vive de buis et d'ifs",
+        "Allée bordée d'arbres taillés"
+      ],
+      "answers": [
+        "Clôture ajourée, à barreaux espacés"
+      ],
+      "explanation": "Clôture, grille ou barrière à jour, formée d'éléments espacés qui laissent passer la vue (à claire-voie : ajouré).",
+      "synonym": "grille",
+      "translation": "grade vazada"
+    },
+    {
+      "id": "v-fureter",
+      "track": "vocab",
+      "topic": "actions",
+      "level": "C1",
+      "type": "sens",
+      "word": "fureter",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Et il se mit à fureter sur le lit, derrière les portes, sous les chaises; elle était tombée à terre, entre les sacs et la muraille.",
+          "form": "fureter"
+        },
+        {
+          "text": "Elle aurait voulu battre les hommes, leur cracher au visage, les broyer tous; et elle continuait à marcher rapidement devant elle, pâle, frémissante, enragée, furetant d’un œil en pleurs l’horizon vide, et comme se délectant à la haine qui l’étouffait.",
+          "form": "furetant"
+        }
+      ],
+      "options": [
+        "S'agiter sans but, par énervement",
+        "Fouiller partout avec curiosité",
+        "Frapper à petits coups répétés",
+        "Pester à voix basse"
+      ],
+      "answers": [
+        "Fouiller partout avec curiosité"
+      ],
+      "explanation": "Chercher, fouiller partout avec soin et curiosité, comme le furet dans les terriers ; par extension, scruter du regard.",
+      "synonym": "fouiller",
+      "translation": "vasculhar"
+    },
+    {
+      "id": "v-douceatre",
+      "track": "vocab",
+      "topic": "qualites",
+      "level": "C1",
+      "type": "sens",
+      "word": "douceâtre",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Mangeant sa côtelette et buvant son thé, il baissait le menton dans sa cravate bleu de ciel, piquée par deux épingles de diamants que rattachait une chaînette d’or; et il souriait d’un singulier sourire, d’une façon douceâtre et ambiguë.",
+          "form": "douceâtre"
+        },
+        {
+          "text": "C’étaient de petits manuels par demandes et par réponses, des pamphlets d’un ton rogue dans la manière de M. de Maistre, et des espèces de romans à cartonnage rose et à style douceâtre, fabriqués par des séminaristes troubadours ou des bas bleus repenties.",
+          "form": "douceâtre"
+        }
+      ],
+      "options": [
+        "D'une froideur polie et distante",
+        "D'une gaieté franche et communicative",
+        "D'une douceur fade et déplaisante",
+        "D'une amertume légère et piquante"
+      ],
+      "answers": [
+        "D'une douceur fade et déplaisante"
+      ],
+      "explanation": "D'une douceur fade ou écœurante ; au figuré, d'une amabilité affectée, mièvre.",
+      "synonym": "mièvre",
+      "translation": "adocicado, enjoativo"
+    },
+    {
+      "id": "v-rince-bouche",
+      "track": "vocab",
+      "topic": "maison",
+      "level": "C2",
+      "type": "sens",
+      "word": "rince-bouche",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Quand ils avaient, le dimanche, quelque voisin à dîner, elle trouvait moyen d’offrir un plat coquet, s’entendait à poser sur des feuilles de vigne les pyramides de reines-claudes, servait renversés les pots de confitures dans une assiette, et même elle parlait d’acheter des rince-bouche pour le dessert.",
+          "form": "rince-bouche"
+        }
+      ],
+      "options": [
+        "Coupe à pied pour les fruits confits",
+        "Plateau d'argent pour présenter les liqueurs",
+        "Pince en argent pour saisir le sucre",
+        "Bol d'eau tiède pour se rincer la bouche"
+      ],
+      "answers": [
+        "Bol d'eau tiède pour se rincer la bouche"
+      ],
+      "explanation": "Vieilli : petit récipient contenant de l'eau tiède, parfois parfumée, que l'on présentait aux convives à la fin du repas pour se rincer la bouche.",
+      "synonym": "",
+      "translation": "tigela para bochechar"
+    },
+    {
+      "id": "v-escamoteur",
+      "track": "vocab",
+      "topic": "metiers",
+      "level": "C1",
+      "type": "sens",
+      "word": "escamoteur",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Et, plus prompt qu’un escamoteur, il enveloppa la guipure de papier bleu et la mit dans les mains d’Emma.",
+          "form": "escamoteur"
+        }
+      ],
+      "options": [
+        "Commis chargé d'emballer les achats",
+        "Jongleur qui lance des balles sur les places",
+        "Prestidigitateur qui fait disparaître les objets",
+        "Marchand ambulant qui vend à la criée"
+      ],
+      "answers": [
+        "Prestidigitateur qui fait disparaître les objets"
+      ],
+      "explanation": "Artiste qui fait disparaître des objets par l'adresse de ses mains, prestidigitateur ; par extension, personne qui subtilise adroitement quelque chose.",
+      "synonym": "prestidigitateur",
+      "translation": "prestidigitador"
+    },
+    {
+      "id": "v-babillard",
+      "track": "vocab",
+      "topic": "caractere",
+      "level": "C1",
+      "type": "sens",
+      "word": "babillard",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Par la diversité de son humeur, tour à tour mystique ou joyeuse, babillarde, taciturne, emportée, nonchalante, elle allait rappelant en lui mille désirs, évoquant des instincts ou des réminiscences.",
+          "form": "babillarde"
+        }
+      ],
+      "options": [
+        "Qui parle beaucoup, avec légèreté",
+        "Qui se met vite en colère",
+        "Qui rêve, distrait de tout",
+        "Qui boude et se tait longtemps"
+      ],
+      "answers": [
+        "Qui parle beaucoup, avec légèreté"
+      ],
+      "explanation": "Qui aime à babiller, à bavarder abondamment de choses futiles ; bavard.",
+      "synonym": "bavard",
+      "translation": "tagarela"
+    },
+    {
+      "id": "v-esprit-de-vin",
+      "track": "vocab",
+      "topic": "maison",
+      "level": "C2",
+      "type": "sens",
+      "word": "esprit-de-vin",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Madame Homais réapparut, portant une de ces vacillantes machines que l’on chauffe avec de l’esprit-de-vin; car Homais tenait à faire son café sur la table, l’ayant d’ailleurs torréfié lui-même, porphyrisé lui-même, mixtionné lui-même.",
+          "form": "esprit-de-vin"
+        }
+      ],
+      "options": [
+        "Huile de lampe tirée du colza",
+        "Alcool obtenu par distillation",
+        "Vinaigre aromatisé aux herbes",
+        "Vin cuit servi en apéritif"
+      ],
+      "answers": [
+        "Alcool obtenu par distillation"
+      ],
+      "explanation": "Vieilli : alcool éthylique, obtenu à l'origine par distillation du vin, employé comme combustible ou en pharmacie.",
+      "synonym": "alcool",
+      "translation": "álcool"
+    },
+    {
+      "id": "v-gueret",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C2",
+      "type": "sens",
+      "word": "guéret",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Où courait cette foule comme les flots d’une mer en furie, sous les torrents d’un soleil tropical qui répandait sa chaleur sur nos guérets?»",
+          "form": "guérets"
+        }
+      ],
+      "options": [
+        "Terre labourée mais non encore ensemencée",
+        "Rive marécageuse d'un fleuve",
+        "Bois de chênes au sommet d'une colline",
+        "Pâturage clos réservé aux chevaux"
+      ],
+      "answers": [
+        "Terre labourée mais non encore ensemencée"
+      ],
+      "explanation": "Terre labourée et non ensemencée ; littéraire, au pluriel : les champs, la campagne cultivée.",
+      "synonym": "labours",
+      "translation": "terra lavrada"
+    },
+    {
+      "id": "v-clabauder",
+      "track": "vocab",
+      "topic": "actions",
+      "level": "C2",
+      "type": "sens",
+      "word": "clabauder",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Voilà ce qu’on ne voudrait jamais croire! on allait rire, au contraire, clabauder!",
+          "form": "clabauder"
+        }
+      ],
+      "options": [
+        "S'apitoyer bruyamment sur quelqu'un",
+        "Danser et chanter de joie",
+        "Médire bruyamment, crier contre quelqu'un",
+        "Se taire par embarras"
+      ],
+      "answers": [
+        "Médire bruyamment, crier contre quelqu'un"
+      ],
+      "explanation": "Littéraire et péjoratif : crier sans raison, médire de quelqu'un, colporter des racontars (à l'origine, aboyer à tort, en parlant d'un chien de chasse).",
+      "synonym": "médire",
+      "translation": "maldizer, falar mal"
+    },
+    {
+      "id": "v-ingambe",
+      "track": "vocab",
+      "topic": "corps",
+      "level": "C2",
+      "type": "sens",
+      "word": "ingambe",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Alors Homais lui représentait combien il se sentirait ensuite plus gaillard et plus ingambe, et même lui donnait à entendre qu’il s’en trouverait mieux pour plaire aux femmes; et le valet d’écurie se prenait à sourire lourdement.",
+          "form": "ingambe"
+        }
+      ],
+      "options": [
+        "Instruit et beau parleur",
+        "Gros, lourd et bien nourri",
+        "Alerte, leste sur ses jambes",
+        "Pâle, frêle et délicat"
+      ],
+      "answers": [
+        "Alerte, leste sur ses jambes"
+      ],
+      "explanation": "Qui a les jambes alertes, qui se déplace avec aisance ; dispos (se dit souvent d'un vieillard ou d'un convalescent).",
+      "synonym": "alerte",
+      "translation": "ágil, lépido"
+    },
+    {
+      "id": "v-froufrou",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C1",
+      "type": "sens",
+      "word": "froufrou",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Mais un froufrou de soie sur les dalles, la bordure d’un chapeau, un camail noir...",
+          "form": "froufrou"
+        }
+      ],
+      "options": [
+        "Parfum discret laissé par une femme",
+        "Bruissement léger d'une étoffe qui frôle",
+        "Ourlet brodé au bas d'une robe",
+        "Écho de pas pressés sur les dalles"
+      ],
+      "answers": [
+        "Bruissement léger d'une étoffe qui frôle"
+      ],
+      "explanation": "Bruit léger produit par le frottement d'une étoffe, surtout de la soie, ou des plis d'une robe.",
+      "synonym": "bruissement",
+      "translation": "farfalhar"
+    },
+    {
+      "id": "v-camail",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C2",
+      "type": "sens",
+      "word": "camail",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Mais un froufrou de soie sur les dalles, la bordure d’un chapeau, un camail noir...",
+          "form": "camail"
+        }
+      ],
+      "options": [
+        "Ruban noué sous le menton",
+        "Courte pèlerine couvrant les épaules",
+        "Voile de dentelle posé sur les cheveux",
+        "Gant long montant jusqu'au coude"
+      ],
+      "answers": [
+        "Courte pèlerine couvrant les épaules"
+      ],
+      "explanation": "Courte pèlerine, souvent à capuchon, couvrant les épaules ; à l'origine, vêtement de certains ecclésiastiques.",
+      "synonym": "pèlerine",
+      "translation": "capinha"
+    },
+    {
+      "id": "v-coulage",
+      "track": "vocab",
+      "topic": "societe",
+      "level": "C2",
+      "type": "sens",
+      "word": "coulage",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Aucune fortune ne tient contre le coulage!",
+          "form": "coulage"
+        }
+      ],
+      "options": [
+        "Hausse continuelle des impôts",
+        "Gaspillage et menus larcins",
+        "Goût effréné du jeu",
+        "Dépréciation de la monnaie"
+      ],
+      "answers": [
+        "Gaspillage et menus larcins"
+      ],
+      "explanation": "Familier : perte, gaspillage dû à la négligence ou aux petits larcins des domestiques ou des employés.",
+      "synonym": "gaspillage",
+      "translation": "desperdício"
+    },
+    {
+      "id": "v-courbatu",
+      "track": "vocab",
+      "topic": "corps",
+      "level": "C2",
+      "type": "sens",
+      "word": "courbatu",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Son âme, courbatue d’orgueil, se reposait enfin dans l’humilité chrétienne; et, savourant le plaisir d’être faible, Emma contemplait en elle-même la destruction de sa volonté, qui devait faire aux envahissements de la grâce une large entrée.",
+          "form": "courbatue"
+        }
+      ],
+      "options": [
+        "Gonflé, rempli à l'excès",
+        "Brisé de fatigue, endolori",
+        "Tordu, déformé de naissance",
+        "Glacé, engourdi par le froid"
+      ],
+      "answers": [
+        "Brisé de fatigue, endolori"
+      ],
+      "explanation": "Littéraire : qui ressent une lassitude douloureuse, des courbatures ; ici au figuré, épuisé, meurtri.",
+      "synonym": "courbaturé",
+      "translation": "moído, dolorido"
+    },
+    {
+      "id": "v-poularde",
+      "track": "vocab",
+      "topic": "maison",
+      "level": "C1",
+      "type": "sens",
+      "word": "poularde",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "C’est comme si on découpait une poularde avec un scalpel, comme si un magistrat...",
+          "form": "poularde"
+        }
+      ],
+      "options": [
+        "Jeune lapin de garenne",
+        "Pièce de bœuf à rôtir",
+        "Gros poisson de rivière",
+        "Jeune poule engraissée"
+      ],
+      "answers": [
+        "Jeune poule engraissée"
+      ],
+      "explanation": "Jeune poule engraissée, à la chair tendre, destinée à la table.",
+      "synonym": "",
+      "translation": "franga cevada"
+    },
+    {
+      "id": "v-rouet",
+      "track": "vocab",
+      "topic": "metiers",
+      "level": "C1",
+      "type": "sens",
+      "word": "rouet",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Puis, comme elle ne répondait pas, la bonne femme s’éloigna, prit son rouet et se mit à filer du lin.",
+          "form": "rouet"
+        }
+      ],
+      "options": [
+        "Roue actionnée au pied pour filer",
+        "Corbeille à ouvrage de couturière",
+        "Métier à tisser à pédales",
+        "Petit tabouret bas de cuisine"
+      ],
+      "answers": [
+        "Roue actionnée au pied pour filer"
+      ],
+      "explanation": "Instrument à roue, mû au pied ou à la main, qui servait à filer la laine, le chanvre ou le lin.",
+      "synonym": "",
+      "translation": "roda de fiar"
+    },
+    {
+      "id": "v-desemplir",
+      "track": "vocab",
+      "topic": "actions",
+      "level": "C2",
+      "type": "sens",
+      "word": "désemplir",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Les mercredis, elle ne désemplissait pas et l’on s’y poussait, moins pour acheter des médicaments que pour prendre des consultations, tant était fameuse la réputation du sieur Homais dans les villages circonvoisins.",
+          "form": "désemplissait"
+        }
+      ],
+      "options": [
+        "Fermer ses portes au public",
+        "Changer de propriétaire",
+        "Perdre sa bonne réputation",
+        "Se vider, cesser d'être plein"
+      ],
+      "answers": [
+        "Se vider, cesser d'être plein"
+      ],
+      "explanation": "Cesser d'être plein, se vider en partie ; s'emploie surtout à la forme négative : ne pas désemplir, être toujours plein de monde.",
+      "synonym": "se vider",
+      "translation": "esvaziar-se"
+    },
+    {
+      "id": "v-sabotier",
+      "track": "vocab",
+      "topic": "metiers",
+      "level": "C1",
+      "type": "sens",
+      "word": "sabotier",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "C’était dans la forêt, comme la veille, sous une hutte de sabotiers.",
+          "form": "sabotiers"
+        }
+      ],
+      "options": [
+        "Gardien chargé de surveiller la forêt",
+        "Homme qui abat les arbres",
+        "Ouvrier qui fabrique le charbon de bois",
+        "Artisan qui fabrique des sabots"
+      ],
+      "answers": [
+        "Artisan qui fabrique des sabots"
+      ],
+      "explanation": "Artisan qui fabrique des sabots, chaussures taillées dans un seul morceau de bois ; il travaillait souvent en forêt, dans des huttes.",
+      "synonym": "",
+      "translation": "tamanqueiro"
+    },
+    {
+      "id": "v-ebrancher",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C2",
+      "type": "sens",
+      "word": "ébrancher",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Le soleil traversait d’un rayon les petits globules bleus des ondes qui se succédaient en se crevant; les vieux saules ébranchés miraient dans l’eau leur écorce grise; au delà, tout alentour, la prairie semblait vide.",
+          "form": "ébranchés"
+        }
+      ],
+      "options": [
+        "Fendre l'écorce d'un arbre",
+        "Dépouiller un arbre de ses branches",
+        "Courber un arbre vers le sol",
+        "Couvrir un arbre de mousse"
+      ],
+      "answers": [
+        "Dépouiller un arbre de ses branches"
+      ],
+      "explanation": "Dépouiller un arbre de ses branches, l'élaguer sévèrement ; ébranché : dont on a coupé les branches.",
+      "synonym": "élaguer",
+      "translation": "desgalhar"
+    },
+    {
+      "id": "v-plumet",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C1",
+      "type": "sens",
+      "word": "plumet",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Le Suisse, alors, se tenait sur le seuil, au milieu du portail à gauche, au-dessous de la Marianne dansant plumet en tête, rapière au mollet, canne au poing, plus majestueux qu’un cardinal et reluisant comme un saint ciboire.",
+          "form": "plumet"
+        }
+      ],
+      "options": [
+        "Couronne de fleurs artificielles",
+        "Bouquet de plumes ornant une coiffure",
+        "Bonnet de laine à pompon",
+        "Ruban tricolore noué au bras"
+      ],
+      "answers": [
+        "Bouquet de plumes ornant une coiffure"
+      ],
+      "explanation": "Bouquet de plumes ornant une coiffure, notamment un chapeau ou un casque militaire.",
+      "synonym": "panache",
+      "translation": "penacho"
+    },
+    {
+      "id": "v-seringa",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C2",
+      "type": "sens",
+      "word": "seringa",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "La tendresse des anciens jours leur revenait au cœur, abondante et silencieuse comme la rivière qui coulait, avec autant de mollesse qu’en apportait le parfum des seringas, et projetait dans leur souvenir des ombres plus démesurées et plus mélancoliques que celles des saules immobiles qui s’allongeaient sur l’herbe.",
+          "form": "seringas"
+        }
+      ],
+      "options": [
+        "Herbe aquatique des bords de rivière",
+        "Petite pompe pour arroser les fleurs",
+        "Grand arbre au feuillage argenté",
+        "Arbuste à fleurs blanches très parfumées"
+      ],
+      "answers": [
+        "Arbuste à fleurs blanches très parfumées"
+      ],
+      "explanation": "Arbuste ornemental (philadelphus) aux fleurs blanches très odorantes, qui rappellent celles de l'oranger ; on écrit aussi seringat.",
+      "synonym": "",
+      "translation": "filadelfo, falso-jasmim"
+    },
+    {
+      "id": "v-coussinet",
+      "track": "vocab",
+      "topic": "corps",
+      "level": "C1",
+      "type": "sens",
+      "word": "coussinet",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Charles en choisit une, la coupa en morceaux et la polit avec un éclat de vitre, tandis que la servante déchirait des draps pour faire des bandes, et que mademoiselle Emma tâchait à coudre des coussinets.",
+          "form": "coussinets"
+        }
+      ],
+      "options": [
+        "Petit coussin rembourré",
+        "Petit sac de glace",
+        "Bande de toile enroulée",
+        "Planchette de bois mince"
+      ],
+      "answers": [
+        "Petit coussin rembourré"
+      ],
+      "explanation": "Petit coussin ; en chirurgie, petit rembourrage de toile placé entre une attelle et le membre pour le protéger.",
+      "synonym": "petit coussin",
+      "translation": "almofadinha"
+    },
+    {
+      "id": "v-louage",
+      "track": "vocab",
+      "topic": "societe",
+      "level": "C1",
+      "type": "sens",
+      "word": "louage",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Enfin, au fond de la Place, parut un grand landau de louage, traîné par deux chevaux maigres, que fouettait à tour de bras un cocher en chapeau blanc.",
+          "form": "louage"
+        }
+      ],
+      "options": [
+        "Apparat, cérémonie officielle",
+        "Location d'un bien contre paiement",
+        "Héritage transmis dans une famille",
+        "Service des relais de poste"
+      ],
+      "answers": [
+        "Location d'un bien contre paiement"
+      ],
+      "explanation": "Vieilli ou juridique : contrat par lequel on cède l'usage d'une chose ou d'un service contre un prix ; de louage : de location.",
+      "synonym": "location",
+      "translation": "aluguel"
+    },
+    {
+      "id": "v-rembarrer",
+      "track": "vocab",
+      "topic": "actions",
+      "level": "C2",
+      "type": "sens",
+      "word": "rembarrer",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Il rembarre un fils de famille qui avait séduit une ouvrière, qui à la fin...",
+          "form": "rembarre"
+        }
+      ],
+      "options": [
+        "Flatter quelqu'un pour obtenir ses faveurs",
+        "Excuser quelqu'un avec indulgence, lui pardonner",
+        "Imiter quelqu'un pour s'en moquer",
+        "Repousser rudement quelqu'un, le remettre à sa place"
+      ],
+      "answers": [
+        "Repousser rudement quelqu'un, le remettre à sa place"
+      ],
+      "explanation": "Familier : repousser vivement quelqu'un par une réplique brutale, le remettre à sa place.",
+      "synonym": "rabrouer",
+      "translation": "dar um corte"
+    },
+    {
+      "id": "v-pourceau",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C1",
+      "type": "sens",
+      "word": "pourceau",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Par le trou des haies, on apercevait, dans les masures, quelque pourceau sur un fumier, ou des vaches embricolées, frottant leurs cornes contre le tronc des arbres.",
+          "form": "pourceau"
+        }
+      ],
+      "options": [
+        "Porc, cochon",
+        "Bouc, mâle de la chèvre",
+        "Jars, mâle de l'oie",
+        "Âne, baudet"
+      ],
+      "answers": [
+        "Porc, cochon"
+      ],
+      "explanation": "Littéraire ou vieilli : porc ; souvent employé au figuré pour un homme grossier ou débauché.",
+      "synonym": "cochon",
+      "translation": "porco"
+    },
+    {
+      "id": "v-tracasserie",
+      "track": "vocab",
+      "topic": "sentiments",
+      "level": "C1",
+      "type": "sens",
+      "word": "tracasserie",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "On aura continuellement le marmot sur les épaules, et la bonne, les voisins, le mari, toute sorte de tracasseries considérables.",
+          "form": "tracasseries"
+        }
+      ],
+      "options": [
+        "Petit ennui ou souci qui harcèle",
+        "Dépense imprévue et considérable",
+        "Maladie légère de l'enfance",
+        "Grande joie partagée en famille"
+      ],
+      "answers": [
+        "Petit ennui ou souci qui harcèle"
+      ],
+      "explanation": "Ennui, désagrément mesquin causé par des soucis ou par les exigences d'autrui ; s'emploie surtout au pluriel.",
+      "synonym": "embêtement",
+      "translation": "aborrecimento"
+    },
+    {
+      "id": "v-encrouter",
+      "track": "vocab",
+      "topic": "caractere",
+      "level": "C1",
+      "type": "sens",
+      "word": "s'encroûter",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Homais; il faut, d’ailleurs, que je me retrempe un peu, car je m’encroûte ici.",
+          "form": "encroûte"
+        }
+      ],
+      "options": [
+        "Se faire des ennemis par maladresse",
+        "S'enrichir peu à peu sans effort",
+        "S'enfermer dans une routine qui abrutit",
+        "Tomber malade à cause du climat"
+      ],
+      "answers": [
+        "S'enfermer dans une routine qui abrutit"
+      ],
+      "explanation": "Au figuré : se laisser gagner par la routine et l'inertie intellectuelle, perdre toute ouverture d'esprit.",
+      "synonym": "s'abêtir",
+      "translation": "bitolar-se"
+    },
+    {
+      "id": "v-houseau",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C2",
+      "type": "sens",
+      "word": "houseau",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Derrière la porte se trouvaient accrochés un manteau à petit collet, une bride, une casquette de cuir noir, et, dans un coin, à terre, une paire de houseaux encore couverts de boue sèche.",
+          "form": "houseaux"
+        }
+      ],
+      "options": [
+        "Gros manteau de cocher à pèlerine",
+        "Sabot fourré de paille",
+        "Sac de cuir accroché à la selle",
+        "Jambière de cuir protégeant de la boue"
+      ],
+      "answers": [
+        "Jambière de cuir protégeant de la boue"
+      ],
+      "explanation": "Vieilli : jambière de cuir ou de grosse toile, montant jusqu'au genou, pour protéger de la boue et de la pluie (surtout au pluriel).",
+      "synonym": "jambière",
+      "translation": "perneira"
+    },
+    {
+      "id": "v-ravauder",
+      "track": "vocab",
+      "topic": "actions",
+      "level": "C2",
+      "type": "sens",
+      "word": "ravauder",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Tandis qu’il trottine à ses malades, elle reste à ravauder des chaussettes.",
+          "form": "ravauder"
+        }
+      ],
+      "options": [
+        "Ranger dans l'armoire",
+        "Raccommoder à l'aiguille",
+        "Tricoter à la main",
+        "Laver à grande eau"
+      ],
+      "answers": [
+        "Raccommoder à l'aiguille"
+      ],
+      "explanation": "Vieilli : raccommoder à l'aiguille des vêtements usés, notamment des bas et des chaussettes.",
+      "synonym": "raccommoder",
+      "translation": "remendar, cerzir"
+    },
+    {
+      "id": "v-trepigner",
+      "track": "vocab",
+      "topic": "actions",
+      "level": "C1",
+      "type": "sens",
+      "word": "trépigner",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Emma haussait les épaules, tout en trépignant.",
+          "form": "trépignant"
+        }
+      ],
+      "options": [
+        "Hocher la tête en silence",
+        "Se tordre les mains d'angoisse",
+        "Taper vivement des pieds",
+        "Marcher sur la pointe des pieds"
+      ],
+      "answers": [
+        "Taper vivement des pieds"
+      ],
+      "explanation": "Frapper des pieds contre le sol, à coups vifs et répétés, sous l'effet de l'impatience, de la colère ou de la joie.",
+      "synonym": "piétiner",
+      "translation": "bater os pés"
+    },
+    {
+      "id": "v-amourette",
+      "track": "vocab",
+      "topic": "sentiments",
+      "level": "C1",
+      "type": "sens",
+      "word": "amourette",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Mais il se trompait; Léon ne poursuivait aucune amourette.",
+          "form": "amourette"
+        }
+      ],
+      "options": [
+        "Dette contractée au jeu",
+        "Vengeance longuement préparée",
+        "Ambition professionnelle secrète",
+        "Amour passager et sans gravité"
+      ],
+      "answers": [
+        "Amour passager et sans gravité"
+      ],
+      "explanation": "Amour passager, sans profondeur ; petite aventure amoureuse.",
+      "synonym": "flirt",
+      "translation": "namorico"
+    },
+    {
+      "id": "v-chiquenaude",
+      "track": "vocab",
+      "topic": "actions",
+      "level": "C1",
+      "type": "sens",
+      "word": "chiquenaude",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Et Rodolphe acheva sa phrase avec un geste qui signifiait: «Je l’écraserais d’une chiquenaude.»",
+          "form": "chiquenaude"
+        }
+      ],
+      "options": [
+        "Petit coup donné d'un doigt détendu",
+        "Gifle du revers de la main",
+        "Coup de poing donné à toute force",
+        "Coup de pied au derrière"
+      ],
+      "answers": [
+        "Petit coup donné d'un doigt détendu"
+      ],
+      "explanation": "Coup léger donné avec un doigt replié contre le pouce puis brusquement détendu ; au figuré, très petite poussée.",
+      "synonym": "pichenette",
+      "translation": "peteleco"
+    },
+    {
+      "id": "v-bourgeron",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C2",
+      "type": "sens",
+      "word": "bourgeron",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Et, secouant Justin par le collet de son bourgeron, il fit tomber un livre de sa poche.",
+          "form": "bourgeron"
+        }
+      ],
+      "options": [
+        "Gilet de laine tricoté",
+        "Manteau à pèlerine des cochers",
+        "Courte blouse de toile des ouvriers",
+        "Tablier de cuir des forgerons"
+      ],
+      "answers": [
+        "Courte blouse de toile des ouvriers"
+      ],
+      "explanation": "Vieilli : courte blouse de grosse toile que portaient les ouvriers et les soldats pour le travail.",
+      "synonym": "blouse",
+      "translation": "blusa de trabalho"
+    },
+    {
+      "id": "v-evapore",
+      "track": "vocab",
+      "topic": "caractere",
+      "level": "C1",
+      "type": "sens",
+      "word": "évaporé",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "— C’est une insolente! une évaporée! pire, peut-être!",
+          "form": "évaporée"
+        }
+      ],
+      "options": [
+        "Bigot, d'une dévotion outrée",
+        "Paresseux, mou et lent",
+        "Étourdi, léger et frivole",
+        "Avare, âpre au gain"
+      ],
+      "answers": [
+        "Étourdi, léger et frivole"
+      ],
+      "explanation": "Qui a un caractère léger, étourdi et frivole ; s'emploie aussi comme nom : une évaporée.",
+      "synonym": "écervelé",
+      "translation": "avoado, leviano"
+    },
+    {
+      "id": "v-mignard",
+      "track": "vocab",
+      "topic": "qualites",
+      "level": "C2",
+      "type": "sens",
+      "word": "mignard",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Quand elle s’asseyait sur ses genoux, sa jambe, alors trop courte, pendait en l’air; et la mignarde chaussure, qui n’avait pas de quartier, tenait seulement par les orteils à son pied nu.",
+          "form": "mignarde"
+        }
+      ],
+      "options": [
+        "Usé et déformé par l'âge",
+        "Trop grand, glissant du pied",
+        "Gracieux et délicat, avec quelque affectation",
+        "Lourd et grossier, de facture rustique"
+      ],
+      "answers": [
+        "Gracieux et délicat, avec quelque affectation"
+      ],
+      "explanation": "Littéraire : d'une grâce délicate et mignonne, souvent avec une nuance de mièvrerie ou d'affectation.",
+      "synonym": "mignon",
+      "translation": "delicado, gracioso"
+    },
+    {
+      "id": "v-lice",
+      "track": "vocab",
+      "topic": "societe",
+      "level": "C2",
+      "type": "sens",
+      "word": "lice",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "À l’écart, en dehors des lices, cent pas plus loin, il y avait un grand taureau noir muselé, portant un cercle de fer à la narine, et qui ne bougeait pas plus qu’une bête de bronze.",
+          "form": "lices"
+        }
+      ],
+      "options": [
+        "Allée bordée d'arbres sur une place",
+        "Tribune réservée aux autorités",
+        "Barrière délimitant un champ de concours",
+        "Rangée de tentes dressées pour une fête"
+      ],
+      "answers": [
+        "Barrière délimitant un champ de concours"
+      ],
+      "explanation": "Palissade ou barrière entourant un champ clos, autrefois lieu des tournois ; par extension, l'espace ainsi délimité (entrer en lice : s'engager dans une lutte).",
+      "synonym": "enceinte",
+      "translation": "cercado, liça"
+    },
+    {
+      "id": "v-badine",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C1",
+      "type": "sens",
+      "word": "badine",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Les jeunes beaux se pavanaient au parquet, étalant, dans l’ouverture de leur gilet, leur cravate rose ou vert pomme; et madame Bovary les admirait d’en haut, appuyant sur des badines à pomme d’or la paume tendue de leurs gants jaunes.",
+          "form": "badines"
+        }
+      ],
+      "options": [
+        "Lorgnette de théâtre à long manche",
+        "Ombrelle légère à manche ouvragé",
+        "Boîte à tabac en métal ciselé",
+        "Canne mince et flexible"
+      ],
+      "answers": [
+        "Canne mince et flexible"
+      ],
+      "explanation": "Baguette mince et flexible, canne légère que l'on tient à la main par élégance.",
+      "synonym": "baguette",
+      "translation": "bengalinha"
+    },
+    {
+      "id": "v-falbala",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C2",
+      "type": "sens",
+      "word": "falbala",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Puis, s’adressant à Emma, qui portait une robe de soie bleue à quatre falbalas:",
+          "form": "falbalas"
+        }
+      ],
+      "options": [
+        "Bande de fourrure bordant le col",
+        "Volant plissé ornant le bas d'une robe",
+        "Nœud de ruban noué dans le dos",
+        "Rangée de boutons de nacre"
+      ],
+      "answers": [
+        "Volant plissé ornant le bas d'une robe"
+      ],
+      "explanation": "Bande d'étoffe plissée, volant qui orne le bas d'une robe ou d'un rideau ; au pluriel, ornements excessifs et prétentieux.",
+      "synonym": "volant",
+      "translation": "babado"
+    },
+    {
+      "id": "v-sis",
+      "track": "vocab",
+      "topic": "societe",
+      "level": "C2",
+      "type": "sens",
+      "word": "sis",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Et il indiqua une méchante masure sise à Barneville, près d’Aumale, qui ne rapportait pas grand-chose.",
+          "form": "sise"
+        }
+      ],
+      "options": [
+        "Abandonné, laissé en ruine",
+        "Hypothéqué, grevé de dettes",
+        "Construit, bâti par",
+        "Situé, se trouvant à"
+      ],
+      "answers": [
+        "Situé, se trouvant à"
+      ],
+      "explanation": "Langue juridique ou administrative : situé (participe passé de l'ancien verbe seoir).",
+      "synonym": "situé",
+      "translation": "situado"
+    },
+    {
+      "id": "v-etourderie",
+      "track": "vocab",
+      "topic": "caractere",
+      "level": "C1",
+      "type": "sens",
+      "word": "étourderie",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Alors on avait causé des dangers divers qui menaçaient l’enfance et de l’étourderie des domestiques.",
+          "form": "étourderie"
+        }
+      ],
+      "options": [
+        "Paresse et goût du sommeil",
+        "Malhonnêteté, habitude de voler",
+        "Manque d'attention, légèreté irréfléchie",
+        "Méchanceté calculée envers les enfants"
+      ],
+      "answers": [
+        "Manque d'attention, légèreté irréfléchie"
+      ],
+      "explanation": "Caractère d'une personne étourdie ; défaut d'attention, inadvertance.",
+      "synonym": "inattention",
+      "translation": "descuido, distração"
+    },
+    {
+      "id": "v-guigner",
+      "track": "vocab",
+      "topic": "actions",
+      "level": "C2",
+      "type": "sens",
+      "word": "guigner",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Il revint la semaine suivante, et se vanta d’avoir, après force démarches, fini par découvrir un certain Langlois qui, depuis longtemps, guignait la propriété sans faire connaître son prix.",
+          "form": "guignait"
+        }
+      ],
+      "options": [
+        "Louer, prendre à bail",
+        "Convoiter, viser en secret",
+        "Dénigrer, rabaisser",
+        "Visiter sans cesse"
+      ],
+      "answers": [
+        "Convoiter, viser en secret"
+      ],
+      "explanation": "Familier : regarder du coin de l'œil ; au figuré, convoiter avec l'intention de s'approprier.",
+      "synonym": "convoiter",
+      "translation": "cobiçar"
+    },
+    {
+      "id": "v-echalas",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C1",
+      "type": "sens",
+      "word": "échalas",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Quand Charles, après être monté dire adieu au père Rouault, rentra dans la salle avant de partir, il la trouva debout, le front contre la fenêtre, et qui regardait dans le jardin, où les échalas des haricots avaient été renversés par le vent.",
+          "form": "échalas"
+        }
+      ],
+      "options": [
+        "Clôture de planches du potager",
+        "Rang de choux et de poireaux",
+        "Châssis vitré protégeant les semis",
+        "Pieu servant de tuteur aux plantes"
+      ],
+      "answers": [
+        "Pieu servant de tuteur aux plantes"
+      ],
+      "explanation": "Pieu de bois que l'on fiche en terre pour soutenir un cep de vigne ou une plante grimpante ; familier, personne grande et maigre.",
+      "synonym": "tuteur",
+      "translation": "estaca"
+    },
+    {
+      "id": "v-judas",
+      "track": "vocab",
+      "topic": "maison",
+      "level": "C1",
+      "type": "sens",
+      "word": "judas",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Et il cria dans le judas qui s’ouvrait sur la boutique:",
+          "form": "judas"
+        }
+      ],
+      "options": [
+        "Comptoir vitré au fond de la boutique",
+        "Petite ouverture dans une porte ou cloison",
+        "Escalier dérobé menant à la cave",
+        "Tuyau acoustique reliant deux étages"
+      ],
+      "answers": [
+        "Petite ouverture dans une porte ou cloison"
+      ],
+      "explanation": "Petite ouverture, souvent grillagée, aménagée dans une porte, un mur ou une cloison, pour voir ou parler sans être vu.",
+      "synonym": "guichet",
+      "translation": "postigo"
+    },
+    {
+      "id": "v-groin",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C1",
+      "type": "sens",
+      "word": "groin",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Des porcs assoupis enfonçaient en terre leur groin; des veaux beuglaient; des brebis bêlaient; les vaches, un jarret replié, étalaient leur ventre sur le gazon, et, ruminant lentement, clignaient leurs paupières lourdes, sous les moucherons qui bourdonnaient autour d’elles.",
+          "form": "groin"
+        }
+      ],
+      "options": [
+        "Défense du sanglier ou du porc",
+        "Patte avant du porc, à sabots",
+        "Museau du porc, propre à fouir",
+        "Oreille tombante du porc"
+      ],
+      "answers": [
+        "Museau du porc, propre à fouir"
+      ],
+      "explanation": "Museau du porc et du sanglier, terminé par un boutoir qui sert à fouir la terre.",
+      "synonym": "museau",
+      "translation": "focinho de porco"
+    },
+    {
+      "id": "v-eclos",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C1",
+      "type": "sens",
+      "word": "éclos",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "On était au commencement d’avril, quand les primevères sont écloses; un vent tiède se roule sur les plates-bandes labourées, et les jardins, comme des femmes, semblent faire leur toilette pour les fêtes de l’été.",
+          "form": "écloses"
+        }
+      ],
+      "options": [
+        "Ouvert, épanoui",
+        "Couvert de rosée",
+        "Fané, flétri",
+        "Planté en rangs"
+      ],
+      "answers": [
+        "Ouvert, épanoui"
+      ],
+      "explanation": "Se dit d'une fleur qui s'est ouverte, épanouie, ou d'un oiseau sorti de l'œuf (participe passé d'éclore).",
+      "synonym": "épanoui",
+      "translation": "desabrochado"
+    },
+    {
+      "id": "v-pouliche",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C1",
+      "type": "sens",
+      "word": "pouliche",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Alexandre; il a une ancienne pouliche encore fort belle, un peu couronnée seulement, et qu’on aurait, je suis sûr, pour une centaine d’écus...",
+          "form": "pouliche"
+        }
+      ],
+      "options": [
+        "Vieille ânesse",
+        "Voiture légère à deux roues",
+        "Jeune jument",
+        "Mule de trait"
+      ],
+      "answers": [
+        "Jeune jument"
+      ],
+      "explanation": "Jeune jument qui n'a pas encore atteint l'âge adulte (environ trois ans) ; ici, plaisamment, une « ancienne pouliche ».",
+      "synonym": "",
+      "translation": "potranca"
+    },
+    {
+      "id": "v-margelle",
+      "track": "vocab",
+      "topic": "maison",
+      "level": "C1",
+      "type": "sens",
+      "word": "margelle",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Alors ils firent le tour d’une plate-bande, et allèrent s’asseoir près de la terrasse, sur la margelle du mur.",
+          "form": "margelle"
+        }
+      ],
+      "options": [
+        "Escalier extérieur d'une terrasse",
+        "Banc de bois peint",
+        "Rebord de pierre d'un puits ou d'un muret",
+        "Fossé creusé au pied d'un mur"
+      ],
+      "answers": [
+        "Rebord de pierre d'un puits ou d'un muret"
+      ],
+      "explanation": "Rebord, généralement de pierre, qui entoure l'orifice d'un puits ou d'une fontaine ; ici, par extension, le rebord d'un mur bas.",
+      "synonym": "rebord",
+      "translation": "parapeito, bocal"
+    },
+    {
+      "id": "v-amazone",
+      "track": "vocab",
+      "topic": "vetements",
+      "level": "C1",
+      "type": "sens",
+      "word": "amazone",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "— Eh! comment veux-tu que je monte à cheval, puisque je n’ai pas d’amazone?",
+          "form": "amazone"
+        }
+      ],
+      "options": [
+        "Jument docile réservée aux dames",
+        "Tenue de femme pour monter à cheval",
+        "Leçon d'équitation donnée à une femme",
+        "Selle de dame pour monter de côté"
+      ],
+      "answers": [
+        "Tenue de femme pour monter à cheval"
+      ],
+      "explanation": "Longue jupe ou costume que portaient les femmes pour monter à cheval ; désigne aussi la cavalière elle-même.",
+      "synonym": "tenue d'équitation",
+      "translation": "traje de montaria"
+    },
+    {
+      "id": "v-mioche",
+      "track": "vocab",
+      "topic": "societe",
+      "level": "C1",
+      "type": "sens",
+      "word": "mioche",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Va-t’en plutôt piler des amandes; tu es toujours à fourrager du côté des femmes; attends pour te mêler de ça, méchant mioche, que tu aies de la barbe au menton.",
+          "form": "mioche"
+        }
+      ],
+      "options": [
+        "Gamin, petit enfant",
+        "Menteur, hâbleur",
+        "Ivrogne, buveur",
+        "Fainéant, paresseux"
+      ],
+      "answers": [
+        "Gamin, petit enfant"
+      ],
+      "explanation": "Familier : petit enfant, gamin (nom masculin ou féminin).",
+      "synonym": "gamin",
+      "translation": "pirralho"
+    },
+    {
+      "id": "v-oiseux",
+      "track": "vocab",
+      "topic": "qualites",
+      "level": "C2",
+      "type": "sens",
+      "word": "oiseux",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Non, pas de médicamentation oiseuse! du régime, voilà tout! des sédatifs, des émollients, des dulcifiants.",
+          "form": "oiseuse"
+        }
+      ],
+      "options": [
+        "Dangereux, toxique",
+        "Inutile, sans objet",
+        "Brutal, violent",
+        "Coûteux, ruineux"
+      ],
+      "answers": [
+        "Inutile, sans objet"
+      ],
+      "explanation": "Littéraire : qui ne sert à rien, sans utilité ni intérêt (une question oiseuse) ; à ne pas confondre avec oisif.",
+      "synonym": "superflu",
+      "translation": "inútil, ocioso"
+    },
+    {
+      "id": "v-decacheter",
+      "track": "vocab",
+      "topic": "actions",
+      "level": "C1",
+      "type": "sens",
+      "word": "décacheter",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "D’autres, rêvant sur des sofas près d’un billet décacheté, contemplaient la lune, par la fenêtre entrouverte, à demi drapée d’un rideau noir.",
+          "form": "décacheté"
+        }
+      ],
+      "options": [
+        "Signer de son nom",
+        "Écrire à la hâte",
+        "Ouvrir en brisant le cachet",
+        "Froisser entre les doigts"
+      ],
+      "answers": [
+        "Ouvrir en brisant le cachet"
+      ],
+      "explanation": "Ouvrir une lettre, un pli, en brisant ou en détachant ce qui le ferme (cachet de cire, enveloppe collée).",
+      "synonym": "ouvrir",
+      "translation": "deslacrar"
+    },
+    {
+      "id": "v-charpie",
+      "track": "vocab",
+      "topic": "corps",
+      "level": "C1",
+      "type": "sens",
+      "word": "charpie",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Et, comme dans les hôpitaux, on voyait à côté, sur une table, un tas de charpie, des fils cirés, beaucoup de bandes, une pyramide de bandes, tout ce qu’il y avait de bandes chez l’apothicaire.",
+          "form": "charpie"
+        }
+      ],
+      "options": [
+        "Fil de soie pour recoudre",
+        "Fils de vieux linge pour panser",
+        "Poudre calmante en sachets",
+        "Onguent gras pour les plaies"
+      ],
+      "answers": [
+        "Fils de vieux linge pour panser"
+      ],
+      "explanation": "Autrefois, filaments tirés de vieille toile de lin, utilisés pour panser les plaies ; en charpie : en lambeaux.",
+      "synonym": "",
+      "translation": "fios de linho (curativo)"
+    },
+    {
+      "id": "v-piaffer",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C1",
+      "type": "sens",
+      "word": "piaffer",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Elle s’arrêta pour laisser passer un cheval noir, piaffant dans les brancards d’un tilbury que conduisait un gentleman en fourrure de zibeline.",
+          "form": "piaffant"
+        }
+      ],
+      "options": [
+        "Hennir fort en secouant la tête",
+        "Ruer en lançant les pattes arrière",
+        "Frapper le sol des sabots sans avancer",
+        "Galoper à toute allure"
+      ],
+      "answers": [
+        "Frapper le sol des sabots sans avancer"
+      ],
+      "explanation": "En parlant d'un cheval : frapper la terre des pieds de devant, sans avancer ; au figuré, s'agiter d'impatience.",
+      "synonym": "trépigner",
+      "translation": "escarvar"
+    },
+    {
+      "id": "v-fringale",
+      "track": "vocab",
+      "topic": "corps",
+      "level": "C1",
+      "type": "sens",
+      "word": "fringale",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Binet, qui éprouvait parfois des fringales, et de madame Caron, qui avait des picotements; de Lheureux, qui avait des vertiges; de Lestiboudois, qui avait un rhumatisme; de madame Lefrançois, qui avait des aigreurs.",
+          "form": "fringales"
+        }
+      ],
+      "options": [
+        "Faim soudaine et pressante",
+        "Douleur aux articulations",
+        "Brûlure d'estomac",
+        "Démangeaison de la peau"
+      ],
+      "answers": [
+        "Faim soudaine et pressante"
+      ],
+      "explanation": "Familier : faim subite et violente ; au figuré, désir pressant.",
+      "synonym": "faim de loup",
+      "translation": "fome repentina"
+    },
+    {
+      "id": "v-cloporte",
+      "track": "vocab",
+      "topic": "campagne",
+      "level": "C1",
+      "type": "sens",
+      "word": "cloporte",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "On n’entendait pas d’oiseaux, tout semblait dormir, l’espalier couvert de paille et la vigne comme un grand serpent malade sous le chaperon du mur, où l’on voyait, en s’approchant, se traîner des cloportes à pattes nombreuses.",
+          "form": "cloportes"
+        }
+      ],
+      "options": [
+        "Ver de terre luisant la nuit",
+        "Mille-pattes venimeux des murs",
+        "Petit crustacé des lieux humides",
+        "Limace grise des jardins"
+      ],
+      "answers": [
+        "Petit crustacé des lieux humides"
+      ],
+      "explanation": "Petit crustacé terrestre à corps ovale et segmenté, qui vit sous les pierres et dans les lieux humides et sombres.",
+      "synonym": "",
+      "translation": "tatuzinho-de-jardim"
+    },
+    {
+      "id": "v-grelottant",
+      "track": "vocab",
+      "topic": "corps",
+      "level": "C1",
+      "type": "sens",
+      "word": "grelottant",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Il avait des guêtres bouclées jusqu’aux genoux, sa casquette enfoncée jusqu’aux yeux, les lèvres grelottantes et le nez rouge.",
+          "form": "grelottantes"
+        }
+      ],
+      "options": [
+        "Barbouillé de tabac",
+        "Pincé de colère",
+        "Tremblant de froid",
+        "Gercé par le vent"
+      ],
+      "answers": [
+        "Tremblant de froid"
+      ],
+      "explanation": "Qui grelotte, qui tremble de froid (ou de fièvre, de peur).",
+      "synonym": "frissonnant",
+      "translation": "tiritante"
+    },
+    {
+      "id": "v-huilier",
+      "track": "vocab",
+      "topic": "maison",
+      "level": "C1",
+      "type": "sens",
+      "word": "huilier",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "La table, avec toutes les assiettes, était renversée; de la sauce, de la viande, les couteaux, la salière et l’huilier jonchaient l’appartement; Charles appelait au secours; Berthe, effarée, criait; et Félicité, dont les mains tremblaient, délaçait Madame, qui avait le long du corps des mouvements convulsifs.",
+          "form": "huilier"
+        }
+      ],
+      "options": [
+        "Burettes d'huile et de vinaigre",
+        "Corbeille à pain en osier",
+        "Plat creux pour servir la sauce",
+        "Lampe à huile posée sur la table"
+      ],
+      "answers": [
+        "Burettes d'huile et de vinaigre"
+      ],
+      "explanation": "Ustensile de table composé de deux burettes, l'une pour l'huile, l'autre pour le vinaigre, posées sur un support.",
+      "synonym": "",
+      "translation": "galheteiro"
+    },
+    {
+      "id": "v-lymphatique",
+      "track": "vocab",
+      "topic": "corps",
+      "level": "C2",
+      "type": "sens",
+      "word": "lymphatique",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "M Homais le considérait pour son instruction; madame Homais l’affectionnait pour sa complaisance, car souvent il accompagnait au jardin les petits Homais, marmots toujours barbouillés, fort mal élevés et quelque peu lymphatiques, comme leur mère.",
+          "form": "lymphatiques"
+        }
+      ],
+      "options": [
+        "Nerveux, agité, toujours en mouvement",
+        "Mou, apathique, de tempérament lent",
+        "Gourmand, porté sur les sucreries",
+        "Querelleur, enclin à la dispute"
+      ],
+      "answers": [
+        "Mou, apathique, de tempérament lent"
+      ],
+      "explanation": "Vieilli : se disait d'un tempérament où dominerait la lymphe, d'où une constitution molle, pâle et apathique ; par extension, indolent, sans énergie.",
+      "synonym": "apathique",
+      "translation": "apático, mole"
+    },
+    {
+      "id": "v-nonpareille",
+      "track": "vocab",
+      "topic": "maison",
+      "level": "C2",
+      "type": "sens",
+      "word": "nonpareille",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "De grands plats de crème jaune, qui flottaient d’eux-mêmes au moindre choc de la table, présentaient, dessinés sur leur surface unie, les chiffres des nouveaux époux en arabesques de nonpareille.",
+          "form": "nonpareille"
+        }
+      ],
+      "options": [
+        "Caramel filé en fils dorés",
+        "Petites dragées colorées pour décorer",
+        "Poudre de cannelle et de muscade",
+        "Gelée de fruits transparente"
+      ],
+      "answers": [
+        "Petites dragées colorées pour décorer"
+      ],
+      "explanation": "Vieilli : très petites dragées de sucre, de couleurs variées, servant à décorer gâteaux et entremets.",
+      "synonym": "",
+      "translation": "confeitos coloridos"
+    },
+    {
+      "id": "v-intarissablement",
+      "track": "vocab",
+      "topic": "qualites",
+      "level": "C2",
+      "type": "sens",
+      "word": "intarissablement",
+      "pos": "adv.",
+      "contexts": [
+        {
+          "text": "Après un désespoir, il en venait un autre, et toujours, intarissablement, comme les flots d’une marée qui déborde.",
+          "form": "intarissablement"
+        }
+      ],
+      "options": [
+        "Sans jamais s'épuiser",
+        "Avec une lenteur extrême",
+        "Par intervalles réguliers",
+        "D'une manière soudaine"
+      ],
+      "answers": [
+        "Sans jamais s'épuiser"
+      ],
+      "explanation": "D'une manière intarissable, sans jamais s'épuiser ni s'arrêter, comme une source qui ne tarit pas.",
+      "synonym": "inépuisablement",
+      "translation": "inesgotavelmente"
+    },
+    {
+      "id": "v-souillure",
+      "track": "vocab",
+      "topic": "societe",
+      "level": "C1",
+      "type": "sens",
+      "word": "souillure",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Ah! si, dans la fraîcheur de sa beauté, avant les souillures du mariage et la désillusion de l’adultère, elle avait pu placer sa vie sur quelque grand cœur solide, alors la vertu, la tendresse, les voluptés et le devoir se confondant, jamais elle ne serait descendue d’une félicité si haute.",
+          "form": "souillures"
+        }
+      ],
+      "options": [
+        "Charge des enfants à élever",
+        "Fatigue des tâches domestiques",
+        "Ce qui salit moralement, flétrissure",
+        "Ennui des longues soirées"
+      ],
+      "answers": [
+        "Ce qui salit moralement, flétrissure"
+      ],
+      "explanation": "Littéraire : ce qui salit, tache ; au figuré, ce qui ternit la pureté morale, flétrissure.",
+      "synonym": "flétrissure",
+      "translation": "mácula"
+    }
+  ]
+}

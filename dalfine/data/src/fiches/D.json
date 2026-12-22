@@ -1,0 +1,951 @@
+{
+ "pronoms-coi-lui-leur": {
+  "quand": "On emploie «lui» (une personne) et «leur» (plusieurs personnes) pour remplacer «à + personne» quand le verbe se construit avec à : parler à, écrire à, téléphoner à, obéir à, demander à, répondre à, plaire à.",
+  "forme": "Le pronom se place devant le verbe conjugué (ou devant l'auxiliaire) : «je lui parle», «je leur ai écrit». «Lui» vaut pour le masculin et le féminin. «Leur» pronom ne prend jamais de -s (ne pas confondre avec le possessif «leurs livres»).",
+  "exemples": [
+   "Ton oncle ? Je lui envoie une carte chaque année.",
+   "Les clients sont contents : ce produit leur plaît.",
+   "Ma voisine m'a posé une question et je ne lui ai pas encore répondu.",
+   "Ces enfants ? Il leur raconte des histoires le soir."
+  ],
+  "pieges": [
+   "Verbe d'abord : «téléphoner à», «demander à» ont un COI (lui/leur), alors que «appeler», «aider», «inviter» ont un COD (le/la/les).",
+   "Pas de «leurs» : «je leurs parle» est une faute.",
+   "Quelques verbes avec à refusent lui/leur et demandent «à lui, à elle» : penser à, tenir à, s'adresser à."
+  ],
+  "voir": "pronoms-tonique-apres-preposition"
+ },
+ "pronoms-cod-le-la-les": {
+  "quand": "On emploie «le, la, les» pour remplacer une personne ou une chose qui suit directement le verbe, sans préposition : appeler qqn, aider qqn, trouver qqch, emmener qqn, inviter qqn, écouter qqn.",
+  "forme": "«le» (masculin), «la» (féminin), «les» (pluriel). Devant une voyelle ou un h muet : «l'» («je l'appelle»). Le pronom se place devant le verbe conjugué, ou devant l'infinitif dont il dépend : «je vais l'inviter».",
+  "exemples": [
+   "Ce film ? Je l'ai trouvé un peu long.",
+   "Mes neveux ? Je les garde le mercredi.",
+   "Cette chanson, tu peux la mettre plus fort ?"
+  ],
+  "pieges": [
+   "Au Brésil, on dit souvent “eu lhe convido” ; en français, inviter a un COD : «je l'invite», jamais «je lui invite».",
+   "Le pronom va devant l'infinitif, pas devant «aller» : «je vais la voir», pas «je la vais voir» (tour vieilli).",
+   "Aider, remercier, écouter, attendre sont directs en français : «je l'aide», «je les remercie»."
+  ],
+  "voir": "pronoms-coi-lui-leur"
+ },
+ "pronoms-faire-laisser-infinitif": {
+  "quand": "Avec «faire + infinitif» et «laisser + infinitif», le pronom de la personne qui agit dépend de ce qui suit.",
+  "forme": "Infinitif sans COD : la personne est COD → «je la fais rire», «je les laisse partir». Infinitif avec un COD : avec faire, la personne devient COI → «je lui fais lire ce livre». Les pronoms se placent devant «faire» ou son auxiliaire : «je le leur ai fait goûter».",
+  "exemples": [
+   "Mon fils ? Je le fais travailler tous les soirs.",
+   "Ce plat, je le leur ai fait goûter dimanche.",
+   "Elle nous laisse choisir le restaurant.",
+   "La photo ? Il me l'a fait voir hier."
+  ],
+  "pieges": [
+   "Avec faire, rien devant l'infinitif : «je la fais chanter», pas «je fais la chanter» (avec laisser, c'est possible : «laisse-moi le faire»).",
+   "Laisser + infinitif avec COD : «je la laisse lire ce livre» ou «je lui laisse lire ce livre».",
+   "«Fait» + infinitif reste invariable ; «laissé» aussi depuis 1990 (l'accord «je les ai laissés partir» reste admis)."
+  ],
+  "voir": "pronoms-ordre-doubles"
+ },
+ "pronoms-ordre-doubles": {
+  "quand": "Quand deux pronoms compléments sont devant le même verbe (ex. : la chose et la personne), leur ordre est fixe.",
+  "forme": "Ordre : «me/te/se/nous/vous» → «le/la/les» → «lui/leur» → «y» → «en». Donc «il me le donne», «je le lui donne», «je leur en parle». Le participe passé s'accorde avec le COD placé avant (le/la/les) : «elle nous les a envoyées» ; jamais avec «en».",
+  "exemples": [
+   "Le dossier ? Je vous l'envoie demain.",
+   "Ces gâteaux, elle nous les a apportés ce matin.",
+   "Des conseils ? Mon père m'en donne souvent.",
+   "La nouvelle, tu la leur as annoncée ?"
+  ],
+  "pieges": [
+   "Avec lui/leur, l'ordre s'inverse par rapport à me/te : «il me le dit» mais «il le lui dit».",
+   "Pas de trait d'union devant le verbe : «je vais les leur montrer».",
+   "«Me, te, se, nous, vous» ne se combinent jamais avec «lui, leur» : «je me suis adressé à lui», pas «je me lui suis adressé»."
+  ],
+  "voir": "pronoms-imperatif-affirmatif"
+ },
+ "pronoms-imperatif-affirmatif": {
+  "quand": "À l'impératif affirmatif (ordre positif : donne, envoie, raconte), les pronoms passent après le verbe et l'ordre change.",
+  "forme": "Verbe + COD + COI, reliés par des traits d'union : «donne-le-moi», «envoie-la-leur», «montre-les-nous». «me» et «te» deviennent «moi» et «toi» : «aide-moi». Devant «en» et «y», on garde «m'», «t'» : «donne-m'en», «va-t'en».",
+  "exemples": [
+   "Ta recette, explique-la-moi.",
+   "Ces fleurs, offre-les-lui pour son anniversaire.",
+   "Des œufs ? Achètes-en une douzaine.",
+   "Le message, transmets-le-leur ce soir."
+  ],
+  "pieges": [
+   "COD d'abord, puis la personne : «donne-le-moi», jamais «donne-moi-le».",
+   "Avec «en» : «donne-m'en», pas «donne-moi-en» (fréquent à l'oral mais fautif).",
+   "Les verbes en -er reprennent le -s devant en et y : «parles-en», «vas-y»."
+  ],
+  "voir": "pronoms-imperatif-negatif"
+ },
+ "pronoms-imperatif-negatif": {
+  "quand": "À l'impératif négatif (ne… pas), les pronoms retournent devant le verbe, comme dans une phrase ordinaire.",
+  "forme": "«ne» + pronoms + verbe + «pas», dans l'ordre habituel (me/te/nous/vous → le/la/les → lui/leur → y → en) : «ne me le dis pas», «ne la lui prête pas», «ne leur en parle pas». Pas de trait d'union, et «me» reste «me».",
+  "exemples": [
+   "Ce secret, ne le lui répète surtout pas.",
+   "Mes affaires ? Ne les touche pas !",
+   "Du sucre ? Ne m'en mets pas, merci.",
+   "Ces bonbons, ne les leur donne pas avant le dîner."
+  ],
+  "pieges": [
+   "On ne garde pas l'ordre de l'affirmatif : «ne donne-le-moi pas» est faux ; on dit «ne me le donne pas».",
+   "«moi» redevient «me» : «ne me regarde pas», pas «ne regarde-moi pas»."
+  ],
+  "voir": "pronoms-imperatif-affirmatif"
+ },
+ "pronoms-tonique-apres-preposition": {
+  "quand": "Après une préposition (à, de, sur, avec, pour, chez…), une personne se reprend par un pronom tonique : moi, toi, lui, elle, nous, vous, eux, elles. Certains verbes avec à refusent lui/leur : penser à, tenir à, s'intéresser à, faire attention à, et les verbes pronominaux (s'adresser à, se présenter à).",
+  "forme": "Personne : «je pense à elle», «je compte sur eux», «je tiens à lui». Chose : «y» devant le verbe → «j'y pense», «il s'y intéresse».",
+  "exemples": [
+   "Mon grand frère ? Je pense souvent à lui.",
+   "Tes amies ? Tu peux partir avec elles.",
+   "Ce projet, elle y tient beaucoup.",
+   "Ce nouveau collègue ? Je me méfie un peu de lui."
+  ],
+  "pieges": [
+   "Pour une personne après «penser à», pas de «lui» : «je pense à lui», pas «je lui pense».",
+   "«Me, te, se» ne s'associent pas à «lui/leur» : «je me suis adressé à elle».",
+   "Pour une chose, on préfère «y» : «j'y pense», plutôt que «je pense à ça»."
+  ],
+  "voir": "pronoms-coi-lui-leur"
+ },
+ "pronoms-le-neutre": {
+  "quand": "Le pronom «le» neutre ne remplace pas un nom : il reprend une idée entière (une phrase, une information) ou un adjectif après être. Il reste toujours «le» (ou «l'»), même si l'idée ou l'adjectif est féminin ou pluriel.",
+  "forme": "Idée : «Tu savais qu'elle partait ? — Oui, je le savais.» Adjectif : «Elle est contente ? — Oui, elle l'est.» / «Ils sont prêts ? — Ils le sont.» Formule soignée : «comme je vous l'ai dit».",
+  "exemples": [
+   "Il va pleuvoir demain, la météo l'a annoncé.",
+   "Vous êtes satisfaites ? — Nous le sommes.",
+   "Il a été très malade, mais il ne l'est plus.",
+   "Comme vous le savez, le bureau ferme à midi."
+  ],
+  "pieges": [
+   "Pas d'accord : «elle l'est», jamais «elle la est» ; «ils le sont», jamais «ils les sont».",
+   "À l'oral, on entend «comme je t'ai dit» ; à l'écrit soigné, on dit «comme je te l'ai dit»."
+  ],
+  "voir": "pronoms-cod-le-la-les"
+ },
+ "pt-pieges-depuis-il-y-a-pendant": {
+  "quand": "Le portugais dit “há” et “daqui a” ; le français a plusieurs mots selon le sens de la durée.",
+  "forme": "«depuis» : situation qui dure encore (“há” + présent) → «j'étudie depuis deux heures» ou «depuis mai». «il y a» : moment passé (“há” + passé) → «je suis arrivée il y a un mois». «pendant» : durée délimitée → «j'ai dormi pendant huit heures». «dans» : dans le futur (“daqui a”) → «dans dix minutes». «ça fait / il y a + durée + que» = depuis.",
+  "exemples": [
+   "Je fais du yoga depuis septembre.",
+   "Elle a changé de travail il y a six mois.",
+   "Nous avons marché pendant trois heures.",
+   "Ça fait longtemps que je ne l'ai pas vu."
+  ],
+  "pieges": [
+   "“Estudo francês há dois anos” → «j'étudie le français depuis deux ans», pas «il y a deux ans».",
+   "«en dix minutes» = le temps nécessaire («j'ai fini en dix minutes») ; «dans dix minutes» = à partir de maintenant."
+  ]
+ },
+ "pt-pieges-article-profession": {
+  "quand": "Pour dire la profession (ou la nationalité) de quelqu'un avec «être», le français n'emploie pas d'article.",
+  "forme": "«il / elle est + profession» sans article : «elle est avocate». Avec «c'est», ou quand la profession est accompagnée d'un adjectif ou d'un complément, l'article revient : «c'est un avocat», «c'est une avocate brillante».",
+  "exemples": [
+   "Ma tante est infirmière.",
+   "C'est une infirmière très patiente.",
+   "Il est ingénieur, et c'est un excellent ingénieur."
+  ],
+  "pieges": [
+   "«Il est un médecin» est faux ; on dit «il est médecin» ou «c'est un médecin».",
+   "Avec un adjectif, on passe à «c'est» : «c'est un bon prof», pas «il est un bon prof»."
+  ]
+ },
+ "pt-pieges-comparatif-de-que": {
+  "quand": "«plus de» et «plus que» ne se remplacent pas : le premier sert devant une quantité, le second pour comparer deux éléments.",
+  "forme": "Devant un nombre ou une quantité : «plus de / moins de» → «plus de cent personnes», «moins de temps». Comparaison : «plus / moins / aussi… que» → «il est plus grand que moi», «elle lit plus que lui».",
+  "exemples": [
+   "Le voyage coûte moins de mille euros.",
+   "Mon fils est plus têtu que sa sœur.",
+   "Il y avait plus de monde que l'an dernier."
+  ],
+  "pieges": [
+   "“Mais de vinte” → «plus de vingt» ; “mais do que ele” → «plus que lui».",
+   "Si le nombre est l'élément comparé, on garde «que» : «il mange plus que deux personnes»."
+  ]
+ },
+ "pt-pieges-verbe-a": {
+  "quand": "Plusieurs verbes demandent «à» en français alors que le portugais met une autre préposition (com, para, de, por).",
+  "forme": "«ressembler à» (“parecer com”), «téléphoner à» (“ligar para”), «participer à» (“participar de”), «assister à» (“assistir a”, au sens d'être présent), «s'intéresser à» (“interessar-se por”). Rappel : à + le = au, à + les = aux.",
+  "exemples": [
+   "Tu ressembles beaucoup à ta grand-mère.",
+   "Il a participé au championnat régional.",
+   "Je m'intéresse à la musique ancienne.",
+   "Téléphone à ton frère ce soir."
+  ],
+  "pieges": [
+   "Pas de «avec» après ressembler : «il ressemble à son oncle».",
+   "Pas de «de» après participer : «participer à un débat».",
+   "Pronom : «je lui téléphone», «il lui ressemble»."
+  ],
+  "voir": "prep-verbes-a-nom"
+ },
+ "pt-pieges-verbe-de": {
+  "quand": "Certains verbes demandent «de» en français alors que le portugais met «com», «por» ou rien.",
+  "forme": "«rêver de» (“sonhar com”), «tomber amoureux de» (“apaixonar-se por”), «jouer de + instrument» (“tocar”) : «jouer du violon, de la flûte». Rappel : de + le = du, de + les = des.",
+  "exemples": [
+   "Cette nuit, j'ai rêvé de la mer.",
+   "Il est tombé amoureux de sa voisine.",
+   "Elle joue de la guitare dans un groupe."
+  ],
+  "pieges": [
+   "Pas de «avec» : «rêver de toi», pas «rêver avec toi».",
+   "Pour un sport ou un jeu, c'est «à» : «jouer au tennis» ; pour un instrument, «de» : «jouer du piano»."
+  ],
+  "voir": "prep-verbes-jouer-a-de"
+ },
+ "pt-pieges-chez-personne": {
+  "quand": "Pour aller chez une personne ou un professionnel (là où il vit ou travaille), le français emploie «chez», alors que le portugais dit “ao”, “na casa de”.",
+  "forme": "«chez + personne» : «chez le dentiste», «chez Paul», «chez moi». «à + lieu» : «à l'hôpital», «à la boulangerie».",
+  "exemples": [
+   "Je dois passer chez le coiffeur samedi.",
+   "On dîne chez mes parents ce soir.",
+   "Le chat reste chez la voisine pendant nos vacances."
+  ],
+  "pieges": [
+   "“Vou ao médico” → «je vais chez le médecin», pas «au médecin».",
+   "«chez» devant la personne, «à» devant le lieu : «chez le boulanger» mais «à la boulangerie»."
+  ],
+  "voir": "prep-lieux-chez"
+ },
+ "pt-pieges-construction-directe": {
+  "quand": "Certains verbes se construisent sans préposition en français, alors que le portugais en met une.",
+  "forme": "«attendre qqn / qqch» (“esperar por”), «chercher qqch» (“procurar por”), «payer qqch» (“pagar por”), «se rappeler qqch» (“lembrar-se de”), «aimer + infinitif» (“gostar de”) : «j'aime lire».",
+  "exemples": [
+   "Je cherche mes lunettes depuis ce matin.",
+   "Nous attendons la réponse du directeur.",
+   "Il aime cuisiner le dimanche.",
+   "Je me rappelle très bien ce jour-là."
+  ],
+  "pieges": [
+   "«aimer de faire» est faux : «j'aime danser».",
+   "«attendre pour le train» est faux : «attendre le train».",
+   "«se rappeler de qqch» s'entend à l'oral, mais la norme demande «se rappeler qqch» (ou «se souvenir de qqch»)."
+  ],
+  "voir": "prep-verbes-souvenir-rappeler"
+ },
+ "pt-pieges-futur-subjonctif": {
+  "quand": "Le français n'a pas de futur du subjonctif (“quando eu for”, “se você puder”). Il faut choisir entre futur et présent selon le mot qui introduit la phrase.",
+  "forme": "Après «quand, lorsque, dès que, aussitôt que, tant que» tourné vers l'avenir : futur → «quand je serai vieux». Si l'action sera finie avant l'autre : futur antérieur → «dès que tu auras fini». Après «si» (condition) : présent → «si tu veux, on part».",
+  "exemples": [
+   "Quand tu auras le temps, lis ce livre.",
+   "Lorsqu'elle sera à Paris, elle t'appellera.",
+   "Si vous avez faim, servez-vous.",
+   "Fais comme tu voudras."
+  ],
+  "pieges": [
+   "Jamais de futur après «si» de condition : «si tu peux», pas «si tu pourras».",
+   "Après «quand, dès que» tourné vers l'avenir, la norme demande le futur : «quand je serai grande», pas «quand je suis grande». Avec un impératif, le présent s'entend aussi («dès que tu arrives, appelle-moi»)."
+  ]
+ },
+ "pt-pieges-accord-on-moi-qui": {
+  "quand": "«On» au sens de «nous» (“a gente”) et «c'est moi qui…» posent des problèmes d'accord du verbe.",
+  "forme": "«on» + verbe à la 3e personne du singulier : «on va», «on est partis». L'adjectif ou le participe peut s'accorder avec le sens (on = nous) : «on est contents». «c'est moi qui» : le verbe s'accorde avec moi → «c'est moi qui ai», «c'est toi qui es», «c'est nous qui sommes».",
+  "exemples": [
+   "Ce week-end, on reste à la maison.",
+   "C'est toi qui as gagné !",
+   "C'est nous qui payons l'addition.",
+   "On est arrivées en retard, ma sœur et moi."
+  ],
+  "pieges": [
+   "“Fui eu quem fez” a le verbe à la 3e personne ; en français, «c'est moi qui ai fait», pas «qui a fait».",
+   "Pas de «on allons» : «on va»."
+  ]
+ },
+ "pt-pieges-genre-noms": {
+  "quand": "Beaucoup de noms n'ont pas le même genre en français et en portugais. Il faut apprendre le genre avec le mot (avec l'article).",
+  "forme": "Exemples : «la dent» (“o dente”), «la planète» (“o planeta”), «la méthode» (“o método”), «le doute» (“a dúvida”), «le nuage» (“a nuvem”). Les noms en «-age» sont presque tous masculins («le message», «le fromage»), alors que “-agem” est féminin.",
+  "exemples": [
+   "J'ai mal à une dent de sagesse.",
+   "Un gros nuage cache le soleil.",
+   "Cette méthode est très efficace.",
+   "Le doute m'envahit."
+  ],
+  "pieges": [
+   "Le genre change aussi l'adjectif : «une dent cassée», «un nuage noir».",
+   "Exceptions en -age, féminines : «la page», «la plage», «l'image», «la cage», «la nage»."
+  ]
+ },
+ "pt-pieges-infinitif-personnel": {
+  "quand": "Le portugais a un infinitif personnel (“chegarmos”, “para você entender”, “depois de eles saírem”). Le français ne l'a pas : il faut une autre construction quand l'infinitif aurait son propre sujet.",
+  "forme": "Même sujet : infinitif simple → «je travaille pour réussir». Sujet différent : «pour que / avant que + subjonctif» → «je parle lentement pour que tu comprennes». «il est important que nous arrivions» ou, sans sujet précis, «il est important d'arriver». Ou un nom : «après leur départ», ou «après qu'ils sont partis».",
+  "exemples": [
+   "Je t'envoie le plan pour que tu trouves la maison.",
+   "Il est temps que vous partiez.",
+   "Avant son arrivée, j'ai rangé le salon.",
+   "Je répète pour que vous puissiez noter."
+  ],
+  "pieges": [
+   "«pour toi comprendre» n'existe pas : «pour que tu comprennes».",
+   "«après eux partir» est impossible : «après leur départ» ou «après qu'ils sont partis» (indicatif selon la norme)."
+  ]
+ },
+ "pt-pieges-venir-de": {
+  "quand": "Pour dire qu'une action vient juste de se passer (“acabei de chegar”), on emploie «venir de + infinitif».",
+  "forme": "«venir» conjugué + «de / d'» + infinitif : «je viens de manger», «elle vient d'appeler». Dans un récit au passé : «je venais de sortir quand il a appelé».",
+  "exemples": [
+   "Le film vient de commencer.",
+   "Nous venons d'apprendre la nouvelle.",
+   "Il venait de partir quand tu es arrivé."
+  ],
+  "pieges": [
+   "“Acabar de” ne se traduit pas par «finir de» ou «terminer de», qui veulent dire achever une action en cours («j'ai fini de lire le livre»).",
+   "Ne pas confondre avec «venir + infinitif» (sans de), qui exprime un déplacement : «je viens te voir»."
+  ]
+ },
+ "pt-pieges-ce-que-indirect": {
+  "quand": "“O que” à l'intérieur d'une phrase (après savoir, dire, comprendre, demander…) se dit «ce que» (complément) ou «ce qui» (sujet).",
+  "forme": "«ce que» : «je ne comprends pas ce que tu dis». «ce qui» : «dis-moi ce qui se passe». «qu'est-ce que» est réservé à la question directe : «Qu'est-ce que tu dis ?»",
+  "exemples": [
+   "Explique-moi ce que tu as fait hier.",
+   "Je ne sais pas ce qui l'a mis en colère.",
+   "Elle a enfin compris ce que je voulais dire."
+  ],
+  "pieges": [
+   "«Je ne sais pas qu'est-ce que tu veux» est fautif : «ce que tu veux».",
+   "Seul devant un infinitif, on peut dire «quoi» ou «que» : «je ne sais pas quoi faire»."
+  ],
+  "voir": "indirect-ce-que-ce-qui"
+ },
+ "pt-pieges-ne-meme-pas": {
+  "quand": "Pour dire “nem sequer” / “nem” (pas même la chose minimale), on emploie «ne… même pas».",
+  "forme": "«ne» + verbe + «même pas» : «il ne m'a même pas regardé». Aux temps composés, «même pas» se place entre l'auxiliaire et le participe : «elle n'a même pas répondu». Avec un infinitif : «sans même + infinitif» → «il est parti sans même dire au revoir».",
+  "exemples": [
+   "Il ne sait même pas faire cuire un œuf.",
+   "Nous n'avons même pas eu le temps de manger.",
+   "Elle est entrée sans même frapper."
+  ],
+  "pieges": [
+   "“Nem disse obrigado” ne se dit pas avec «ni» : «il n'a même pas dit merci».",
+   "À l'oral, «même pas» s'emploie seul («Même pas un merci !»), mais avec un verbe il faut le «ne»."
+  ]
+ },
+ "pt-pieges-pronom-cod-atone": {
+  "quand": "Le portugais familier dit “conheço ele”, “vi ela”. En français, le complément direct se reprend par un pronom court (atone) placé devant le verbe.",
+  "forme": "«le, la, les» devant le verbe : «je le connais», «je l'ai vue», «je vais les voir». Les formes «lui, elle, eux» ne s'emploient pas comme COD ; elles servent après une préposition ou pour insister : «Lui, je le connais bien».",
+  "exemples": [
+   "Cette actrice ? Je l'adore.",
+   "Tes cousins, je les ai croisés au marché.",
+   "Lui, je ne le supporte pas."
+  ],
+  "pieges": [
+   "«J'ai vu elle hier» est faux : «je l'ai vue hier».",
+   "Seul l'impératif affirmatif met le pronom après le verbe : «appelle-le»."
+  ],
+  "voir": "pronoms-cod-le-la-les"
+ },
+ "pt-pieges-chaque-chacun": {
+  "quand": "“Cada” devant un nom se dit «chaque» ; “cada um / cada uma” employé seul se dit «chacun / chacune».",
+  "forme": "«chaque» + nom singulier, invariable en genre : «chaque jour», «chaque fois». «chacun / chacune» remplace le nom : «chacun fait ce qu'il veut», «chacune de mes amies». Toujours singulier : «chacun a son avis».",
+  "exemples": [
+   "Chaque matin, elle court au parc.",
+   "Chacun a reçu un cadeau.",
+   "Ces robes coûtent cinquante euros chacune."
+  ],
+  "pieges": [
+   "«Chaque» ne s'emploie jamais seul : «chaque a ses raisons» → «chacun a ses raisons».",
+   "Pas de «chaque un» : on dit «chacun».",
+   "Pas de pluriel : «chaque élèves» est faux."
+  ]
+ },
+ "indirect-present-imparfait": {
+  "quand": "Quand on rapporte les paroles de quelqu'un avec un verbe au passé («il a dit que», «elle m'a expliqué que»), le présent des paroles devient imparfait.",
+  "forme": "«Je suis malade.» → «Il a dit qu'il était malade.» «Nous avons faim.» → «Ils ont dit qu'ils avaient faim.» Les personnes et les possessifs changent aussi selon qui parle («je» → «il», «mon» → «son»).",
+  "exemples": [
+   "Elle a expliqué qu'elle travaillait le samedi.",
+   "Il m'a dit qu'il connaissait bien la ville.",
+   "Ils ont répondu qu'ils n'avaient pas le temps."
+  ],
+  "pieges": [
+   "Avec un verbe introducteur au présent («il dit que»), rien ne change : «il dit qu'il est malade».",
+   "Penser à changer aussi les pronoms : «Je t'aime» → «il m'a dit qu'il m'aimait»."
+  ],
+  "voir": "indirect-temps-inchanges"
+ },
+ "indirect-passe-compose-pqp": {
+  "quand": "Avec un verbe introducteur au passé, une action déjà accomplie au moment où la personne parlait passe au plus-que-parfait.",
+  "forme": "Passé composé → plus-que-parfait (imparfait de avoir/être + participe) : «J'ai fini.» → «Il a dit qu'il avait fini.» «Je suis tombée.» → «Elle a dit qu'elle était tombée.»",
+  "exemples": [
+   "Elle a raconté qu'elle avait raté son train.",
+   "Ils m'ont dit qu'ils étaient déjà partis en vacances.",
+   "Il a avoué qu'il avait oublié notre rendez-vous."
+  ],
+  "pieges": [
+   "Garder le passé composé est une faute après «il a dit que» : «qu'il avait vu», pas «qu'il a vu».",
+   "L'auxiliaire ne change pas : un verbe avec être garde être («était arrivé»)."
+  ]
+ },
+ "indirect-futur-conditionnel": {
+  "quand": "Avec un verbe introducteur au passé, une action future pour la personne qui parlait (le «futur dans le passé») passe au conditionnel.",
+  "forme": "Futur → conditionnel présent : «Je viendrai.» → «Il a dit qu'il viendrait.» Futur antérieur → conditionnel passé : «J'aurai fini.» → «Il a dit qu'il aurait fini.» Les verbes irréguliers gardent leur radical du futur : «appellerait», «aurait», «ferait».",
+  "exemples": [
+   "Elle a promis qu'elle m'écrirait.",
+   "Le guide a annoncé que le musée ouvrirait à dix heures.",
+   "Il pensait qu'il aurait terminé avant midi."
+  ],
+  "pieges": [
+   "«Il a dit qu'il viendra» ne va que si l'action est encore à venir au moment où l'on parle («il a dit ce matin qu'il viendra demain») ; dans un récit au passé : «qu'il viendrait».",
+   "Ne pas confondre avec l'imparfait : «viendrait», pas «venait».",
+   "Le futur antérieur ne devient pas plus-que-parfait : «aurait fini», pas «avait fini»."
+  ],
+  "voir": "indirect-marqueurs-temps"
+ },
+ "indirect-temps-inchanges": {
+  "quand": "Certains temps ne bougent pas au discours indirect, et rien ne bouge si le verbe introducteur est au présent ou au futur.",
+  "forme": "Introducteur au présent («il dit que», «elle répète que») : tous les temps et les mots de temps restent ceux des paroles. Introducteur au passé : le conditionnel, l'imparfait et le plus-que-parfait restent tels quels.",
+  "exemples": [
+   "«J'aimerais venir.» → Elle a dit qu'elle aimerait venir.",
+   "«Je travaillais chez moi.» → Elle a dit qu'elle travaillait chez elle.",
+   "«Je partirai demain.» → Il dit qu'il partira demain."
+  ],
+  "pieges": [
+   "Le conditionnel ne devient pas conditionnel passé : «aimerait» reste «aimerait».",
+   "Avec «il dit que» au présent, ne pas mettre de conditionnel : «il dit qu'il partira»."
+  ],
+  "voir": "indirect-futur-conditionnel"
+ },
+ "indirect-marqueurs-temps": {
+  "quand": "Quand on rapporte des paroles plus tard (un autre jour), les mots de temps comme «hier» ou «demain» n'ont plus le même sens : il faut les remplacer.",
+  "forme": "«aujourd'hui» → «ce jour-là» ; «hier» → «la veille» ; «demain» → «le lendemain» ; «ce matin» → «ce matin-là» ; «la semaine dernière / prochaine» → «la semaine précédente / suivante» ; «dans deux jours» → «deux jours plus tard» ; «il y a trois ans» → «trois ans plus tôt» (ou «auparavant»).",
+  "exemples": [
+   "Il a promis qu'il passerait le lendemain matin.",
+   "Il m'a raconté qu'il avait vu le film la veille.",
+   "Ils ont expliqué qu'ils s'étaient mariés dix ans plus tôt."
+  ],
+  "pieges": [
+   "Si on rapporte les paroles le jour même, on peut garder «demain» ou «ce matin» : tout dépend du moment où l'on parle.",
+   "Ne pas confondre «trois ans plus tôt» (avant) et «trois ans plus tard» (après)."
+  ]
+ },
+ "indirect-question-si": {
+  "quand": "Une question fermée (réponse oui ou non) devient, quand on la rapporte, une phrase introduite par «si».",
+  "forme": "«Tu es libre ?» / «Est-ce que tu es libre ?» → «Il m'a demandé si j'étais libre.» Ordre normal sujet + verbe, sans inversion ni «est-ce que». «si» devient «s'» seulement devant «il» et «ils» : «s'il vient».",
+  "exemples": [
+   "Elle m'a demandé si j'aimais le jazz.",
+   "Je ne sais pas s'ils ont reçu ma lettre.",
+   "Ils voulaient savoir si nous avions réservé."
+  ],
+  "pieges": [
+   "Pas de «est-ce que» : «il m'a demandé si je venais», pas «est-ce que je venais».",
+   "Pas d'élision devant «elle» : «si elle vient», pas «s'elle»."
+  ],
+  "voir": "indirect-mot-interrogatif"
+ },
+ "indirect-ce-que-ce-qui": {
+  "quand": "Quand on rapporte une question qui commence par «qu'est-ce que», «que» ou «qu'est-ce qui», on emploie «ce que» ou «ce qui».",
+  "forme": "Complément («Qu'est-ce que tu fais ?», «Que veux-tu ?», «Tu fais quoi ?») → «ce que» : «il m'a demandé ce que je faisais». Sujet («Qu'est-ce qui se passe ?») → «ce qui» : «il m'a demandé ce qui se passait».",
+  "exemples": [
+   "Elle m'a demandé ce que je pensais de son idée.",
+   "Je voudrais savoir ce qui te fait rire.",
+   "Il ne m'a pas dit ce qu'il cherchait."
+  ],
+  "pieges": [
+   "Pas de «qu'est-ce que» ni de «quoi» : «ce que tu veux».",
+   "Test : si le verbe qui suit a déjà son sujet («ce que je fais»), c'est «ce que» ; s'il n'en a pas («ce qui se passe»), c'est «ce qui».",
+   "Les temps changent aussi après un introducteur au passé."
+  ],
+  "voir": "pt-pieges-ce-que-indirect"
+ },
+ "indirect-mot-interrogatif": {
+  "quand": "Quand la question commence par un mot interrogatif (où, quand, comment, pourquoi, combien, qui, quel, lequel), on garde ce mot dans la question rapportée.",
+  "forme": "On supprime l'inversion et «est-ce que», et on remet l'ordre sujet + verbe : «Où vas-tu ?» → «elle m'a demandé où j'allais». «Pourquoi est-ce qu'il pleure ?» → «je me demande pourquoi il pleure». «qui» et «lequel» restent tels quels.",
+  "exemples": [
+   "Il m'a demandé quand je rentrerais.",
+   "Je ne sais pas combien coûte ce billet.",
+   "Elle voulait savoir laquelle des deux robes je préférais."
+  ],
+  "pieges": [
+   "Pas d'inversion du pronom sujet : «où il habitait», pas «où habitait-il».",
+   "Avec un nom sujet, l'inversion simple est permise si le verbe n'a pas de COD : «je me demande où habite ton frère».",
+   "Pas de «est-ce que» : «pourquoi je riais»."
+  ],
+  "voir": "indirect-question-si"
+ },
+ "indirect-imperatif-de-infinitif": {
+  "quand": "Un ordre ou un conseil à l'impératif devient, quand on le rapporte, «de + infinitif» après dire, demander, conseiller, ordonner.",
+  "forme": "«Viens !» → «il m'a dit de venir». Négatif : «ne… pas» se met en bloc devant l'infinitif → «Ne pars pas !» → «il m'a dit de ne pas partir». De même «de ne rien dire», «de ne jamais mentir» ; mais «personne» se place après : «de ne voir personne».",
+  "exemples": [
+   "Le médecin m'a conseillé de dormir davantage.",
+   "Elle nous a demandé de ne pas faire de bruit.",
+   "Il leur a ordonné de ne parler à personne."
+  ],
+  "pieges": [
+   "Pas de «ne» séparé : «de ne pas sortir», pas «de ne sortir pas».",
+   "Si «rien» ou «personne» suit une préposition, il reste après : «de ne penser à rien», «de ne parler à personne»."
+  ]
+ },
+ "prep-verbes-de-infinitif": {
+  "quand": "Beaucoup de verbes se construisent avec «de» devant un infinitif. Il n'y a pas de règle générale : il faut les apprendre avec leur préposition.",
+  "forme": "Verbe + «de / d'» + infinitif : décider de, oublier de, arrêter de, refuser de, promettre de, essayer de, accepter de, choisir de, éviter de, finir de, regretter de, avoir envie de, avoir besoin de.",
+  "exemples": [
+   "Elle a accepté de nous aider.",
+   "Évite de conduire quand tu es fatigué.",
+   "Je regrette de ne pas être venue.",
+   "Nous avons choisi de rester."
+  ],
+  "pieges": [
+   "“Prometer vir” → «promettre de venir», pas «promettre venir» ni «promettre à venir».",
+   "“Tentar” → «essayer de», pas «essayer à».",
+   "“Parar de” → «arrêter de» (même logique qu'en portugais)."
+  ],
+  "voir": "prep-verbes-a-infinitif"
+ },
+ "prep-verbes-a-infinitif": {
+  "quand": "D'autres verbes se construisent avec «à» devant un infinitif. Souvent, ils expriment un effort, un début ou une habitude.",
+  "forme": "Verbe + «à» + infinitif : commencer à, réussir à, aider qqn à, hésiter à, s'habituer à, se mettre à, tenir à (vouloir absolument), apprendre à, chercher à, arriver à, inviter qqn à, continuer à.",
+  "exemples": [
+   "Il cherche à comprendre ce qui s'est passé.",
+   "On commence à s'inquiéter.",
+   "Je n'arrive pas à dormir.",
+   "Elle m'a invitée à dîner."
+  ],
+  "pieges": [
+   "“Conseguir” → «réussir à» ou «arriver à», pas «réussir de».",
+   "“Hesitar em” → «hésiter à».",
+   "«commencer de» et «continuer de» existent aussi (plus soutenus) : les deux sont corrects."
+  ],
+  "voir": "prep-verbes-de-infinitif"
+ },
+ "prep-verbes-sans-preposition": {
+  "quand": "Certains verbes prennent un infinitif ou un nom directement, sans préposition, même quand le portugais en met une.",
+  "forme": "Verbe + infinitif sans préposition : vouloir, pouvoir, devoir, aimer, préférer, espérer, compter (avoir l'intention de), aller, sembler, oser. Verbe + nom direct : «épouser qqn» (mais «se marier avec qqn»).",
+  "exemples": [
+   "J'espère te revoir bientôt.",
+   "Nous comptons déménager l'an prochain.",
+   "Elle a épousé son ami d'enfance.",
+   "Il préfère marcher."
+  ],
+  "pieges": [
+   "“Casar com” → «épouser qqn» ou «se marier avec qqn», jamais «épouser avec».",
+   "«espérer de partir» est vieilli : on dit «espérer partir».",
+   "«compter + infinitif» = avoir l'intention : «je compte partir», sans «de»."
+  ],
+  "voir": "pt-pieges-construction-directe"
+ },
+ "prep-verbes-penser-a-de": {
+  "quand": "«penser à» et «penser de» n'ont pas le même sens.",
+  "forme": "«penser à» = avoir en tête, songer à : «je pense à mes vacances» ; aussi «ne pas oublier» : «pense à acheter du pain». «penser de» = avoir une opinion, surtout dans les questions : «qu'est-ce que tu penses de ce livre ?» Pronoms : «j'y pense» ; «qu'en penses-tu ?»",
+  "exemples": [
+   "Je pense souvent à notre voyage en Grèce.",
+   "Que pensez-vous de cette proposition ?",
+   "Pense à fermer la fenêtre.",
+   "Ce restaurant ? J'en pense beaucoup de bien."
+  ],
+  "pieges": [
+   "“O que você acha de…?” → «qu'est-ce que tu penses de…?», pas «penses à».",
+   "Pour une personne : «je pense à elle», pas «je lui pense»."
+  ],
+  "voir": "pronoms-tonique-apres-preposition"
+ },
+ "prep-verbes-jouer-a-de": {
+  "quand": "Le portugais distingue “jogar” et “tocar” ; le français dit «jouer» dans les deux cas, mais change de préposition.",
+  "forme": "Sport ou jeu : «jouer à» → «au tennis», «aux cartes», «à la belote». Instrument : «jouer de» → «du violon», «de la batterie», «des percussions». N'oubliez pas les contractions : à + le = au, de + le = du.",
+  "exemples": [
+   "Les enfants jouent aux échecs.",
+   "Elle joue de la flûte dans un orchestre.",
+   "On joue au basket après l'école."
+  ],
+  "pieges": [
+   "“Tocar violão” → «jouer de la guitare», pas «jouer la guitare» ni «jouer à la guitare».",
+   "Pas d'article seul : «jouer le piano» est faux."
+  ],
+  "voir": "pt-pieges-verbe-de"
+ },
+ "prep-verbes-souvenir-rappeler": {
+  "quand": "«se souvenir» et «se rappeler» ont le même sens (“lembrar-se”), mais pas la même construction.",
+  "forme": "«se souvenir de qqch» : «je me souviens de ce jour». «se rappeler qqch» (sans de) : «je me rappelle ce jour». Pronoms : «je m'en souviens» / «je me le rappelle». Avec un infinitif passé : «je me souviens d'avoir…», «je me rappelle avoir…».",
+  "exemples": [
+   "Tu te souviens de notre professeur de latin ?",
+   "Je me rappelle son prénom, mais pas son nom.",
+   "Elle se souvient d'avoir fermé la porte."
+  ],
+  "pieges": [
+   "«se rappeler de qqch» est très fréquent à l'oral, mais la norme le condamne : «je me rappelle son nom».",
+   "Ne pas mélanger : «je me souviens son nom» est faux."
+  ],
+  "voir": "pt-pieges-construction-directe"
+ },
+ "prep-verbes-de-nom": {
+  "quand": "Certains verbes introduisent leur complément par «de», alors que leur équivalent portugais est souvent direct.",
+  "forme": "Verbe + «de» + nom : se servir de (utiliser), profiter de (“aproveitar”), s'apercevoir de (se rendre compte), se passer de (vivre sans), avoir besoin de, s'occuper de, se méfier de. Contractions : de + le = du, de + les = des. Pronom pour une chose : «en» → «je m'en sers».",
+  "exemples": [
+   "Profitez de vos vacances !",
+   "Je me suis servie de ton parapluie.",
+   "Il ne s'est pas aperçu du problème.",
+   "Je ne peux pas me passer de café."
+  ],
+  "pieges": [
+   "“Aproveitar o sol” → «profiter du soleil», jamais «profiter le soleil».",
+   "«apercevoir qqch» (sans se ni de) = voir rapidement ; «s'apercevoir de qqch» = s'en rendre compte."
+  ],
+  "voir": "prep-verbes-a-nom"
+ },
+ "prep-verbes-a-nom": {
+  "quand": "D'autres verbes introduisent leur complément par «à». Il faut les connaître, car le portugais met souvent «com», «para» ou rien.",
+  "forme": "Verbe + «à» + nom : assister à (être présent), ressembler à, téléphoner à, demander qqch à qqn, s'attendre à (prévoir), obéir à, renoncer à, résister à. Devant une phrase : «s'attendre à ce que» + subjonctif.",
+  "exemples": [
+   "Elle assiste à toutes les réunions du conseil.",
+   "Personne ne s'attendait à une victoire aussi nette.",
+   "Il s'attend à ce que tu sois à l'heure.",
+   "J'ai demandé un conseil à mon avocat."
+  ],
+  "pieges": [
+   "“Esperar” a trois sens : «attendre» (aguardar), «espérer» (ter esperança), «s'attendre à» (prever).",
+   "«demander mon frère» = demander à le voir, à lui parler («on te demande à l'accueil») ; pour lui poser une question : «demander à mon frère».",
+   "«assister qqn» (sans à) = l'aider."
+  ],
+  "voir": "pt-pieges-verbe-a"
+ },
+ "prep-verbes-manquer": {
+  "quand": "Le verbe «manquer» change de sens selon sa construction ; le sens de “sentir falta” fonctionne à l'envers du portugais.",
+  "forme": "«X manque à Y» = Y sent l'absence de X : «mes amis me manquent» (“sinto falta dos meus amigos”) ; «Paris lui manque». «manquer de + nom sans article» = ne pas avoir assez : «manquer de temps». «ne pas manquer de + infinitif» = ne pas oublier. «manquer qqch» (direct) = rater : «manquer le bus».",
+  "exemples": [
+   "Ma famille me manque beaucoup.",
+   "Tu leur manques, tu sais.",
+   "Cette soupe manque de poivre.",
+   "J'ai manqué le début du film."
+  ],
+  "pieges": [
+   "«Je manque mes amis» est faux : ce qui est absent est le sujet → «mes amis me manquent».",
+   "Accord avec le sujet : «tu me manques» (c'est «tu» qui manque).",
+   "Après «manquer de», pas d'article : «manquer d'argent», pas «manquer de l'argent»."
+  ]
+ },
+ "accords-tout": {
+  "quand": "«tout» peut être déterminant (avec un nom : tous les jours) ou adverbe (devant un adjectif, au sens de «tout à fait, complètement»). L'adverbe pose problème.",
+  "forme": "Adverbe : invariable devant un adjectif masculin et devant un féminin qui commence par une voyelle ou un h muet → «tout étonnée», «tout entière». Il s'accorde devant un féminin qui commence par une consonne ou un h aspiré → «toute petite», «toutes honteuses». «une tout autre question» = complètement différente (adverbe) ; «toute autre question» = n'importe quelle autre (déterminant, accordé).",
+  "exemples": [
+   "Ils étaient tout contents de leur victoire.",
+   "Elle est arrivée tout essoufflée.",
+   "Les fillettes étaient toutes rouges.",
+   "Toute autre réponse sera refusée."
+  ],
+  "pieges": [
+   "«toute entière» est une faute fréquente : on écrit «tout entière».",
+   "Le h aspiré compte comme une consonne : «toute honteuse», «toute hérissée».",
+   "Au masculin pluriel, l'adverbe reste «tout» : «ils sont tout surpris»."
+  ]
+ },
+ "accords-meme": {
+  "quand": "«même» est soit adverbe (= aussi, jusqu'à), invariable, soit adjectif (= identique, ou pour insister après un pronom), variable.",
+  "forme": "Devant le déterminant, au sens de «aussi» : adverbe invariable → «même les experts se trompent». Après un pronom, avec trait d'union : il s'accorde avec ce pronom → «elles-mêmes», «nous-mêmes», «eux-mêmes». Avec le «vous» de politesse pour une seule personne : «vous-même».",
+  "exemples": [
+   "Même les voisins sont venus aider.",
+   "Nous l'avons construit nous-mêmes.",
+   "Monsieur, vous l'avez dit vous-même.",
+   "Ils ont réparé la voiture eux-mêmes."
+  ],
+  "pieges": [
+   "«Mêmes les enfants…» est faux : devant le déterminant, «même» reste invariable.",
+   "«vous-mêmes» pour plusieurs personnes, «vous-même» pour une seule personne qu'on vouvoie."
+  ]
+ },
+ "accords-quel-que-quelque": {
+  "quand": "«quel que» (en deux mots) et «quelque» (en un mot) se ressemblent à l'oral mais ne s'écrivent pas de la même façon.",
+  "forme": "«quel que» + être au subjonctif : «quel» s'accorde avec le sujet → «quel que soit le prix», «quelle que soit l'heure», «quels que soient les risques», «quelles que soient vos raisons». «quelque» + adjectif + que (= si… que) : adverbe invariable → «quelque riches qu'ils soient». «quelque» + nombre (= environ) : invariable → «quelque cinquante euros».",
+  "exemples": [
+   "Quelle que soit la météo, nous sortirons.",
+   "Quels que soient tes projets, je te soutiens.",
+   "Quelque fatigués qu'ils soient, ils finiront.",
+   "La maison a quelque deux cents ans."
+  ],
+  "pieges": [
+   "«Quelque soit» en un mot est une faute : «quel que soit».",
+   "«quel» s'accorde avec le nom qui suit le verbe : «quelles que soient les conditions».",
+   "Devant un nom pluriel sans «que», «quelques» est un déterminant qui s'accorde : «quelques amis»."
+  ]
+ },
+ "accords-couleurs": {
+  "quand": "Les mots de couleur ne s'accordent pas tous : tout dépend de leur origine et du fait qu'ils sont simples ou composés.",
+  "forme": "Adjectif de couleur simple : accordé → «des jupes vertes». Nom employé comme couleur (fruit, fleur, matière) : invariable → «des yeux marron», «des sacs orange», «des rideaux crème». Exceptions accordées : rose, mauve, fauve, écarlate, pourpre, incarnat. Couleur composée (deux mots) : invariable → «des yeux bleu clair», «des robes gris perle», «des drapeaux bleu-blanc-rouge».",
+  "exemples": [
+   "Elle a acheté des chaussures marron.",
+   "Les murs étaient bleu ciel.",
+   "Il m'a offert des roses mauves.",
+   "Des chemises blanches et des cravates vert bouteille."
+  ],
+  "pieges": [
+   "«des chaussures oranges» est faux : «orange» (le fruit) reste invariable.",
+   "Dès qu'il y a deux mots, plus d'accord : «des yeux vert foncé», pas «verts foncés».",
+   "Mais «rose» s'accorde : «des joues roses»."
+  ]
+ },
+ "accords-devant-apres-nom": {
+  "quand": "Ces mots changent d'accord selon leur place.",
+  "forme": "Devant le nom, avec trait d'union : invariables → «une demi-heure», «nu-pieds», «nu-tête». Après le nom : «nu» s'accorde → «pieds nus», «tête nue» ; «demi» prend seulement le genre, jamais le pluriel → «une heure et demie», «deux heures et demie», «un an et demi». «ci-joint» : invariable en tête de phrase («Ci-joint les documents») ou devant un nom sans article («vous trouverez ci-joint copie du contrat») ; accordé après le nom («les copies ci-jointes»).",
+  "exemples": [
+   "J'ai attendu une demi-journée.",
+   "Il est minuit et demi.",
+   "Elle marchait tête nue sous la pluie.",
+   "Veuillez remplir les formulaires ci-joints."
+  ],
+  "pieges": [
+   "Le genre de «demi» vient du nom : «un an et demi», «une heure et demie», jamais «demies».",
+   "Devant un nom précédé d'un article, l'usage hésite : «vous trouverez ci-joint (ou ci-jointe) la facture»."
+  ]
+ },
+ "accords-feu": {
+  "quand": "«feu» (adjectif rare, soutenu, au sens de «défunt, mort récemment») s'accorde ou non selon sa place.",
+  "forme": "Devant le déterminant : invariable → «feu la reine», «feu ma grand-mère». Entre le déterminant et le nom : accordé → «la feue reine», «ma feue grand-mère».",
+  "exemples": [
+   "Feu mon grand-père aimait ce jardin.",
+   "La feue duchesse avait légué ses bijoux.",
+   "Feu ma tante parlait cinq langues."
+  ],
+  "pieges": [
+   "«la feu reine» est faux : après «la», on écrit «feue».",
+   "C'est un mot du registre écrit ou juridique ; à l'oral, on dit plutôt «la défunte reine» ou «ma défunte tante»."
+  ]
+ },
+ "accords-verbe-quantite": {
+  "quand": "Après certaines expressions de quantité, le verbe ne s'accorde pas toujours comme on l'attend.",
+  "forme": "«la plupart (des…)» → pluriel : «la plupart des invités sont partis». «plus d'un» → singulier : «plus d'un élève a échoué». «moins de deux» → pluriel : «moins de deux heures ont suffi». «un des… qui» : le verbe de la phrase principale s'accorde avec «un» ; le verbe après «qui» s'accorde avec le mot que «qui» remplace (souvent le pluriel) : «c'est un des films qui ont eu le plus de succès».",
+  "exemples": [
+   "La plupart pensent que c'est une erreur.",
+   "Plus d'un candidat s'est retiré.",
+   "Une des fenêtres qui donnent sur la cour est cassée.",
+   "C'est l'un des livres qui ont le plus compté pour moi."
+  ],
+  "pieges": [
+   "Malgré le sens, «plus d'un» garde le singulier : «plus d'un ami est venu».",
+   "Malgré le sens, «moins de deux» met le pluriel.",
+   "Dans «un de ceux qui…», «qui» remplace «ceux» : «qui ont», pas «qui a»."
+  ]
+ },
+ "accords-possible": {
+  "quand": "Après «le plus de», «le moins de», «le mieux», le mot «possible» pose un problème d'accord.",
+  "forme": "Règle traditionnelle (recommandée par l'Académie) : après «le plus / le moins + de + nom», «possible» reste invariable, car il signifie «qu'il est possible» → «le moins d'erreurs possible», «le plus de photos possible». Quand «possible» qualifie directement un nom, il s'accorde → «toutes les hypothèses possibles».",
+  "exemples": [
+   "Prends le plus de vêtements chauds possible.",
+   "Nous voulons dépenser le moins d'argent possible.",
+   "Envisagez toutes les solutions possibles."
+  ],
+  "pieges": [
+   "On rencontre aussi l'accord («le plus de choses possibles») ; à l'examen, préférer la forme invariable.",
+   "Test : si l'on peut ajouter «qu'il est» devant «possible», il reste invariable."
+  ]
+ },
+ "ne-litteraire-expletif-sens": {
+  "quand": "Le «ne» explétif est un «ne» sans valeur négative, propre à la langue soutenue : il ne change pas le sens.",
+  "forme": "Il se trouve seul, sans «pas», après : craindre que, avoir peur que, éviter que, empêcher que, avant que, à moins que, de peur que, ne pas douter que, il s'en faut de peu que, et après un comparatif. «Je crains qu'il ne vienne» = j'ai peur qu'il vienne. On peut le supprimer sans changer le sens.",
+  "exemples": [
+   "Partons avant qu'il ne fasse nuit.",
+   "J'ai peur qu'elle ne se perde.",
+   "Il est plus malin qu'on ne le croit."
+  ],
+  "pieges": [
+   "Ne pas le lire comme une négation : «je crains qu'il ne parte» = j'ai peur qu'il parte.",
+   "Pour une vraie négation, il faut «ne… pas» : «je crains qu'il ne parte pas».",
+   "Avec «cesser, oser, pouvoir, savoir», le «ne» seul est au contraire une vraie négation."
+  ],
+  "voir": "ne-litteraire-ne-seul-verbes"
+ },
+ "ne-litteraire-expletif-subjonctif": {
+  "quand": "Les mots qui appellent le «ne» explétif (avant que, à moins que, de peur que, de crainte que, craindre que, avoir peur que) demandent aussi le subjonctif. Le «ne» ne change rien au mode.",
+  "forme": "Conjonction + (ne) + subjonctif : «avant qu'il (ne) vienne», «à moins que tu (ne) veuilles», «de peur qu'on (ne) le voie». Le «ne» est facultatif et fréquent à l'écrit ; on ne lui ajoute jamais «pas» si l'on ne veut pas nier.",
+  "exemples": [
+   "Range ta chambre avant que ta mère ne rentre.",
+   "Nous irons à la plage, à moins qu'il ne pleuve.",
+   "Je parle bas de peur qu'il ne se réveille.",
+   "Elle redoute que la réunion ne soit annulée."
+  ],
+  "pieges": [
+   "Le «ne» ne remplace pas le subjonctif : «avant qu'il ne vient» est faux → «avant qu'il ne vienne».",
+   "Pas de «pas» : «de peur qu'il ne tombe» (peur qu'il tombe).",
+   "Après «sans que», on évite le «ne» (l'Académie le déconseille)."
+  ],
+  "voir": "ne-litteraire-expletif-sens"
+ },
+ "ne-litteraire-comparatif-indicatif": {
+  "quand": "Après un comparatif (plus… que, moins… que, autre… que, mieux… que), la langue soutenue ajoute souvent un «ne» explétif. Mais la phrase reste à l'indicatif.",
+  "forme": "Comparatif + que + (ne) + indicatif, souvent avec «le» neutre : «il est plus âgé que je ne le pensais», «c'est moins cher qu'on ne le dit».",
+  "exemples": [
+   "Le voyage a duré plus longtemps que nous ne l'avions prévu.",
+   "Elle parle mieux anglais qu'elle ne le croit.",
+   "La situation est autre qu'on ne l'imaginait."
+  ],
+  "pieges": [
+   "Pas de subjonctif après le comparatif : «que je ne le croyais», pas «que je ne le croie».",
+   "Ce «ne» n'est pas une négation et il est facultatif : «plus tard que je croyais» est aussi correct."
+  ],
+  "voir": "ne-litteraire-expletif-subjonctif"
+ },
+ "ne-litteraire-ne-seul-verbes": {
+  "quand": "Avec «cesser», «oser», «pouvoir» et «savoir», la langue soutenue peut supprimer «pas» : le «ne» seul garde alors son vrai sens négatif.",
+  "forme": "«je n'ose le lui dire» = je n'ose pas. «il ne cesse de pleuvoir» = il pleut sans arrêt. «je ne puis» (littéraire) = je ne peux pas. «je ne saurais + infinitif» (savoir au conditionnel) = je ne peux pas, formule polie. «ne savoir que + infinitif» = ne pas savoir quoi faire.",
+  "exemples": [
+   "Elle ne cesse de se plaindre.",
+   "Je ne saurais vous remercier assez.",
+   "Il n'osait la regarder.",
+   "Je ne sais que penser de cette affaire."
+  ],
+  "pieges": [
+   "Ici le «ne» nie vraiment, contrairement au «ne» explétif de «je crains qu'il ne…».",
+   "«Je ne sais que faire» = je ne sais pas quoi faire ; ce n'est pas «ne… que» (= seulement).",
+   "Au sens de «je ne peux pas», «je ne saurais» s'emploie sans «pas» : «je ne saurais l'affirmer»."
+  ],
+  "voir": "ne-litteraire-expletif-sens"
+ },
+ "ne-litteraire-ne-seul-tournures": {
+  "quand": "Dans quelques tournures figées de la langue soutenue, «ne» employé seul, sans «pas», est une vraie négation.",
+  "forme": "«si je ne me trompe» (= si je ne me trompe pas) ; «il y a / ça fait… que je ne l'ai vu» et «depuis que», avec un temps composé (= je ne l'ai pas vu) ; «que ne… !» exclamatif (= pourquoi ne… pas, regret ou reproche) ; relative après une principale négative : «il n'y a personne qui ne l'aime» (= tout le monde l'aime).",
+  "exemples": [
+   "Si je ne m'abuse, c'est votre premier jour.",
+   "Voilà dix ans que je ne suis retourné dans ce village.",
+   "Que ne m'as-tu prévenu !",
+   "Il n'est pas un élève qui ne connaisse son nom."
+  ],
+  "pieges": [
+   "Deux négations s'annulent : «il n'est personne qui ne l'admire» = tout le monde l'admire.",
+   "Ces tours appartiennent à l'écrit soigné ; à l'oral courant, on ajoute «pas»."
+  ],
+  "voir": "ne-litteraire-ne-seul-verbes"
+ },
+ "ne-litteraire-guere-point": {
+  "quand": "«ne… guère» (= presque pas, pas beaucoup) et «ne… point» (= ne… pas, littéraire ou vieilli) remplacent «pas» dans la négation.",
+  "forme": "Ils se placent exactement comme «pas» : après le verbe conjugué, et entre l'auxiliaire et le participe aux temps composés → «il n'a guère dormi», «je ne l'ai point vu». Comme après «pas», l'article un/une/des/du devient «de» : «il n'y a guère de monde».",
+  "exemples": [
+   "Elle ne mange guère le soir.",
+   "Je n'ai guère de patience aujourd'hui.",
+   "Il ne l'a point oublié.",
+   "Nous n'avons guère avancé."
+  ],
+  "pieges": [
+   "On ne cumule pas : «il ne mange guère pas» est faux → «guère» remplace «pas».",
+   "«il n'a guère des amis» est faux → «guère d'amis».",
+   "«point» est littéraire ou vieilli ; dans la langue courante, on dit «pas»."
+  ]
+ },
+ "prep-lieux-au-masculin": {
+  "quand": "Pour dire où l'on est ou où l'on va, on emploie «au» devant un pays (ou un État) masculin qui commence par une consonne.",
+  "forme": "«au» = à + le : «au Brésil», «au Portugal», «au Canada», «au Japon». Certains pays en -e sont masculins : «au Mexique», «au Cambodge», «au Mozambique». États américains masculins : «au Texas» ou «dans le Texas» ; féminins : «en Floride».",
+  "exemples": [
+   "Mon cousin travaille au Pérou.",
+   "Nous partons au Maroc en avril.",
+   "Elle a fait ses études au Mexique.",
+   "Il vit au Nevada depuis dix ans."
+  ],
+  "pieges": [
+   "«en Canada», «en Portugal» sont faux : «au Canada», «au Portugal».",
+   "Le -e final ne suffit pas : «le Mexique» est masculin.",
+   "Pays masculin qui commence par une voyelle : «en» («en Iran»)."
+  ],
+  "voir": "prep-lieux-en-feminin"
+ },
+ "prep-lieux-en-feminin": {
+  "quand": "On emploie «en», sans article, devant les pays féminins, devant les pays masculins qui commencent par une voyelle, et devant certains pays sans article.",
+  "forme": "Pays féminins (souvent en -e) : «en France», «en Italie». Pays masculins à voyelle : «en Iran», «en Irak», «en Équateur». Sans article : «en Israël». Aussi régions et États féminins («en Bretagne», «en Californie»), continents («en Asie») et grandes îles proches féminines («en Corse», «en Sicile»).",
+  "exemples": [
+   "Ils ont vécu deux ans en Australie.",
+   "Elle passe Noël en Sardaigne.",
+   "J'ai voyagé en Afghanistan autrefois.",
+   "Nous habitons en Normandie."
+  ],
+  "pieges": [
+   "Jamais d'article après «en» : «en France», pas «en la France».",
+   "“Na Itália” → «en Italie», pas «à l'Italie».",
+   "Pour le retour, «en» devient «de / d'» sans article : «je reviens d'Italie»."
+  ],
+  "voir": "prep-lieux-au-masculin"
+ },
+ "prep-lieux-venir-de": {
+  "quand": "Pour dire d'où l'on vient (venir de, revenir de, être originaire de), la préposition change selon le genre du pays.",
+  "forme": "Pays masculin à consonne (au) → «du» : «du Japon», «du Brésil». Pays féminin ou masculin à voyelle (en) → «de / d'» sans article : «de France», «d'Italie», «d'Iran». Pays pluriel (aux) → «des» : «des États-Unis».",
+  "exemples": [
+   "Mes grands-parents viennent du Portugal.",
+   "Elle rentre d'Espagne la semaine prochaine.",
+   "Ce thé vient de Chine.",
+   "Il arrive des Philippines."
+  ],
+  "pieges": [
+   "«de la Chine» est faux après venir : «de Chine».",
+   "Logique simple : «en» → «de», «au» → «du», «aux» → «des»."
+  ],
+  "voir": "prep-lieux-en-feminin"
+ },
+ "prep-lieux-pluriel": {
+  "quand": "Les noms de pays ou d'îles au pluriel gardent leur article : on emploie «aux» pour aller ou être, et «des» pour venir.",
+  "forme": "«aux» (à + les) : «aux États-Unis», «aux Pays-Bas», «aux Philippines», «aux Maldives», «aux Antilles». «des» (de + les) : «je reviens des États-Unis».",
+  "exemples": [
+   "Ils ont passé l'hiver aux Canaries.",
+   "Elle a fait un stage aux États-Unis.",
+   "Nous revenons des Maldives."
+  ],
+  "pieges": [
+   "«en États-Unis» est faux : «aux États-Unis».",
+   "Pour le retour, «de les» n'existe pas : «des Pays-Bas»."
+  ],
+  "voir": "prep-lieux-venir-de"
+ },
+ "prep-lieux-iles-a": {
+  "quand": "Beaucoup d'îles, surtout petites ou lointaines, s'emploient sans article ; on leur applique alors «à», comme aux villes.",
+  "forme": "«à» + île sans article : «à Cuba», «à Malte», «à Chypre», «à Madagascar», «à Tahiti», «à Bali». Pour venir : «de / d'» → «de Cuba», «de Malte».",
+  "exemples": [
+   "Nous avons plongé à Bali.",
+   "Elle est née à Chypre.",
+   "Ils reviennent de Madagascar."
+  ],
+  "pieges": [
+   "«en Malte» est faux : «à Malte».",
+   "Les grandes îles féminines proches de l'Europe prennent «en» : «en Corse», «en Sicile».",
+   "Pour certaines îles, l'usage varie : «à la Martinique» (traditionnel) ou «en Martinique» (aujourd'hui très courant) ; les îles dont l'article fait partie du nom le gardent («à La Réunion»)."
+  ],
+  "voir": "prep-lieux-nom-avec-article"
+ },
+ "prep-lieux-nom-avec-article": {
+  "quand": "Quand l'article fait partie du nom de la ville ou de l'île (Le Havre, Le Caire, Le Mans, La Réunion, La Rochelle), on le garde après la préposition.",
+  "forme": "«Le» se contracte : «au Havre», «au Caire», «du Mans». «La» et «L'» restent tels quels : «à La Rochelle», «de La Haye», «à La Réunion».",
+  "exemples": [
+   "Mon frère habite au Caire.",
+   "Le bateau part du Havre.",
+   "Elle a été mutée à La Rochelle."
+  ],
+  "pieges": [
+   "«à Le Havre» ou «à Havre» sont faux : «au Havre».",
+   "Pas de contraction avec «La» : «à La Haye», pas «au Haye»."
+  ],
+  "voir": "prep-lieux-villes-a"
+ },
+ "prep-lieux-villes-a": {
+  "quand": "Devant un nom de ville sans article, on emploie «à» (et «de» pour l'origine), quel que soit le genre.",
+  "forme": "«à Paris», «à São Paulo», «à Lisbonne» ; «je viens de Rome». Attention aux noms identiques ou proches de pays ou provinces : «à Mexico» (la ville) / «au Mexique» (le pays) ; «à Québec» (la ville) / «au Québec» (la province).",
+  "exemples": [
+   "Elle a grandi à Belo Horizonte.",
+   "Nous avons fait escale à Bogota.",
+   "Il revient de Québec, mais il vit au Québec depuis longtemps."
+  ],
+  "pieges": [
+   "“Em São Paulo” → «à São Paulo», pas «en São Paulo».",
+   "Ville = «à», même si la ville porte le même nom qu'un pays ou une province."
+  ],
+  "voir": "prep-lieux-nom-avec-article"
+ },
+ "prep-lieux-dans-le": {
+  "quand": "Pour les départements et certaines régions de France au masculin, on emploie «dans le».",
+  "forme": "«dans le» + département masculin : «dans le Var», «dans le Gard», «dans le Calvados», «dans le Nord». Aussi «dans le Midi» (le sud de la France). Les départements féminins prennent souvent «en» : «en Savoie», «en Gironde». Pour certaines régions masculines, l'usage hésite («dans le Berry» ou «en Berry»).",
+  "exemples": [
+   "Ils ont une maison dans le Lot.",
+   "Elle enseigne dans le Finistère.",
+   "On passe nos vacances dans le Midi."
+  ],
+  "pieges": [
+   "«au Var» est faux : «dans le Var».",
+   "Ne pas confondre avec les pays : «au Portugal», mais «dans le Var»."
+  ],
+  "voir": "prep-lieux-au-masculin"
+ },
+ "prep-lieux-chez": {
+  "quand": "Devant le nom d'une personne (ou un pronom), pour parler de son domicile ou de son lieu de travail, on emploie «chez».",
+  "forme": "«chez + personne» : «chez Marie», «chez mes parents», «chez moi», «chez le dentiste». Devant un lieu, on garde «à» : «à la maison», «au bureau».",
+  "exemples": [
+   "Viens dîner chez nous samedi.",
+   "Je dors chez ma sœur ce soir.",
+   "Il est rentré chez lui à minuit."
+  ],
+  "pieges": [
+   "“Na casa da Ana” → «chez Ana», plus naturel que «à la maison d'Ana».",
+   "Pas de «à» devant un nom de personne : «chez Pierre», pas «à Pierre»."
+  ],
+  "voir": "pt-pieges-chez-personne"
+ }
+}

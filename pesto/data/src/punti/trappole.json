@@ -1,0 +1,57 @@
+{
+ "topics": {
+  "accenti-doppie": {
+   "accenti-doppie-doppie": "Le doppie cambiano la parola",
+   "accenti-doppie-monosillabi": "Parole brevi con e senza accento (è, dà, là, sì, né)",
+   "accenti-doppie-grafia": "Accento o apostrofo: perché, città, po', qual è"
+  },
+  "comparativi": {
+   "comparativi-di-che": "Più… di, più… che, tanto… quanto",
+   "comparativi-meglio": "Migliore o meglio, peggiore o peggio; maggiore e minore",
+   "comparativi-superlativo": "Il superlativo: il migliore, -issimo, ottimo"
+  },
+  "alterati": {
+   "alterati-suffissi": "I suffissi: -ino, -etto, -one, -accio",
+   "alterati-falsi": "I falsi alterati",
+   "alterati-uso": "Il tono degli alterati nel parlato"
+  }
+ },
+ "map": {
+  "accenti-doppie-01": "accenti-doppie-doppie",
+  "accenti-doppie-02": "accenti-doppie-doppie",
+  "accenti-doppie-03": "accenti-doppie-doppie",
+  "accenti-doppie-04": "accenti-doppie-doppie",
+  "accenti-doppie-05": "accenti-doppie-doppie",
+  "accenti-doppie-06": "accenti-doppie-monosillabi",
+  "accenti-doppie-07": "accenti-doppie-monosillabi",
+  "accenti-doppie-08": "accenti-doppie-monosillabi",
+  "accenti-doppie-09": "accenti-doppie-monosillabi",
+  "accenti-doppie-10": "accenti-doppie-monosillabi",
+  "accenti-doppie-11": "accenti-doppie-grafia",
+  "accenti-doppie-12": "accenti-doppie-grafia",
+  "accenti-doppie-13": "accenti-doppie-grafia",
+  "accenti-doppie-14": "accenti-doppie-grafia",
+  "comparativi-01": "comparativi-di-che",
+  "comparativi-02": "comparativi-di-che",
+  "comparativi-03": "comparativi-di-che",
+  "comparativi-04": "comparativi-di-che",
+  "comparativi-05": "comparativi-di-che",
+  "comparativi-06": "comparativi-meglio",
+  "comparativi-07": "comparativi-meglio",
+  "comparativi-08": "comparativi-meglio",
+  "comparativi-09": "comparativi-meglio",
+  "comparativi-10": "comparativi-superlativo",
+  "comparativi-11": "comparativi-superlativo",
+  "comparativi-12": "comparativi-superlativo",
+  "alterati-01": "alterati-suffissi",
+  "alterati-02": "alterati-suffissi",
+  "alterati-03": "alterati-suffissi",
+  "alterati-04": "alterati-suffissi",
+  "alterati-05": "alterati-falsi",
+  "alterati-06": "alterati-falsi",
+  "alterati-07": "alterati-falsi",
+  "alterati-08": "alterati-uso",
+  "alterati-09": "alterati-uso",
+  "alterati-10": "alterati-uso"
+ }
+}

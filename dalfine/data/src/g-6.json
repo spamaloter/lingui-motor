@@ -1,0 +1,1417 @@
+{
+  "lang": "fr",
+  "topics": [
+    {
+      "id": "mise-en-relief",
+      "label": "Mise en relief",
+      "fr": true
+    },
+    {
+      "id": "connecteurs",
+      "label": "Connecteurs logiques",
+      "fr": true
+    },
+    {
+      "id": "nominalisation",
+      "label": "Nominalisation",
+      "fr": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "g6-mise-en-relief-01",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "C'est toi ___ as raison, je le reconnais.",
+      "options": [
+        "qui",
+        "que",
+        "dont"
+      ],
+      "answers": [
+        "qui"
+      ],
+      "explanation": "Dans « c'est… qui », l'élément mis en relief est le sujet du verbe qui suit ; « que » s'emploie quand il est complément."
+    },
+    {
+      "id": "g6-mise-en-relief-02",
+      "topic": "mise-en-relief",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "C'est ce livre ___ je voulais t'offrir.",
+      "options": [
+        "que",
+        "qui",
+        "dont"
+      ],
+      "answers": [
+        "que"
+      ],
+      "explanation": "L'élément mis en relief est ici le COD de « offrir » (le verbe a déjà un sujet, je) : on emploie « c'est… que »."
+    },
+    {
+      "id": "g6-mise-en-relief-03",
+      "topic": "mise-en-relief",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "C'est de ce problème ___ nous devons parler.",
+      "options": [
+        "que",
+        "qui",
+        "duquel"
+      ],
+      "answers": [
+        "que"
+      ],
+      "explanation": "Quand on met en relief un complément avec sa préposition (de ce problème), la relative est introduite par « que ». « Dont » répéterait la préposition et est critiqué par la norme."
+    },
+    {
+      "id": "g6-mise-en-relief-04",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "C'est à Lyon ___ nous avons fait nos études.",
+      "options": [
+        "que",
+        "où",
+        "dont"
+      ],
+      "answers": [
+        "que"
+      ],
+      "explanation": "Le complément de lieu mis en relief garde sa préposition (à Lyon) ; on ferme la tournure par « que », jamais par « où »."
+    },
+    {
+      "id": "g6-mise-en-relief-05",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "C'est en 1998 ___ nous nous sommes rencontrés.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "Un complément de temps mis en relief se construit avec « c'est… que », et non avec « quand » ou « où »."
+    },
+    {
+      "id": "g6-mise-en-relief-06",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "C'est moi qui ___ (être) responsable de ce dossier.",
+      "answers": [
+        "suis"
+      ],
+      "explanation": "Après « c'est… qui », le verbe s'accorde avec le pronom mis en relief : c'est moi qui suis, c'est toi qui es."
+    },
+    {
+      "id": "g6-mise-en-relief-07",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "C'est nous qui ___ (avoir) pris la décision.",
+      "answers": [
+        "avons"
+      ],
+      "explanation": "Le relatif « qui » reprend « nous » : le verbe se met à la première personne du pluriel (nous avons pris)."
+    },
+    {
+      "id": "g6-mise-en-relief-08",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "C'est toi qui a cassé le vase ?",
+      "options": [
+        "C'est toi",
+        "qui a",
+        "le vase"
+      ],
+      "answers": [
+        "qui a"
+      ],
+      "explanation": "Le verbe s'accorde avec l'antécédent de « qui », ici « toi » : « c'est toi qui as cassé le vase »."
+    },
+    {
+      "id": "g6-mise-en-relief-09",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "C'est nous qui vont nous occuper des enfants ce soir.",
+      "options": [
+        "C'est nous",
+        "qui vont",
+        "des enfants"
+      ],
+      "answers": [
+        "qui vont"
+      ],
+      "explanation": "« Qui » reprend « nous » : le verbe est à la première personne du pluriel, « c'est nous qui allons nous occuper des enfants »."
+    },
+    {
+      "id": "g6-mise-en-relief-10",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Dans un texte soigné : ___ mes parents qui m'ont appris à lire.",
+      "options": [
+        "Ce sont",
+        "C'est"
+      ],
+      "answers": [
+        "Ce sont"
+      ],
+      "explanation": "Devant un nom pluriel ou « eux/elles », la langue soignée emploie « ce sont » ; « c'est » + pluriel appartient surtout à la langue parlée."
+    },
+    {
+      "id": "g6-mise-en-relief-11",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "___ nous qui organisons la réunion.",
+      "options": [
+        "C'est",
+        "Ce sont"
+      ],
+      "answers": [
+        "C'est"
+      ],
+      "explanation": "Avec « nous » et « vous », on emploie toujours « c'est » : « ce sont » ne se met que devant la 3e personne du pluriel."
+    },
+    {
+      "id": "g6-mise-en-relief-12",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "___ je reproche à ce rapport, c'est son manque de rigueur.",
+      "options": [
+        "Ce que",
+        "Ce qui",
+        "Ce dont"
+      ],
+      "answers": [
+        "Ce que"
+      ],
+      "explanation": "Dans « ce… c'est », le relatif dépend du verbe : « reprocher quelque chose » est transitif direct, donc « ce que »."
+    },
+    {
+      "id": "g6-mise-en-relief-13",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "___ elle rêve, c'est d'une maison au bord de la mer.",
+      "options": [
+        "Ce dont",
+        "Ce que",
+        "Ce à quoi"
+      ],
+      "answers": [
+        "Ce dont"
+      ],
+      "explanation": "On rêve DE quelque chose : la tournure est « ce dont… c'est ». La préposition reprise après « c'est » (d'une maison) confirme la construction en « de » et exclut « ce à quoi »."
+    },
+    {
+      "id": "g6-mise-en-relief-14",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Ce film, je ___ ai vu trois fois.",
+      "options": [
+        "l'",
+        "lui",
+        "y"
+      ],
+      "answers": [
+        "l'"
+      ],
+      "explanation": "Un élément détaché en tête de phrase est repris par le pronom de sa fonction : « voir un film » est transitif direct, donc COD « l' »."
+    },
+    {
+      "id": "g6-mise-en-relief-15",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "À ses promesses, je n'___ crois plus.",
+      "options": [
+        "y",
+        "en",
+        "leur"
+      ],
+      "answers": [
+        "y"
+      ],
+      "explanation": "Le complément détaché « à ses promesses » (croire à quelque chose) est repris par « y »."
+    },
+    {
+      "id": "g6-mise-en-relief-16",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Ses parents, elle ___ téléphone tous les dimanches.",
+      "answers": [
+        "leur"
+      ],
+      "explanation": "Téléphoner À quelqu'un : le complément de personne détaché est repris par le COI « leur »."
+    },
+    {
+      "id": "g6-mise-en-relief-17",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Cette histoire, tout le monde ___ parle.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "Parler DE quelque chose : le complément détaché en tête est repris par « en »."
+    },
+    {
+      "id": "g6-mise-en-relief-19",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Ce que j'ai envie, c'est de dormir.",
+      "options": [
+        "Ce que",
+        "j'ai envie",
+        "de dormir"
+      ],
+      "answers": [
+        "Ce que"
+      ],
+      "explanation": "Avoir envie DE quelque chose : le relatif doit intégrer la préposition, « Ce dont j'ai envie, c'est de dormir »."
+    },
+    {
+      "id": "g6-mise-en-relief-20",
+      "topic": "mise-en-relief",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "C'est à ma sœur à qui j'ai prêté ma voiture.",
+      "options": [
+        "C'est à ma sœur",
+        "à qui",
+        "ma voiture"
+      ],
+      "answers": [
+        "à qui"
+      ],
+      "explanation": "La préposition figure déjà dans l'élément mis en relief (à ma sœur) : on termine par « que », « C'est à ma sœur que j'ai prêté ma voiture »."
+    },
+    {
+      "id": "g6-mise-en-relief-21",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "C'est grâce à toi qui j'ai réussi.",
+      "options": [
+        "C'est grâce à toi",
+        "qui j'ai",
+        "réussi"
+      ],
+      "answers": [
+        "qui j'ai"
+      ],
+      "explanation": "« Grâce à toi » est un complément, pas le sujet de « réussir » : la tournure est « c'est… que », « C'est grâce à toi que j'ai réussi »."
+    },
+    {
+      "id": "g6-mise-en-relief-22",
+      "topic": "mise-en-relief",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "C'est pour ça où il est parti sans dire au revoir.",
+      "options": [
+        "C'est pour ça",
+        "où il",
+        "sans dire au revoir"
+      ],
+      "answers": [
+        "où il"
+      ],
+      "explanation": "Le complément de cause mis en relief se ferme par « que » : « C'est pour ça qu'il est parti »."
+    },
+    {
+      "id": "g6-mise-en-relief-23",
+      "topic": "mise-en-relief",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "C'est toi et moi qui ___ tout organisé.",
+      "options": [
+        "avons",
+        "avez",
+        "ont"
+      ],
+      "answers": [
+        "avons"
+      ],
+      "explanation": "« Toi et moi » équivaut à « nous » : après « c'est… qui », le verbe se met à la première personne du pluriel."
+    },
+    {
+      "id": "g6-mise-en-relief-24",
+      "topic": "mise-en-relief",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "C'est toi et lui qui ___ en tort.",
+      "options": [
+        "êtes",
+        "sont",
+        "est"
+      ],
+      "answers": [
+        "êtes"
+      ],
+      "explanation": "« Toi et lui » équivaut à « vous » : le verbe s'accorde à la deuxième personne du pluriel, « qui êtes »."
+    },
+    {
+      "id": "g6-mise-en-relief-25",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Ce n'est pas moi qui ___ (avoir) choisi ce restaurant.",
+      "answers": [
+        "ai"
+      ],
+      "explanation": "À la forme négative aussi, le verbe après « qui » s'accorde avec le pronom mis en relief : ce n'est pas moi qui ai choisi."
+    },
+    {
+      "id": "g6-mise-en-relief-26",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Ce que je veux, c'est que tu ___ (être) heureux.",
+      "answers": [
+        "sois"
+      ],
+      "explanation": "La complétive après « c'est » dépend du verbe de volonté (vouloir) : elle se met au subjonctif."
+    },
+    {
+      "id": "g6-mise-en-relief-27",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Ce sont ces détails qui ___ (faire) la différence.",
+      "answers": [
+        "font"
+      ],
+      "explanation": "Le verbe de la relative s'accorde avec l'antécédent de « qui », ici « ces détails » (pluriel)."
+    },
+    {
+      "id": "g6-mise-en-relief-28",
+      "topic": "mise-en-relief",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "C'est à toi ___ revient la décision.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "« À toi » est un complément (revenir à quelqu'un) et le sujet est inversé (la décision) : la tournure est « c'est à toi que »."
+    },
+    {
+      "id": "g6-mise-en-relief-29",
+      "topic": "mise-en-relief",
+      "level": "B1",
+      "type": "transforma",
+      "instruction": "Mettez en relief le sujet avec « c'est… qui ».",
+      "prompt": "Marie a trouvé la solution.",
+      "answers": [
+        "C'est Marie qui a trouvé la solution"
+      ],
+      "explanation": "Le sujet s'encadre par « c'est… qui » et le verbe garde son accord avec lui."
+    },
+    {
+      "id": "g6-mise-en-relief-30",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Mettez en relief le complément de temps avec « c'est… que ».",
+      "prompt": "Le train part à huit heures.",
+      "answers": [
+        "C'est à huit heures que le train part",
+        "C'est à huit heures que part le train"
+      ],
+      "explanation": "Le complément de temps garde sa préposition (à huit heures) et la tournure se ferme par « que »."
+    },
+    {
+      "id": "g6-mise-en-relief-31",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Mettez en relief « à Julie » avec « c'est… que ».",
+      "prompt": "J'ai envoyé l'invitation à Julie.",
+      "answers": [
+        "C'est à Julie que j'ai envoyé l'invitation"
+      ],
+      "explanation": "Le COI mis en relief garde sa préposition : « c'est à Julie que ». La tournure « c'est Julie à qui » existe dans la langue classique, mais elle est aujourd'hui vieillie."
+    },
+    {
+      "id": "g6-mise-en-relief-32",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Réécrivez la phrase avec « ce dont… c'est ».",
+      "prompt": "Il a besoin de repos.",
+      "answers": [
+        "Ce dont il a besoin c'est de repos",
+        "Ce dont il a besoin c'est du repos"
+      ],
+      "explanation": "Avoir besoin DE : la première partie s'ouvre par « ce dont », puis « c'est » introduit l'élément mis en valeur."
+    },
+    {
+      "id": "g6-mise-en-relief-33",
+      "topic": "mise-en-relief",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Détachez « cette règle » en tête de phrase et reprenez-la par un pronom.",
+      "prompt": "Je n'ai jamais compris cette règle.",
+      "answers": [
+        "Cette règle je ne l'ai jamais comprise"
+      ],
+      "explanation": "Le COD détaché est repris par « l' » placé avant l'auxiliaire : le participe s'accorde alors avec lui (comprise)."
+    },
+    {
+      "id": "g6-mise-en-relief-34",
+      "topic": "mise-en-relief",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Détachez « son enfance » en tête de phrase et reprenez-la par un pronom.",
+      "prompt": "Il ne parle jamais de son enfance.",
+      "answers": [
+        "Son enfance il n'en parle jamais",
+        "De son enfance il n'en parle jamais"
+      ],
+      "explanation": "Parler DE quelque chose : le complément détaché est repris par « en », placé avant le verbe."
+    },
+    {
+      "id": "g6-connecteurs-01",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "___ tu es là, aide-moi à porter ces cartons.",
+      "options": [
+        "Puisque",
+        "Car",
+        "Bien que"
+      ],
+      "answers": [
+        "Puisque"
+      ],
+      "explanation": "« Puisque » présente une cause évidente ou connue de l'interlocuteur et peut ouvrir la phrase ; « car » ne se place jamais en tête."
+    },
+    {
+      "id": "g6-connecteurs-02",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "___ il pleuvait, nous sommes restés à la maison.",
+      "options": [
+        "Comme",
+        "Car",
+        "Si bien qu'"
+      ],
+      "answers": [
+        "Comme"
+      ],
+      "explanation": "« Comme » causal se place toujours en tête de phrase, avant la principale ; « car » ne peut jamais ouvrir la phrase."
+    },
+    {
+      "id": "g6-connecteurs-03",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il n'est pas venu, ___ il était malade.",
+      "options": [
+        "car",
+        "comme",
+        "pour qu'"
+      ],
+      "answers": [
+        "car"
+      ],
+      "explanation": "« Car » introduit une justification après la principale ; « comme » causal, lui, doit être placé en tête de phrase."
+    },
+    {
+      "id": "g6-connecteurs-04",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Il a tellement plu ___ la rivière a débordé.",
+      "answers": [
+        "que"
+      ],
+      "explanation": "La conséquence liée à l'intensité se construit avec « tellement (si, tant)… que » + indicatif."
+    },
+    {
+      "id": "g6-connecteurs-05",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Il a parlé trop vite, si bien que personne n'___ (comprendre) son exposé.",
+      "answers": [
+        "a compris"
+      ],
+      "explanation": "« Si bien que » exprime une conséquence réelle : il demande l'indicatif."
+    },
+    {
+      "id": "g6-connecteurs-06",
+      "topic": "connecteurs",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Parle plus fort, de sorte que tout le monde t'___.",
+      "options": [
+        "entende",
+        "entend"
+      ],
+      "answers": [
+        "entende"
+      ],
+      "explanation": "« De sorte que » + subjonctif exprime le but (résultat recherché) ; + indicatif, il marque une conséquence déjà réalisée."
+    },
+    {
+      "id": "g6-connecteurs-07",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Il a neigé toute la nuit, si bien que les routes soient fermées ce matin.",
+      "options": [
+        "toute la nuit",
+        "si bien que",
+        "soient fermées",
+        "ce matin"
+      ],
+      "answers": [
+        "soient fermées"
+      ],
+      "explanation": "« Si bien que » introduit une conséquence constatée : indicatif, « les routes sont fermées »."
+    },
+    {
+      "id": "g6-connecteurs-08",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Quoiqu'il ___ beaucoup d'argent, il vit très simplement.",
+      "options": [
+        "ait",
+        "a",
+        "aura"
+      ],
+      "answers": [
+        "ait"
+      ],
+      "explanation": "« Quoique » (en un mot), synonyme de « bien que », exprime la concession et demande le subjonctif."
+    },
+    {
+      "id": "g6-connecteurs-09",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "___ il fait beau, je prendrai mon parapluie.",
+      "options": [
+        "Même s'",
+        "Bien qu'",
+        "Quoiqu'"
+      ],
+      "answers": [
+        "Même s'"
+      ],
+      "explanation": "« Même si » se construit avec l'indicatif (il fait) ; « bien que » et « quoique » exigeraient le subjonctif (il fasse)."
+    },
+    {
+      "id": "g6-connecteurs-10",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Même s'il soit fatigué, il continuera à travailler.",
+      "options": [
+        "Même s'il soit",
+        "fatigué",
+        "il continuera"
+      ],
+      "answers": [
+        "Même s'il soit"
+      ],
+      "explanation": "Comme « si », « même si » n'admet jamais le subjonctif : « Même s'il est fatigué »."
+    },
+    {
+      "id": "g6-connecteurs-11",
+      "topic": "connecteurs",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Quoi qu'elle soit riche, elle ne dépense presque rien.",
+      "options": [
+        "Quoi qu'elle",
+        "soit riche",
+        "ne dépense presque rien"
+      ],
+      "answers": [
+        "Quoi qu'elle"
+      ],
+      "explanation": "La concession (= bien que) s'écrit « quoique » en un mot ; « quoi que » en deux mots signifie « quelle que soit la chose que »."
+    },
+    {
+      "id": "g6-connecteurs-12",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Mon frère adore le sport, ___ ma sœur le déteste.",
+      "options": [
+        "tandis que",
+        "de sorte que",
+        "puisque"
+      ],
+      "answers": [
+        "tandis que"
+      ],
+      "explanation": "« Tandis que » (comme « alors que ») oppose deux faits simultanés et se construit avec l'indicatif."
+    },
+    {
+      "id": "g6-connecteurs-13",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Il est resté au bureau alors que tout le monde ___ (partir) depuis longtemps.",
+      "answers": [
+        "était parti"
+      ],
+      "explanation": "« Alors que » d'opposition demande l'indicatif ; l'action antérieure à un fait passé se met au plus-que-parfait."
+    },
+    {
+      "id": "g6-connecteurs-14",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il a beaucoup travaillé ; ___, il a échoué.",
+      "options": [
+        "pourtant",
+        "donc",
+        "d'ailleurs"
+      ],
+      "answers": [
+        "pourtant"
+      ],
+      "explanation": "« Pourtant » (comme « cependant », « néanmoins ») marque une opposition à ce que le premier fait laissait attendre."
+    },
+    {
+      "id": "g6-connecteurs-15",
+      "topic": "connecteurs",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "J'ai fermé la fenêtre ___ le bébé ne prenne froid.",
+      "options": [
+        "de peur que",
+        "pour que",
+        "si bien que"
+      ],
+      "answers": [
+        "de peur que"
+      ],
+      "explanation": "« De peur que » (but à éviter) demande le subjonctif, souvent avec un « ne » explétif qui ne nie pas ; « pour que » exigerait « ne… pas »."
+    },
+    {
+      "id": "g6-connecteurs-16",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Je te le répète afin que tu ne l'___ (oublier) pas.",
+      "answers": [
+        "oublies"
+      ],
+      "explanation": "« Afin que » et « pour que » expriment le but et demandent le subjonctif."
+    },
+    {
+      "id": "g6-connecteurs-17",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il a pris un taxi ___ arriver à l'heure.",
+      "options": [
+        "afin d'",
+        "afin qu'",
+        "de sorte qu'"
+      ],
+      "answers": [
+        "afin d'"
+      ],
+      "explanation": "Quand le sujet du but est le même que celui de la principale, on emploie « afin de / pour » + infinitif, pas une subordonnée."
+    },
+    {
+      "id": "g6-connecteurs-18",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Je t'explique tout en détail pour que tu comprends bien.",
+      "options": [
+        "Je t'explique",
+        "en détail",
+        "pour que tu comprends"
+      ],
+      "answers": [
+        "pour que tu comprends"
+      ],
+      "explanation": "« Pour que » exprime le but et demande le subjonctif : « pour que tu comprennes »."
+    },
+    {
+      "id": "g6-connecteurs-19",
+      "topic": "connecteurs",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Il parle à voix basse de peur qu'on l'entend.",
+      "options": [
+        "Il parle",
+        "à voix basse",
+        "qu'on l'entend"
+      ],
+      "answers": [
+        "qu'on l'entend"
+      ],
+      "explanation": "« De peur que » demande le subjonctif, souvent avec le « ne » explétif : « de peur qu'on ne l'entende »."
+    },
+    {
+      "id": "g6-connecteurs-20",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Paris est très cher ; Lyon, ___, reste abordable.",
+      "options": [
+        "en revanche",
+        "d'ailleurs",
+        "par conséquent"
+      ],
+      "answers": [
+        "en revanche"
+      ],
+      "explanation": "« En revanche » oppose deux éléments comparés (Paris / Lyon) ; « d'ailleurs » ajoute un argument dans le même sens."
+    },
+    {
+      "id": "g6-connecteurs-21",
+      "topic": "connecteurs",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Il n'est pas timide ; ___, il parle à tout le monde.",
+      "options": [
+        "au contraire",
+        "en revanche",
+        "pourtant"
+      ],
+      "answers": [
+        "au contraire"
+      ],
+      "explanation": "« Au contraire » renforce une négation en affirmant l'opposé ; « en revanche » compare deux éléments distincts et ne convient pas ici."
+    },
+    {
+      "id": "g6-connecteurs-22",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Je n'ai pas envie de sortir ce soir ; ___, il pleut.",
+      "options": [
+        "d'ailleurs",
+        "pourtant",
+        "en revanche"
+      ],
+      "answers": [
+        "d'ailleurs"
+      ],
+      "explanation": "« D'ailleurs » ajoute un argument supplémentaire qui va dans le même sens ; il n'y a ici aucune opposition."
+    },
+    {
+      "id": "g6-connecteurs-23",
+      "topic": "connecteurs",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Ce candidat a une solide expérience ; ___, il parle quatre langues.",
+      "options": [
+        "en outre",
+        "néanmoins",
+        "au contraire"
+      ],
+      "answers": [
+        "en outre"
+      ],
+      "explanation": "« En outre » (= de plus) ajoute un élément à l'argumentation ; « néanmoins » et « au contraire » marqueraient une opposition."
+    },
+    {
+      "id": "g6-connecteurs-24",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "___ la pluie, le match a eu lieu.",
+      "answers": [
+        "Malgré",
+        "En dépit de"
+      ],
+      "explanation": "Devant un nom, la concession s'exprime par une préposition (malgré, en dépit de), et non par « bien que », qui introduit une proposition."
+    },
+    {
+      "id": "g6-connecteurs-25",
+      "topic": "connecteurs",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Il a beau ___ (essayer), il n'y arrive pas.",
+      "answers": [
+        "essayer"
+      ],
+      "explanation": "« Avoir beau » + infinitif exprime la concession : l'effort reste sans effet. Seul « avoir » se conjugue."
+    },
+    {
+      "id": "g6-connecteurs-26",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Dépêche-toi, ___ nous allons rater le train.",
+      "options": [
+        "sinon",
+        "pourtant",
+        "si bien que"
+      ],
+      "answers": [
+        "sinon"
+      ],
+      "explanation": "« Sinon » (autrement, sans quoi) introduit la conséquence qui se produira si l'ordre n'est pas suivi ; « si bien que » marque une conséquence réelle et ne suit pas un impératif."
+    },
+    {
+      "id": "g6-connecteurs-27",
+      "topic": "connecteurs",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Bien qu'elle ___ (partir) très tôt ce matin, elle est arrivée en retard.",
+      "answers": [
+        "soit partie",
+        "fût partie"
+      ],
+      "explanation": "« Bien que » demande le subjonctif ; le départ est antérieur et accompli : subjonctif passé, avec être et accord du participe (« qu'elle soit partie », « qu'elle fût partie » en langue littéraire)."
+    },
+    {
+      "id": "g6-connecteurs-28",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Elle a pris un parapluie de peur qu'il ne ___ (pleuvoir).",
+      "answers": [
+        "pleuve",
+        "plût"
+      ],
+      "explanation": "« De peur que » demande le subjonctif (« plût » en concordance littéraire) ; le « ne » qui précède est explétif et n'a pas de valeur négative."
+    },
+    {
+      "id": "g6-connecteurs-29",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Vu qu'il ___ (faire) nuit, nous avons allumé les phares.",
+      "answers": [
+        "faisait"
+      ],
+      "explanation": "Les locutions de cause (vu que, étant donné que, puisque) présentent un fait réel : indicatif, ici l'imparfait de description."
+    },
+    {
+      "id": "g6-connecteurs-30",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Nous ferons la randonnée samedi, à condition que le guide ___ (pouvoir) nous accompagner.",
+      "answers": [
+        "puisse"
+      ],
+      "explanation": "« À condition que » pose une condition non encore réalisée : il demande le subjonctif."
+    },
+    {
+      "id": "g6-connecteurs-31",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Étant donné qu'il soit absent, la réunion est reportée.",
+      "options": [
+        "Étant donné qu'il soit",
+        "absent",
+        "est reportée"
+      ],
+      "answers": [
+        "Étant donné qu'il soit"
+      ],
+      "explanation": "« Étant donné que » présente une cause réelle et demande l'indicatif : « Étant donné qu'il est absent »."
+    },
+    {
+      "id": "g6-connecteurs-32",
+      "topic": "connecteurs",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Alors qu'il soit très riche, il vit dans un petit studio.",
+      "options": [
+        "Alors qu'il soit",
+        "très riche",
+        "dans un petit studio"
+      ],
+      "answers": [
+        "Alors qu'il soit"
+      ],
+      "explanation": "Contrairement à « bien que », « alors que » d'opposition se construit avec l'indicatif : « Alors qu'il est très riche »."
+    },
+    {
+      "id": "g6-connecteurs-33",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Reliez les deux phrases avec « bien que ».",
+      "prompt": "Il pleut. Nous sortons quand même.",
+      "answers": [
+        "Bien qu'il pleuve nous sortons",
+        "Nous sortons bien qu'il pleuve",
+        "Bien qu'il pleuve nous sortons quand même",
+        "Nous sortons quand même bien qu'il pleuve"
+      ],
+      "explanation": "« Bien que » introduit la concession au subjonctif : pleuvoir → qu'il pleuve."
+    },
+    {
+      "id": "g6-connecteurs-34",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Reliez les deux phrases avec « puisque ».",
+      "prompt": "Tu connais la route. Conduis.",
+      "answers": [
+        "Puisque tu connais la route conduis",
+        "Conduis puisque tu connais la route"
+      ],
+      "explanation": "« Puisque » introduit une cause connue de l'interlocuteur, à l'indicatif, avant ou après la principale."
+    },
+    {
+      "id": "g6-connecteurs-35",
+      "topic": "connecteurs",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Remplacez « malgré » + nom par « bien que » + verbe.",
+      "prompt": "Malgré sa fatigue, elle a terminé le marathon.",
+      "answers": [
+        "Bien qu'elle soit fatiguée elle a terminé le marathon",
+        "Bien qu'elle ait été fatiguée elle a terminé le marathon",
+        "Bien qu'elle fût fatiguée elle a terminé le marathon",
+        "Elle a terminé le marathon bien qu'elle soit fatiguée",
+        "Elle a terminé le marathon bien qu'elle ait été fatiguée",
+        "Elle a terminé le marathon bien qu'elle fût fatiguée"
+      ],
+      "explanation": "« Malgré » se construit avec un nom ; « bien que » introduit une proposition au subjonctif (qu'elle soit fatiguée)."
+    },
+    {
+      "id": "g6-connecteurs-36",
+      "topic": "connecteurs",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Reliez les deux phrases avec « pour que » (la seconde exprime le but).",
+      "prompt": "Je parle lentement. Tu me comprends.",
+      "answers": [
+        "Je parle lentement pour que tu me comprennes",
+        "Pour que tu me comprennes je parle lentement"
+      ],
+      "explanation": "Le but avec deux sujets différents se construit avec « pour que » + subjonctif : que tu comprennes."
+    },
+    {
+      "id": "g6-nominalisation-01",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Les prix ont augmenté. → L'___ des prix inquiète les ménages.",
+      "answers": [
+        "augmentation"
+      ],
+      "explanation": "Les verbes en -er forment souvent leur nom d'action en -ation, toujours féminin : augmenter → l'augmentation."
+    },
+    {
+      "id": "g6-nominalisation-02",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Les procédures sont lentes. → La ___ des procédures décourage les plaignants.",
+      "answers": [
+        "lenteur"
+      ],
+      "explanation": "Beaucoup d'adjectifs donnent un nom de qualité féminin en -eur : lent → la lenteur (comme épais → l'épaisseur)."
+    },
+    {
+      "id": "g6-nominalisation-03",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Des chercheurs ont découvert un nouveau vaccin. → La ___ d'un nouveau vaccin a été annoncée hier.",
+      "answers": [
+        "découverte"
+      ],
+      "explanation": "Certains verbes forment leur nom sur le participe passé féminin : découvrir → la découverte (comme arriver → l'arrivée)."
+    },
+    {
+      "id": "g6-nominalisation-04",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "L'usine fermera en juin. → La ___ de l'usine est prévue pour juin.",
+      "answers": [
+        "fermeture"
+      ],
+      "explanation": "Fermer donne « la fermeture » (suffixe -ure, féminin), comme ouvrir → l'ouverture."
+    },
+    {
+      "id": "g6-nominalisation-05",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Le texte est clair. → La ___ du texte facilite la lecture.",
+      "answers": [
+        "clarté"
+      ],
+      "explanation": "Le suffixe -té (féminin) forme des noms de qualité à partir d'adjectifs : clair → la clarté."
+    },
+    {
+      "id": "g6-nominalisation-06",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Le pont s'est effondré. → L'___ du pont a fait trois blessés.",
+      "answers": [
+        "effondrement"
+      ],
+      "explanation": "Le suffixe -ment, toujours masculin, forme des noms d'action ou de processus : s'effondrer → l'effondrement."
+    },
+    {
+      "id": "g6-nominalisation-07",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Les loyers sont chers. → La ___ des loyers pousse les familles hors du centre-ville.",
+      "answers": [
+        "cherté"
+      ],
+      "explanation": "Le nom de qualité de « cher » est « la cherté » (registre soutenu, fréquent dans la presse économique)."
+    },
+    {
+      "id": "g6-nominalisation-08",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "La population vieillit. → Le ___ de la population pèse sur le système de retraites.",
+      "answers": [
+        "vieillissement"
+      ],
+      "explanation": "Les verbes en -ir du 2e groupe forment souvent leur nom en -issement (masculin) : vieillir → le vieillissement."
+    },
+    {
+      "id": "g6-nominalisation-09",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Les transports publics sont gratuits. → La ___ des transports publics a augmenté leur fréquentation.",
+      "answers": [
+        "gratuité"
+      ],
+      "explanation": "Gratuit → la gratuité : le suffixe -ité (féminin) forme des noms de qualité à partir d'adjectifs."
+    },
+    {
+      "id": "g6-nominalisation-10",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Les deux pays ont signé le traité. → La ___ du traité a eu lieu à Genève.",
+      "answers": [
+        "signature"
+      ],
+      "explanation": "Signer donne « la signature » (suffixe -ure, féminin), et non « signement » ni « signation »."
+    },
+    {
+      "id": "g6-nominalisation-11",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Les marchés ont réagi brutalement. → La ___ des marchés a été brutale.",
+      "options": [
+        "réaction",
+        "réactivité",
+        "réagissement"
+      ],
+      "answers": [
+        "réaction"
+      ],
+      "explanation": "Le nom d'action de « réagir » est « la réaction » ; « la réactivité » désigne une aptitude à réagir, pas l'acte lui-même."
+    },
+    {
+      "id": "g6-nominalisation-12",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "La police a arrêté le suspect. → L'___ du suspect a eu lieu à l'aube.",
+      "options": [
+        "arrestation",
+        "arrêt",
+        "arrêté"
+      ],
+      "answers": [
+        "arrestation"
+      ],
+      "explanation": "Arrêter quelqu'un (l'appréhender) donne « l'arrestation » ; « l'arrêt » est l'action de s'arrêter ou une décision de justice, « l'arrêté » un acte administratif."
+    },
+    {
+      "id": "g6-nominalisation-13",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Les salaires seront gelés en 2027. → ___ des salaires en 2027",
+      "options": [
+        "Gel",
+        "Gelée",
+        "Gèlement"
+      ],
+      "answers": [
+        "Gel"
+      ],
+      "explanation": "Geler (bloquer des prix, des salaires) donne « le gel » ; « la gelée » est le phénomène météorologique ou une préparation culinaire."
+    },
+    {
+      "id": "g6-nominalisation-14",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Le loyer est modique. → La ___ du loyer a convaincu les étudiants.",
+      "options": [
+        "modicité",
+        "modestie",
+        "modération"
+      ],
+      "answers": [
+        "modicité"
+      ],
+      "explanation": "Modique (peu élevé, pour une somme) → la modicité ; « la modestie » se dit d'une personne, « la modération » d'une attitude mesurée."
+    },
+    {
+      "id": "g6-nominalisation-15",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Ce dossier est complexe. → La ___ de ce dossier exige l'avis d'un expert.",
+      "options": [
+        "complexité",
+        "complexion",
+        "complexe"
+      ],
+      "answers": [
+        "complexité"
+      ],
+      "explanation": "Complexe → la complexité (suffixe -ité). « La complexion » est un faux ami : elle désigne la constitution physique d'une personne."
+    },
+    {
+      "id": "g6-nominalisation-16",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Les ventes ont baissé de 10 %. → La ___ des ventes atteint 10 %.",
+      "options": [
+        "baisse",
+        "bassesse",
+        "baissement"
+      ],
+      "answers": [
+        "baisse"
+      ],
+      "explanation": "Certains verbes forment leur nom sans suffixe (dérivation régressive) : baisser → la baisse. « La bassesse » est un défaut moral."
+    },
+    {
+      "id": "g6-nominalisation-17",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "L'arrivée du train est prévu à huit heures.",
+      "options": [
+        "L'arrivée",
+        "du train",
+        "est prévu",
+        "à huit heures"
+      ],
+      "answers": [
+        "est prévu"
+      ],
+      "explanation": "Les noms en -ée tirés d'un participe sont féminins : « l'arrivée du train est prévue »."
+    },
+    {
+      "id": "g6-nominalisation-18",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Le réduction des effectifs a provoqué une grève.",
+      "options": [
+        "Le réduction",
+        "des effectifs",
+        "a provoqué",
+        "une grève"
+      ],
+      "answers": [
+        "Le réduction"
+      ],
+      "explanation": "Les noms en -tion sont féminins : réduire → « la réduction »."
+    },
+    {
+      "id": "g6-nominalisation-19",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Le développement des énergies renouvelables est essentielle pour le pays.",
+      "options": [
+        "Le développement",
+        "des énergies renouvelables",
+        "est essentielle",
+        "pour le pays"
+      ],
+      "answers": [
+        "est essentielle"
+      ],
+      "explanation": "Les noms en -ment sont masculins et l'attribut s'accorde avec « développement », non avec le complément : « est essentiel »."
+    },
+    {
+      "id": "g6-nominalisation-20",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "L'échouement des négociations inquiète les marchés.",
+      "options": [
+        "L'échouement",
+        "des négociations",
+        "inquiète",
+        "les marchés"
+      ],
+      "answers": [
+        "L'échouement"
+      ],
+      "explanation": "Échouer (ne pas réussir) a pour nom « l'échec » ; « l'échouement » ne se dit que d'un navire échoué."
+    },
+    {
+      "id": "g6-nominalisation-21",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Transformez la phrase en titre de presse au style nominal, sans article initial.",
+      "prompt": "Le gouvernement a démissionné.",
+      "answers": [
+        "Démission du gouvernement"
+      ],
+      "explanation": "Le titre nominal remplace le verbe par son nom (démissionner → démission) et le sujet devient complément introduit par « de »."
+    },
+    {
+      "id": "g6-nominalisation-22",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Les prix de l'énergie augmentent fortement. → Titre : ___ augmentation des prix de l'énergie",
+      "answers": [
+        "Forte"
+      ],
+      "explanation": "Dans le style nominal, le verbe devient nom et l'adverbe qui le modifiait devient adjectif accordé avec ce nom : fortement → forte (augmentation, féminin)."
+    },
+    {
+      "id": "g6-nominalisation-23",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Transformez la phrase en titre de presse au style nominal, sans article initial.",
+      "prompt": "L'euro a chuté face au dollar.",
+      "answers": [
+        "Chute de l'euro face au dollar"
+      ],
+      "explanation": "Le verbe devient nom sans suffixe (chuter → la chute) et le sujet devient complément du nom introduit par « de » : « de l'euro »."
+    },
+    {
+      "id": "g6-nominalisation-24",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Transformez la phrase en titre de presse au style nominal, sans article initial.",
+      "prompt": "Un nouveau stade sera construit à Lille.",
+      "answers": [
+        "Construction d'un nouveau stade à Lille"
+      ],
+      "explanation": "Le passif disparaît dans le style nominal : être construit → construction, et le sujet devient complément (d'un nouveau stade)."
+    },
+    {
+      "id": "g6-nominalisation-25",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Remplacez la subordonnée par un groupe nominal.",
+      "prompt": "Nous attendons que les résultats soient publiés.",
+      "answers": [
+        "Nous attendons la publication des résultats"
+      ],
+      "explanation": "La complétive au subjonctif se condense en groupe nominal : que les résultats soient publiés → la publication des résultats."
+    },
+    {
+      "id": "g6-nominalisation-26",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Réécrivez la phrase en style nominal, avec un groupe nominal sujet qui commence par « Son ».",
+      "prompt": "Il est parti brusquement, ce qui a surpris ses collègues.",
+      "answers": [
+        "Son départ brusque a surpris ses collègues",
+        "Son brusque départ a surpris ses collègues"
+      ],
+      "explanation": "Le verbe devient nom (partir → le départ), l'adverbe devient adjectif (brusquement → brusque) et le groupe nominal devient sujet."
+    },
+    {
+      "id": "g6-nominalisation-27",
+      "topic": "nominalisation",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Remplacez la subordonnée par un groupe nominal.",
+      "prompt": "Avant que le film commence, éteignez vos téléphones.",
+      "answers": [
+        "Avant le début du film éteignez vos téléphones",
+        "Avant le commencement du film éteignez vos téléphones",
+        "Éteignez vos téléphones avant le début du film",
+        "Éteignez vos téléphones avant le commencement du film"
+      ],
+      "explanation": "La conjonction « avant que » + subjonctif devient la préposition « avant » + nom : avant le début du film."
+    },
+    {
+      "id": "g6-nominalisation-28",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Remplacez la subordonnée par un groupe nominal.",
+      "prompt": "Après qu'il a été arrêté, le suspect a avoué.",
+      "answers": [
+        "Après son arrestation le suspect a avoué",
+        "Le suspect a avoué après son arrestation"
+      ],
+      "explanation": "« Après que » + verbe devient « après » + nom ; le sujet est repris par un possessif (son arrestation)."
+    },
+    {
+      "id": "g6-nominalisation-29",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Remplacez la subordonnée par un groupe nominal.",
+      "prompt": "Dès que vous recevrez ce courrier, contactez-nous.",
+      "answers": [
+        "Dès réception de ce courrier contactez-nous",
+        "Dès la réception de ce courrier contactez-nous",
+        "À réception de ce courrier contactez-nous",
+        "À la réception de ce courrier contactez-nous",
+        "Contactez-nous dès réception de ce courrier",
+        "Contactez-nous dès la réception de ce courrier",
+        "Contactez-nous à réception de ce courrier",
+        "Contactez-nous à la réception de ce courrier"
+      ],
+      "explanation": "Le style administratif condense « dès que vous recevrez » en « dès réception de » : recevoir → la réception."
+    },
+    {
+      "id": "g6-nominalisation-30",
+      "topic": "nominalisation",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Remplacez la subordonnée par un groupe nominal.",
+      "prompt": "Parce qu'il pleuvait, le match a été reporté.",
+      "answers": [
+        "En raison de la pluie le match a été reporté",
+        "À cause de la pluie le match a été reporté",
+        "Le match a été reporté en raison de la pluie",
+        "Le match a été reporté à cause de la pluie",
+        "Du fait de la pluie le match a été reporté",
+        "Le match a été reporté du fait de la pluie",
+        "Pour cause de pluie le match a été reporté",
+        "Le match a été reporté pour cause de pluie"
+      ],
+      "explanation": "La subordonnée de cause devient une préposition suivie d'un nom : parce qu'il pleuvait → en raison de (à cause de) la pluie."
+    }
+  ]
+}

@@ -1,0 +1,1028 @@
+{
+  "changes": [
+    {
+      "id": "v-epouvantement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "moquerie cruelle et pleine de mépris",
+          "remords lourd qui accable la conscience du pécheur",
+          "grande terreur ; apparition qui glace d'effroi",
+          "silence profond et pesant"
+        ],
+        "answers": [
+          "grande terreur ; apparition qui glace d'effroi"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-pied-bot",
+      "action": "fix",
+      "set": {
+        "options": [
+          "entorse grave qui a déchiré les ligaments du pied",
+          "fracture de la cheville mal ressoudée, qui fait boiter à vie",
+          "pied déformé de naissance, tourné en dedans ou en dehors",
+          "ulcère chronique qui ronge le bas de la jambe"
+        ],
+        "answers": [
+          "pied déformé de naissance, tourné en dedans ou en dehors"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-licou",
+      "action": "fix",
+      "set": {
+        "options": [
+          "fer cloué sous le sabot pour le protéger",
+          "couverture de laine jetée sur le cheval",
+          "large pièce de cuir qui couvre le dos du cheval",
+          "lien passé à la tête du cheval pour le mener"
+        ],
+        "answers": [
+          "lien passé à la tête du cheval pour le mener"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-quinquet",
+      "action": "fix",
+      "set": {
+        "options": [
+          "lanterne de papier suspendue",
+          "petit bocal de verre coloré",
+          "lampe à huile à réservoir surélevé",
+          "chandelier de cuivre à plusieurs branches"
+        ],
+        "answers": [
+          "lampe à huile à réservoir surélevé"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-chaumiere",
+      "action": "fix",
+      "set": {
+        "options": [
+          "grange où l'on conserve le foin",
+          "chapelle isolée au bord du chemin",
+          "pigeonnier rond au fond d'une cour de ferme",
+          "petite maison rurale au toit de paille"
+        ],
+        "answers": [
+          "petite maison rurale au toit de paille"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-momerie",
+      "action": "fix",
+      "set": {
+        "options": [
+          "impôt prélevé par le clergé",
+          "chant monotone des offices",
+          "cérémonie affectée, simagrée hypocrite",
+          "querelle savante et interminable entre théologiens"
+        ],
+        "answers": [
+          "cérémonie affectée, simagrée hypocrite"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-houppe",
+      "action": "fix",
+      "set": {
+        "options": [
+          "touffe de brins de laine formant pompon",
+          "rabat de tissu ouaté couvrant les oreilles",
+          "bordure de fourrure autour du bord",
+          "ruban noué sous le menton"
+        ],
+        "answers": [
+          "touffe de brins de laine formant pompon"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-ardillon",
+      "action": "fix",
+      "set": {
+        "options": [
+          "pointe d'une boucle qui entre dans la courroie",
+          "lanière de cuir qui serre la selle",
+          "anneau de fer où l'on attache le bout d'une courroie",
+          "petit clou qui fixe le fer au sabot"
+        ],
+        "answers": [
+          "pointe d'une boucle qui entre dans la courroie"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-entrechat",
+      "action": "fix",
+      "set": {
+        "options": [
+          "coup de pied lancé en arrière",
+          "révérence profonde à la fin d'une danse",
+          "saut de danse où les pieds se croisent en l'air",
+          "plaisanterie grossière lancée dans une fête villageoise"
+        ],
+        "answers": [
+          "saut de danse où les pieds se croisent en l'air"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-roulier",
+      "action": "fix",
+      "set": {
+        "options": [
+          "cantonnier chargé d'entretenir les routes",
+          "colporteur vendant ses articles à pied de village en village",
+          "gendarme surveillant les grands chemins",
+          "voiturier transportant des marchandises par chariot"
+        ],
+        "answers": [
+          "voiturier transportant des marchandises par chariot"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-tisonner",
+      "action": "fix",
+      "set": {
+        "options": [
+          "chauffer longuement ses mains au-dessus du foyer",
+          "remuer les braises pour attiser le feu",
+          "somnoler la tête renversée",
+          "fumer la pipe à petites bouffées"
+        ],
+        "answers": [
+          "remuer les braises pour attiser le feu"
+        ]
+      },
+      "why": "equilíbrio de tamanho; a certa repetia o radical da palavra"
+    },
+    {
+      "id": "v-bauge",
+      "action": "fix",
+      "set": {
+        "options": [
+          "planches de chêne goudronnées",
+          "torchis de terre argileuse et de paille",
+          "briques rouges cuites au four",
+          "pierres sèches empilées sans aucun mortier"
+        ],
+        "answers": [
+          "torchis de terre argileuse et de paille"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-lutrin",
+      "action": "fix",
+      "set": {
+        "options": [
+          "banc fermé réservé aux notables de la paroisse",
+          "grille qui ferme l'entrée du chœur",
+          "estrade d'où prêche le curé",
+          "pupitre d'église portant les livres de chant"
+        ],
+        "answers": [
+          "pupitre d'église portant les livres de chant"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-ecritoire",
+      "action": "fix",
+      "set": {
+        "options": [
+          "registre où le clerc copie les actes",
+          "petit tiroir à serrure ménagé au fond du bureau",
+          "sacoche de cuir pour les dossiers",
+          "petit coffret où l'on range encre et plumes"
+        ],
+        "answers": [
+          "petit coffret où l'on range encre et plumes"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-suaire",
+      "action": "fix",
+      "set": {
+        "options": [
+          "bandage qui serre la poitrine",
+          "voile blanc des communiantes",
+          "couverture de laine grise posée sur le malade",
+          "linceul dont on enveloppe un mort"
+        ],
+        "answers": [
+          "linceul dont on enveloppe un mort"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-sapinette",
+      "action": "fix",
+      "set": {
+        "options": [
+          "tonnelle de vigne vierge",
+          "massif de rosiers grimpants en fleur",
+          "petit conifère, sorte d'épicéa",
+          "bordure de buis taillé"
+        ],
+        "answers": [
+          "petit conifère, sorte d'épicéa"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-pelletee",
+      "action": "fix",
+      "set": {
+        "options": [
+          "poignée de fleurs coupées jetée sur la tombe ouverte",
+          "charge de terre soulevée et jetée en une fois",
+          "jet d'eau bénite sur le cercueil",
+          "coup de pioche donné dans le sol"
+        ],
+        "answers": [
+          "charge de terre soulevée et jetée en une fois"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-guipure",
+      "action": "fix",
+      "set": {
+        "options": [
+          "broderie d'or appliquée sur du velours",
+          "ruban de soie servant à border les robes",
+          "toile de lin très fine pour les mouchoirs brodés",
+          "dentelle à grands motifs, sans fond de mailles"
+        ],
+        "answers": [
+          "dentelle à grands motifs, sans fond de mailles"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-calembour",
+      "action": "fix",
+      "set": {
+        "options": [
+          "récit bref et amusant d'un fait réel",
+          "jeu de mots fondé sur une ressemblance de sons",
+          "compliment exagéré adressé à une femme",
+          "chanson grivoise reprise en chœur à la fin du repas"
+        ],
+        "answers": [
+          "jeu de mots fondé sur une ressemblance de sons"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-benitier",
+      "action": "fix",
+      "set": {
+        "options": [
+          "chandelier à plusieurs branches",
+          "vasque où l'on trempe les doigts pour se signer",
+          "petit coffret où l'on garde les hosties consacrées",
+          "tronc pour les offrandes des fidèles"
+        ],
+        "answers": [
+          "vasque où l'on trempe les doigts pour se signer"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-patelin",
+      "action": "fix",
+      "set": {
+        "options": [
+          "doucereux et flatteur, d'une douceur hypocrite",
+          "naïf et candide, sans la moindre arrière-pensée",
+          "sévère et froid, plein de reproche",
+          "brusque et maladroit, sans délicatesse"
+        ],
+        "answers": [
+          "doucereux et flatteur, d'une douceur hypocrite"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-cruchon",
+      "action": "fix",
+      "set": {
+        "options": [
+          "gobelet d'étain à anse",
+          "petit pot de grès à col étroit",
+          "tonnelet cerclé de fer",
+          "flacon de verre taillé à bouchon de cristal"
+        ],
+        "answers": [
+          "petit pot de grès à col étroit"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-claire-voie",
+      "action": "fix",
+      "set": {
+        "options": [
+          "porte cochère en bois plein",
+          "clôture ajourée, à barreaux espacés",
+          "haie vive de buis et d'ifs",
+          "longue allée bordée d'arbres taillés en boule"
+        ],
+        "answers": [
+          "clôture ajourée, à barreaux espacés"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-babillard",
+      "action": "fix",
+      "set": {
+        "options": [
+          "qui parle beaucoup, avec légèreté",
+          "qui se met vite en colère",
+          "qui rêve, distrait de tout",
+          "qui boude et se tait pendant des heures"
+        ],
+        "answers": [
+          "qui parle beaucoup, avec légèreté"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-gueret",
+      "action": "fix",
+      "set": {
+        "options": [
+          "terre labourée mais non encore ensemencée",
+          "rive marécageuse d'un fleuve",
+          "bois de chênes touffus au sommet d'une colline",
+          "pâturage clos réservé aux chevaux"
+        ],
+        "answers": [
+          "terre labourée mais non encore ensemencée"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-clabauder",
+      "action": "fix",
+      "set": {
+        "options": [
+          "s'apitoyer longuement et à voix haute sur quelqu'un",
+          "danser et chanter de joie",
+          "médire bruyamment, crier contre quelqu'un",
+          "se taire par embarras"
+        ],
+        "answers": [
+          "médire bruyamment, crier contre quelqu'un"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-froufrou",
+      "action": "fix",
+      "set": {
+        "options": [
+          "parfum discret laissé par une femme qui passe",
+          "bruissement léger d'une étoffe qui frôle",
+          "ourlet brodé au bas d'une robe",
+          "écho de pas pressés sur les dalles"
+        ],
+        "answers": [
+          "bruissement léger d'une étoffe qui frôle"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-desemplir",
+      "action": "fix",
+      "set": {
+        "options": [
+          "baisser ses prix",
+          "changer de propriétaire",
+          "perdre peu à peu sa bonne réputation",
+          "se vider, cesser d'être plein"
+        ],
+        "answers": [
+          "se vider, cesser d'être plein"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-ebrancher",
+      "action": "fix",
+      "set": {
+        "options": [
+          "fendre l'écorce d'un arbre",
+          "dépouiller un arbre de ses branches",
+          "courber un arbre vers le sol",
+          "couvrir le tronc d'un arbre de mousse verte"
+        ],
+        "answers": [
+          "dépouiller un arbre de ses branches"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-rembarrer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "flatter quelqu'un pour obtenir ses faveurs",
+          "excuser quelqu'un avec indulgence, lui pardonner sa faute",
+          "imiter quelqu'un pour s'en moquer",
+          "repousser rudement quelqu'un, le remettre à sa place"
+        ],
+        "answers": [
+          "repousser rudement quelqu'un, le remettre à sa place"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-encrouter",
+      "action": "fix",
+      "set": {
+        "options": [
+          "se faire des ennemis par maladresse et franchise",
+          "s'enrichir peu à peu sans effort",
+          "s'enfermer dans une routine qui abrutit",
+          "tomber malade à cause du climat"
+        ],
+        "answers": [
+          "s'enfermer dans une routine qui abrutit"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-houseau",
+      "action": "fix",
+      "set": {
+        "options": [
+          "gros manteau de cocher à double pèlerine",
+          "sabot fourré de paille",
+          "sac de cuir accroché à la selle",
+          "jambière de cuir protégeant de la boue"
+        ],
+        "answers": [
+          "jambière de cuir protégeant de la boue"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-bourgeron",
+      "action": "fix",
+      "set": {
+        "options": [
+          "gilet de laine tricoté",
+          "manteau de drap à pèlerine des cochers",
+          "courte blouse de toile des ouvriers",
+          "tablier de cuir des forgerons"
+        ],
+        "answers": [
+          "courte blouse de toile des ouvriers"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-mignard",
+      "action": "fix",
+      "set": {
+        "options": [
+          "usé et déformé par l'âge",
+          "trop grand, glissant du pied",
+          "gracieux et délicat, avec quelque affectation",
+          "lourd et grossier, de facture rustique et paysanne"
+        ],
+        "answers": [
+          "gracieux et délicat, avec quelque affectation"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-falbala",
+      "action": "fix",
+      "set": {
+        "options": [
+          "bande de fourrure bordant le col et les poignets",
+          "volant plissé ornant le bas d'une robe",
+          "nœud de ruban noué dans le dos",
+          "rangée de boutons de nacre"
+        ],
+        "answers": [
+          "volant plissé ornant le bas d'une robe"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-guigner",
+      "action": "fix",
+      "set": {
+        "options": [
+          "louer, prendre à bail pour plusieurs années",
+          "convoiter, viser en secret",
+          "dénigrer, rabaisser",
+          "visiter sans cesse"
+        ],
+        "answers": [
+          "convoiter, viser en secret"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-judas",
+      "action": "fix",
+      "set": {
+        "options": [
+          "comptoir vitré au fond de la boutique",
+          "petite ouverture dans une porte ou cloison",
+          "escalier dérobé menant à la cave",
+          "tuyau acoustique reliant la boutique à l'étage"
+        ],
+        "answers": [
+          "petite ouverture dans une porte ou cloison"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-margelle",
+      "action": "fix",
+      "set": {
+        "options": [
+          "escalier de pierre extérieur menant à une terrasse",
+          "banc de bois peint",
+          "rebord de pierre d'un puits ou d'un muret",
+          "fossé creusé au pied d'un mur"
+        ],
+        "answers": [
+          "rebord de pierre d'un puits ou d'un muret"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-piaffer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "hennir fort en secouant la tête",
+          "ruer en lançant violemment les pattes arrière",
+          "frapper le sol des sabots sans avancer",
+          "galoper à toute allure"
+        ],
+        "answers": [
+          "frapper le sol des sabots sans avancer"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-nonpareille",
+      "action": "fix",
+      "set": {
+        "options": [
+          "caramel filé en fils dorés",
+          "petites dragées colorées pour décorer",
+          "poudre de cannelle et de muscade mêlées",
+          "gelée de fruits transparente"
+        ],
+        "answers": [
+          "petites dragées colorées pour décorer"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-souillure",
+      "action": "fix",
+      "set": {
+        "options": [
+          "charge des enfants à élever",
+          "fatigue épuisante des tâches domestiques",
+          "ce qui salit moralement, flétrissure",
+          "ennui des longues soirées"
+        ],
+        "answers": [
+          "ce qui salit moralement, flétrissure"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-paterne",
+      "action": "fix",
+      "set": {
+        "options": [
+          "d'une bienveillance doucereuse et condescendante",
+          "d'une sévérité sèche, froide et vaguement méprisante",
+          "d'une monotonie lasse et nasillarde",
+          "d'une impatience à peine contenue"
+        ],
+        "answers": [
+          "d'une bienveillance doucereuse et condescendante"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-capharnaum",
+      "action": "fix",
+      "set": {
+        "options": [
+          "cave fraîche où l'on conserve les vins",
+          "petit bureau où l'on tient les registres de comptes",
+          "débarras où s'entassent des objets en désordre",
+          "chapelle privée réservée à la prière"
+        ],
+        "answers": [
+          "débarras où s'entassent des objets en désordre"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-grisette",
+      "action": "fix",
+      "set": {
+        "options": [
+          "jeune ouvrière coquette, aux mœurs légères",
+          "danseuse professionnelle du corps de ballet de l'Opéra",
+          "riche veuve qui tient un salon",
+          "religieuse chargée de l'enseignement"
+        ],
+        "answers": [
+          "jeune ouvrière coquette, aux mœurs légères"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-socque",
+      "action": "fix",
+      "set": {
+        "options": [
+          "gant de laine sans doigts",
+          "bas de laine épaisse montant jusqu'au-dessus du genou",
+          "voile léger fixé au chapeau",
+          "surchaussure à semelle de bois contre la boue"
+        ],
+        "answers": [
+          "surchaussure à semelle de bois contre la boue"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-enivrement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "lassitude profonde mêlée d'un dégoût de toute chose",
+          "crainte vague d'un malheur proche",
+          "honte mêlée de remords",
+          "exaltation, griserie qui transporte hors de soi"
+        ],
+        "answers": [
+          "exaltation, griserie qui transporte hors de soi"
+        ]
+      },
+      "why": "equilíbrio de tamanho; a certa repetia o radical da palavra"
+    },
+    {
+      "id": "v-panonceau",
+      "action": "fix",
+      "set": {
+        "options": [
+          "heurtoir de bronze fixé au battant",
+          "écusson armorié à la porte d'un officier public",
+          "lanterne de fer suspendue au-dessus de la porte d'entrée",
+          "grille de fer forgé devant une fenêtre"
+        ],
+        "answers": [
+          "écusson armorié à la porte d'un officier public"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-marmotter",
+      "action": "fix",
+      "set": {
+        "options": [
+          "soupirer profondément",
+          "murmurer entre ses dents, confusément",
+          "chanter à pleine voix",
+          "rire doucement sous cape, l'air satisfait"
+        ],
+        "answers": [
+          "murmurer entre ses dents, confusément"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-renfrogner",
+      "action": "fix",
+      "set": {
+        "options": [
+          "assombri par la mauvaise humeur",
+          "rayonnant d'une joie naïve et sereine",
+          "ridé par la vieillesse",
+          "rougi par le froid"
+        ],
+        "answers": [
+          "assombri par la mauvaise humeur"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-rejaillir",
+      "action": "fix",
+      "set": {
+        "options": [
+          "disparaître peu à peu sans laisser la moindre trace",
+          "se répandre en rumeurs malveillantes",
+          "être refusé avec mépris",
+          "retomber sur quelqu'un, l'atteindre par contrecoup"
+        ],
+        "answers": [
+          "retomber sur quelqu'un, l'atteindre par contrecoup"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-ratelier",
+      "action": "fix",
+      "set": {
+        "options": [
+          "assemblage de barreaux qui retient le fourrage",
+          "auge de pierre où boivent les chevaux",
+          "litière de paille fraîche étendue sous les bêtes",
+          "barrière qui sépare les stalles"
+        ],
+        "answers": [
+          "assemblage de barreaux qui retient le fourrage"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-bouffissure",
+      "action": "fix",
+      "set": {
+        "options": [
+          "rougeur vive de la peau irritée et brûlante",
+          "dessèchement de la peau",
+          "raideur des articulations",
+          "enflure, gonflement des chairs"
+        ],
+        "answers": [
+          "enflure, gonflement des chairs"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-complexion",
+      "action": "fix",
+      "set": {
+        "options": [
+          "tempérament, disposition naturelle",
+          "situation de fortune",
+          "rang dans la société",
+          "humeur passagère liée aux circonstances du moment"
+        ],
+        "answers": [
+          "tempérament, disposition naturelle"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-emmanchure",
+      "action": "fix",
+      "set": {
+        "options": [
+          "bordure brodée du col",
+          "ouverture du vêtement par où passe le bras",
+          "rangée de petits boutons sur le devant du corsage",
+          "ourlet du bas de la jupe"
+        ],
+        "answers": [
+          "ouverture du vêtement par où passe le bras"
+        ]
+      },
+      "why": "equilíbrio de tamanho; a certa repetia o radical da palavra"
+    },
+    {
+      "id": "v-balourdise",
+      "action": "fix",
+      "set": {
+        "options": [
+          "sottise grossière, maladresse d'esprit",
+          "audace généreuse et admirable",
+          "prudence excessive et timide devant le progrès",
+          "raffinement élégant et subtil"
+        ],
+        "answers": [
+          "sottise grossière, maladresse d'esprit"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-sarrau",
+      "action": "fix",
+      "set": {
+        "options": [
+          "corset baleiné serrant la taille",
+          "fichu de dentelle croisé et noué sur la poitrine",
+          "blouse de travail ample, portée sur les habits",
+          "châle de cachemire à longues franges"
+        ],
+        "answers": [
+          "blouse de travail ample, portée sur les habits"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-quincaillier",
+      "action": "fix",
+      "set": {
+        "options": [
+          "marchand d'ustensiles et d'outils en métal",
+          "marchand de draps et de tissus",
+          "marchand de vins et de liqueurs",
+          "marchand de grains et de farines pour les boulangers"
+        ],
+        "answers": [
+          "marchand d'ustensiles et d'outils en métal"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-airain",
+      "action": "fix",
+      "set": {
+        "options": [
+          "boyau de mouton tordu et séché au soleil",
+          "bronze, alliage de cuivre et d'étain",
+          "fil d'or très fin et souple",
+          "crin de cheval tressé"
+        ],
+        "answers": [
+          "bronze, alliage de cuivre et d'étain"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-ebahir",
+      "action": "fix",
+      "set": {
+        "options": [
+          "s'impatienter, s'agacer de l'attente",
+          "s'assoupir à demi",
+          "s'étonner vivement, être stupéfait",
+          "se réjouir en secret"
+        ],
+        "answers": [
+          "s'étonner vivement, être stupéfait"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-choyer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "punir avec sévérité",
+          "négliger tout à fait",
+          "accuser de tous les maux, accabler de reproches",
+          "entourer de soins attentifs et tendres"
+        ],
+        "answers": [
+          "entourer de soins attentifs et tendres"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-genievre",
+      "action": "fix",
+      "set": {
+        "options": [
+          "algue séchée des bords de mer",
+          "arbuste épineux aux petites baies rouges et acides",
+          "écorce d'un arbre exotique",
+          "arbuste aux baies noires et aromatiques"
+        ],
+        "answers": [
+          "arbuste aux baies noires et aromatiques"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-gourmette",
+      "action": "fix",
+      "set": {
+        "options": [
+          "sangle qui maintient la selle",
+          "chaînette du mors, sous la mâchoire du cheval",
+          "couverture de laine posée sur le dos du cheval",
+          "brosse pour le pansage du cheval"
+        ],
+        "answers": [
+          "chaînette du mors, sous la mâchoire du cheval"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-officine",
+      "action": "fix",
+      "set": {
+        "options": [
+          "lieu où l'on prépare et vend les remèdes",
+          "atelier de menuisier ou de charron du village",
+          "bureau où travaille un notaire",
+          "salle de classe d'une école"
+        ],
+        "answers": [
+          "lieu où l'on prépare et vend les remèdes"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    },
+    {
+      "id": "v-linceul",
+      "action": "fix",
+      "set": {
+        "options": [
+          "robe blanche que portent les enfants de chœur",
+          "habit noir des veuves en deuil",
+          "drap de lit brodé du trousseau",
+          "drap dans lequel on enveloppe un mort"
+        ],
+        "answers": [
+          "drap dans lequel on enveloppe un mort"
+        ]
+      },
+      "why": "equilíbrio de tamanho"
+    }
+  ]
+}

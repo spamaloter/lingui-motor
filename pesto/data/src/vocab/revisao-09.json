@@ -1,0 +1,1213 @@
+{
+ "changes": [
+  {
+   "id": "v-serratura",
+   "action": "fix",
+   "set": {
+    "options": [
+     "lucchetto del cancello",
+     "meccanismo della porta",
+     "portone del palazzo",
+     "cancello del cortile"
+    ],
+    "explanation": "La serratura è il meccanismo della porta in cui si gira la chiave (fechadura). Non c'entra con «serrare» nel senso di segare: in italiano «serrare» vuol dire chiudere.",
+    "answers": [
+     "meccanismo della porta"
+    ]
+   }
+  },
+  {
+   "id": "v-zampa",
+   "action": "fix",
+   "set": {
+    "options": [
+     "il piede del cane",
+     "la palla del cane",
+     "il guinzaglio del cane",
+     "l'osso del cane"
+    ],
+    "translation": "pata",
+    "answers": [
+     "il piede del cane"
+    ]
+   }
+  },
+  {
+   "id": "v-incasinato",
+   "action": "fix",
+   "set": {
+    "options": [
+     "molto noioso",
+     "molto lungo",
+     "molto faticoso",
+     "molto caotico"
+    ],
+    "explanation": "Incasinato = caotico, pieno di confusione (familiare). Viene da «casino», che in italiano parlato vuol dire confusione, non il cassino: quello è «casinò».",
+    "translation": "bagunçado; enrolado; corrido (dia)",
+    "answers": [
+     "molto caotico"
+    ]
+   }
+  },
+  {
+   "id": "v-bancone",
+   "action": "fix",
+   "set": {
+    "options": [
+     "il tavolino fuori sul marciapiede",
+     "il divanetto in fondo alla sala",
+     "il piano dove serve il barista",
+     "la panca lunga vicino alla vetrina"
+    ],
+    "explanation": "Il bancone è il piano lungo del bar o del negozio dove si serve (balcão). Non è un grande banco per sedersi: quello è la «panca».",
+    "answers": [
+     "il piano dove serve il barista"
+    ]
+   }
+  },
+  {
+   "id": "v-catena",
+   "action": "fix",
+   "set": {
+    "topic": "casa",
+    "options": [
+     "una corda di nylon intrecciato",
+     "una serie di anelli di metallo",
+     "una fascia di stoffa robusta",
+     "un cavo di acciaio rivestito"
+    ],
+    "explanation": "Catena = serie di anelli di metallo uniti (corrente). Anche «catena di negozi» (rede de lojas) e «catena montuosa» (cordilheira).",
+    "translation": "corrente; cadeia; rede (de lojas)",
+    "answers": [
+     "una serie di anelli di metallo"
+    ]
+   }
+  },
+  {
+   "id": "v-comodo",
+   "action": "drop",
+   "why": "transparente: «cômodo» em português também é confortável; a explicação dizia o contrário"
+  },
+  {
+   "id": "v-soffitto",
+   "action": "fix",
+   "set": {
+    "options": [
+     "la superficie sopra la testa",
+     "la superficie sotto i piedi",
+     "il muro dietro il lavandino",
+     "il muro accanto alla doccia"
+    ],
+    "explanation": "Il soffitto è la parte alta di una stanza, vista da dentro (teto). Attenzione: il «tetto» italiano è quello di fuori, con le tegole (telhado).",
+    "answers": [
+     "la superficie sopra la testa"
+    ]
+   }
+  },
+  {
+   "id": "v-brivido",
+   "action": "fix",
+   "set": {
+    "options": [
+     "un nodo alla gola",
+     "un colpo al cuore",
+     "un forte mal di testa",
+     "un tremito improvviso"
+    ],
+    "explanation": "Brivido = tremito improvviso del corpo per freddo, paura o emozione: «un brivido lungo la schiena» (arrepio).",
+    "answers": [
+     "un tremito improvviso"
+    ]
+   }
+  },
+  {
+   "id": "v-mattinata",
+   "action": "fix",
+   "set": {
+    "options": [
+     "le ore dopo pranzo",
+     "la pausa di pranzo",
+     "le ore prima di pranzo",
+     "la giornata intera"
+    ],
+    "explanation": "Mattinata = la mattina vista come durata, dal risveglio a pranzo: «tutta la mattinata». Come «serata» per la sera.",
+    "translation": "manhã; a manhã toda",
+    "answers": [
+     "le ore prima di pranzo"
+    ]
+   }
+  },
+  {
+   "id": "v-riscatto",
+   "action": "fix",
+   "set": {
+    "options": [
+     "prezzo per il loro silenzio",
+     "prezzo per liberare l'ostaggio",
+     "prezzo per un passaporto falso",
+     "prezzo per lasciare il paese"
+    ],
+    "explanation": "Il riscatto è il prezzo chiesto per liberare una persona rapita (resgate). «Riscattarsi» = recuperar-se, redimir-se dopo una sconfitta.",
+    "answers": [
+     "prezzo per liberare l'ostaggio"
+    ]
+   }
+  },
+  {
+   "id": "v-soffiata",
+   "action": "fix",
+   "set": {
+    "options": [
+     "informazione passata in segreto",
+     "richiesta di aiuto urgente",
+     "allarme scattato per errore",
+     "lamentela per il rumore"
+    ],
+    "explanation": "Soffiata = informazione riservata passata alla polizia o ai giornalisti (dica, denúncia). Viene da «soffiare», come dire una cosa all'orecchio.",
+    "translation": "dica; denúncia (anônima)",
+    "answers": [
+     "informazione passata in segreto"
+    ]
+   }
+  },
+  {
+   "id": "v-menzogna",
+   "action": "fix",
+   "set": {
+    "options": [
+     "una cosa cattiva",
+     "una cosa segreta",
+     "una cosa tenera",
+     "una cosa non vera"
+    ],
+    "answers": [
+     "una cosa non vera"
+    ]
+   }
+  },
+  {
+   "id": "v-domandare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "pretendere un rimborso",
+     "fare un reclamo",
+     "chiedere informazioni",
+     "lasciare la chiave"
+    ],
+    "explanation": "Domandare = chiedere, fare una domanda (perguntar). Non è il «demandar» portoghese (exigir, processar): quello in italiano è «pretendere» o «fare causa».",
+    "answers": [
+     "chiedere informazioni"
+    ]
+   }
+  },
+  {
+   "id": "v-fulmine",
+   "action": "fix",
+   "set": {
+    "options": [
+     "raffica di vento del temporale",
+     "scarica elettrica del temporale",
+     "chicco di grandine gigante",
+     "auto uscita di strada"
+    ],
+    "explanation": "Il fulmine è la scarica elettrica di un temporale (raio); il rumore è il «tuono». «Colpo di fulmine» = amor à primeira vista.",
+    "answers": [
+     "scarica elettrica del temporale"
+    ]
+   }
+  },
+  {
+   "id": "v-pompiere",
+   "action": "drop",
+   "why": "transparente: pompieri que apagam o incêndio = bombeiros; a resposta copiava a frase"
+  },
+  {
+   "id": "v-grigio",
+   "action": "fix",
+   "set": {
+    "options": [
+     "tra il bianco e il nero",
+     "nero come la notte",
+     "rosso per il tramonto",
+     "giallo per la sabbia"
+    ],
+    "answers": [
+     "tra il bianco e il nero"
+    ]
+   }
+  },
+  {
+   "id": "v-avvenire",
+   "action": "fix",
+   "set": {
+    "options": [
+     "essere segnalato",
+     "essere filmato",
+     "essere denunciato",
+     "succedere, capitare"
+    ],
+    "answers": [
+     "succedere, capitare"
+    ]
+   }
+  },
+  {
+   "id": "v-asciugamano",
+   "action": "fix",
+   "set": {
+    "options": [
+     "sapone per le mani",
+     "tappetino per i piedi",
+     "telo per il corpo",
+     "cuffia per i capelli"
+    ],
+    "explanation": "Asciugamano = toalha: da «asciugare» (enxugar) + «mano». Quello grande per la doccia si chiama anche «telo da bagno».",
+    "answers": [
+     "telo per il corpo"
+    ]
+   }
+  },
+  {
+   "id": "v-sosta",
+   "action": "fix",
+   "set": {
+    "options": [
+     "colazione al banco",
+     "fermata lungo la strada",
+     "spesa per il viaggio",
+     "chiamata a casa"
+    ],
+    "answers": [
+     "fermata lungo la strada"
+    ]
+   }
+  },
+  {
+   "id": "v-campana",
+   "action": "fix",
+   "set": {
+    "options": [
+     "grande strumento di bronzo",
+     "grande orologio a muro",
+     "organo a canne",
+     "altoparlante sul tetto"
+    ],
+    "answers": [
+     "grande strumento di bronzo"
+    ]
+   }
+  },
+  {
+   "id": "v-giudice",
+   "action": "drop",
+   "why": "transparente: giudice no tribunal = juiz (judicial)"
+  },
+  {
+   "id": "v-godere",
+   "action": "drop",
+   "why": "transparente: «goditi la vacanza» = goze as férias; «gozar férias» é português corrente"
+  },
+  {
+   "id": "v-salita",
+   "action": "fix",
+   "set": {
+    "options": [
+     "tratto pieno di buche",
+     "tratto di sterrato",
+     "tratto con molte curve",
+     "tratto che va in su"
+    ],
+    "explanation": "Salita = strada che sale (subida, ladeira); il contrario è «discesa». Non è «saída»: l'uscita è «uscita».",
+    "answers": [
+     "tratto che va in su"
+    ]
+   }
+  },
+  {
+   "id": "v-provino",
+   "action": "fix",
+   "set": {
+    "options": [
+     "firma del contratto",
+     "lezione di recitazione",
+     "esame per essere scelto",
+     "intervista con la stampa"
+    ],
+    "answers": [
+     "esame per essere scelto"
+    ]
+   }
+  },
+  {
+   "id": "v-versare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "far assaggiare",
+     "mettere nel bicchiere",
+     "togliere dal bicchiere",
+     "allungare con acqua"
+    ],
+    "explanation": "Versare = far scendere un liquido da un recipiente: versare il vino, l'acqua (servir, despejar). Anche «versare soldi» = depositar, pagar.",
+    "translation": "despejar; servir; depositar (dinheiro)",
+    "answers": [
+     "mettere nel bicchiere"
+    ]
+   }
+  },
+  {
+   "id": "v-deludere",
+   "action": "fix",
+   "set": {
+    "options": [
+     "lasciare insoddisfatti",
+     "ingannare con bugie",
+     "far preoccupare troppo",
+     "lasciare da soli"
+    ],
+    "explanation": "Deludere = non rispondere alle attese di qualcuno (decepcionar). Non è «iludir»: ingannare qualcuno è «illudere».",
+    "answers": [
+     "lasciare insoddisfatti"
+    ]
+   }
+  },
+  {
+   "id": "v-affinche",
+   "action": "drop",
+   "why": "transparente: affinché = a fim de que; a frase se entende sem italiano"
+  },
+  {
+   "id": "v-dipingere",
+   "action": "fix",
+   "set": {
+    "options": [
+     "rivestire con carta da parati",
+     "arredare con mobili nuovi",
+     "illuminare con lampade",
+     "colorare con la vernice"
+    ],
+    "explanation": "Dipingere = colorare con la pittura (pintar): un muro, un quadro. Il quadro dipinto si chiama anche «un dipinto».",
+    "answers": [
+     "colorare con la vernice"
+    ]
+   }
+  },
+  {
+   "id": "v-sfruttare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "assumere senza contratto",
+     "insultare davanti a tutti",
+     "usare a proprio vantaggio",
+     "licenziare senza motivo"
+    ],
+    "explanation": "Sfruttare = usare qualcosa o qualcuno per trarne il massimo. Con le persone è negativo (explorar); con le cose è positivo: «sfruttare l'occasione» = aproveitar.",
+    "answers": [
+     "usare a proprio vantaggio"
+    ]
+   }
+  },
+  {
+   "id": "v-tasso",
+   "action": "drop",
+   "why": "transparente: «alzato il tasso d'interesse» = aumentou a taxa de juros"
+  },
+  {
+   "id": "v-palo",
+   "action": "fix",
+   "set": {
+    "options": [
+     "filo teso in alto",
+     "sostegno lungo e dritto",
+     "cabina sul marciapiede",
+     "tombino nella strada"
+    ],
+    "explanation": "Il palo è un'asta lunga piantata a terra: «palo della luce» = poste. Nel calcio «colpire il palo» = bater na trave.",
+    "answers": [
+     "sostegno lungo e dritto"
+    ]
+   }
+  },
+  {
+   "id": "v-sacchetto",
+   "action": "drop",
+   "why": "transparente: sacchetto = saquinho (saco)"
+  },
+  {
+   "id": "v-ragno",
+   "action": "fix",
+   "set": {
+    "options": [
+     "animale con otto zampe",
+     "insetto scuro e veloce",
+     "piccolo rettile verde",
+     "insetto che punge di notte"
+    ],
+    "answers": [
+     "animale con otto zampe"
+    ]
+   }
+  },
+  {
+   "id": "v-torcia",
+   "action": "fix",
+   "set": {
+    "options": [
+     "candela di cera",
+     "scatola di fiammiferi",
+     "lume a petrolio",
+     "lampada a pile"
+    ],
+    "explanation": "Torcia (elettrica) = la lampada a pile che si tiene in mano (lanterna). Il senso antico è il bastone acceso col fuoco (tocha); la «lanterna» italiana è invece il lampião.",
+    "answers": [
+     "lampada a pile"
+    ]
+   }
+  },
+  {
+   "id": "v-portiere",
+   "action": "fix",
+   "set": {
+    "options": [
+     "l'attaccante della squadra",
+     "l'arbitro della partita",
+     "il giocatore tra i pali",
+     "il difensore centrale"
+    ],
+    "answers": [
+     "il giocatore tra i pali"
+    ]
+   }
+  },
+  {
+   "id": "v-scheda",
+   "action": "drop",
+   "why": "frase entrega: «scheda SIM» se adivinha pela sigla, não testa o sentido de scheda"
+  },
+  {
+   "id": "v-comparire",
+   "action": "fix",
+   "set": {
+    "options": [
+     "essere scritto bene",
+     "esserci, apparire",
+     "essere evidenziato",
+     "essere confrontato"
+    ],
+    "explanation": "Comparire = apparire, esserci: «il nome non compare» (não aparece). Attenzione: qui «compare» è questo verbo, non «comparare» (confrontar). «Comparire in tribunale» = comparecer.",
+    "answers": [
+     "esserci, apparire"
+    ]
+   }
+  },
+  {
+   "id": "v-volerci",
+   "action": "fix",
+   "set": {
+    "options": [
+     "essere necessario",
+     "mancare ancora",
+     "volere, desiderare",
+     "risparmiare tempo"
+    ],
+    "explanation": "Volerci = essere necessario (tempo, cose): «ci vuole un'ora», «ci vogliono due uova». Non è «volere» (querer): «ci vogliono venti minuti» = leva vinte minutos.",
+    "answers": [
+     "essere necessario"
+    ]
+   }
+  },
+  {
+   "id": "v-rospo",
+   "action": "fix",
+   "set": {
+    "options": [
+     "insetto verde e lungo",
+     "uccellino del laghetto",
+     "pesce rosso dello stagno",
+     "anfibio grosso e rugoso"
+    ],
+    "explanation": "Il rospo è un anfibio parente della rana, più grosso e con la pelle ruvida (sapo). «Ingoiare il rospo» = engolir sapo.",
+    "answers": [
+     "anfibio grosso e rugoso"
+    ]
+   }
+  },
+  {
+   "id": "v-pompa",
+   "action": "fix",
+   "set": {
+    "options": [
+     "attrezzo per stringere i bulloni",
+     "attrezzo per riparare i buchi",
+     "attrezzo per spingere aria",
+     "attrezzo per legare la bici"
+    ],
+    "explanation": "Pompa = attrezzo che spinge aria o liquidi (bomba): la pompa della bici; «pompa di benzina» = bomba de gasolina. Il senso di «fasto» resta solo in frasi fisse come «in pompa magna».",
+    "answers": [
+     "attrezzo per spingere aria"
+    ]
+   }
+  },
+  {
+   "id": "v-appendere",
+   "action": "fix",
+   "set": {
+    "options": [
+     "spostare più in là",
+     "attaccare al muro",
+     "togliere da lì",
+     "pulire con cura"
+    ],
+    "explanation": "Appendere = attaccare in alto in modo che penda (pendurar): un quadro, i panni, il cappotto. Non è «aprender», che in italiano è «imparare».",
+    "answers": [
+     "attaccare al muro"
+    ]
+   }
+  },
+  {
+   "id": "v-fallire",
+   "action": "drop",
+   "why": "transparente na frase: «l'azienda è fallita» = a empresa faliu"
+  },
+  {
+   "id": "v-delusione",
+   "action": "drop",
+   "why": "transparente na frase: «che delusione» = que desilusão; o falso amigo já está em deludere"
+  },
+  {
+   "id": "v-scossa",
+   "action": "fix",
+   "set": {
+    "options": [
+     "movimento improvviso",
+     "allarme sul telefono",
+     "rombo lontano",
+     "notizia alla radio"
+    ],
+    "translation": "abalo; tremor; choque",
+    "answers": [
+     "movimento improvviso"
+    ]
+   }
+  },
+  {
+   "id": "v-raffreddore",
+   "action": "fix",
+   "set": {
+    "options": [
+     "allergia al polline",
+     "mal di schiena",
+     "febbre altissima",
+     "infezione del naso"
+    ],
+    "explanation": "Il raffreddore è il resfriado: naso chiuso, starnuti. Viene da «freddo»: «raffreddare» = esfriar.",
+    "answers": [
+     "infezione del naso"
+    ]
+   }
+  },
+  {
+   "id": "v-schianto",
+   "action": "fix",
+   "set": {
+    "options": [
+     "stridio di una frenata",
+     "suono di un clacson",
+     "rumore forte di un urto",
+     "urlo di un passeggero"
+    ],
+    "explanation": "Schianto = urto violento con un grande rumore (estrondo, batida). In familiare «è uno schianto» = é lindo(a) de morrer.",
+    "answers": [
+     "rumore forte di un urto"
+    ]
+   }
+  },
+  {
+   "id": "v-estraneo",
+   "action": "drop",
+   "why": "transparente na frase: «estraneo alla famiglia» = estranho à família, que em português já quer dizer alheio"
+  },
+  {
+   "id": "v-piovere",
+   "action": "fix",
+   "set": {
+    "options": [
+     "cadere neve dal cielo",
+     "cadere acqua dal cielo",
+     "battere un sole forte",
+     "tirare un vento forte"
+    ],
+    "answers": [
+     "cadere acqua dal cielo"
+    ]
+   }
+  },
+  {
+   "id": "v-tacco",
+   "action": "fix",
+   "set": {
+    "options": [
+     "rialzo sotto il tallone",
+     "suola spessa e piatta",
+     "stivali fino al ginocchio",
+     "calze fino al ginocchio"
+    ],
+    "answers": [
+     "rialzo sotto il tallone"
+    ]
+   }
+  },
+  {
+   "id": "v-scommessa",
+   "action": "fix",
+   "set": {
+    "topic": "persone",
+    "options": [
+     "partita a carte",
+     "colletta tra amici",
+     "pausa per riflettere",
+     "puntata sul risultato"
+    ],
+    "explanation": "Scommessa = quando si puntano soldi o qualcosa su un risultato (aposta); il verbo è «scommettere».",
+    "answers": [
+     "puntata sul risultato"
+    ]
+   }
+  },
+  {
+   "id": "v-inchiesta",
+   "action": "drop",
+   "why": "transparente: «la procura ha aperto un'inchiesta» = abriu um inquérito"
+  },
+  {
+   "id": "v-prosciutto",
+   "action": "drop",
+   "why": "conhecida no Brasil (cardápios: prosciutto = presunto cru)"
+  },
+  {
+   "id": "v-ciambella",
+   "action": "fix",
+   "set": {
+    "explanation": "La ciambella è un dolce a forma di anello (rosquinha, donut). La «ciambella» da piscina o da mare è la boia.",
+    "translation": "rosquinha; donut"
+   }
+  },
+  {
+   "id": "v-onorevole",
+   "action": "drop",
+   "why": "frase entrega (quem vota no Parlamento é parlamentar) e onorevole ~ honorável"
+  },
+  {
+   "id": "v-mancia",
+   "action": "fix",
+   "set": {
+    "options": [
+     "buono sconto per la prossima volta",
+     "caparra per il tavolo",
+     "soldi in più per il servizio",
+     "pagamento del coperto"
+    ],
+    "answers": [
+     "soldi in più per il servizio"
+    ]
+   }
+  },
+  {
+   "id": "v-nascondiglio",
+   "action": "fix",
+   "set": {
+    "options": [
+     "accampamento di tende",
+     "rifugio segreto",
+     "orto coltivato",
+     "posto di guardia"
+    ],
+    "answers": [
+     "rifugio segreto"
+    ]
+   }
+  },
+  {
+   "id": "v-finestrino",
+   "action": "fix",
+   "set": {
+    "options": [
+     "vetro laterale",
+     "tettuccio apribile",
+     "bocchetta dell'aria",
+     "portellone posteriore"
+    ],
+    "answers": [
+     "vetro laterale"
+    ]
+   }
+  },
+  {
+   "id": "v-contadino",
+   "action": "fix",
+   "set": {
+    "options": [
+     "chi vende al mercato",
+     "chi guida il camion",
+     "chi tiene i conti",
+     "chi coltiva la terra"
+    ],
+    "answers": [
+     "chi coltiva la terra"
+    ]
+   }
+  },
+  {
+   "id": "v-ditta",
+   "action": "drop",
+   "why": "frase só admite «empresa» (lavoro per una ___ che produce macchine); explicação com enchimento (ditado)"
+  },
+  {
+   "id": "v-rilasciare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "controllare e verificare",
+     "annullare e revocare",
+     "emettere e consegnare",
+     "chiedere e pretendere"
+    ],
+    "explanation": "Rilasciare = emettere e consegnare un documento (certificato, passaporto). Anche «rilasciare un'intervista» (dar uma entrevista) e liberare un prigioniero.",
+    "translation": "emitir; liberar; conceder (entrevista)",
+    "answers": [
+     "emettere e consegnare"
+    ]
+   }
+  },
+  {
+   "id": "v-quassu",
+   "action": "fix",
+   "set": {
+    "options": [
+     "qui in basso",
+     "qui in alto",
+     "lì di fronte",
+     "là in fondo"
+    ],
+    "answers": [
+     "qui in alto"
+    ]
+   }
+  },
+  {
+   "id": "v-mutandine",
+   "action": "drop",
+   "why": "frase pouco natural («nella valigia dell'albergo»)"
+  },
+  {
+   "id": "v-faccende",
+   "action": "fix",
+   "set": {
+    "options": [
+     "lavori domestici",
+     "spese del mese",
+     "bollette da pagare",
+     "carte da firmare"
+    ],
+    "answers": [
+     "lavori domestici"
+    ]
+   }
+  },
+  {
+   "id": "v-squillo",
+   "action": "fix",
+   "set": {
+    "options": [
+     "vibrazione sul tavolo",
+     "notifica di un messaggio",
+     "suono della sveglia",
+     "suono di una chiamata"
+    ],
+    "explanation": "Lo squillo è il suono del telefono che chiama (o di un campanello). «Fammi uno squillo» = me dá um toque.",
+    "answers": [
+     "suono di una chiamata"
+    ]
+   }
+  },
+  {
+   "id": "v-bestiame",
+   "action": "fix",
+   "set": {
+    "options": [
+     "animali selvatici del bosco",
+     "cavalli selvaggi liberi",
+     "animali da allevamento",
+     "stambecchi di montagna"
+    ],
+    "answers": [
+     "animali da allevamento"
+    ]
+   }
+  },
+  {
+   "id": "v-lite",
+   "action": "fix",
+   "set": {
+    "options": [
+     "trattativa sul prezzo",
+     "discussione con rabbia",
+     "riunione di condominio",
+     "telefonata col padrone"
+    ],
+    "explanation": "Lite = discussione accesa, litigio (briga); il verbo è «litigare». Parente del portoghese «litígio», ma in italiano è una parola di tutti i giorni.",
+    "answers": [
+     "discussione con rabbia"
+    ]
+   }
+  },
+  {
+   "id": "v-beh",
+   "action": "fix",
+   "set": {
+    "options": [
+     "allora, dunque",
+     "mi dispiace tanto",
+     "per carità",
+     "grazie mille"
+    ],
+    "answers": [
+     "allora, dunque"
+    ]
+   }
+  },
+  {
+   "id": "v-benone",
+   "action": "drop",
+   "why": "transparente: bene + aumentativo, e a resposta a «Come stai?» entrega"
+  },
+  {
+   "id": "v-giubbotto",
+   "action": "fix",
+   "set": {
+    "options": [
+     "maglione di lana grossa",
+     "berretto di lana",
+     "sciarpa di lana",
+     "giacca corta imbottita"
+    ],
+    "answers": [
+     "giacca corta imbottita"
+    ]
+   }
+  },
+  {
+   "id": "v-rossetto",
+   "action": "fix",
+   "set": {
+    "options": [
+     "trucco per le palpebre",
+     "trucco per le guance",
+     "trucco per le labbra",
+     "colore per le unghie"
+    ],
+    "answers": [
+     "trucco per le labbra"
+    ]
+   }
+  },
+  {
+   "id": "v-pecora",
+   "action": "fix",
+   "set": {
+    "options": [
+     "animale che si cavalca",
+     "animale che dà la lana",
+     "animale che tira l'aratro",
+     "animale che sale sulle rocce"
+    ],
+    "answers": [
+     "animale che dà la lana"
+    ]
+   }
+  },
+  {
+   "id": "v-scambiare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "confondere con un altro",
+     "chiamare per conto di",
+     "scegliere al posto di",
+     "cercare a causa di"
+    ],
+    "answers": [
+     "confondere con un altro"
+    ]
+   }
+  },
+  {
+   "id": "v-maglione",
+   "action": "fix",
+   "set": {
+    "options": [
+     "giaccone impermeabile",
+     "paio di calzettoni",
+     "piumino da letto",
+     "pullover di lana"
+    ],
+    "translation": "suéter; blusa de lã",
+    "answers": [
+     "pullover di lana"
+    ]
+   }
+  },
+  {
+   "id": "v-tana",
+   "action": "fix",
+   "set": {
+    "options": [
+     "gabbia dello zoo",
+     "zona di caccia",
+     "buca dove vive",
+     "cuccia di legno"
+    ],
+    "answers": [
+     "buca dove vive"
+    ]
+   }
+  },
+  {
+   "id": "v-sputare",
+   "action": "drop",
+   "why": "frase pouco natural («gli ha sputato per terra»); distratores absurdos"
+  },
+  {
+   "id": "v-vigilia",
+   "action": "fix",
+   "set": {
+    "options": [
+     "giorno dopo la festa",
+     "giorno prima della festa",
+     "notte passata sveglia",
+     "settimana di digiuno"
+    ],
+    "answers": [
+     "giorno prima della festa"
+    ]
+   }
+  },
+  {
+   "id": "v-vescovo",
+   "action": "fix",
+   "set": {
+    "options": [
+     "capo della diocesi",
+     "parroco del quartiere",
+     "cardinale in visita",
+     "frate del convento"
+    ],
+    "explanation": "Il vescovo guida una diocesi (bispo). Viene dal greco «epískopos», come il portoghese «episcopal».",
+    "answers": [
+     "capo della diocesi"
+    ]
+   }
+  },
+  {
+   "id": "v-stufato",
+   "action": "fix",
+   "set": {
+    "options": [
+     "carne arrosto al forno",
+     "frittata di uova",
+     "pesce al cartoccio",
+     "carne cotta in umido"
+    ],
+    "explanation": "Lo stufato è carne cotta a lungo e piano, con sugo e verdure (ensopado). L'aggettivo «stufo» invece vuol dire stanco, cheio de algo.",
+    "answers": [
+     "carne cotta in umido"
+    ]
+   }
+  },
+  {
+   "id": "v-cognato",
+   "action": "fix",
+   "set": {
+    "explanation": "Il cognato è il marito della sorella o il fratello del marito o della moglie (cunhado). Non è «cognato» nel senso portoghese di parente o palavra cognata."
+   }
+  },
+  {
+   "id": "v-piega",
+   "action": "fix",
+   "set": {
+    "options": [
+     "macchia di sudore",
+     "bruciatura del ferro",
+     "segno del tessuto piegato",
+     "cucitura storta"
+    ],
+    "answers": [
+     "segno del tessuto piegato"
+    ]
+   }
+  },
+  {
+   "id": "v-riposare",
+   "action": "drop",
+   "why": "transparente: riposare = repousar"
+  },
+  {
+   "id": "v-ascia",
+   "action": "fix",
+   "set": {
+    "topic": "casa",
+    "options": [
+     "sega con lama dentata",
+     "lama pesante con manico",
+     "sega elettrica a motore",
+     "martello di ferro pesante"
+    ],
+    "answers": [
+     "lama pesante con manico"
+    ]
+   }
+  },
+  {
+   "id": "v-vigliacco",
+   "action": "fix",
+   "set": {
+    "options": [
+     "pauroso, codardo",
+     "furbo, imbroglione",
+     "egoista, insensibile",
+     "bugiardo, falso"
+    ],
+    "explanation": "Vigliacco = senza coraggio, codardo (covarde). Somiglia a «velhaco», ma in portoghese velhaco è il furbo che imbroglia.",
+    "answers": [
+     "pauroso, codardo"
+    ]
+   }
+  },
+  {
+   "id": "v-sorso",
+   "action": "fix",
+   "set": {
+    "options": [
+     "un bicchiere pieno",
+     "una caraffa intera",
+     "una bottiglia intera",
+     "un piccolo assaggio"
+    ],
+    "answers": [
+     "un piccolo assaggio"
+    ]
+   }
+  },
+  {
+   "id": "v-razzo",
+   "action": "fix",
+   "set": {
+    "options": [
+     "sonda che esplora i pianeti",
+     "satellite per le comunicazioni",
+     "vettore che porta in orbita",
+     "aereo per le prove di volo"
+    ],
+    "answers": [
+     "vettore che porta in orbita"
+    ]
+   }
+  },
+  {
+   "id": "v-scadenza",
+   "action": "fix",
+   "set": {
+    "options": [
+     "primo giorno possibile",
+     "ultimo giorno possibile",
+     "giorno più consigliato",
+     "giorno più tranquillo"
+    ],
+    "answers": [
+     "ultimo giorno possibile"
+    ]
+   }
+  },
+  {
+   "id": "v-afferrare",
+   "action": "fix",
+   "set": {
+    "explanation": "Afferrare = prendere con la mano e tenere con decisione (agarrar). Anche capire: «non ho afferrato» = não entendi."
+   }
+  },
+  {
+   "id": "v-balla",
+   "action": "fix",
+   "set": {
+    "options": [
+     "bugie, fandonie",
+     "scuse, pretesti",
+     "complimenti, lusinghe",
+     "minacce, avvertimenti"
+    ],
+    "explanation": "Balla (familiare) = bugia, fandonia: «sono tutte balle» = é tudo mentira. Non c'entra con «bala»: la caramella è «caramella», il proiettile «pallottola».",
+    "answers": [
+     "bugie, fandonie"
+    ]
+   }
+  },
+  {
+   "id": "v-macellaio",
+   "action": "fix",
+   "set": {
+    "options": [
+     "venditore di salumi",
+     "allevatore di campagna",
+     "commesso del supermercato",
+     "negoziante di carne fresca"
+    ],
+    "answers": [
+     "negoziante di carne fresca"
+    ]
+   }
+  },
+  {
+   "id": "v-capanno",
+   "action": "fix",
+   "set": {
+    "topic": "casa",
+    "options": [
+     "garage di cemento",
+     "serra di vetro",
+     "casetta di legno",
+     "tenda di tela"
+    ],
+    "answers": [
+     "casetta di legno"
+    ]
+   }
+  },
+  {
+   "id": "v-barattolo",
+   "action": "fix",
+   "set": {
+    "options": [
+     "confezione di cartone",
+     "vasetto o lattina",
+     "bottiglia di vetro",
+     "busta di plastica"
+    ],
+    "answers": [
+     "vasetto o lattina"
+    ]
+   }
+  },
+  {
+   "id": "v-derubare",
+   "action": "drop",
+   "why": "transparente: derubare ~ roubar (rubare)"
+  },
+  {
+   "id": "v-manica",
+   "action": "drop",
+   "why": "transparente: «manica troppo corta» = manga curta; explicação falsa (a fruta não é armadilha)"
+  }
+ ]
+}

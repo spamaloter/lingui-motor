@@ -1,0 +1,2344 @@
+{
+  "questions": [
+    {
+      "id": "v-essence",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "campagne",
+      "level": "C1",
+      "freq": 29.46,
+      "word": "essence",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Je leur livre de l'essence de chêne de première qualité qu'ils ne me paient que comme du bois blanc, mais jamais argent ne fut mieux placé.",
+          "form": "essence",
+          "book": "Le Rouge et le Noir"
+        }
+      ],
+      "options": [
+        "partie la plus dure au centre du tronc",
+        "espèce d'arbre forestier",
+        "écorce séchée vendue au poids",
+        "pièce équarrie prête pour la charpente"
+      ],
+      "answers": [
+        "espèce d'arbre forestier"
+      ],
+      "explanation": "En sylviculture, espèce d'arbre (essence de chêne, de hêtre) ; se dit surtout des arbres considérés pour l'exploitation de leur bois.",
+      "synonym": "espèce",
+      "translation": "espécie (de árvore)"
+    },
+    {
+      "id": "v-ronger",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "B2",
+      "freq": 28.38,
+      "word": "ronger",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Seulement, cette fois, le buffet était bien vide: rien, pas une croûte, pas un fond de provision, pas un os à ronger.",
+          "form": "ronger",
+          "book": "Germinal"
+        },
+        {
+          "text": "D’Artagnan, qui pendant une heure s’était rongé les ongles d’impatience, commençait à attaquer la chair.",
+          "form": "rongé",
+          "book": "Les Trois Mousquetaires"
+        }
+      ],
+      "options": [
+        "broyer d'un coup sec",
+        "sucer longuement pour en tirer le goût",
+        "entamer à petits coups de dents",
+        "mordre pour arracher"
+      ],
+      "answers": [
+        "entamer à petits coups de dents"
+      ],
+      "explanation": "Entamer, user peu à peu avec les dents, par petits coups répétés ; au figuré, miner lentement.",
+      "synonym": "grignoter",
+      "translation": "roer"
+    },
+    {
+      "id": "v-souple",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "qualites",
+      "level": "B2",
+      "freq": 27.23,
+      "word": "souple",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Leurs habits, mieux faits, semblaient d’un drap plus souple, et leurs cheveux, ramenés en boucles vers les tempes, lustrés par des pommades plus fines.",
+          "form": "souple",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Je ne dois pas même me permettre de presser contre mon coeur ce corps souple et charmant, ou elle me méprise et me maltraite.",
+          "form": "souple",
+          "book": "Le Rouge et le Noir"
+        },
+        {
+          "text": "Il la revoyait déshabillée par les mains sauvages des tortionnaires, laissant mettre à nu et emboîter dans le brodequin aux vis de fer son petit pied, sa jambe fine et ronde, son genou souple et blanc.",
+          "form": "souple",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "qui est doux et agréablement tiède au toucher",
+        "qui est mince et allongé",
+        "qui a l'éclat d'une étoffe bien lustrée",
+        "qui se plie aisément sans se rompre"
+      ],
+      "answers": [
+        "qui se plie aisément sans se rompre"
+      ],
+      "explanation": "Qui se plie facilement, flexible ; se dit aussi d'un corps aux mouvements aisés et gracieux.",
+      "synonym": "flexible",
+      "translation": "flexível, maleável"
+    },
+    {
+      "id": "v-se-soucier",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "sentiments",
+      "level": "B2",
+      "freq": 26.62,
+      "word": "se soucier",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Il sortit comme pour donner un ordre au postillon, avec le sieur Canivet, qui ne se souciait pas non plus de voir Emma mourir entre ses mains.",
+          "form": "souciait",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "— Le duc est Anglais, le duc combat contre nous; qu’elle fasse du duc ce qu’elle voudra, je m’en soucie comme d’une bouteille vide.»",
+          "form": "soucie",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Elle n'avait aucune expérience de la vie, et ne se souciait pas de parler.",
+          "form": "souciait",
+          "book": "Le Rouge et le Noir"
+        }
+      ],
+      "options": [
+        "attacher de l'importance à, se préoccuper de",
+        "avoir honte de, rougir de",
+        "se souvenir de, se rappeler",
+        "se plaindre de, protester contre"
+      ],
+      "answers": [
+        "attacher de l'importance à, se préoccuper de"
+      ],
+      "explanation": "Se soucier de : s'intéresser à, se préoccuper de ; ne pas se soucier de faire qqch, ne pas tenir à le faire.",
+      "synonym": "se préoccuper",
+      "translation": "importar-se com"
+    },
+    {
+      "id": "v-ordure",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "maison",
+      "level": "B2",
+      "freq": 26.55,
+      "word": "ordure",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "D'ailleurs, c'était un lendemain de fête, jour d'ennui pour tout le monde, et surtout pour le magistrat chargé de balayer toutes les ordures, au propre et au figuré, que fait une fête à Paris.",
+          "form": "ordures",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Ça n'en finissait pas, les heures suivaient les heures, la révoltante promiscuité s'aggravait, avec l'empoisonnement des haleines, l'ordure des besoins satisfaits en commun.",
+          "form": "ordure",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "vapeur malsaine d'un lieu fermé",
+        "boue épaisse qui couvre les chemins",
+        "saleté, déchet répugnant",
+        "vieil objet usé et sans valeur"
+      ],
+      "answers": [
+        "saleté, déchet répugnant"
+      ],
+      "explanation": "Matière sale et répugnante ; au pluriel, déchets, immondices qu'on jette ou qu'on balaie.",
+      "synonym": "immondices",
+      "translation": "lixo, imundície"
+    },
+    {
+      "id": "v-abriter",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "B2",
+      "freq": 26.22,
+      "word": "abriter",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Et d’Artagnan, se faisant le plus mince qu’il put, s’abrita dans le côté le plus obscur de la rue, près d’un banc de pierre situé au fond d’une niche.",
+          "form": "abrita",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Le soleil est fort chaud dans ces montagnes; lorsqu'il brille d'aplomb, la rêverie du voyageur est abritée sur cette terrasse par de magnifiques platanes.",
+          "form": "abritée",
+          "book": "Le Rouge et le Noir"
+        },
+        {
+          "text": "Rien, plus un sou, pas même une croûte: qu'allait-il faire ainsi par les chemins, sans but, ne sachant seulement où s'abriter contre la bise?",
+          "form": "abriter",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "rafraîchir, rendre plus agréable",
+        "installer pour la nuit, loger",
+        "mettre à couvert, protéger",
+        "réveiller, tirer de sa torpeur"
+      ],
+      "answers": [
+        "mettre à couvert, protéger"
+      ],
+      "explanation": "Mettre à l'abri, à couvert de la pluie, du vent, du soleil ou d'un danger ; s'abriter, se protéger.",
+      "synonym": "protéger",
+      "translation": "abrigar, proteger"
+    },
+    {
+      "id": "v-pan",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "maison",
+      "level": "C1",
+      "freq": 26.01,
+      "word": "pan",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Mais c'était surtout à la recette que les débris s'accumulaient, au milieu de la pluie des briques, parmi des pans de murs entiers tombés en gravats.",
+          "form": "pans",
+          "book": "Germinal"
+        },
+        {
+          "text": "Il fallait se contenter de ces quatre pans de moellon avec deux contre-coeurs de grès, et d'un méchant gibet de pierre, maigre et nu, à côté.",
+          "form": "pans",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "tas de débris de maçonnerie",
+        "pierre d'angle d'un édifice",
+        "section plane d'une paroi, d'une face",
+        "fondation de pierre enterrée sous un bâtiment"
+      ],
+      "answers": [
+        "section plane d'une paroi, d'une face"
+      ],
+      "explanation": "Partie plane et assez large d'un mur, d'une paroi ou d'un vêtement (pan de mur, pan d'habit).",
+      "synonym": "portion",
+      "translation": "pano, lanço (de parede)"
+    },
+    {
+      "id": "v-combler",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 25.34,
+      "word": "combler",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "En ce moment il était presque résolu à ne point faire d'éclat, par cette idée surtout qu'un éclat comblerait de joie ses bons amis de Verrières.",
+          "form": "comblerait",
+          "book": "Le Rouge et le Noir"
+        },
+        {
+          "text": "D’Artagnan frissonna jusqu’à la moelle des os en entendant cette suave créature lui reprocher, avec cette voix stridente qu’elle avait tant de peine à cacher dans la conversation, de n’avoir pas tué un homme qu’il l’avait vue combler d’amitié.",
+          "form": "combler",
+          "book": "Les Trois Mousquetaires"
+        }
+      ],
+      "options": [
+        "priver quelqu'un brusquement de",
+        "donner à profusion à quelqu'un",
+        "punir quelqu'un par",
+        "menacer quelqu'un ouvertement de"
+      ],
+      "answers": [
+        "donner à profusion à quelqu'un"
+      ],
+      "explanation": "Combler qqn de : lui donner en abondance (biens, faveurs, joie) ; combler un vide : le remplir entièrement.",
+      "synonym": "couvrir de",
+      "translation": "cumular, encher de"
+    },
+    {
+      "id": "v-devisager",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 24.66,
+      "word": "dévisager",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Mais elle ne vit que de la pitié dans cette tendresse qui s'offrait toujours, il devait la mépriser pour la dévisager de la sorte.",
+          "form": "dévisager",
+          "book": "Germinal"
+        },
+        {
+          "text": "Il examinait chaque lettre d'invitation, dévisageait les gens; beaucoup, d'ailleurs, pénétraient sans lettre, il suffisait qu'il les connût, pour qu'on leur ouvrît la porte.",
+          "form": "dévisageait",
+          "book": "Germinal"
+        },
+        {
+          "text": "--Bonjour, mon ami, cria-t-il d'une voix forte, après avoir dévisagé le jeune homme de ses yeux de flamme.",
+          "form": "dévisagé",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "jeter à quelqu'un un coup d'oeil furtif",
+        "reconnaître quelqu'un tout de suite, au premier abord",
+        "saluer quelqu'un d'un signe de tête",
+        "fixer quelqu'un du regard avec insistance"
+      ],
+      "answers": [
+        "fixer quelqu'un du regard avec insistance"
+      ],
+      "explanation": "Regarder qqn au visage avec insistance, l'examiner attentivement, parfois avec indiscrétion.",
+      "synonym": "scruter",
+      "translation": "encarar, fitar"
+    },
+    {
+      "id": "v-se-lasser",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "sentiments",
+      "level": "B2",
+      "freq": 24.32,
+      "word": "se lasser",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Ses yeux clignotants suivaient la lumière, il ne se lassait pas de la voir, en extase devant ce point rougeâtre qui tachait à peine les ténèbres.",
+          "form": "lassait",
+          "book": "Germinal"
+        },
+        {
+          "text": "Cette fille, dont il se lassait déjà, lui était devenue chère, depuis qu'un homme couchait près d'elle et pouvait la prendre, la nuit.",
+          "form": "lassait",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "avoir peur de quelque chose et chercher à l'éviter",
+        "se cacher de quelque chose",
+        "perdre l'envie de quelque chose, par ennui",
+        "se vanter de quelque chose"
+      ],
+      "answers": [
+        "perdre l'envie de quelque chose, par ennui"
+      ],
+      "explanation": "Se lasser de : éprouver de la fatigue, de l'ennui à force de répéter ou de subir qqch ; ne pas se lasser de, ne jamais s'en fatiguer.",
+      "synonym": "se fatiguer",
+      "translation": "cansar-se, enjoar"
+    },
+    {
+      "id": "v-se-flatter",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "caractere",
+      "level": "C1",
+      "freq": 24.05,
+      "word": "se flatter",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Bonacieux s’était flatté en se croyant digne de Saint-Paul ou de la place de Grève: c’était à la Croix-du-Trahoir qu’allaient finir son voyage et sa destinée!",
+          "form": "flatté",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Son âme était en proie à de violents combats: quelquefois elle se flattait de mépriser ce jeune homme si triste; mais, malgré elle, sa conversation la captivait.",
+          "form": "flattait",
+          "book": "Le Rouge et le Noir"
+        }
+      ],
+      "options": [
+        "s'imaginer avec complaisance, s'illusionner",
+        "se plaindre avec aigreur",
+        "se reprocher amèrement",
+        "se moquer ouvertement"
+      ],
+      "answers": [
+        "s'imaginer avec complaisance, s'illusionner"
+      ],
+      "explanation": "Se flatter de, que : se persuader, souvent à tort et avec complaisance, d'une chose agréable pour soi ; aussi, se vanter de.",
+      "synonym": "s'imaginer",
+      "translation": "iludir-se, gabar-se"
+    },
+    {
+      "id": "v-naguere",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "qualites",
+      "level": "C1",
+      "freq": 23.72,
+      "word": "naguère",
+      "pos": "adv.",
+      "contexts": [
+        {
+          "text": "Bientôt, le cratère s'emplit, un lac d'eau boueuse occupa la place où était naguère le Voreux, pareil à ces lacs sous lesquels dorment des villes maudites.",
+          "form": "naguère",
+          "book": "Germinal"
+        },
+        {
+          "text": "Milady se rassit écumante; l’officier se pencha, la regarda à son tour et parut surpris de voir cette figure, si belle naguère, bouleversée par la rage et devenue presque hideuse.",
+          "form": "naguère",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Mais Fleur-de-Lys, dont la jalousie, naguère si vivement remuée par cette même égyptienne, venait de se réveiller, Fleur-de-Lys lui jeta un coup d'oeil plein de pénétration et de défiance.",
+          "form": "naguère",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "il y a peu de temps, récemment",
+        "dans un passé très lointain, jadis",
+        "pendant longtemps, sans arrêt",
+        "pour toujours, désormais"
+      ],
+      "answers": [
+        "il y a peu de temps, récemment"
+      ],
+      "explanation": "Littéraire : il y a peu de temps ; souvent confondu à tort avec jadis, qui renvoie à un passé lointain.",
+      "synonym": "récemment",
+      "translation": "há pouco tempo"
+    },
+    {
+      "id": "v-s-agenouiller",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "corps",
+      "level": "B2",
+      "freq": 23.31,
+      "word": "s'agenouiller",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Après le discours de l'évêque et la réponse du roi, Sa Majesté se plaça sous le dais, ensuite elle s'agenouilla fort dévotement sur un coussin près de l'autel.",
+          "form": "agenouilla",
+          "book": "Le Rouge et le Noir"
+        },
+        {
+          "text": "Le duc s’approcha de l’autel, s’agenouilla comme eût pu faire un prêtre devant le Christ; puis il ouvrit le coffret.",
+          "form": "agenouilla",
+          "book": "Les Trois Mousquetaires"
+        }
+      ],
+      "options": [
+        "fléchir les jambes jusqu'à poser les rotules au sol",
+        "s'incliner profondément du buste",
+        "se coucher face contre terre",
+        "baisser la tête en signe de respect"
+      ],
+      "answers": [
+        "fléchir les jambes jusqu'à poser les rotules au sol"
+      ],
+      "explanation": "Se mettre à genoux, en signe de prière, de respect ou de soumission.",
+      "synonym": "",
+      "translation": "ajoelhar-se"
+    },
+    {
+      "id": "v-mou",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "qualites",
+      "level": "B2",
+      "freq": 22.5,
+      "word": "mou",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Alors l’indignation la prit, à voir cette grosse main, aux doigts rouges et mous comme des limaces, qui se posait sur ces pages où son cœur avait battu.",
+          "form": "mous",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Zacharie, les bras mous d'une noce de la veille, lâcha vite la besogne en prétextant la nécessité de boiser, ce qui lui permettait de s'oublier à siffler doucement, les yeux vagues dans l'ombre.",
+          "form": "mous",
+          "book": "Germinal"
+        },
+        {
+          "text": "Une fureur d'impuissance le jeta sur le lit à coups de poing, et il le massacra, et il laboura les places où il voyait l'empreinte de leurs deux corps, enragé des couvertures arrachées, des draps froissés, mous et inertes sous ses coups, comme éreintés eux-mêmes des amours de toute la nuit.",
+          "form": "mous",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "qui manque de fermeté, cède sous la pression",
+        "qui est sec, rêche et rugueux quand on le touche",
+        "qui est gonflé et rougi",
+        "qui est raide et tendu"
+      ],
+      "answers": [
+        "qui manque de fermeté, cède sous la pression"
+      ],
+      "explanation": "Qui cède facilement à la pression, manque de fermeté ; au figuré, sans énergie, sans vigueur.",
+      "synonym": "flasque",
+      "translation": "mole"
+    },
+    {
+      "id": "v-engloutir",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 22.3,
+      "word": "engloutir",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Maître Coquenard le regarda engloutir ce vin pur et soupira.",
+          "form": "engloutir",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Il s'y accroupit avec des camarades, elle replongea, puis jaillit de nouveau au bout de quatre minutes à peine, pour engloutir une autre charge d'hommes.",
+          "form": "engloutir",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "recracher avec force ce qu'on avait pris en bouche",
+        "goûter lentement pour apprécier",
+        "avaler d'un coup, faire disparaître en soi",
+        "verser lentement d'un récipient dans un autre"
+      ],
+      "answers": [
+        "avaler d'un coup, faire disparaître en soi"
+      ],
+      "explanation": "Avaler gloutonnement et d'un coup ; par extension, faire disparaître entièrement, comme dans un gouffre.",
+      "synonym": "avaler",
+      "translation": "engolir, tragar"
+    },
+    {
+      "id": "v-pourrir",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "B2",
+      "freq": 21.89,
+      "word": "pourrir",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Il ne longeait plus, au bord des chemins, que des usines fermées, mortes, dont les bâtiments pourrissaient sous le ciel blafard.",
+          "form": "pourrissaient",
+          "book": "Germinal"
+        },
+        {
+          "text": "La voûte en bois commence à se pourrir par le haut, et, de place en place, a des enfonçures noires dans sa couleur bleue.",
+          "form": "pourrir",
+          "book": "Madame Bovary"
+        }
+      ],
+      "options": [
+        "se décomposer lentement",
+        "noircir sous l'effet de la fumée",
+        "s'écrouler d'un seul coup",
+        "se couvrir de mousse verte"
+      ],
+      "answers": [
+        "se décomposer lentement"
+      ],
+      "explanation": "Se décomposer sous l'action de l'humidité et du temps ; s'altérer, se gâter lentement.",
+      "synonym": "se décomposer",
+      "translation": "apodrecer"
+    },
+    {
+      "id": "v-buter",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 21.62,
+      "word": "buter",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Au travers de la pièce nue, Maheu seul marchait pesamment, butait à chaque tour contre le mur, de l'air stupide d'une bête qui ne voit plus sa cage.",
+          "form": "butait",
+          "book": "Germinal"
+        },
+        {
+          "text": "— Et vous avez tort, mon ami; un cheval prend un écart, un cheval bute et se couronne, un cheval mange dans un râtelier où a mangé un cheval morveux: voilà un cheval ou plutôt cent pistoles perdues; il faut que le maître nourrisse son cheval, tandis qu’au contraire cent pistoles nourrissent leur maître.",
+          "form": "bute",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Furieux, il descendit, il courut avec sa lampe, si violemment qu'il faillit buter dans le corps de la herscheuse, qui barrait la voie.",
+          "form": "buter",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "glisser sur un sol mouillé et boueux",
+        "s'arrêter net sans pouvoir avancer",
+        "piétiner longuement sur place sans but",
+        "trébucher contre un obstacle"
+      ],
+      "answers": [
+        "trébucher contre un obstacle"
+      ],
+      "explanation": "Heurter un obstacle du pied et perdre l'équilibre ; buter contre, se heurter à.",
+      "synonym": "trébucher",
+      "translation": "tropeçar"
+    },
+    {
+      "id": "v-flanquer",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 21.22,
+      "word": "flanquer",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "En bas, Catherine s'était d'abord occupée du feu, la cheminée de fonte, à grille centrale, flanquée de deux fours, et où brûlait constamment un feu de houille.",
+          "form": "flanquée",
+          "book": "Germinal"
+        },
+        {
+          "text": "Il y avait dessus quatre aloyaux, six fricassées de poulets, du veau à la casserole, trois gigots, et, au milieu, un joli cochon de lait rôti, flanqué de quatre andouilles à l’oseille.",
+          "form": "flanqué",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Maître Charmolue exhiba un effrayant cahier, et se mit à lire avec force gestes et l'accentuation exagérée de la plaidoirie une oraison en latin où toutes les preuves du procès s'échafaudaient sur des périphrases cicéroniennes flanquées de citations de Plaute, son comique favori.",
+          "form": "flanquées",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "surmonter, couronner par le haut, dominer",
+        "remplir, garnir de l'intérieur",
+        "soutenir par-dessous, porter",
+        "accompagner de chaque côté, encadrer"
+      ],
+      "answers": [
+        "accompagner de chaque côté, encadrer"
+      ],
+      "explanation": "Être placé, ou placer qqch, de chaque côté d'une autre chose ; familier, jeter, donner brutalement (flanquer une gifle).",
+      "synonym": "encadrer",
+      "translation": "ladear, flanquear"
+    },
+    {
+      "id": "v-gorgee",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "corps",
+      "level": "B2",
+      "freq": 20.27,
+      "word": "gorgée",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Elle avala une seconde gorgée, le força à en prendre une aussi, voulant partager, disait-elle; et ce goulot mince, qui allait d'une bouche à l'autre, les amusait.",
+          "form": "gorgée",
+          "book": "Germinal"
+        },
+        {
+          "text": "«Aux premières gorgées, il me sembla qu’elle n’avait plus le même goût que le matin: un soupçon rapide me prit, je m’arrêtai; mais j’en avais déjà avalé un demi-verre.",
+          "form": "gorgées",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Demander conseil, raconter son supplice au premier venu eût été un bonheur comparable à celui du malheureux qui, traversant un désert enflammé, reçoit du ciel une gorgée d'eau glacée.",
+          "form": "gorgée",
+          "book": "Le Rouge et le Noir"
+        }
+      ],
+      "options": [
+        "ce qu'on boit en une seule fois",
+        "bouchée prise du bout des dents, sans appétit",
+        "léger hoquet qui coupe soudain la voix",
+        "souffle repris après l'effort"
+      ],
+      "answers": [
+        "ce qu'on boit en une seule fois"
+      ],
+      "explanation": "Quantité de liquide qu'on boit, qu'on peut avaler en une fois.",
+      "synonym": "lampée",
+      "translation": "gole"
+    },
+    {
+      "id": "v-assistance",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "societe",
+      "level": "C1",
+      "freq": 20,
+      "word": "assistance",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Il entra donc, salua l'assistance avec ce sourire héréditaire des grands pour le peuple, et se dirigea à pas lents vers son fauteuil de velours écarlate, en ayant l'air de songer à tout autre chose.",
+          "form": "assistance",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Son nom circula bien vite dans l'assistance.",
+          "form": "assistance",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "aide apportée à ceux qui en ont besoin",
+        "groupe de serviteurs attachés à un seigneur",
+        "cortège qui précède un dignitaire",
+        "ensemble des personnes présentes"
+      ],
+      "answers": [
+        "ensemble des personnes présentes"
+      ],
+      "explanation": "Ensemble des personnes qui assistent à une réunion, une cérémonie, un spectacle ; aussi, aide, secours.",
+      "synonym": "public",
+      "translation": "plateia, público presente"
+    },
+    {
+      "id": "v-arroser",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "campagne",
+      "level": "B2",
+      "freq": 19.73,
+      "word": "arroser",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Homais, par contenance, prit une carafe sur l’étagère pour arroser les géraniums.",
+          "form": "arroser",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Il était arrosé par-devant et par- derrière d’une liqueur grasse que l’hôte reconnut pour être sa meilleure huile d’olive.",
+          "form": "arrosé",
+          "book": "Les Trois Mousquetaires"
+        }
+      ],
+      "options": [
+        "essuyer soigneusement avec un linge sec",
+        "tailler, couper les tiges trop longues",
+        "exposer au grand soleil",
+        "répandre un liquide sur, mouiller"
+      ],
+      "answers": [
+        "répandre un liquide sur, mouiller"
+      ],
+      "explanation": "Répandre de l'eau ou un autre liquide sur qqch (plantes, sol, aliments) ; être arrosé, se faire tremper.",
+      "synonym": "mouiller",
+      "translation": "regar, molhar"
+    },
+    {
+      "id": "v-talus",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "campagne",
+      "level": "C1",
+      "freq": 19.53,
+      "word": "talus",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Mais le sol était humide; en arrivant au haut du talus, elle glissa et tomba sur ses genoux.",
+          "form": "talus",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "L'homme avait à droite une palissade, quelque mur de grosses planches fermant une voie ferrée; tandis qu'un talus d'herbe s'élevait à gauche, surmonté de pignons confus, d'une vision de village aux toitures basses et uniformes.",
+          "form": "talus",
+          "book": "Germinal"
+        },
+        {
+          "text": "Les mains musculeuses serraient le manche ficelé, le corps entier se lançait, comme pour assommer un boeuf; et cela pendant des heures, d'un bout à l'autre de la plaine, par-dessus les fossés, les haies, les talus des routes, les murs bas des enclos.",
+          "form": "talus",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "fossé creusé pour l'écoulement des eaux",
+        "haie basse soigneusement taillée au cordeau",
+        "pente de terre au bord d'un chemin",
+        "sentier étroit à flanc de colline"
+      ],
+      "answers": [
+        "pente de terre au bord d'un chemin"
+      ],
+      "explanation": "Terrain en pente qui borde une route, un fossé, une voie ferrée ; levée de terre inclinée.",
+      "synonym": "remblai",
+      "translation": "barranco, talude"
+    },
+    {
+      "id": "v-ramper",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "B2",
+      "freq": 19.39,
+      "word": "ramper",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Il y eut une immense imprécation, puis tout s'éteignit, et quelques malheureux mutilés se retirèrent en rampant de dessous le monceau de morts.",
+          "form": "rampant",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Tout à coup, en se débattant, en rampant sur le sol, la main de l'égyptienne rencontra quelque chose de froid et de métallique.",
+          "form": "rampant",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "marcher courbé en deux, à pas lents et lourds",
+        "rouler sur soi-même",
+        "avancer à plat ventre en se traînant",
+        "se débattre de tous ses membres"
+      ],
+      "answers": [
+        "avancer à plat ventre en se traînant"
+      ],
+      "explanation": "Progresser en se traînant sur le ventre, comme les reptiles ; au figuré, s'abaisser servilement.",
+      "synonym": "se traîner",
+      "translation": "rastejar"
+    },
+    {
+      "id": "v-vouer",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "caractere",
+      "level": "C1",
+      "freq": 18.92,
+      "word": "vouer",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Julien, s'étant voué à ne jamais dire que des choses qui lui semblaient fausses à lui-même, fut obligé de s'en tenir au soupçon à l'égard de M. Gros.",
+          "form": "voué",
+          "book": "Le Rouge et le Noir"
+        },
+        {
+          "text": "— Votre vie est vouée en ce moment et ne vous appartient pas.",
+          "form": "vouée",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Ces manifestations extérieures de joie à toute bonne nouvelle allaient quelquefois très loin; ainsi, à la mort de Charles le Téméraire, jusqu'à vouer des balustrades d'argent à Saint-Martin de Tours; à son avènement au trône jusqu'à oublier d'ordonner les obsèques de son père.",
+          "form": "vouer",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "refuser obstinément à quelqu'un",
+        "promettre en secret à un ami",
+        "consacrer entièrement à un but, à un dieu",
+        "reprendre ce qu'on avait donné"
+      ],
+      "answers": [
+        "consacrer entièrement à un but, à un dieu"
+      ],
+      "explanation": "Consacrer, destiner entièrement (sa vie, un objet) à une personne, une cause ou une divinité ; se vouer à, s'y consacrer.",
+      "synonym": "consacrer",
+      "translation": "devotar, consagrar"
+    },
+    {
+      "id": "v-convoi",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "societe",
+      "level": "C1",
+      "freq": 18.78,
+      "word": "convoi",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Tous les habitants des petits villages de montagne, traversés par le convoi, l'avaient suivi, attirés par la singularité de cette étrange cérémonie.",
+          "form": "convoi",
+          "book": "Le Rouge et le Noir"
+        }
+      ],
+      "options": [
+        "procession qui accueille un souverain",
+        "cortège qui accompagne un mort",
+        "défilé militaire d'un jour de fête",
+        "foule venue assister à un procès"
+      ],
+      "answers": [
+        "cortège qui accompagne un mort"
+      ],
+      "explanation": "Cortège funèbre qui accompagne un mort jusqu'au lieu de sépulture ; aussi, file de véhicules ou de wagons voyageant ensemble.",
+      "synonym": "cortège funèbre",
+      "translation": "cortejo fúnebre"
+    },
+    {
+      "id": "v-s-engouffrer",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 18.58,
+      "word": "s'engouffrer",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Leurs yeux suivaient chaque morceau, le regardaient pleins d'espoir partir de l'assiette, et le voyaient d'un air consterné s'engouffrer dans la bouche.",
+          "form": "engouffrer",
+          "book": "Germinal"
+        },
+        {
+          "text": "Elle s’engouffrait dans les ruelles sombres, et elle arrivait tout en sueur vers le bas de la rue Nationale, près de la fontaine qui est là.",
+          "form": "engouffrait",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Comme il allait passer, le vent s’engouffra dans le long manteau de Porthos, et d’Artagnan vint donner droit dans le manteau.",
+          "form": "engouffra",
+          "book": "Les Trois Mousquetaires"
+        }
+      ],
+      "options": [
+        "pénétrer brusquement dans",
+        "ressortir lentement de",
+        "se cacher derrière",
+        "glisser doucement le long de"
+      ],
+      "answers": [
+        "pénétrer brusquement dans"
+      ],
+      "explanation": "Entrer, pénétrer avec violence ou précipitation dans un passage, une ouverture, comme dans un gouffre.",
+      "synonym": "s'enfoncer",
+      "translation": "precipitar-se, enfiar-se"
+    },
+    {
+      "id": "v-robinet",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "maison",
+      "level": "B2",
+      "freq": 18.24,
+      "word": "robinet",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Aux chaudières, un robinet fut cassé; tandis que l'eau, jetée à pleins seaux dans les foyers, faisait éclater les grilles de fonte.",
+          "form": "robinet",
+          "book": "Germinal"
+        },
+        {
+          "text": "Une dizaine de chopes au plus étaient là, trois bouteilles de liqueur, une carafe, une petite caisse de zinc à robinet d'étain, pour la bière; et rien autre, pas une image, pas une tablette, pas un jeu.",
+          "form": "robinet",
+          "book": "Germinal"
+        },
+        {
+          "text": "Entré un des premiers, il avait gambillé au travers de la cohue, enchanté de cette bagarre, cherchant ce qu'il pourrait faire de mal; et l'idée lui était venue de tourner les robinets de décharge, pour lâcher la vapeur.",
+          "form": "robinets",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "long tuyau qui conduit l'eau d'un réservoir",
+        "couvercle qui ferme une cuve",
+        "pièce qui ouvre ou ferme un écoulement",
+        "jauge qui mesure le niveau d'un liquide"
+      ],
+      "answers": [
+        "pièce qui ouvre ou ferme un écoulement"
+      ],
+      "explanation": "Dispositif qu'on tourne pour laisser passer ou arrêter l'écoulement d'un liquide ou d'un gaz.",
+      "synonym": "",
+      "translation": "torneira, válvula"
+    },
+    {
+      "id": "v-se-garer",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 18.04,
+      "word": "se garer",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Et il répondit par un coup droit en pleine poitrine, qui aurait défoncé l'autre, s'il ne s'était garé, dans ses continuels sauts de chèvre.",
+          "form": "garé",
+          "book": "Germinal"
+        },
+        {
+          "text": "Mais sa grosse distraction était, chaque fois que le train se garait pour en laisser passer un autre, d'aller retrouver en tête Bébert qui tenait les guides.",
+          "form": "garait",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "s'arrêter pour reprendre son souffle",
+        "se ranger de côté pour éviter",
+        "reculer pour prendre de l'élan",
+        "s'élancer pour frapper le premier"
+      ],
+      "answers": [
+        "se ranger de côté pour éviter"
+      ],
+      "explanation": "Vieilli : se ranger, se mettre de côté pour éviter un choc ou laisser passer ; aujourd'hui surtout, ranger un véhicule.",
+      "synonym": "s'écarter",
+      "translation": "desviar-se, abrigar-se"
+    },
+    {
+      "id": "v-caler",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 17.77,
+      "word": "caler",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Il faisait, avec son pic, une entaille dans le toit, puis une autre dans le mur; et il y calait les deux bouts du bois, qui étayait ainsi la roche.",
+          "form": "calait",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "fixer pour empêcher de bouger",
+        "scier exactement à la longueur voulue",
+        "mesurer l'aplomb avec un fil à plomb",
+        "envelopper de toile"
+      ],
+      "answers": [
+        "fixer pour empêcher de bouger"
+      ],
+      "explanation": "Immobiliser, assujettir qqch au moyen d'une cale ou d'un appui pour qu'il ne bouge plus.",
+      "synonym": "assujettir",
+      "translation": "calçar, firmar"
+    },
+    {
+      "id": "v-sournois",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "caractere",
+      "level": "C1",
+      "freq": 16.89,
+      "word": "sournois",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Tantôt c'était un marmot sournois qui risquait sa peau et ses os pour avoir le plaisir ineffable d'enfoncer une épingle dans la bosse de Quasimodo.",
+          "form": "sournois",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "--Il y a pourtant quelque chose là-dessous, répliqua le paysan malin, et il se tut un instant; mais je ne saurai rien de toi, maudit sournois.",
+          "form": "sournois",
+          "book": "Le Rouge et le Noir"
+        },
+        {
+          "text": "Enfin, elle lâcha tout, dans un rire sournois de rancune: sa maman l'avait flanquée à la porte, parce que M. Dansaert était là, et qu'elle les empêchait de causer.",
+          "form": "sournois",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "qui agit toujours sans réfléchir, en étourdi",
+        "qui parle fort et se vante à tout propos",
+        "qui est d'une franchise brutale",
+        "qui cache ses intentions malveillantes"
+      ],
+      "answers": [
+        "qui cache ses intentions malveillantes"
+      ],
+      "explanation": "Qui dissimule ses sentiments ou ses intentions, souvent malveillantes ; qui agit en dessous.",
+      "synonym": "dissimulé",
+      "translation": "sonso, dissimulado"
+    },
+    {
+      "id": "v-pate",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "maison",
+      "level": "C1",
+      "freq": 16.55,
+      "word": "pâté",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Il paraît que Gringoire avait profité de l'instant du débarquement pour s'esquiver avec la chèvre dans le pâté de maisons de la rue Grenier-sur-l'eau.",
+          "form": "pâté",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Le capricieux ravin des rues ne coupait pas ce pâté de maisons en tranches trop disproportionnées.",
+          "form": "pâté",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "ruelle étroite et sans issue",
+        "bloc d'habitations entre plusieurs voies",
+        "place bordée d'arcades",
+        "terrain vague qui s'étend au bord du fleuve"
+      ],
+      "answers": [
+        "bloc d'habitations entre plusieurs voies"
+      ],
+      "explanation": "Pâté de maisons : ensemble de maisons formant un bloc délimité par des rues.",
+      "synonym": "îlot",
+      "translation": "quarteirão"
+    },
+    {
+      "id": "v-gifle",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "corps",
+      "level": "B2",
+      "freq": 16.01,
+      "word": "gifle",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "La petite, désespérée, racontait qu'un homme l'avait menacée d'une gifle; puis, elle promit d'y retourner, le lendemain, et de se laisser battre.",
+          "form": "gifle",
+          "book": "Germinal"
+        },
+        {
+          "text": "Les deux enfants demeurèrent immobiles durant les cinq minutes, sans regarder en arrière, par crainte de recevoir une gifle de l'invisible.",
+          "form": "gifle",
+          "book": "Germinal"
+        },
+        {
+          "text": "La fille, âgée de six ans, tombait dès son lever sur le garçon, son cadet de deux années, qui recevait les gifles sans les rendre.",
+          "form": "gifles",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "coup de pied lancé dans le bas du dos",
+        "coup de poing asséné en plein visage",
+        "coup du plat de la main sur la joue",
+        "pincement sec donné au lobe de l'oreille"
+      ],
+      "answers": [
+        "coup du plat de la main sur la joue"
+      ],
+      "explanation": "Coup donné sur la joue avec le plat ou le revers de la main.",
+      "synonym": "claque",
+      "translation": "tapa, bofetada"
+    },
+    {
+      "id": "v-poutre",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "maison",
+      "level": "B2",
+      "freq": 15.74,
+      "word": "poutre",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Enfin, malgré son âge, celui-ci sauta lestement sur l'arbre soumis à l'action de la scie, et de là sur la poutre transversale qui soutenait le toit.",
+          "form": "poutre",
+          "book": "Le Rouge et le Noir"
+        },
+        {
+          "text": "A Réquillart, ils s'asseyaient sur une poutre, côte à côte, lâchaient un mot, puis partaient pour leurs rêvasseries, le nez vers la terre.",
+          "form": "poutre",
+          "book": "Germinal"
+        },
+        {
+          "text": "Alors on entendit un grand bruit de fagots entrechoqués et de poutres gémissantes: c’étaient les contrescarpes et les bastions d’Athos, que l’assiégé démolissait lui-même.",
+          "form": "poutres",
+          "book": "Les Trois Mousquetaires"
+        }
+      ],
+      "options": [
+        "grosse pièce de bois portant une charpente",
+        "planche mince et légère clouée sur le plancher",
+        "pilier de pierre dressé au milieu d'une salle",
+        "tuile plate posée sur le toit"
+      ],
+      "answers": [
+        "grosse pièce de bois portant une charpente"
+      ],
+      "explanation": "Grosse pièce de bois (ou de métal) allongée et équarrie, qui soutient un plancher ou une charpente.",
+      "synonym": "solive",
+      "translation": "viga, trave"
+    },
+    {
+      "id": "v-vacarme",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "societe",
+      "level": "B2",
+      "freq": 15.61,
+      "word": "vacarme",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Ce fut un vacarme qui s’élança d’un bond, monta en crescendo, avec des éclats de voix aigus (on hurlait, on aboyait, on trépignait, on répétait: Charbovari!",
+          "form": "vacarme",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Il ne bougeait toujours pas, il semblait dans le cauchemar de ce trou obscur, infini, de cette salle profonde, retentissante de vacarme.",
+          "form": "vacarme",
+          "book": "Germinal"
+        },
+        {
+          "text": "Des huées s'élevaient, et l'on fut surpris d'apercevoir, debout sur le tronc, le père Bonnemort en train de parler au milieu du vacarme.",
+          "form": "vacarme",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "silence lourd et inquiétant",
+        "murmure sourd et continu",
+        "bruit assourdissant et confus",
+        "écho lointain et prolongé"
+      ],
+      "answers": [
+        "bruit assourdissant et confus"
+      ],
+      "explanation": "Bruit violent et tumultueux, fait de cris et de fracas.",
+      "synonym": "tapage",
+      "translation": "algazarra, barulheira"
+    },
+    {
+      "id": "v-dessecher",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 15.61,
+      "word": "dessécher",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "La science sait bien toute seule creuser, flétrir et dessécher les faces humaines; elle n'a pas besoin que la vieillesse lui apporte des visages tout ridés.",
+          "form": "dessécher",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "«Peut-être y aurais-je renoncé, peut-être ma hideuse pensée se serait-elle desséchée dans mon cerveau sans porter son fruit.",
+          "form": "desséchée",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "rendre rouge et enflé",
+        "assombrir, rendre plus terne",
+        "durcir et crevasser sous l'effet du froid intense",
+        "priver d'humidité et de vie, rendre aride"
+      ],
+      "answers": [
+        "priver d'humidité et de vie, rendre aride"
+      ],
+      "explanation": "Rendre sec en enlevant l'humidité ; au figuré, rendre insensible, appauvrir (l'âme, le coeur).",
+      "synonym": "assécher",
+      "translation": "ressecar, secar"
+    },
+    {
+      "id": "v-etang",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "campagne",
+      "level": "B2",
+      "freq": 15.47,
+      "word": "étang",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Il l’entraîna plus loin, autour d’un petit étang, où des lentilles d’eau faisaient une verdure sur les ondes.",
+          "form": "étang",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Tout en me promenant dans le bois de M. le Prince, j’ai tendu des collets dans les passées; tout en me couchant au bord des pièces d’eau de Son Altesse, j’ai glissé des lignes dans les étangs.",
+          "form": "étangs",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Il y a aussi un jardin plaisant, qui consiste en un étang, une volière, un écho, un mail, un labyrinthe, une maison pour les bêtes farouches, et quantité d'allées touffues fort agréables à Vénus.",
+          "form": "étang",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "nappe stagnante, plus petite qu'un lac",
+        "cours d'eau étroit et rapide qui descend des collines",
+        "source qui jaillit d'un rocher dans la forêt",
+        "canal creusé pour l'irrigation des champs"
+      ],
+      "answers": [
+        "nappe stagnante, plus petite qu'un lac"
+      ],
+      "explanation": "Étendue d'eau dormante, naturelle ou artificielle, moins vaste et moins profonde qu'un lac.",
+      "synonym": "mare",
+      "translation": "lagoa, açude"
+    },
+    {
+      "id": "v-inoui",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "qualites",
+      "level": "C1",
+      "freq": 15.2,
+      "word": "inouï",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "— Athos, dit d’Artagnan se débarrassant de ses vêtements de femme et apparaissant en chemise, préparez-vous à entendre une histoire incroyable, inouïe.",
+          "form": "inouïe",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Elle se tordit, elle fit plusieurs soubresauts d'agonie et de désespoir, mais l'autre la tenait avec une force inouïe.",
+          "form": "inouïe",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Entre Calais et Valenciennes, le fonçage des puits de mine rencontrait des difficultés inouïes, pour traverser les masses d'eau séjournant sous terre, en nappes immenses, au niveau des vallées les plus basses.",
+          "form": "inouïes",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "à peine perceptible, très faible",
+        "prévisible, attendu",
+        "secret, connu de peu de gens",
+        "sans précédent, extraordinaire"
+      ],
+      "answers": [
+        "sans précédent, extraordinaire"
+      ],
+      "explanation": "Dont on n'a jamais entendu parler ; extraordinaire, sans exemple, qui dépasse la mesure.",
+      "synonym": "extraordinaire",
+      "translation": "inaudito, incrível"
+    },
+    {
+      "id": "v-mollet",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "corps",
+      "level": "B2",
+      "freq": 14.93,
+      "word": "mollet",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Il était petit, le cou énorme, les mollets et les talons en dehors, avec de longs bras dont les mains carrées tombaient à ses genoux.",
+          "form": "mollets",
+          "book": "Germinal"
+        },
+        {
+          "text": "L'eau ne glaçait plus que leurs talons; mais ils ne tardèrent pas à en sentir le froid leur couper les chevilles, les mollets, les genoux, dans un mouvement invincible et sans trêve.",
+          "form": "mollets",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "partie charnue à l'arrière de la jambe",
+        "articulation qui relie le pied à la jambe",
+        "creux à l'arrière du genou",
+        "os saillant à l'avant de la jambe"
+      ],
+      "answers": [
+        "partie charnue à l'arrière de la jambe"
+      ],
+      "explanation": "Saillie musculaire formée à l'arrière de la jambe, entre le jarret et la cheville.",
+      "synonym": "",
+      "translation": "panturrilha, barriga da perna"
+    },
+    {
+      "id": "v-marmite",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "maison",
+      "level": "B2",
+      "freq": 14.66,
+      "word": "marmite",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Ils commencèrent par le cabinet de Bovary et n’inscrivirent point la tête phrénologique, qui fut considérée comme instrument de sa profession; mais ils comptèrent dans la cuisine les plats, les marmites, les chaises, les flambeaux, et, dans sa chambre à coucher, toutes les babioles de l’étagère.",
+          "form": "marmites",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Il avait abandonné ses appointements, il était allé à Marchiennes engager son pantalon et sa redingote de drap, heureux de faire bouillir encore la marmite des Maheu.",
+          "form": "marmite",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "grand pot pour la cuisson",
+        "plat creux pour servir à table",
+        "poêle plate munie d'un long manche",
+        "cruche de terre pour garder l'eau"
+      ],
+      "answers": [
+        "grand pot pour la cuisson"
+      ],
+      "explanation": "Grand récipient de cuisson muni d'un couvercle ; faire bouillir la marmite, assurer la subsistance d'un ménage.",
+      "synonym": "faitout",
+      "translation": "panela, caldeirão"
+    },
+    {
+      "id": "v-detailler",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 14.59,
+      "word": "détailler",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Elle continua à torturer Julien, en lui détaillant ses sentiments d'autrefois de la façon la plus pittoresque, et avec l'accent de la plus intime vérité.",
+          "form": "détaillant",
+          "book": "Le Rouge et le Noir"
+        },
+        {
+          "text": "«Voulez-vous que je vous dise comment vous étiez vêtue la première fois que je vous vis? voulez-vous que je détaille chacun des ornements de votre toilette?",
+          "form": "détaille",
+          "book": "Les Trois Mousquetaires"
+        }
+      ],
+      "options": [
+        "résumer en quelques mots",
+        "exposer point par point, sans rien omettre",
+        "rappeler vaguement, à demi-mot",
+        "deviner sans qu'on le dise"
+      ],
+      "answers": [
+        "exposer point par point, sans rien omettre"
+      ],
+      "explanation": "Exposer, décrire dans tous ses détails, élément par élément ; aussi, vendre au détail ou découper en morceaux.",
+      "synonym": "énumérer",
+      "translation": "detalhar, pormenorizar"
+    },
+    {
+      "id": "v-traquer",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 14.39,
+      "word": "traquer",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Cet excès de misère les faisait s'entêter davantage, muets, comme des bêtes traquées, résolues à mourir au fond de leur trou, plutôt que d'en sortir.",
+          "form": "traquées",
+          "book": "Germinal"
+        },
+        {
+          "text": "Les archers l'avaient quittée pour traquer la sorcière dans la Cité.",
+          "form": "traquer",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Il fallait agir révolutionnairement, en sauvages, puisqu'on les traquait comme des loups.",
+          "form": "traquait",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "guetter longuement en restant immobile",
+        "poursuivre sans relâche en cernant",
+        "chasser hors d'un lieu",
+        "épier à distance, sans jamais se montrer"
+      ],
+      "answers": [
+        "poursuivre sans relâche en cernant"
+      ],
+      "explanation": "Poursuivre (un gibier, une personne) sans répit, en le cernant pour l'empêcher de s'échapper.",
+      "synonym": "pourchasser",
+      "translation": "acossar, perseguir"
+    },
+    {
+      "id": "v-lambeau",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "vetements",
+      "level": "C1",
+      "freq": 14.26,
+      "word": "lambeau",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Lui, frémissant de la sentir ainsi contre sa chair, demi-nue sous la veste et la culotte en lambeaux, l'empoigna, dans un réveil de sa virilité.",
+          "form": "lambeaux",
+          "book": "Germinal"
+        },
+        {
+          "text": "La chair s’effiloquait par lambeaux rouges; et il en coulait des liquides qui se figeaient en gales vertes jusqu’au nez, dont les narines noires reniflaient convulsivement.",
+          "form": "lambeaux",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Il eut l'oreille fendue, un ongle lui emporta un lambeau du cou, et dans une telle cuisson, qu'il jura à son tour, en lançant un de ses terribles coups droits.",
+          "form": "lambeau",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "morceau arraché ou déchiré",
+        "pli lâche d'une étoffe",
+        "tache de sang séché",
+        "cicatrice boursouflée et rougeâtre"
+      ],
+      "answers": [
+        "morceau arraché ou déchiré"
+      ],
+      "explanation": "Morceau d'étoffe, de papier, de chair, déchiré ou arraché ; en lambeaux, en loques.",
+      "synonym": "loque",
+      "translation": "farrapo, pedaço"
+    },
+    {
+      "id": "v-accommoder",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "maison",
+      "level": "C1",
+      "freq": 14.19,
+      "word": "accommoder",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Depuis son aventure avec Jeanlin, la grosse lapine, blessée sans doute, n'avait plus fait que des lapins morts; et, pour ne pas nourrir une bouche inutile, on s'était résigné, le jour même, à l'accommoder aux pommes de terre.",
+          "form": "accommoder",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "conserver longtemps dans du gros sel",
+        "partager équitablement entre plusieurs",
+        "vendre au marché du village",
+        "cuisiner, préparer pour la table"
+      ],
+      "answers": [
+        "cuisiner, préparer pour la table"
+      ],
+      "explanation": "Préparer un aliment, l'apprêter pour la table (accommoder un lapin aux pommes de terre) ; s'accommoder de, s'en contenter.",
+      "synonym": "apprêter",
+      "translation": "preparar, temperar"
+    },
+    {
+      "id": "v-retrait",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "maison",
+      "level": "C2",
+      "freq": 13.72,
+      "word": "retrait",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Le roi remontait en silence à son retrait, et son cortège le suivait, terrifié des derniers gémissements du condamné.",
+          "form": "retrait",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Telle était la chambre qu'on appelait «le retrait où dit ses heures monsieur Louis de France».",
+          "form": "retrait",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "La royale compagnie se recruta, à la porte du retrait, d'hommes d'armes tout alourdis de fer, et de minces pages qui portaient des flambeaux.",
+          "form": "retrait",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "petite pièce à l'écart, cabinet particulier",
+        "terrasse au sommet d'une tour",
+        "grande salle où l'on reçoit",
+        "galerie couverte le long d'une cour"
+      ],
+      "answers": [
+        "petite pièce à l'écart, cabinet particulier"
+      ],
+      "explanation": "Vieilli : pièce retirée d'une demeure, cabinet où l'on se retire seul ; en retrait, en arrière de l'alignement.",
+      "synonym": "cabinet",
+      "translation": "aposento reservado, gabinete"
+    },
+    {
+      "id": "v-buee",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "campagne",
+      "level": "C1",
+      "freq": 13.51,
+      "word": "buée",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Seul, l'enfant apparaissait, monté sur la galerie, derrière les tourbillons de buée blanche, l'air ravi, la bouche fendue par la joie d'avoir déchaîné cet ouragan.",
+          "form": "buée",
+          "book": "Germinal"
+        },
+        {
+          "text": "Le long des bâtiments s’étendait un large fumier, de la buée s’en élevait, et, parmi les poules et les dindons, picoraient dessus cinq ou six paons, luxe des basses-cours cauchoises.",
+          "form": "buée",
+          "book": "Madame Bovary"
+        }
+      ],
+      "options": [
+        "fumée âcre d'un feu de bois",
+        "poussière fine soulevée par le vent",
+        "fine vapeur d'eau",
+        "brume épaisse des marais"
+      ],
+      "answers": [
+        "fine vapeur d'eau"
+      ],
+      "explanation": "Vapeur d'eau qui se dégage d'un corps chaud ou humide, ou qui se condense en fines gouttelettes sur une surface froide.",
+      "synonym": "vapeur",
+      "translation": "vapor, bafo"
+    },
+    {
+      "id": "v-craquement",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "B2",
+      "freq": 13.45,
+      "word": "craquement",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Il s’efforçait même à ne pas la chérir; puis, au craquement de ses bottines, il se sentait lâche, comme les ivrognes à la vue des liqueurs fortes.",
+          "form": "craquement",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Presque au même instant, comme Mouque et Bataille disparaissaient au fond d'une galerie, un craquement eut lieu en l'air, suivi d'un vacarme prolongé de chute.",
+          "form": "craquement",
+          "book": "Germinal"
+        },
+        {
+          "text": "Les écrevisses passaient toujours, on entendait les petits craquements des carapaces, pendant que la conversation tombait sur la politique.",
+          "form": "craquements",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "bruit sec de ce qui se rompt ou cède",
+        "grondement sourd et prolongé qui roule au loin",
+        "sifflement aigu et bref",
+        "clapotement d'un liquide"
+      ],
+      "answers": [
+        "bruit sec de ce qui se rompt ou cède"
+      ],
+      "explanation": "Bruit sec que fait un corps qui se brise, se fend ou frotte sous la pression.",
+      "synonym": "",
+      "translation": "estalo, rangido"
+    },
+    {
+      "id": "v-se-cramponner",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 13.45,
+      "word": "se cramponner",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Le lecteur n'a peut-être pas oublié l'effronté mendiant qui était venu se cramponner, dès le commencement du prologue, aux franges de l'estrade cardinale.",
+          "form": "cramponner",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "— Le bourreau de Lille, le bourreau de Lille!» s’écria Milady en proie à une terreur insensée et se cramponnant des mains à la muraille pour ne pas tomber.",
+          "form": "cramponnant",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Estelle, qui s'était cramponnée à son cou en hurlant, l'empêchait de se joindre à la Brûlé et aux autres.",
+          "form": "cramponnée",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "s'appuyer légèrement, du bout des doigts",
+        "se frotter contre",
+        "se débattre de toutes parts pour se libérer",
+        "s'accrocher de toutes ses forces"
+      ],
+      "answers": [
+        "s'accrocher de toutes ses forces"
+      ],
+      "explanation": "S'accrocher, se tenir fermement à qqch ou à qqn pour ne pas tomber ou ne pas lâcher prise.",
+      "synonym": "s'agripper",
+      "translation": "agarrar-se"
+    },
+    {
+      "id": "v-buche",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "maison",
+      "level": "B2",
+      "freq": 13.18,
+      "word": "bûche",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "J'ai dit cela à mon père qui m'a craché sa malédiction au visage, à ma mère qui s'est mise, la vieille dame, à pleurer et à baver comme cette bûche sur ce chenet.",
+          "form": "bûche",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Elle en eût fait aux bûches de la cheminée et au balancier de la pendule.",
+          "form": "bûches",
+          "book": "Madame Bovary"
+        }
+      ],
+      "options": [
+        "brindille sèche pour allumer le feu",
+        "tas de cendres encore toutes chaudes",
+        "gros morceau de bois à brûler",
+        "barre de fer qui soutient le bois du foyer"
+      ],
+      "answers": [
+        "gros morceau de bois à brûler"
+      ],
+      "explanation": "Gros morceau de bois de chauffage, tronçon de branche ou de tronc fendu.",
+      "synonym": "rondin",
+      "translation": "acha, tora de lenha"
+    },
+    {
+      "id": "v-coque",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "metiers",
+      "level": "C1",
+      "freq": 12.64,
+      "word": "coque",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "C’était l’heure où l’on entend, au bord des chantiers, retentir le maillet des calfats contre la coque des vaisseaux.",
+          "form": "coque",
+          "book": "Madame Bovary"
+        }
+      ],
+      "options": [
+        "grand mât principal d'un voilier de guerre",
+        "pont supérieur d'un bateau",
+        "carcasse extérieure d'un navire",
+        "cale profonde où l'on range la cargaison"
+      ],
+      "answers": [
+        "carcasse extérieure d'un navire"
+      ],
+      "explanation": "Ensemble de la carcasse et du revêtement extérieur d'un navire ; aussi, enveloppe dure d'un oeuf ou d'un fruit (oeuf à la coque).",
+      "synonym": "carène",
+      "translation": "casco"
+    },
+    {
+      "id": "v-froisser",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "sentiments",
+      "level": "C1",
+      "freq": 12.5,
+      "word": "froisser",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Il est de mon devoir de parler, se dit-il enfin; mais la beauté de la salle l'avait ému, et il était froissé d'avance des mots durs qu'on allait lui adresser.",
+          "form": "froissé",
+          "book": "Le Rouge et le Noir"
+        }
+      ],
+      "options": [
+        "étonner, surprendre vivement",
+        "réjouir secrètement",
+        "blesser dans son amour-propre",
+        "rassurer, apaiser"
+      ],
+      "answers": [
+        "blesser dans son amour-propre"
+      ],
+      "explanation": "Au figuré, blesser légèrement qqn dans sa susceptibilité, son amour-propre ; au propre, chiffonner une étoffe.",
+      "synonym": "vexer",
+      "translation": "melindrar, magoar"
+    },
+    {
+      "id": "v-denouer",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "vetements",
+      "level": "B2",
+      "freq": 12.3,
+      "word": "dénouer",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Lui-même déshabillait l'enfant, dénouait le béguin, ôtait la veste, tirait les culottes et la chemise, avec une adresse de nourrice.",
+          "form": "dénouait",
+          "book": "Germinal"
+        },
+        {
+          "text": "«Quel est cet homme, quel est cet homme?» s’écria Milady suffoquée par la terreur et dont les cheveux se dénouèrent et se dressèrent sur sa tête livide comme s’ils eussent été vivants.",
+          "form": "dénouèrent",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Souvent même, au milieu de la journée, Emma lui écrivait tout à coup; puis, à travers les carreaux, faisait un signe à Justin, qui, dénouant vite sa serpillière, s’envolait à la Huchette.",
+          "form": "dénouant",
+          "book": "Madame Bovary"
+        }
+      ],
+      "options": [
+        "serrer plus fort un lien",
+        "délier, défaire ce qui était attaché",
+        "couper d'un coup sec avec une lame tranchante",
+        "plier soigneusement"
+      ],
+      "answers": [
+        "délier, défaire ce qui était attaché"
+      ],
+      "explanation": "Défaire un noeud, détacher ce qui était noué ; au figuré, résoudre une intrigue.",
+      "synonym": "délier",
+      "translation": "desatar"
+    },
+    {
+      "id": "v-frele",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "qualites",
+      "level": "C1",
+      "freq": 12.03,
+      "word": "frêle",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "La multitude s'ébranlait vers eux, et ils voyaient déjà la frêle balustrade de bois qui les en séparait ployer et faire ventre sous la pression de la foule.",
+          "form": "frêle",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Et cependant, si elle était un homme, elle tenterait tout cela, et peut-être réussirait-elle: pourquoi donc le Ciel s’est-il ainsi trompé, en mettant cette âme virile dans ce corps frêle et délicat!",
+          "form": "frêle",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Le jeune homme, dont les yeux s'habituaient à l'obscurité, la regardait, blanche encore, avec son teint de chlorose; et il n'aurait pu dire son âge, il lui donnait douze ans, tellement elle lui semblait frêle.",
+          "form": "frêle",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "souple et gracieux",
+        "petit et trapu",
+        "raide et anguleux",
+        "mince et peu résistant, fragile"
+      ],
+      "answers": [
+        "mince et peu résistant, fragile"
+      ],
+      "explanation": "Qui paraît fragile, mince et faible, sans résistance.",
+      "synonym": "fragile",
+      "translation": "frágil, franzino"
+    },
+    {
+      "id": "v-allegresse",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "sentiments",
+      "level": "C1",
+      "freq": 11.89,
+      "word": "allégresse",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Et il éclata tout à coup d'un hennissement sonore, d'une musique d'allégresse, où il semblait y avoir l'attendrissement d'un sanglot.",
+          "form": "allégresse",
+          "book": "Germinal"
+        },
+        {
+          "text": "Ses cheveux se dressaient devant l'horreur de ce meurtre, et malgré la révolte de son éducation, une allégresse faisait battre son coeur, la joie animale d'un appétit enfin satisfait.",
+          "form": "allégresse",
+          "book": "Germinal"
+        },
+        {
+          "text": "Le soleil paraissait à l'horizon glorieux, c'était un réveil d'allégresse, dans la campagne entière.",
+          "form": "allégresse",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "douce mélancolie",
+        "soulagement silencieux et discret",
+        "vive gaieté qui éclate",
+        "fierté orgueilleuse"
+      ],
+      "answers": [
+        "vive gaieté qui éclate"
+      ],
+      "explanation": "Littéraire : joie très vive qui se manifeste avec éclat, souvent partagée par plusieurs.",
+      "synonym": "liesse",
+      "translation": "júbilo, alegria"
+    },
+    {
+      "id": "v-frayer",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 11.55,
+      "word": "frayer",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Pour se frayer un passage au milieu de toutes ces vagues tourbillonnantes, il eût fallu être officier, grand seigneur ou jolie femme.",
+          "form": "frayer",
+          "book": "Les Trois Mousquetaires"
+        },
+        {
+          "text": "Le passage frayé, et il fallut moins d'une minute pour cela, elle saisit sa fille par le milieu du corps et la tira dans sa cellule.",
+          "form": "frayé",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Les sergents du guet lui frayaient passage dans le peuple à grands coups de boullayes.",
+          "form": "frayaient",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "ouvrir un chemin en écartant les obstacles",
+        "barrer un passage",
+        "suivre un chemin tracé",
+        "chercher un passage à tâtons"
+      ],
+      "answers": [
+        "ouvrir un chemin en écartant les obstacles"
+      ],
+      "explanation": "Frayer un passage, un chemin : l'ouvrir en écartant ce qui gêne ; se frayer un chemin dans la foule.",
+      "synonym": "ouvrir",
+      "translation": "abrir (caminho)"
+    },
+    {
+      "id": "v-s-affaisser",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "corps",
+      "level": "C1",
+      "freq": 11.22,
+      "word": "s'affaisser",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Bébert et Lydie s'étaient affaissés l'un sur l'autre, aux trois premiers coups, la petite frappée à la face, le petit troué au-dessous de l'épaule gauche.",
+          "form": "affaissés",
+          "book": "Germinal"
+        },
+        {
+          "text": "Puis, revenu près d’elle, il s’affaissa par terre sur le tapis, et il restait la tête appuyée contre le bord de sa couche, à sangloter.",
+          "form": "affaissa",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "— J’ai dit, monsieur, murmura Milady en baissant la voix et en se laissant tomber affaissée sur le parquet, j’ai dit mon secret! il sait tout! mon Dieu, je suis perdue!»",
+          "form": "affaissée",
+          "book": "Les Trois Mousquetaires"
+        }
+      ],
+      "options": [
+        "se redresser brusquement",
+        "s'écrouler mollement, plier sous son poids",
+        "se jeter en avant",
+        "s'agiter convulsivement"
+      ],
+      "answers": [
+        "s'écrouler mollement, plier sous son poids"
+      ],
+      "explanation": "Plier, s'effondrer sous un poids ou par manque de force ; se laisser tomber sans énergie.",
+      "synonym": "s'effondrer",
+      "translation": "desabar, prostrar-se"
+    },
+    {
+      "id": "v-boueux",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "campagne",
+      "level": "B2",
+      "freq": 11.15,
+      "word": "boueux",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Bientôt, le cratère s'emplit, un lac d'eau boueuse occupa la place où était naguère le Voreux, pareil à ces lacs sous lesquels dorment des villes maudites.",
+          "form": "boueuse",
+          "book": "Germinal"
+        },
+        {
+          "text": "À peine avait-il fait quelques pas dans la longue ruelle, laquelle était en pente, non pavée, et de plus en plus boueuse et inclinée, qu'il remarqua quelque chose d'assez singulier.",
+          "form": "boueuse",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Cependant ce gant, par tous les points où il n’avait pas touché la terre boueuse, était d’une fraîcheur irréprochable.",
+          "form": "boueuse",
+          "book": "Les Trois Mousquetaires"
+        }
+      ],
+      "options": [
+        "sec et poussiéreux",
+        "glacé et couvert de givre",
+        "pierreux et accidenté",
+        "mêlé de vase, sale et détrempé"
+      ],
+      "answers": [
+        "mêlé de vase, sale et détrempé"
+      ],
+      "explanation": "Plein de boue, couvert ou souillé de boue.",
+      "synonym": "fangeux",
+      "translation": "lamacento, enlameado"
+    },
+    {
+      "id": "v-s-assoupir",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "corps",
+      "level": "C1",
+      "freq": 11.01,
+      "word": "s'assoupir",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Emma ne dormait pas, elle faisait semblant d’être endormie; et, tandis qu’il s’assoupissait à ses côtés, elle se réveillait en d’autres rêves.",
+          "form": "assoupissait",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Maheu, quand il quitta le jardin, à la nuit tombée, s'assoupit tout de suite sur une chaise, la tête contre la muraille.",
+          "form": "assoupit",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "se réveiller en sursaut, effrayé",
+        "s'étirer longuement",
+        "s'allonger sans parvenir à dormir",
+        "tomber dans un sommeil léger"
+      ],
+      "answers": [
+        "tomber dans un sommeil léger"
+      ],
+      "explanation": "S'endormir à demi, tomber dans un sommeil léger ; au figuré, s'atténuer (un sentiment assoupi).",
+      "synonym": "s'endormir",
+      "translation": "cochilar, adormecer"
+    },
+    {
+      "id": "v-peloton",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "vetements",
+      "level": "C1",
+      "freq": 10.74,
+      "word": "peloton",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Mme de Rênal eut une peur extrême; elle laissa tomber ses ciseaux, son peloton de laine, ses aiguilles, et le mouvement de Julien put passer pour une tentative gauche destinée à empêcher la chute des ciseaux qu'il avait vus glisser.",
+          "form": "peloton",
+          "book": "Le Rouge et le Noir"
+        }
+      ],
+      "options": [
+        "boule de fil enroulé",
+        "petit coussin rembourré où l'on pique les épingles",
+        "étui de cuir où l'on range les ciseaux",
+        "morceau d'étoffe tendu sur un métier à broder"
+      ],
+      "answers": [
+        "boule de fil enroulé"
+      ],
+      "explanation": "Boule formée de fil, de laine enroulé sur lui-même ; aussi, petit groupe de soldats ou de coureurs.",
+      "synonym": "pelote",
+      "translation": "novelo"
+    },
+    {
+      "id": "v-aigre",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "caractere",
+      "level": "C1",
+      "freq": 10.47,
+      "word": "aigre",
+      "pos": "adj.",
+      "contexts": [
+        {
+          "text": "Alors, pour la première fois, des paroles aigres furent échangées entre ces deux hommes, qui, d'ordinaire, finissaient par s'entendre, dans leur haine commune du capital.",
+          "form": "aigres",
+          "book": "Germinal"
+        },
+        {
+          "text": "Mais vous sentez bien, reprit l'abbé d'un ton aigre qu'il ne vous donne pas tout cet argent pour vos beaux yeux.",
+          "form": "aigre",
+          "book": "Le Rouge et le Noir"
+        }
+      ],
+      "options": [
+        "doux et conciliant, plein d'égards",
+        "bas et indistinct, à peine murmuré",
+        "solennel et grave",
+        "acide et blessant dans le ton"
+      ],
+      "answers": [
+        "acide et blessant dans le ton"
+      ],
+      "explanation": "Au figuré, qui a de l'aigreur : désagréable, acerbe, piquant ; se dit d'un ton, de paroles, d'une voix criarde.",
+      "synonym": "acerbe",
+      "translation": "azedo, ríspido"
+    },
+    {
+      "id": "v-croitre",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 10.34,
+      "word": "croître",
+      "pos": "v.",
+      "contexts": [
+        {
+          "text": "Depuis un instant, un bruit sourd l'inquiétait, le bruit lointain d'un orage dont la violence semblait croître et venir des entrailles de la terre.",
+          "form": "croître",
+          "book": "Germinal"
+        },
+        {
+          "text": "--Il parle sa langue à cette créature!» ajouta à demi-voix Fleur-de-Lys, dont le dépit croissait de moment en moment.",
+          "form": "croissait",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Dès qu'on déplaisait à Mlle de La Mole, elle savait punir par une plaisanterie si mesurée, si bien choisie, si convenable en apparence, lancée si à propos, que la blessure croissait à chaque instant, plus on y réfléchissait.",
+          "form": "croissait",
+          "book": "Le Rouge et le Noir"
+        }
+      ],
+      "options": [
+        "diminuer peu à peu, s'affaiblir",
+        "se maintenir sans changer",
+        "éclater tout d'un coup, soudainement",
+        "s'intensifier, grandir"
+      ],
+      "answers": [
+        "s'intensifier, grandir"
+      ],
+      "explanation": "Littéraire : grandir, se développer ; augmenter en quantité, en intensité.",
+      "synonym": "augmenter",
+      "translation": "crescer, aumentar"
+    },
+    {
+      "id": "v-se-griser",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "sentiments",
+      "level": "C1",
+      "freq": 10.27,
+      "word": "se griser",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Et elle lui gardait son estime, parce qu'il ne se grisait pas et qu'il lui payait régulièrement ses quarante-cinq francs de pension.",
+          "form": "grisait",
+          "book": "Germinal"
+        },
+        {
+          "text": "Décidément, je ne veux plus me griser, d’Artagnan, c’est une trop mauvaise habitude.»",
+          "form": "griser",
+          "book": "Les Trois Mousquetaires"
+        }
+      ],
+      "options": [
+        "s'endormir après le repas",
+        "se mettre en colère",
+        "s'enivrer légèrement",
+        "s'attrister"
+      ],
+      "answers": [
+        "s'enivrer légèrement"
+      ],
+      "explanation": "Se griser : s'enivrer légèrement ; au figuré, s'exalter (se griser de paroles, de succès).",
+      "synonym": "s'enivrer",
+      "translation": "embriagar-se, ficar alto"
+    },
+    {
+      "id": "v-hetre",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "campagne",
+      "level": "C1",
+      "freq": 10.2,
+      "word": "hêtre",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Les joncs sifflaient à ras de terre, et les feuilles des hêtres bruissaient en un frisson rapide, tandis que les cimes, se balançant toujours, continuaient leur grand murmure.",
+          "form": "hêtres",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Le sentier qu'il suivait, s'élevant peu à peu parmi de grands bois de hêtres, forme des zigzags infinis sur la pente de la haute montagne qui dessine au nord la vallée du Doubs.",
+          "form": "hêtres",
+          "book": "Le Rouge et le Noir"
+        },
+        {
+          "text": "Près d'une centaine, partis avant le jour, avaient dû se réfugier sous les hêtres de la forêt, en attendant les autres.",
+          "form": "hêtres",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "arbre dont le fruit est le gland, aux feuilles lobées",
+        "arbre au bois souple, à feuilles composées",
+        "conifère à aiguilles, au tronc résineux",
+        "arbre à écorce lisse et grise, au fruit appelé faine"
+      ],
+      "answers": [
+        "arbre à écorce lisse et grise, au fruit appelé faine"
+      ],
+      "explanation": "Grand arbre des forêts tempérées, à écorce lisse et grise et à feuilles ovales, dont le fruit est la faine.",
+      "synonym": "",
+      "translation": "faia"
+    },
+    {
+      "id": "v-ricanement",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "sentiments",
+      "level": "C1",
+      "freq": 10.14,
+      "word": "ricanement",
+      "pos": "n. m.",
+      "contexts": [
+        {
+          "text": "Son ricanement redoubla quand il réfléchit que, des êtres vivants dont il avait voulu la mort, l'égyptienne, la seule créature qu'il ne hait pas, était la seule qu'il n'eût pas manquée.",
+          "form": "ricanement",
+          "book": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Elle s’était appuyée contre l’embrasure de la mansarde, et elle relisait la lettre avec des ricanements de colère.",
+          "form": "ricanements",
+          "book": "Madame Bovary"
+        },
+        {
+          "text": "Et il s'en alla pour verbaliser, il remmena ses quatre gendarmes, sous les ricanements de Zacharie et de Mouquet, qui, pris d'admiration devant la bonne blague des camarades, se fichaient de la force armée.",
+          "form": "ricanements",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "sanglot étouffé",
+        "rire bref, moqueur et méprisant",
+        "sourire bienveillant",
+        "cri de surprise"
+      ],
+      "answers": [
+        "rire bref, moqueur et méprisant"
+      ],
+      "explanation": "Rire sarcastique ou méprisant, souvent bref et grinçant.",
+      "synonym": "rire narquois",
+      "translation": "risada sarcástica, escárnio"
+    },
+    {
+      "id": "v-s-eclipser",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "actions",
+      "level": "C1",
+      "freq": 10.07,
+      "word": "s'éclipser",
+      "pos": "v. pron.",
+      "contexts": [
+        {
+          "text": "Cependant Gringoire avait profité du trouble de la danseuse pour s'éclipser.",
+          "form": "éclipser",
+          "book": "Notre-Dame de Paris"
+        }
+      ],
+      "options": [
+        "partir discrètement, s'esquiver",
+        "se cacher pour écouter",
+        "s'évanouir de peur",
+        "s'interposer pour protéger"
+      ],
+      "answers": [
+        "partir discrètement, s'esquiver"
+      ],
+      "explanation": "S'en aller discrètement, sans se faire remarquer ; au propre, disparaître (un astre).",
+      "synonym": "s'esquiver",
+      "translation": "escapulir"
+    },
+    {
+      "id": "v-averse",
+      "track": "vocab",
+      "type": "sens",
+      "topic": "campagne",
+      "level": "B2",
+      "freq": 11.96,
+      "word": "averse",
+      "pos": "n. f.",
+      "contexts": [
+        {
+          "text": "Un jour, poussé dans un café de la rue Saint-Honoré, par une averse soudaine, un grand homme en redingote de castorine, étonné de son regard sombre le regarda à son tour, absolument comme jadis, à Besançon, l'amant de Mlle Amanda.",
+          "form": "averse",
+          "book": "Le Rouge et le Noir"
+        },
+        {
+          "text": "De nouveau, les averses battaient les tuiles rouges, coulaient dans les tonneaux, sous les gouttières, avec des bruits de torrent.",
+          "form": "averses",
+          "book": "Germinal"
+        },
+        {
+          "text": "Des bourdonnements d'oreilles se déclarèrent, ils entendaient les volées d'un tocsin furieux, le galop d'un troupeau sous une averse de grêle, interminable.",
+          "form": "averse",
+          "book": "Germinal"
+        }
+      ],
+      "options": [
+        "orage accompagné de tonnerre",
+        "fine pluie qui tombe sans arrêt pendant des jours",
+        "neige mêlée de pluie",
+        "pluie brusque et abondante, qui dure peu"
+      ],
+      "answers": [
+        "pluie brusque et abondante, qui dure peu"
+      ],
+      "explanation": "Pluie subite et abondante, généralement de courte durée.",
+      "synonym": "ondée",
+      "translation": "aguaceiro, pancada de chuva"
+    }
+  ]
+}

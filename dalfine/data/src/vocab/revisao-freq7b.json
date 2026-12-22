@@ -1,0 +1,468 @@
+{
+ "changes": [
+  {
+   "id": "v-brandir",
+   "action": "drop",
+   "why": "Cognato transparente: «brandir» existe em português com o mesmo sentido."
+  },
+  {
+   "id": "v-mi-voix",
+   "action": "drop",
+   "why": "Transparente: «à mi-voix» = «a meia-voz», decodificável na hora."
+  },
+  {
+   "id": "v-braise",
+   "action": "drop",
+   "why": "Cognato transparente: braise = brasa."
+  },
+  {
+   "id": "v-tutoyer",
+   "action": "drop",
+   "why": "Básica demais: qualquer B2 sabe tutoyer/vouvoyer."
+  },
+  {
+   "id": "v-prescrire",
+   "action": "drop",
+   "why": "Cognato transparente: «prescrever» em português também é «ordenar, determinar» (como lhe fora prescrito)."
+  },
+  {
+   "id": "v-visiere",
+   "action": "drop",
+   "why": "Cognato transparente: visière = viseira."
+  },
+  {
+   "id": "v-ravir",
+   "action": "drop",
+   "why": "Básica demais: «ravi de» é vocabulário de A2/B1."
+  },
+  {
+   "id": "v-trotter",
+   "action": "drop",
+   "why": "Cognato transparente: trotter = trotar."
+  },
+  {
+   "id": "v-frise",
+   "action": "drop",
+   "why": "Básica demais (cheveux frisés, descrição física de A2/B1) e próxima de «frisado»."
+  },
+  {
+   "id": "v-rudement",
+   "action": "drop",
+   "why": "Cognato transparente: rudement = rudemente (o sentido familiar «très» não é o testado)."
+  },
+  {
+   "id": "v-brulure",
+   "action": "drop",
+   "why": "Básica demais: derivado transparente de brûler."
+  },
+  {
+   "id": "v-glacer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "faire sursauter et pousser un cri de surprise",
+     "rendre furieux et prêt à se battre",
+     "faire rire nerveusement",
+     "figer, saisir d'un froid intérieur"
+    ],
+    "answers": [
+     "figer, saisir d'un froid intérieur"
+    ]
+   },
+   "why": "Na 2ª frase («je sens mon coeur se glacer», de desespero) não há medo: a certa «paralyser sous le coup de la peur» não servia às duas frases."
+  },
+  {
+   "id": "v-boyau",
+   "action": "fix",
+   "set": {
+    "options": [
+     "voûte basse d'une cave",
+     "salle souterraine spacieuse",
+     "puits vertical très profond",
+     "passage long et étroit"
+    ],
+    "answers": [
+     "passage long et étroit"
+    ]
+   },
+   "why": "Distrator «intestin d'un animal» é o sentido próprio e a 2ª frase («ces boyaux minces de la terre», metáfora de entranhas) não o exclui."
+  },
+  {
+   "id": "v-delai",
+   "action": "fix",
+   "set": {
+    "options": [
+     "avertissement donné à l'avance",
+     "frais exigés pour un service",
+     "autorisation officielle et écrite",
+     "durée laissée pour accomplir une chose"
+    ],
+    "answers": [
+     "durée laissée pour accomplir une chose"
+    ]
+   },
+   "why": "Distrator «retard pris sur ce qui était prévu» também serve na 1ª frase: «sans délai» = «sans retard»."
+  },
+  {
+   "id": "v-bassin",
+   "action": "fix",
+   "set": {
+    "options": [
+     "petit puits couvert d'une margelle",
+     "seau de bois muni d'une anse",
+     "abreuvoir de bois pour le bétail",
+     "réservoir maçonné à ciel ouvert"
+    ],
+    "answers": [
+     "réservoir maçonné à ciel ouvert"
+    ]
+   },
+   "why": "Distrator «large cuvette pour se laver» é outro sentido real de bassin e a 2ª frase («le bassin de la fontaine publique», onde ele mergulha a cabeça) não o exclui."
+  },
+  {
+   "id": "v-enfler",
+   "action": "fix",
+   "set": {
+    "options": [
+     "s'apaiser, retomber peu à peu",
+     "se fendre, se fissurer",
+     "se vider, s'affaisser",
+     "s'accroître, gagner en volume"
+    ],
+    "answers": [
+     "s'accroître, gagner en volume"
+    ]
+   },
+   "why": "Só a certa não era pronominal (os três distratores começavam por «se»), e «se dégonfler» no distrator apontava para «gonfler» na certa."
+  },
+  {
+   "id": "v-station",
+   "action": "fix",
+   "set": {
+    "options": [
+     "relais où l'on change de chevaux",
+     "détour pour échapper aux poursuites",
+     "poste de garde tenu par des soldats",
+     "halte, pause d'une certaine durée en un lieu"
+    ],
+    "answers": [
+     "halte, pause d'une certaine durée en un lieu"
+    ]
+   },
+   "why": "Distrator de 57 caracteres desequilibrava; encurtado."
+  },
+  {
+   "id": "v-etalage",
+   "action": "fix",
+   "set": {
+    "options": [
+     "dissimulation habile aux yeux d'autrui",
+     "blâme sévère prononcé en public",
+     "plainte bruyante et répétée",
+     "exhibition, fait de déployer aux yeux de tous"
+    ],
+    "answers": [
+     "exhibition, fait de déployer aux yeux de tous"
+    ]
+   },
+   "why": "Distrator «condamnation sévère prononcée en public devant tous» redundante e longo demais; encurtado."
+  },
+  {
+   "id": "v-redoutable",
+   "action": "fix",
+   "set": {
+    "options": [
+     "ennuyeux, fastidieux à apprendre",
+     "réservé à un très petit nombre d'initiés",
+     "qui impose le respect par son grand âge",
+     "qui intimide, qui fait peur"
+    ],
+    "answers": [
+     "qui intimide, qui fait peur"
+    ]
+   },
+   "why": "Na frase («l'alphabet redoutable des sages») a certa «qui inspire la crainte par sa force» não cabe (um alfabeto não tem força) e o distrator «difficile à comprendre, obscur» quase serve."
+  },
+  {
+   "id": "v-voeu",
+   "action": "fix",
+   "set": {
+    "word": "vœu",
+    "explanation": "Souhait, désir qu'on forme pour soi ou pour autrui. Au sens religieux, promesse faite à Dieu (vœux monastiques)."
+   },
+   "why": "Grafia: vœu com ligadura."
+  },
+  {
+   "id": "v-tartine",
+   "action": "fix",
+   "set": {
+    "options": [
+     "petit gâteau sec et sucré",
+     "bol de soupe épaisse au lard",
+     "tranche de pain qu'on garnit",
+     "crêpe de sarrasin"
+    ],
+    "answers": [
+     "tranche de pain qu'on garnit"
+    ]
+   },
+   "why": "A 2ª frase é «tartine de confitures»: «tranche de pain beurrée» não serve."
+  },
+  {
+   "id": "v-chausser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "être emmitouflé jusqu'au cou dans",
+     "être protégé aux genoux et aux coudes par",
+     "porter tels souliers, bas ou bottes",
+     "être coiffé de"
+    ],
+    "answers": [
+     "porter tels souliers, bas ou bottes"
+    ]
+   },
+   "why": "Distrator «être enveloppé de la tête jusqu'au cou de» mal construído."
+  },
+  {
+   "id": "v-aisance",
+   "action": "fix",
+   "set": {
+    "options": [
+     "situation qui permet de vivre sans gêne",
+     "grande richesse, opulence",
+     "facilité naturelle des manières",
+     "petite rente versée chaque année"
+    ],
+    "answers": [
+     "situation qui permet de vivre sans gêne"
+    ]
+   },
+   "why": "«fortune» na certa contradiz a 1ª frase (aisance oposta a richesse) e a aproxima do distrator «opulence»."
+  },
+  {
+   "id": "v-phenomene",
+   "action": "fix",
+   "set": {
+    "options": [
+     "tour d'adresse d'un saltimbanque",
+     "animal sauvage dressé",
+     "spectacle de marionnettes",
+     "être anormal qu'on exhibe dans les foires"
+    ],
+    "answers": [
+     "être anormal qu'on exhibe dans les foires"
+    ]
+   },
+   "why": "Distrator de 55 caracteres; encurtado."
+  },
+  {
+   "id": "v-briquet",
+   "action": "fix",
+   "set": {
+    "options": [
+     "pain garni qu'on emporte pour le repas",
+     "petit appareil servant à allumer du feu",
+     "lampe portative du mineur",
+     "gamelle de soupe chaude"
+    ],
+    "answers": [
+     "pain garni qu'on emporte pour le repas"
+    ]
+   },
+   "why": "A marca «(régional)» só aparecia na certa e a entregava."
+  },
+  {
+   "id": "v-mouvant",
+   "action": "fix",
+   "set": {
+    "options": [
+     "épais et impénétrable au regard",
+     "menaçant et inquiétant",
+     "immobile et silencieux",
+     "qui remue, change sans cesse"
+    ],
+    "answers": [
+     "qui remue, change sans cesse"
+    ]
+   },
+   "why": "A certa tinha o dobro do tamanho dos distratores."
+  },
+  {
+   "id": "v-tapir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "trembler de tout son corps",
+     "s'enfermer à double tour dans sa chambre",
+     "se mettre à genoux",
+     "se cacher en se faisant tout petit"
+    ],
+    "answers": [
+     "se cacher en se faisant tout petit"
+    ]
+   },
+   "why": "Distrator longo demais (50) e redundante com «toute tremblante» da 1ª frase."
+  },
+  {
+   "id": "v-lard",
+   "action": "fix",
+   "set": {
+    "options": [
+     "viande de bœuf séchée au soleil",
+     "graisse de porc",
+     "pâté de foie de volaille",
+     "jambon fumé"
+    ],
+    "answers": [
+     "graisse de porc"
+    ]
+   },
+   "why": "Grafia: bœuf; distrator encurtado para a certa não ser sempre a mais curta."
+  },
+  {
+   "id": "v-pathetique",
+   "action": "fix",
+   "set": {
+    "options": [
+     "menaçant, plein de colère",
+     "solennel, d'un ton très officiel",
+     "long et plein de détails",
+     "propre à émouvoir vivement"
+    ],
+    "answers": [
+     "propre à émouvoir vivement"
+    ]
+   },
+   "why": "Distrator «ridicule au point de faire pitié» é o sentido familiar atual de pathétique, e a 3ª frase («une lettre pathétique») não o exclui."
+  },
+  {
+   "id": "v-nuee",
+   "action": "fix",
+   "set": {
+    "options": [
+     "brume légère au ras du sol",
+     "épais voile de fumée grise",
+     "masse de vapeur flottant dans le ciel",
+     "rayon de lumière diffuse"
+    ],
+    "answers": [
+     "masse de vapeur flottant dans le ciel"
+    ]
+   },
+   "why": "A marca «(littéraire)» só na certa a entregava; «gros» contradiz «petites nuées rouges» da 1ª frase; «nuage» repetia o radical."
+  },
+  {
+   "id": "v-genant",
+   "action": "fix",
+   "set": {
+    "options": [
+     "étrange, tout à fait inhabituel",
+     "qui incommode physiquement, inconfortable",
+     "dangereux pour la santé",
+     "imposé par la force"
+    ],
+    "answers": [
+     "qui incommode physiquement, inconfortable"
+    ]
+   },
+   "why": "Distrator «ridicule, qui fait honte» = «embarrassant», outro sentido real de gênant que a 2ª frase («si gênante posture») não exclui."
+  },
+  {
+   "id": "v-torchon",
+   "action": "fix",
+   "set": {
+    "options": [
+     "mouchoir de fine batiste brodée",
+     "tablier de toile noué à la taille",
+     "drap de lit usé jusqu'à la corde",
+     "linge grossier pour essuyer"
+    ],
+    "answers": [
+     "linge grossier pour essuyer"
+    ]
+   },
+   "why": "A certa (41) era muito mais longa que os distratores (15–24); e na 3ª frase o torchon serve de touca, não «pour essuyer la vaisselle»."
+  },
+  {
+   "id": "v-guide",
+   "action": "fix",
+   "set": {
+    "options": [
+     "couverture posée sur le dos d'un cheval",
+     "courroie qui attache la selle",
+     "touffe de crins de la queue",
+     "lanière pour diriger un cheval attelé"
+    ],
+    "answers": [
+     "lanière pour diriger un cheval attelé"
+    ]
+   },
+   "why": "Encurtada a certa, que era a mais longa."
+  },
+  {
+   "id": "v-consomme",
+   "action": "fix",
+   "set": {
+    "options": [
+     "qui a beaucoup souffert de la vie",
+     "qui se lasse vite de toute chose",
+     "qui débute à peine dans son art",
+     "accompli, parfait en son genre"
+    ],
+    "answers": [
+     "accompli, parfait en son genre"
+    ]
+   },
+   "why": "A certa (35) era o dobro dos distratores (17–23)."
+  },
+  {
+   "id": "v-nullement",
+   "action": "fix",
+   "set": {
+    "options": [
+     "pas encore, du moins pour l'instant",
+     "pas toujours, seulement parfois",
+     "pas seulement, pas uniquement",
+     "en aucune façon, absolument pas"
+    ],
+    "answers": [
+     "en aucune façon, absolument pas"
+    ]
+   },
+   "why": "Equilíbrio de tamanho (a certa era a mais curta por larga margem)."
+  },
+  {
+   "id": "v-repit",
+   "action": "fix",
+   "set": {
+    "options": [
+     "pause dans une épreuve pénible",
+     "accès soudain d'angoisse et de fièvre",
+     "signe certain que tout empire",
+     "moment de grande agitation"
+    ],
+    "answers": [
+     "pause dans une épreuve pénible"
+    ]
+   },
+   "why": "Equilíbrio de tamanho (a certa era a mais curta)."
+  },
+  {
+   "id": "v-gravir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "monter avec effort",
+     "redescendre vite",
+     "longer sans s'arrêter",
+     "contourner par le côté"
+    ],
+    "answers": [
+     "monter avec effort"
+    ]
+   },
+   "why": "Equilíbrio de tamanho (a certa era a mais curta)."
+  }
+ ]
+}

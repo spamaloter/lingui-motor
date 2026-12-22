@@ -1,0 +1,548 @@
+{
+ "lang": "it",
+ "topics": [
+  {
+   "id": "accenti-doppie",
+   "label": "Doppie e accenti"
+  },
+  {
+   "id": "comparativi",
+   "label": "Comparativi e superlativi"
+  },
+  {
+   "id": "alterati",
+   "label": "Diminutivi e accrescitivi"
+  }
+ ],
+ "questions": [
+  {
+   "id": "accenti-doppie-01",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Ho una ___ terribile: mi porti un bicchiere d'acqua?",
+   "options": [
+    "sete",
+    "sette",
+    "sede"
+   ],
+   "answers": [
+    "sete"
+   ],
+   "explanation": "La sete è la voglia di bere (in portoghese «sede»). Sette, con due t, è il numero 7; in italiano la sede è l'ufficio centrale di un'azienda."
+  },
+  {
+   "id": "accenti-doppie-02",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Mio nono compie novant'anni e fa una festa con tutti i nipoti.",
+   "options": [
+    "nono",
+    "compie",
+    "nipoti"
+   ],
+   "answers": [
+    "nono"
+   ],
+   "explanation": "Il padre di tuo padre è il nonno, con due n. Nono, con una n, è il numero ordinale: il nono piano. Nipoti è giusto: vuol dire anche «netos»."
+  },
+  {
+   "id": "accenti-doppie-03",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Fa freddo: mettiti il ___ prima di uscire.",
+   "options": [
+    "capello",
+    "cappello",
+    "capelo"
+   ],
+   "answers": [
+    "cappello"
+   ],
+   "explanation": "Il cappello, con due p, si mette in testa. Un capello, con una p, è un solo pelo della testa (i capelli). La doppia cambia la parola."
+  },
+  {
+   "id": "accenti-doppie-04",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Dopo pranzo i bambini giocano a pala sulla spiaggia.",
+   "options": [
+    "Dopo pranzo",
+    "giocano",
+    "a pala",
+    "sulla spiaggia"
+   ],
+   "answers": [
+    "a pala"
+   ],
+   "explanation": "Si dice giocare a palla, con due l: la palla è la «bola». La pala, con una l, serve per scavare (anche nella sabbia, ma non ci si gioca «a pala»)."
+  },
+  {
+   "id": "accenti-doppie-05",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Il bambino non vuole la papa: vuole solo il gelato.",
+   "options": [
+    "Il bambino",
+    "la papa",
+    "il gelato"
+   ],
+   "answers": [
+    "la papa"
+   ],
+   "explanation": "Il cibo morbido per i bambini è la pappa, con due p. Il Papa, con una p, è il capo della Chiesa; papà, con l'accento, è il padre."
+  },
+  {
+   "id": "accenti-doppie-06",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Il treno per Firenze ___ (essere) in ritardo di venti minuti.",
+   "answers": [
+    "è"
+   ],
+   "explanation": "È, verbo essere, ha l'accento grave: è, non é come in portoghese. Senza accento, e è la congiunzione: io e te."
+  },
+  {
+   "id": "accenti-doppie-07",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Il farmacista mi ___ (dare) sempre buoni consigli.",
+   "answers": [
+    "dà"
+   ],
+   "explanation": "Dà (verbo dare: lui dà) ha l'accento grave per distinguerlo dalla preposizione da: vengo da Roma."
+  },
+  {
+   "id": "accenti-doppie-08",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "«Hai visto le mie chiavi?» «Sono ___, sul tavolo vicino alla porta.»",
+   "options": [
+    "la",
+    "là",
+    "lá"
+   ],
+   "answers": [
+    "là"
+   ],
+   "explanation": "Là (avverbio di luogo, come «lá») ha l'accento grave, come lì. Senza accento, la è un articolo (la porta); lá, con l'accento acuto, non esiste in italiano."
+  },
+  {
+   "id": "accenti-doppie-09",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "«Vieni anche tu al concerto?» «___, certo!»",
+   "options": [
+    "Si",
+    "Sì",
+    "Sí"
+   ],
+   "answers": [
+    "Sì"
+   ],
+   "explanation": "Sì, la risposta («sim»), ha l'accento grave. Si senza accento è un pronome: si chiama Marco. Sí, con l'accento acuto, è spagnolo."
+  },
+  {
+   "id": "accenti-doppie-10",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Non mangio ___ carne né pesce: sono vegetariana.",
+   "options": [
+    "ne",
+    "né",
+    "nè"
+   ],
+   "answers": [
+    "né"
+   ],
+   "explanation": "Né… né («nem… nem») ha l'accento acuto, come perché: nè è sbagliato. Ne senza accento è un pronome: ne voglio due."
+  },
+  {
+   "id": "accenti-doppie-11",
+   "topic": "accenti-doppie",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Scusi, qual'è il binario del treno per Napoli?",
+   "options": [
+    "Scusi",
+    "qual'è",
+    "il binario"
+   ],
+   "answers": [
+    "qual'è"
+   ],
+   "explanation": "Si scrive qual è, senza apostrofo. La forma qual esiste anche da sola, quindi non manca nessuna vocale e l'apostrofo non serve."
+  },
+  {
+   "id": "accenti-doppie-12",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Mi metti un ___ di zucchero nel caffè, per favore?",
+   "options": [
+    "po'",
+    "pò",
+    "po"
+   ],
+   "answers": [
+    "po'"
+   ],
+   "explanation": "Po' è poco senza l'ultima sillaba: per questo si scrive con l'apostrofo. Pò, con l'accento, è sbagliato."
+  },
+  {
+   "id": "accenti-doppie-13",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "transforma",
+   "instruction": "Scrivi gli accenti che mancano.",
+   "prompt": "Perche questa citta e cosi cara in agosto?",
+   "answers": [
+    "Perché questa città è così cara in agosto?"
+   ],
+   "explanation": "Città, così e perché finiscono con la vocale tonica, quindi l'accento si scrive: grave su città e così, acuto su perché. È (verbo) ha l'accento per non confonderlo con e (congiunzione)."
+  },
+  {
+   "id": "accenti-doppie-14",
+   "topic": "accenti-doppie",
+   "level": "A2",
+   "type": "transforma",
+   "instruction": "Scrivi gli accenti che mancano.",
+   "prompt": "Oggi Luca non puo venire, ha piu lavoro del solito.",
+   "answers": [
+    "Oggi Luca non può venire, ha più lavoro del solito."
+   ],
+   "explanation": "Può e più finiscono con la vocale tonica, quindi hanno l'accento grave. Le altre parole non ne hanno bisogno."
+  },
+  {
+   "id": "comparativi-01",
+   "topic": "comparativi",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Marco è più alto ___ suo fratello.",
+   "answers": [
+    "di"
+   ],
+   "explanation": "Davanti a un nome o a un pronome il secondo termine si introduce con di: più alto di suo fratello. In portoghese «mais alto que», ma in italiano qui non si usa che."
+  },
+  {
+   "id": "comparativi-02",
+   "topic": "comparativi",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Mia sorella è più giovane ___ (io): ha solo vent'anni.",
+   "answers": [
+    "di me"
+   ],
+   "explanation": "Dopo di si usa il pronome me, te, lui, lei: più giovane di me. «Di io» non esiste; in portoghese si dice «que eu»."
+  },
+  {
+   "id": "comparativi-03",
+   "topic": "comparativi",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Questo albergo è più elegante ___ comodo.",
+   "options": [
+    "di",
+    "che",
+    "del",
+    "come"
+   ],
+   "answers": [
+    "che"
+   ],
+   "explanation": "Quando confronti due aggettivi della stessa cosa (l'albergo è elegante e comodo), si usa che, non di."
+  },
+  {
+   "id": "comparativi-04",
+   "topic": "comparativi",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Per me è più facile capire l'italiano di parlarlo.",
+   "options": [
+    "più facile",
+    "capire",
+    "di parlarlo"
+   ],
+   "answers": [
+    "di parlarlo"
+   ],
+   "explanation": "Con due verbi (capire, parlare) si usa che: più facile capire l'italiano che parlarlo. Di va davanti a un nome o a un pronome."
+  },
+  {
+   "id": "comparativi-05",
+   "topic": "comparativi",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Il treno è tanto comodo che la macchina, ma costa di più.",
+   "options": [
+    "tanto comodo",
+    "che",
+    "costa di più"
+   ],
+   "answers": [
+    "che"
+   ],
+   "explanation": "Per dire che due cose sono uguali si usa tanto… quanto o così… come: tanto comodo quanto la macchina. Spesso basta comodo quanto (o come) la macchina."
+  },
+  {
+   "id": "comparativi-06",
+   "topic": "comparativi",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "In albergo c'era troppo rumore: abbiamo chiesto una camera ___ e ci hanno dato quella con vista sul mare.",
+   "options": [
+    "migliore",
+    "meglio",
+    "più meglio"
+   ],
+   "answers": [
+    "migliore"
+   ],
+   "explanation": "Migliore è un aggettivo: va con un nome (una camera migliore). Meglio è un avverbio: va con un verbo (qui si dorme meglio). In portoghese «melhor» serve per tutti e due."
+  },
+  {
+   "id": "comparativi-07",
+   "topic": "comparativi",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Oggi sto ___ di ieri: la febbre è passata.",
+   "answers": [
+    "meglio"
+   ],
+   "explanation": "Con un verbo (stare, mangiare, dormire) si usa meglio, il comparativo di bene. Migliore va solo con un nome."
+  },
+  {
+   "id": "comparativi-08",
+   "topic": "comparativi",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Con questi occhiali vedo ___ di prima: devo cambiarli.",
+   "options": [
+    "peggio",
+    "peggiore",
+    "più cattivo"
+   ],
+   "answers": [
+    "peggio"
+   ],
+   "explanation": "Vedere è un verbo, quindi serve l'avverbio peggio, il comparativo di male. Peggiore è un aggettivo e va con un nome: una vista peggiore. In portoghese «pior» serve per tutti e due."
+  },
+  {
+   "id": "comparativi-09",
+   "topic": "comparativi",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "«Hai dormito bene?» «Sì, stanotte ho dormito migliore del solito.»",
+   "options": [
+    "Hai dormito bene",
+    "stanotte",
+    "migliore"
+   ],
+   "answers": [
+    "migliore"
+   ],
+   "explanation": "Dormire è un verbo, quindi serve l'avverbio: ho dormito meglio del solito. Migliore va con un nome: un letto migliore."
+  },
+  {
+   "id": "comparativi-10",
+   "topic": "comparativi",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Questo gelato al pistacchio è molto ottimo.",
+   "options": [
+    "Questo gelato",
+    "al pistacchio",
+    "molto"
+   ],
+   "answers": [
+    "molto"
+   ],
+   "explanation": "Ottimo vuol già dire molto buono, quindi non si mette molto davanti: è ottimo, o buonissimo. In portoghese si sente «muito ótimo», in italiano è un errore."
+  },
+  {
+   "id": "comparativi-11",
+   "topic": "comparativi",
+   "level": "B1",
+   "type": "transforma",
+   "instruction": "Usa il superlativo in -issimo al posto di «molto».",
+   "prompt": "Dopo il viaggio ero molto stanca.",
+   "answers": [
+    "Dopo il viaggio ero stanchissima."
+   ],
+   "explanation": "Stanca → stanchissima: si aggiunge h per tenere il suono duro della c. Lo stesso con ricco → ricchissimo e lungo → lunghissimo."
+  },
+  {
+   "id": "comparativi-12",
+   "topic": "comparativi",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Secondo me, questa è la ___ pizzeria di Napoli.",
+   "options": [
+    "migliore",
+    "meglio",
+    "più migliore"
+   ],
+   "answers": [
+    "migliore"
+   ],
+   "explanation": "Il superlativo di buono è il migliore: la migliore pizzeria. Meglio va con un verbo; più migliore è sbagliato, perché migliore contiene già il «più»."
+  },
+  {
+   "id": "alterati-01",
+   "topic": "alterati",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Ho la febbre a 39 e mal di testa: che ___!",
+   "options": [
+    "febbrone",
+    "febbrona",
+    "febbretta"
+   ],
+   "answers": [
+    "febbrone"
+   ],
+   "explanation": "-one indica una cosa grande, e il nome femminile di solito diventa maschile: la febbre → il febbrone. La febbretta è una febbre leggera, non a 39."
+  },
+  {
+   "id": "alterati-02",
+   "topic": "alterati",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Che ___ (tempo, con il suffisso negativo) oggi! Piove da stamattina e tira un vento freddo.",
+   "answers": [
+    "tempaccio"
+   ],
+   "explanation": "-accio aggiunge un'idea negativa: tempaccio = brutto tempo. Il portoghese «tempão» non c'entra: «tanto tempo» in italiano si dice un sacco di tempo."
+  },
+  {
+   "id": "alterati-03",
+   "topic": "alterati",
+   "level": "B1",
+   "type": "transforma",
+   "instruction": "Sostituisci «grande scatola» con l'accrescitivo in -one.",
+   "prompt": "Sul tavolo c'è una grande scatola.",
+   "answers": [
+    "Sul tavolo c'è uno scatolone."
+   ],
+   "explanation": "La scatola → lo scatolone: con -one il nome diventa maschile, e davanti a s + consonante l'articolo è uno."
+  },
+  {
+   "id": "alterati-04",
+   "topic": "alterati",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Abbiamo affittato una ___ in campagna: piccola, con le finestre azzurre e i fiori.",
+   "options": [
+    "casetta",
+    "casaccia",
+    "casino"
+   ],
+   "answers": [
+    "casetta"
+   ],
+   "explanation": "-etto indica una cosa piccola e carina: casetta. La casaccia è una casa brutta. E il casino non è una piccola casa: è una grande confusione (che casino!)."
+  },
+  {
+   "id": "alterati-05",
+   "topic": "alterati",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Per girare Roma a piedi metto le scarpe con il ___, non quelle con il tacco alto.",
+   "options": [
+    "tacchetto",
+    "tacchino",
+    "taccone"
+   ],
+   "answers": [
+    "tacchetto"
+   ],
+   "explanation": "Un tacco piccolo è un tacchetto. Il tacchino non è un piccolo tacco: è un animale (in portoghese «peru»). È un falso alterato."
+  },
+  {
+   "id": "alterati-06",
+   "topic": "alterati",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "«Attenti ai bambini, qui c'è un burrone!» Il burrone è ___.",
+   "options": [
+    "una valle stretta e profonda",
+    "un grosso pezzo di burro",
+    "un asino grande"
+   ],
+   "answers": [
+    "una valle stretta e profonda"
+   ],
+   "explanation": "Burrone sembra l'accrescitivo di burro, ma non lo è: è un precipizio. E attenzione: il burro italiano è la «manteiga», non l'asino come in portoghese. Parole così si chiamano falsi alterati."
+  },
+  {
+   "id": "alterati-07",
+   "topic": "alterati",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Per mia nipote di tre anni ho comprato un cavalletto di legno con le ruote.",
+   "options": [
+    "mia nipote",
+    "cavalletto",
+    "con le ruote"
+   ],
+   "answers": [
+    "cavalletto"
+   ],
+   "explanation": "Un piccolo cavallo, anche giocattolo, è un cavallino. Il cavalletto è un'altra cosa: il supporto a tre gambe per la macchina fotografica o per il quadro del pittore."
+  },
+  {
+   "id": "alterati-08",
+   "topic": "alterati",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Vorrei ancora un ___ (poco, diminutivo) di pane, per favore.",
+   "answers": [
+    "pochino",
+    "pochettino",
+    "pochetto"
+   ],
+   "explanation": "Poco → pochino: si aggiunge h per tenere il suono duro della c. Un pochino è più gentile di un po'."
+  },
+  {
+   "id": "alterati-09",
+   "topic": "alterati",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Quando si arrabbia al volante, mio padre dice un sacco di ___, anche davanti ai bambini.",
+   "options": [
+    "parolacce",
+    "paroloni",
+    "parolette"
+   ],
+   "answers": [
+    "parolacce"
+   ],
+   "explanation": "La parola volgare è la parolaccia: -accio indica una cosa brutta. In portoghese si dice «palavrão», ma il parolone in italiano è una parola difficile ed elegante."
+  },
+  {
+   "id": "alterati-10",
+   "topic": "alterati",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Che bel ragazzaccio tuo figlio: è sempre così gentile con tutti!",
+   "options": [
+    "bel",
+    "ragazzaccio",
+    "così gentile"
+   ],
+   "answers": [
+    "ragazzaccio"
+   ],
+   "explanation": "-accio è negativo: un ragazzaccio è un ragazzo maleducato o che fa danni. Per un complimento si dice un bel ragazzo, o un bel ragazzino se è piccolo."
+  }
+ ]
+}

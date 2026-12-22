@@ -1,0 +1,984 @@
+# Tabelas das regras («Vedi la regola»). Lidas por tools/tabelle.mjs.
+# ## id | título            → começa uma tabela
+# = | col | col             → cabeçalho (a 1ª coluna é o nome da linha)
+# célula | célula           → linha; *x* sai em negrito
+# > texto                   → nota embaixo
+# @ regra: tabela.c2.r3 ... → liga tabelas a uma regra; .cN/.rN destaca coluna/linha (a 1ª coluna não conta);
+#                             -forma no fim: a tabela substitui o «Come si forma»
+
+## pronomi | Tutti i pronomi
+= soggetto | diretto: chi? che cosa? | indiretto: a chi? | riflessivo | dopo con, per, di…
+io | mi | mi | mi | me
+tu | ti | ti | ti | te
+lui | lo | gli | si | lui
+lei | la | le | si | lei
+Lei (cortesia) | La | Le | si | Lei
+noi | ci | ci | ci | noi
+voi | vi | vi | vi | voi
+loro (maschile) | li | gli | si | loro
+loro (femminile) | le | gli | si | loro
+> Mi vede. Mi scrive. Mi alzo. Viene con me. Davanti a lo, la, li, le, ne: mi → me, ti → te (me lo dai?).
+
+## combinati | Due pronomi insieme
+= | lo | la | li | le | ne
+mi | me lo | me la | me li | me le | me ne
+ti | te lo | te la | te li | te le | te ne
+gli, le, Le | glielo | gliela | glieli | gliele | gliene
+ci | ce lo | ce la | ce li | ce le | ce ne
+vi | ve lo | ve la | ve li | ve le | ve ne
+si | se lo | se la | se li | se le | se ne
+> Prima la persona, poi la cosa: me lo dai = lo dai a me. «Glielo» vuol dire lo + a lui, a lei, a Lei o a loro.
+
+## posizione | Dove va il pronome
+= | un pronome | due pronomi
+verbo normale | *lo* vedo | *te lo* dico
+volere, potere, dovere + infinito | *lo* voglio vedere = voglio veder*lo* | *te lo* devo dire = devo dir*telo*
+infinito da solo | senza veder*lo* | senza dir*telo*
+imperativo, tu | guarda*lo*! | dim*melo*!
+imperativo negativo, tu | non guardar*lo*! | non dir*melo*!
+imperativo, Lei | *lo* guardi! | *me lo* dica!
+
+## articoli | Il, lo, la, l'
+= | singolare | plurale | esempio
+maschile + consonante | il | i | il treno, i treni
+maschile + s e consonante, z, gn, ps, y | lo | gli | lo zaino, gli zaini
+maschile + vocale | l' | gli | l'amico, gli amici
+femminile + consonante | la | le | la camera, le camere
+femminile + vocale | l' | le | l'amica, le amiche
+
+## articoli-un | Un, uno, una, un'
+= | articolo | esempio
+maschile + consonante o vocale | un | un treno, un amico
+maschile + s e consonante, z, gn, ps, y | uno | uno zaino, uno scontrino
+femminile + consonante | una | una camera, una stazione
+femminile + vocale | un' | un'amica, un'agenzia
+
+## plurale | Il plurale regolare
+= | singolare | plurale | esempio
+maschile | -o | -i | il treno, i treni
+femminile | -a | -e | la camera, le camere
+maschile e femminile | -e | -i | la chiave, le chiavi
+-ista, uomo | -ista | -isti | il turista, i turisti
+-ista, donna | -ista | -iste | la turista, le turiste
+
+## plurale-cg | Plurale con c e g
+= | plurale | esempio
+-ca, -ga (femminile) | -che, -ghe | la banca, le banche; la riga, le righe
+-co, accento sulla penultima (PAR-co) | di solito -chi | il parco, i parchi
+-co, accento sulla terzultima (ME-di-co) | di solito -ci | il medico, i medici
+-go | di solito -ghi | il lago, i laghi
+> Eccezioni: amico → amici, greco → greci, psicologo → psicologi.
+
+## plurale-fisso | Non cambiano mai
+= | singolare | plurale
+accento finale | il caffè, la città | i caffè, le città
+parole straniere | il film, il bar | i film, i bar
+parole accorciate | la foto, la moto, la radio | le foto, le moto, le radio
+una sola sillaba | il re | i re
+
+## plurale-irregolare | Plurali da imparare
+= singolare | plurale
+l'uomo | gli uomini
+la mano | le mani
+il dito | le dita
+il braccio | le braccia
+il ginocchio | le ginocchia
+il labbro | le labbra
+l'uovo | le uova
+il paio | le paia
+
+## genere | Maschile o femminile?
+= italiano | portoghese
+*il* fiore | a flor
+*il* colore | a cor
+*il* dolore | a dor
+*il* ponte | a ponte
+*il* viaggio | a viagem
+*il* messaggio | a mensagem
+*il* paesaggio | a paisagem
+*la* fine | o fim
+
+## essere-avere | Presente: essere e avere
+= | essere | avere
+io | sono | ho
+tu | sei | hai
+lui, lei, Lei | è | ha
+noi | siamo | abbiamo
+voi | siete | avete
+loro | sono | hanno
+
+## ce | C'è o è?
+= | una cosa | più cose
+esiste, si trova qui | *c'è* un bar | *ci sono* due bar
+com'è, dov'è | il bar *è* chiuso, *è* in centro | i bar *sono* chiusi, *sono* in centro
+
+## avere-fame | Avere, dove il portoghese dice «estar com»
+= italiano | portoghese
+ho fame, ho sete | estou com fome, com sede
+ho freddo, ho caldo | estou com frio, com calor
+ho sonno | estou com sono
+ho fretta | estou com pressa
+ho paura | estou com medo
+ho voglia di uscire | estou com vontade de sair
+ho bisogno di aiuto | preciso de ajuda
+ho ragione | tenho razão
+
+## presente | Presente regolare
+= | parlare | prendere | dormire | capire
+io | parl*o* | prend*o* | dorm*o* | cap*isco*
+tu | parl*i* | prend*i* | dorm*i* | cap*isci*
+lui, lei, Lei | parl*a* | prend*e* | dorm*e* | cap*isce*
+noi | parl*iamo* | prend*iamo* | dorm*iamo* | cap*iamo*
+voi | parl*ate* | prend*ete* | dorm*ite* | cap*ite*
+loro | parl*ano* | prend*ono* | dorm*ono* | cap*iscono*
+
+## presente-h | Presente: cercare, pagare, mangiare
+= | cercare | pagare | mangiare
+io | cerco | pago | mangio
+tu | cerc*hi* | pag*hi* | mang*i*
+lui, lei, Lei | cerca | paga | mangia
+noi | cerc*hiamo* | pag*hiamo* | mang*iamo*
+voi | cercate | pagate | mangiate
+loro | cercano | pagano | mangiano
+
+## movimento-1 | Andare, venire, uscire
+= | andare | venire | uscire
+io | vado | vengo | esco
+tu | vai | vieni | esci
+lui, lei, Lei | va | viene | esce
+noi | andiamo | veniamo | usciamo
+voi | andate | venite | uscite
+loro | vanno | vengono | escono
+
+## movimento-2 | Salire, rimanere
+= | salire | rimanere
+io | salgo | rimango
+tu | sali | rimani
+lui, lei, Lei | sale | rimane
+noi | saliamo | rimaniamo
+voi | salite | rimanete
+loro | salgono | rimangono
+
+## fare-1 | Fare, dire, dare, stare
+= | fare | dire | dare | stare
+io | faccio | dico | do | sto
+tu | fai | dici | dai | stai
+lui, lei, Lei | fa | dice | dà | sta
+noi | facciamo | diciamo | diamo | stiamo
+voi | fate | dite | date | state
+loro | fanno | dicono | danno | stanno
+
+## fare-2 | Bere, tenere, scegliere
+= | bere | tenere | scegliere
+io | bevo | tengo | scelgo
+tu | bevi | tieni | scegli
+lui, lei, Lei | beve | tiene | sceglie
+noi | beviamo | teniamo | scegliamo
+voi | bevete | tenete | scegliete
+loro | bevono | tengono | scelgono
+
+## modali | Potere, volere, dovere
+= | potere | volere | dovere
+io | posso | voglio | devo
+tu | puoi | vuoi | devi
+lui, lei, Lei | può | vuole | deve
+noi | possiamo | vogliamo | dobbiamo
+voi | potete | volete | dovete
+loro | possono | vogliono | devono
+
+## sapere | Sapere e conoscere
+= | sapere | conoscere
+io | so | conosco
+tu | sai | conosci
+lui, lei, Lei | sa | conosce
+noi | sappiamo | conosciamo
+voi | sapete | conoscete
+loro | sanno | conoscono
+> Sapere: un'informazione, o saper fare una cosa (so nuotare). Conoscere: una persona, un posto (conosco Anna).
+
+## luoghi-paesi | Città, paesi, regioni
+= | preposizione | esempio
+città | a | a Roma, a Milano
+paese | in | in Italia, in Brasile
+regione | in | in Toscana, in Sicilia
+paese al plurale | negli, nelle | negli Stati Uniti, nelle Filippine
+con un'altra parola | nel, nell', nella… | nell'Italia del Sud
+
+## luoghi | A, in, al, da: i posti
+= | posti
+a | a casa, a scuola, a letto, a teatro
+in | in ufficio, in centro, in banca, in farmacia, in montagna
+al, alla, all' | al bar, al cinema, al mare, alla stazione, all'aeroporto
+da + persona | da Marco, dal medico, dalla nonna
+
+## mezzi | Come si viaggia
+= | esempio
+in | in treno, in macchina, in aereo, in autobus, in metro, in bicicletta
+a | a piedi
+con + articolo | con il treno delle otto, con la macchina di Anna
+
+## tempo-fra | Fra, fa, da
+= | che cosa vuol dire | esempio
+fra un'ora | nel futuro: manca un'ora | Il treno parte fra un'ora.
+un'ora fa | nel passato: è finito | Il treno è partito un'ora fa.
+da un'ora | è cominciato e continua ancora | Aspetto il treno da un'ora.
+
+## reggenza | Preposizioni diverse dal portoghese
+= italiano | portoghese
+telefonare *a* Marco | ligar para o Marco
+chiedere *a* Marco | perguntar, pedir para o Marco
+aspettare Marco | esperar (por) Marco
+innamorarsi *di* Marco | apaixonar-se por Marco
+partire *per* Roma | partir para Roma
+
+## verbo-a-di | Verbo + infinito
+= | verbi
+con a | cominciare a, continuare a, riuscire a, provare a, imparare a, aiutare a, andare a
+con di | finire di, smettere di, decidere di, cercare di, sperare di, dimenticare di
+senza niente | volere, potere, dovere, sapere, preferire
+
+## pensare | A, di, da: verbi da imparare
+= | esempio
+pensare a: avere in mente | Penso spesso a te.
+pensare di: avere un piano o un'opinione | Penso di partire domani. Che ne pensi?
+essere di: la città d'origine | Sono di San Paolo.
+venire da: da dove si arriva | Vengo dal Brasile.
+
+## articolate | Preposizione + articolo
+= | di | a | da | in | su
+il | del | al | dal | nel | sul
+lo | dello | allo | dallo | nello | sullo
+l' | dell' | all' | dall' | nell' | sull'
+la | della | alla | dalla | nella | sulla
+i | dei | ai | dai | nei | sui
+gli | degli | agli | dagli | negli | sugli
+le | delle | alle | dalle | nelle | sulle
+> Con e per restano separati: con il, con la; per il, per la.
+
+## partitivo | Del, dello, della…: una parte
+= | articolo | esempio
+il pane | del | del pane
+lo zucchero | dello | dello zucchero
+l'olio | dell' | dell'olio
+la frutta | della | della frutta
+i pomodori | dei | dei pomodori
+gli spinaci | degli | degli spinaci
+le mele | delle | delle mele
+
+## qualche | Quantità non precisa
+= | il nome va al | esempio
+qualche | singolare | qualche amico, qualche amica
+alcuni | maschile plurale | alcuni amici
+alcune | femminile plurale | alcune amiche
+un po' di | singolare o plurale | un po' di pane, un po' di olive
+
+## nessuno | Nessun + singolare
+= | come l'articolo | esempio
+nessun | un | non ho nessun biglietto
+nessuno | uno | non ho nessuno zaino
+nessuna | una | non ho nessuna idea
+nessun' | un' | non ho nessun'altra idea
+
+## negazione | Non + un'altra parola negativa
+= | esempio
+non… mai | Non bevo mai il caffè.
+non… niente (nulla) | Non vedo niente.
+non… nessuno | Non conosco nessuno.
+non… più | Non fumo più.
+non… ancora | Non è ancora arrivato.
+non… neanche (nemmeno) | Non ho neanche un euro.
+> Se nessuno o niente vengono prima del verbo, «non» sparisce: Nessuno è venuto.
+
+## possessivi | Tutti i possessivi
+= | maschile singolare | femminile singolare | maschile plurale | femminile plurale
+io | il mio | la mia | i miei | le mie
+tu | il tuo | la tua | i tuoi | le tue
+lui, lei, Lei | il suo | la sua | i suoi | le sue
+noi | il nostro | la nostra | i nostri | le nostre
+voi | il vostro | la vostra | i vostri | le vostre
+loro | il loro | la loro | i loro | le loro
+> La forma segue la cosa, non la persona: la macchina di Marco → la sua macchina. Con il Lei si scrive spesso con la maiuscola: il Suo nome.
+
+## famiglia | Con o senza articolo?
+= | un parente solo | più parenti
+io | mio fratello, mia sorella | i miei fratelli, le mie sorelle
+lui, lei | suo zio, sua zia | i suoi zii, le sue zie
+loro (sempre con l'articolo) | il loro fratello | i loro fratelli
+> Con un aggettivo o un diminutivo torna l'articolo: il mio fratellino, la mia cara zia.
+
+## riflessivo | Alzarsi: presente e passato
+= | presente | passato prossimo
+io | *mi* alzo | *mi* sono alzato/a
+tu | *ti* alzi | *ti* sei alzato/a
+lui, lei, Lei | *si* alza | *si* è alzato/a
+noi | *ci* alziamo | *ci* siamo alzati/e
+voi | *vi* alzate | *vi* siete alzati/e
+loro | *si* alzano | *si* sono alzati/e
+
+## tu-lei | Tu, Lei, voi
+= tu: un amico | Lei: una persona che non conosci | voi: più persone
+scusa | scusi | scusate
+come ti chiami? | come si chiama? | come vi chiamate?
+di dove sei? | di dov'è? | di dove siete?
+mi puoi aiutare? | mi può aiutare? | mi potete aiutare?
+ti ringrazio | La ringrazio | vi ringrazio
+il tuo nome | il Suo nome | i vostri nomi
+
+## quale-quanto | Quale e quanto
+= | singolare | plurale
+quale, maschile | quale treno? | quali treni?
+quale, femminile | quale strada? | quali strade?
+quanto, maschile | quanto pane? | quanti giorni?
+quanto, femminile | quanta acqua? | quante ore?
+> Qual è, senza apostrofo.
+
+## domande | Le parole per chiedere
+= | si chiede | esempio
+chi | una persona | Chi viene?
+che cosa, cosa, che | una cosa | Che cosa vuoi?
+dove | un posto | Dove vai?
+quando | un momento | Quando parti?
+come | il modo | Come stai?
+perché | la causa | Perché ridi?
+come mai | la causa, con sorpresa | Come mai sei qui?
+
+## domande-prep | La preposizione va davanti
+= | esempio
+di + dove | Di dove sei?
+da + dove | Da dove vieni?
+a + che ora | A che ora parte?
+da + quanto tempo | Da quanto tempo studi?
+con + chi | Con chi parli?
+a + chi | A chi scrivi?
+
+## numeri | I numeri che ingannano
+= | con uno | con tre | con otto
+20 venti | ventuno | ventitré | ventotto
+30 trenta | trentuno | trentatré | trentotto
+40 quaranta | quarantuno | quarantatré | quarantotto
+50 cinquanta | cinquantuno | cinquantatré | cinquantotto
+> cento, duecento, trecento; ma mille, duemila, tremila.
+
+## ore | L'ora
+= | Che ore sono? | A che ora?
+1:00 | È l'una | all'una
+3:00 | Sono le tre | alle tre
+3:15 | Sono le tre e un quarto | alle tre e un quarto
+3:30 | Sono le tre e mezza | alle tre e mezza
+3:50 | Sono le quattro meno dieci | alle quattro meno dieci
+12:00 | È mezzogiorno | a mezzogiorno
+0:00 | È mezzanotte | a mezzanotte
+
+## date | Le date
+= | esempio
+primo giorno del mese | il primo maggio
+altri giorni | il due maggio, il cinque maggio
+anno | nel 2026
+mese | a maggio, in maggio
+ogni settimana | il lunedì studio
+questa settimana | lunedì parto
+
+## piacere | Piacere: a chi piace?
+= | una cosa, un'azione | più cose
+a me | *mi* piace | *mi* piacciono
+a te | *ti* piace | *ti* piacciono
+a lui | *gli* piace | *gli* piacciono
+a lei | *le* piace | *le* piacciono
+a Lei | *Le* piace | *Le* piacciono
+a noi | *ci* piace | *ci* piacciono
+a voi | *vi* piace | *vi* piacciono
+a loro | *gli* piace | *gli* piacciono
+> Mi piace il mare. Mi piace viaggiare. Mi piacciono i musei. Con un nome: a Marco piace il mare.
+
+## piacere-passato | Mi è piaciuto…
+= | singolare | plurale
+maschile | mi *è* piaciut*o* il film | mi *sono* piaciut*i* i film
+femminile | mi *è* piaciut*a* la città | mi *sono* piaciut*e* le città
+
+## come-piacere | Verbi come «piacere»
+= | una cosa | più cose
+servire | mi serve una penna | mi servono due penne
+mancare | mi manca il Brasile | mi mancano gli amici
+bastare | mi basta un caffè | mi bastano due euro
+sembrare | mi sembra facile | mi sembrano facili
+
+## passato-prossimo | Passato prossimo
+= | con avere: mangiare | con essere: andare
+io | ho mangiato | sono andat*o/a*
+tu | hai mangiato | sei andat*o/a*
+lui, lei, Lei | ha mangiato | è andat*o/a*
+noi | abbiamo mangiato | siamo andat*i/e*
+voi | avete mangiato | siete andat*i/e*
+loro | hanno mangiato | sono andat*i/e*
+
+## participi-regolari | Il participio regolare
+= | participio | esempio
+-are | -ato | mangiare → mangiato
+-ere | -uto | vendere → venduto
+-ire | -ito | dormire → dormito
+
+## accordo-essere | Con essere il participio cambia
+= | singolare | plurale
+maschile | Luca è partit*o* | i ragazzi sono partit*i*
+femminile | Anna è partit*a* | le ragazze sono partit*e*
+> Un gruppo misto va al maschile: Luca e Anna sono partiti.
+
+## accordo-pronome | Con avere e lo, la, li, le prima
+= | singolare | plurale
+maschile | il film? l'ho vist*o* | i film? li ho vist*i*
+femminile | la mostra? l'ho vist*a* | le mostre? le ho vist*e*
+> Senza il pronome prima, il participio non cambia: ho visto la mostra.
+
+## participi | Participi irregolari
+= infinito | participio | infinito | participio
+aprire | aperto | mettere | messo
+bere | bevuto | morire | morto
+chiedere | chiesto | nascere | nato
+chiudere | chiuso | perdere | perso
+correre | corso | prendere | preso
+decidere | deciso | rimanere | rimasto
+dire | detto | rispondere | risposto
+essere, stare | stato | scegliere | scelto
+fare | fatto | scrivere | scritto
+leggere | letto | vedere | visto
+offrire | offerto | venire | venuto
+
+## ausiliari | Essere o avere?
+= | verbi | esempio
+essere: movimento | andare, venire, partire, arrivare, tornare, uscire, entrare | sono partita
+essere: stato e cambiamento | essere, stare, restare, nascere, morire, diventare | è nato
+essere: riflessivi | alzarsi, vestirsi, lavarsi | mi sono alzato
+essere: verbi come piacere | piacere, costare, durare, succedere, sembrare | è costato poco
+avere: con un oggetto | mangiare, vedere, comprare, leggere | ho visto un film
+avere: anche questi | dormire, lavorare, camminare, viaggiare, nuotare | ho camminato
+
+## ausiliare-doppio | Lo stesso verbo, due ausiliari
+= | avere: con oggetto | essere: senza oggetto
+cominciare | *ho* cominciato il corso | il corso *è* cominciato
+finire | *ho* finito il libro | il film *è* finito
+cambiare | *ho* cambiato casa | la città *è* cambiata
+salire | *ho* salito le scale | *sono* salito in terrazza
+passare | *ho* passato l'estate al mare | l'estate *è* passata
+
+## ausiliare-modali | Dovere, potere, volere al passato
+= | secondo verbo con avere | secondo verbo con essere
+dovere | ho dovuto lavorare | sono dovuto/a partire
+potere | ho potuto dormire | sono potuto/a uscire
+volere | ho voluto mangiare | sono voluto/a restare
+> Con essere si sente e si scrive spesso anche avere: ho dovuto partire.
+
+## imperfetto | L'imperfetto
+= | parlare | prendere | dormire | essere
+io | parl*avo* | prend*evo* | dorm*ivo* | ero
+tu | parl*avi* | prend*evi* | dorm*ivi* | eri
+lui, lei, Lei | parl*ava* | prend*eva* | dorm*iva* | era
+noi | parl*avamo* | prend*evamo* | dorm*ivamo* | eravamo
+voi | parl*avate* | prend*evate* | dorm*ivate* | eravate
+loro | parl*avano* | prend*evano* | dorm*ivano* | erano
+> Fare → facevo, dire → dicevo, bere → bevevo.
+
+## imperfetto-prossimo | Imperfetto o passato prossimo?
+= | imperfetto | passato prossimo
+la scena / il fatto | Pioveva. | È arrivato Luca.
+abitudine / una volta | Da bambina andavo al mare. | Ieri sono andata al mare.
+in corso / fatto che interrompe | Mentre dormivo… | …è suonato il telefono.
+
+## modali-passato | Lo stesso verbo, due significati
+= | imperfetto | passato prossimo
+sapere | lo sapevo: avevo già l'informazione | l'ho saputo ieri: ho ricevuto la notizia
+conoscere | la conoscevo: era già un'amica | l'ho conosciuta ieri: la prima volta
+dovere | dovevo partire: forse sì, forse no | ho dovuto partire: sono partito
+volere | volevo uscire: era un desiderio | ho voluto uscire: l'ho deciso e l'ho fatto
+potere | potevo entrare: era possibile | ho potuto entrare: sono entrato
+
+## futuro | Il futuro
+= | parlare | prendere | essere
+io | parler*ò* | prender*ò* | sar*ò*
+tu | parler*ai* | prender*ai* | sar*ai*
+lui, lei, Lei | parler*à* | prender*à* | sar*à*
+noi | parler*emo* | prender*emo* | sar*emo*
+voi | parler*ete* | prender*ete* | sar*ete*
+loro | parler*anno* | prender*anno* | sar*anno*
+> Dormire fa come prendere: dormirò, dormirai, dormirà…
+
+## condizionale | Il condizionale
+= | parlare | prendere | volere
+io | parler*ei* | prender*ei* | vorr*ei*
+tu | parler*esti* | prender*esti* | vorr*esti*
+lui, lei, Lei | parler*ebbe* | prender*ebbe* | vorr*ebbe*
+noi | parler*emmo* | prender*emmo* | vorr*emmo*
+voi | parler*este* | prender*este* | vorr*este*
+loro | parler*ebbero* | prender*ebbero* | vorr*ebbero*
+> Dormire fa come prendere: dormirei, dormiresti, dormirebbe…
+
+## futuro-irregolare | Irregolari: futuro e condizionale (io)
+= | futuro | condizionale
+essere | sarò | sarei
+avere | avrò | avrei
+andare | andrò | andrei
+venire | verrò | verrei
+fare | farò | farei
+dare, stare | darò, starò | darei, starei
+potere | potrò | potrei
+dovere | dovrò | dovrei
+volere | vorrò | vorrei
+sapere | saprò | saprei
+vedere | vedrò | vedrei
+bere | berrò | berrei
+rimanere | rimarrò | rimarrei
+tenere | terrò | terrei
+
+## composti | I tempi composti (io)
+= | con avere: finire | con essere: partire
+passato prossimo | ho finito | sono partito/a
+trapassato prossimo | avevo finito | ero partito/a
+futuro anteriore | avrò finito | sarò partito/a
+condizionale passato | avrei finito | sarei partito/a
+congiuntivo passato | che io abbia finito | che io sia partito/a
+congiuntivo trapassato | che io avessi finito | che io fossi partito/a
+
+## congiuntivo | Il congiuntivo presente
+= che… | parlare | prendere | sentire | capire
+io, tu, lui, lei | parl*i* | prend*a* | sent*a* | cap*isca*
+noi | parl*iamo* | prend*iamo* | sent*iamo* | cap*iamo*
+voi | parl*iate* | prend*iate* | sent*iate* | cap*iate*
+loro | parl*ino* | prend*ano* | sent*ano* | cap*iscano*
+
+## congiuntivo-irregolare | Congiuntivo presente irregolare
+= | io, tu, lui, lei | noi | voi | loro
+essere | sia | siamo | siate | siano
+avere | abbia | abbiamo | abbiate | abbiano
+andare | vada | andiamo | andiate | vadano
+fare | faccia | facciamo | facciate | facciano
+stare | stia | stiamo | stiate | stiano
+dare | dia | diamo | diate | diano
+dire | dica | diciamo | diciate | dicano
+venire | venga | veniamo | veniate | vengano
+uscire | esca | usciamo | usciate | escano
+potere | possa | possiamo | possiate | possano
+dovere | debba | dobbiamo | dobbiate | debbano
+volere | voglia | vogliamo | vogliate | vogliano
+sapere | sappia | sappiamo | sappiate | sappiano
+
+## congiuntivo-imperfetto | Il congiuntivo imperfetto
+= che… | parlare | prendere | partire | essere
+io, tu | parl*assi* | prend*essi* | part*issi* | fossi
+lui, lei | parl*asse* | prend*esse* | part*isse* | fosse
+noi | parl*assimo* | prend*essimo* | part*issimo* | fossimo
+voi | parl*aste* | prend*este* | part*iste* | foste
+loro | parl*assero* | prend*essero* | part*issero* | fossero
+> Stare → stessi, dare → dessi, fare → facessi, dire → dicessi, bere → bevessi.
+
+## che-congiuntivo | Indicativo o congiuntivo?
+= | verbi | esempio
+certezza: indicativo | so che, è vero che, sono sicuro che | So che è vero.
+opinione: congiuntivo | penso che, credo che, mi sembra che | Penso che sia vero.
+volontà, speranza: congiuntivo | voglio che, spero che | Spero che venga.
+giudizio: congiuntivo | è importante che, è strano che | È strano che non risponda.
+dubbio: congiuntivo | dubito che, non so se | Dubito che arrivi.
+
+## ipotetico | Le frasi con «se»
+= | se… | conseguenza
+reale | se *piove* (presente) | *resto* a casa (presente)
+possibile | se *avessi* tempo (congiuntivo imperfetto) | *verrei* (condizionale)
+passato, impossibile | se *avessi saputo* (congiuntivo trapassato) | *sarei venuto* (condizionale passato)
+passato, nel parlato | se lo *sapevo* (imperfetto) | *venivo* (imperfetto)
+
+## concordanza | Prima, adesso, dopo
+= | Credo che… | Credevo che…
+prima | *sia venuto* | *fosse venuto*
+nello stesso momento | *venga* | *venisse*
+dopo | *verrà* | *sarebbe venuto*
+
+## remoto | Passato remoto regolare
+= | parlare | credere | partire
+io | parl*ai* | cred*ei* (cred*etti*) | part*ii*
+tu | parl*asti* | cred*esti* | part*isti*
+lui, lei | parl*ò* | cred*é* (cred*ette*) | part*ì*
+noi | parl*ammo* | cred*emmo* | part*immo*
+voi | parl*aste* | cred*este* | part*iste*
+loro | parl*arono* | cred*erono* (cred*ettero*) | part*irono*
+
+## remoto-irregolare | Passato remoto irregolare
+= | io | lui, lei | loro
+essere | fui | fu | furono
+avere | ebbi | ebbe | ebbero
+fare | feci | fece | fecero
+dire | dissi | disse | dissero
+stare | stetti | stette | stettero
+venire | venni | venne | vennero
+vedere | vidi | vide | videro
+prendere | presi | prese | presero
+piangere | piansi | pianse | piansero
+mettere | misi | mise | misero
+scrivere | scrissi | scrisse | scrissero
+nascere | nacqui | nacque | nacquero
+sapere | seppi | seppe | seppero
+volere | volli | volle | vollero
+scegliere | scelsi | scelse | scelsero
+> Tu, noi e voi hanno un'altra radice: facesti, facemmo, faceste; venisti, venimmo, veniste. Essere: fosti, fummo, foste.
+
+## ci-ne | Ci e ne
+= | sostituisce | esempio
+ci: luogo | a, in + un posto; da + una persona | Vai a Roma? Sì, *ci* vado.
+ci: a qualcosa | a + una cosa | Pensi al viaggio? Sì, *ci* penso.
+ne: quantità | una parte, un numero | Quante mele vuoi? *Ne* voglio due.
+ne: di qualcosa | di + una cosa o una persona | Parli del film? Sì, *ne* parlo.
+ce ne | ci + ne | C'è del pane? Sì, *ce n'*è. Ci sono uova? *Ce ne* sono sei.
+
+## relativi | Che, cui, chi
+= | quando | esempio
+che | soggetto od oggetto, senza preposizione | l'uomo *che* parla, il libro *che* leggo
+preposizione + cui | dopo con, di, a, in, per, da, su | l'amica *con cui* viaggio
+il cui, la cui… | di chi è la cosa | lo scrittore *il cui* libro ha vinto
+quello che, ciò che | la cosa che | *Quello che* dici è vero.
+chi | la persona che (verbo al singolare) | *Chi* arriva tardi non entra.
+
+## il-quale | Il quale
+= | singolare | plurale
+maschile | il quale | i quali
+femminile | la quale | le quali
+con di | del quale, della quale | dei quali, delle quali
+con a | al quale, alla quale | ai quali, alle quali
+
+## il-cui | Il cui, la cui: segue la cosa
+= | singolare | plurale
+maschile | l'autore *il cui* libro… | l'autore *i cui* libri…
+femminile | l'autore *la cui* casa… | l'autore *le cui* opere…
+
+## si | Il «si» impersonale
+= | esempio | vuol dire
+si + singolare | Si parla italiano. | la gente parla italiano
+si + plurale | Si vendono biglietti. | qualcuno vende biglietti
+ci si + singolare | Ci si diverte. | la gente si diverte
+si è + aggettivo plurale | Si è stanchi. | la gente è stanca
+si è + participio (avere) | Si è mangiato bene. | la gente ha mangiato bene
+si è + participio plurale (essere) | Si è partiti tardi. | la gente è partita tardi
+
+## di-che | Più… di o più… che?
+= | quando | esempio
+di | davanti a un nome o a un pronome | Anna è più alta *di* Marco, più alta *di* me.
+di | davanti a un numero | più *di* cento euro
+che | fra due aggettivi | più bella *che* comoda
+che | fra due verbi | meglio ridere *che* piangere
+che | fra due quantità | più turisti *che* italiani
+che | davanti a una preposizione | meno freddo qui *che* in montagna
+
+## migliore | Comparativi e superlativi speciali
+= | di più | al massimo
+buono | migliore | ottimo, il migliore
+cattivo | peggiore | pessimo, il peggiore
+grande | maggiore | massimo, il maggiore
+piccolo | minore | minimo, il minore
+bene (avverbio) | meglio | benissimo
+male (avverbio) | peggio | malissimo
+
+## alterati | I suffissi
+= | idea | esempio
+-ino, -ina | piccolo | gattino, tazzina
+-etto, -etta | piccolo, carino | casetta, libretto
+-one, -ona | grande | librone, macchinona
+-accio, -accia | brutto, cattivo | tempaccio, parolaccia
+
+## falsi-alterati | Sembrano alterati, ma non lo sono
+= | vuol dire | non è
+mattone | pezzo per costruire i muri | un grande matto
+bottone | chiude la camicia | una grande botte
+burrone | valle molto profonda | tanto burro
+tacchino | un uccello grande | un piccolo tacco
+rubinetto | da lì esce l'acqua | un piccolo rubino
+
+## imperativo | L'imperativo
+= | guardare | prendere | sentire
+tu | guard*a* | prend*i* | sent*i*
+Lei | guard*i* | prend*a* | sent*a*
+noi | guard*iamo* | prend*iamo* | sent*iamo*
+voi | guard*ate* | prend*ete* | sent*ite*
+
+## imperativo-no | L'imperativo negativo
+= | guardare | prendere | sentire
+tu: non + infinito | non guardare | non prendere | non sentire
+Lei | non guardi | non prenda | non senta
+noi | non guardiamo | non prendiamo | non sentiamo
+voi | non guardate | non prendete | non sentite
+
+## imperativo-irregolare | Imperativo irregolare
+= | tu | Lei | voi
+andare | va' (vai) | vada | andate
+dare | da' (dai) | dia | date
+dire | di' | dica | dite
+fare | fa' (fai) | faccia | fate
+stare | sta' (stai) | stia | state
+venire | vieni | venga | venite
+essere | sii | sia | siate
+avere | abbi | abbia | abbiate
+
+## imperativo-pronomi | Imperativo con i pronomi
+= | tu: attaccato | Lei: prima, separato
+a me | dim*mi* | *mi* dica
+a me + la cosa | dam*melo* | *me lo* dia
+la cosa | prendi*lo* | *lo* prenda
+riflessivo | alza*ti* | *si* alzi
+luogo | vac*ci* | *ci* vada
+
+## stare-gerundio | Stare + gerundio
+= | adesso | in quel momento
+io | sto parlando | stavo parlando
+tu | stai parlando | stavi parlando
+lui, lei, Lei | sta parlando | stava parlando
+noi | stiamo parlando | stavamo parlando
+voi | state parlando | stavate parlando
+loro | stanno parlando | stavano parlando
+> Gerundio: parlare → parlando, prendere → prendendo, dormire → dormendo. Fare → facendo, dire → dicendo, bere → bevendo.
+
+## stare-per | Fra poco, adesso, poco fa
+= | esempio
+fra pochissimo: stare per | Sto per uscire.
+in questo momento: stare + gerundio | Sto uscendo.
+poco fa: passato + appena | Sono appena uscito.
+
+## andarsene | Andarsene, farcela, cavarsela
+= | andarsene | farcela | cavarsela
+io | me ne vado | ce la faccio | me la cavo
+tu | te ne vai | ce la fai | te la cavi
+lui, lei, Lei | se ne va | ce la fa | se la cava
+noi | ce ne andiamo | ce la facciamo | ce la caviamo
+voi | ve ne andate | ce la fate | ve la cavate
+loro | se ne vanno | ce la fanno | se la cavano
+passato (io) | me ne sono andato/a | ce l'ho fatta | me la sono cavata
+
+## volerci | Volerci e metterci
+= | volerci: serve tempo | metterci: una persona usa tempo
+presente | ci *vuole* un'ora, ci *vogliono* due ore | ci metto un'ora
+passato | ci *è voluta* un'ora, ci *sono volute* due ore | ci ho messo un'ora
+futuro | ci *vorrà* un'ora, ci *vorranno* due ore | ci metterò un'ora
+
+## indiretto-tempi | Dal discorso diretto all'indiretto
+= dice | ha detto che…
+«Sono stanco» (presente) | era stanco (imperfetto)
+«Ho mangiato» (passato prossimo) | aveva mangiato (trapassato)
+«Ero a casa» (imperfetto) | era a casa (imperfetto)
+«Verrò» (futuro) | sarebbe venuto (condizionale passato)
+
+## indiretto-ordini | Ordini e domande
+= dice | indiretto
+«Aspetta!» | mi ha detto *di* aspettare
+«Non parlare!» | mi ha detto *di non* parlare
+«Vieni?» | mi ha chiesto *se* venivo
+«Dove vai?» | mi ha chiesto *dove* andavo
+
+## indiretto-parole | Le parole che cambiano
+= dice | indiretto
+oggi | quel giorno
+ieri | il giorno prima
+domani | il giorno dopo, l'indomani
+adesso | in quel momento
+qui | lì
+questo | quello
+io, mio | lui o lei, suo
+
+## accenti | Con e senza accento
+= con accento | senza accento
+*è*: verbo essere | *e*: unisce due parole (pane e vino)
+*dà*: verbo dare | *da*: preposizione
+*sì*: il contrario di no | *si*: pronome
+*là*: in quel posto | *la*: articolo o pronome
+*lì*: in quel posto | *li*: pronome
+*né*: e non | *ne*: pronome
+*sé*: sé stesso | *se*: a condizione che
+*tè*: la bevanda | *te*: pronome
+
+## doppie | Una consonante o due?
+= una | due
+nono (9º) | nonno (padre di mio padre)
+pena (dispiacere) | penna (per scrivere)
+sete (voglia di bere) | sette (7)
+capello (sulla testa) | cappello (si mette in testa)
+casa (dove si abita) | cassa (dove si paga)
+pala (per scavare) | palla (per giocare)
+caro (costa molto) | carro (con le ruote)
+note (musica) | notte (quando si dorme)
+
+## accento-apostrofo | Accento o apostrofo?
+= | si scrive | perché
+accento | perché, città, può, più | l'accento è sull'ultima vocale
+apostrofo | un po' (poco), di' (dici), va' (vai) | manca un pezzo della parola
+apostrofo | un'amica, l'amico, c'è | cade la vocale davanti a un'altra
+niente | qual è, un amico | la parola esiste già così
+
+## passivo | Il passivo
+= | essere | venire
+presente | è discussa | viene discussa
+imperfetto | era discussa | veniva discussa
+futuro | sarà discussa | verrà discussa
+condizionale | sarebbe discussa | verrebbe discussa
+passato prossimo | è stata discussa | —
+> La legge è discussa, viene discussa. Chi fa l'azione si dice con «da»: dal Parlamento.
+
+## passivo-andare | Va fatto = deve essere fatto
+= | andare + participio | vuol dire
+presente | va fatto | deve essere fatto
+imperfetto | andava fatto | doveva essere fatto
+futuro | andrà fatto | dovrà essere fatto
+condizionale | andrebbe fatto | dovrebbe essere fatto
+
+## implicite | Gerundio, infinito, participio
+= | con avere: perdere | con essere: partire
+gerundio | perdendo | partendo
+gerundio composto | avendo perso | essendo partito/a/i/e
+infinito passato | dopo aver perso | dopo essere partito/a/i/e
+participio | perso il treno, … | partita Anna, …
+
+# ---------- regras → tabelas ----------
+@ pronomi-soggetto-riflessivi-soggetto: pronomi -forma
+@ pronomi-soggetto-riflessivi-lei: tu-lei -forma
+@ pronomi-soggetto-riflessivi-forme: riflessivo.c1 pronomi.c3 -forma
+@ pronomi-soggetto-riflessivi-portoghese: riflessivo.c1
+@ pronomi-diretti-indiretti-diretto: pronomi.c1
+@ pronomi-diretti-indiretti-indiretto: pronomi.c2
+@ pronomi-diretti-indiretti-posizione: posizione.c1 pronomi
+@ pronomi-diretti-indiretti-participio: accordo-pronome pronomi.c1
+@ pronomi-combinati-forma: combinati pronomi
+@ pronomi-combinati-glielo: combinati.r3
+@ pronomi-combinati-posizione: posizione.c2 combinati
+@ piacere-numero: piacere
+@ piacere-pronomi: piacere pronomi.c2 -forma
+@ piacere-passato: piacere-passato -forma
+@ piacere-altri: come-piacere pronomi.c2 -forma
+@ registro-parlato-tu-lei: tu-lei pronomi
+@ registro-parlato-dislocazione: pronomi.c1
+@ articoli-lo: articoli.r2 -forma
+@ articoli-vocale: articoli -forma
+@ articoli-un: articoli-un -forma
+@ genere-regolari: plurale -forma
+@ genere-c-g: plurale-cg
+@ genere-invariabili: plurale-fisso -forma
+@ genere-irregolari: plurale-irregolare -forma
+@ genere-diverso: genere -forma
+@ essere-avere-forme: essere-avere
+@ essere-avere-ce: ce
+@ essere-avere-fame: avere-fame
+@ presente-desinenze: presente -forma
+@ presente-isc: presente.c4 -forma
+@ presente-ortografia: presente-h
+@ irregolari-movimento: movimento-1 movimento-2 -forma
+@ irregolari-fare: fare-1 fare-2 -forma
+@ irregolari-modali: modali -forma
+@ irregolari-sapere: sapere -forma
+@ preposizioni-citta: luoghi-paesi
+@ preposizioni-da: luoghi.r4
+@ preposizioni-mezzi: mezzi
+@ preposizioni-fra: tempo-fra.r1
+@ preposizioni-reggenza: reggenza
+@ preposizioni-articolate-forme: articolate -forma
+@ preposizioni-articolate-conper: articolate
+@ preposizioni-articolate-paesi: luoghi-paesi articolate.c4
+@ preposizioni-uso-datempo: tempo-fra.r3
+@ preposizioni-uso-frafa: tempo-fra
+@ preposizioni-uso-luoghi: luoghi
+@ preposizioni-uso-pensare: pensare
+@ infinito-gerundio-a-di: verbo-a-di
+@ infinito-gerundio-prima-dopo: implicite.r3
+@ infinito-gerundio-modo: implicite.r1 stare-gerundio
+@ partitivo-del: partitivo -forma
+@ partitivo-qualche: qualche -forma
+@ partitivo-negazione: nessuno
+@ possessivi-accordo: possessivi -forma
+@ possessivi-articolo: possessivi
+@ possessivi-famiglia: famiglia possessivi
+@ possessivi-suo: possessivi.r3 -forma
+@ interrogativi-quale-quanto: quale-quanto -forma
+@ interrogativi-parole: domande
+@ interrogativi-ordine: domande-prep
+@ negazione-doppia: negazione
+@ numeri-ore-numeri: numeri
+@ numeri-ore-ore: ore
+@ numeri-ore-date: date
+@ passato-prossimo-base-avere: passato-prossimo.c1 participi-regolari
+@ passato-prossimo-base-essere: passato-prossimo.c2 ausiliari
+@ passato-prossimo-base-accordo: accordo-essere passato-prossimo.c2 -forma
+@ passato-prossimo-base-irregolari: participi -forma
+@ ausiliare-movimento: ausiliari passato-prossimo.c2
+@ ausiliare-riflessivi: riflessivo.c2 ausiliari.r3
+@ ausiliare-speciali: ausiliari.r4
+@ ausiliare-doppio: ausiliare-doppio
+@ ausiliare-modali: ausiliare-modali
+@ participio-accordo-essere: accordo-essere -forma
+@ participio-accordo-pronome: accordo-pronome
+@ participio-accordo-riflessivi: riflessivo.c2
+@ imperfetto-prossimo-sfondo: imperfetto-prossimo.r1 imperfetto
+@ imperfetto-prossimo-abitudine: imperfetto-prossimo.r2 imperfetto
+@ imperfetto-prossimo-interruzione: imperfetto-prossimo.r3 imperfetto
+@ imperfetto-prossimo-conversazione: imperfetto-prossimo
+@ imperfetto-prossimo-modali: modali-passato
+@ trapassato-forma: composti.r2
+@ trapassato-prima: composti.r2
+@ passato-remoto-regolari: remoto -forma
+@ passato-remoto-irregolari: remoto-irregolare -forma
+@ passato-remoto-uso: remoto
+@ futuro-forme: futuro futuro-irregolare.c1
+@ futuro-uso: futuro
+@ futuro-ipotesi: futuro
+@ futuro-anteriore: composti.r3
+@ condizionale-cortesia: condizionale futuro-irregolare.c2
+@ condizionale-consiglio: condizionale futuro-irregolare.c2
+@ condizionale-passato: composti.r4
+@ condizionale-notizia: composti.r4
+@ congiuntivo-presente-opinione: che-congiuntivo congiuntivo
+@ congiuntivo-presente-volonta: che-congiuntivo congiuntivo
+@ congiuntivo-presente-congiunzioni: congiuntivo congiuntivo-irregolare
+@ congiuntivo-presente-irregolari: congiuntivo-irregolare -forma
+@ congiuntivo-imperfetto-forme: congiuntivo-imperfetto
+@ congiuntivo-imperfetto-concordanza: concordanza.c2 congiuntivo-imperfetto
+@ congiuntivo-imperfetto-passato: composti.r5
+@ congiuntivo-imperfetto-sefossi: congiuntivo-imperfetto
+@ periodo-ipotetico-reale: ipotetico.r1
+@ periodo-ipotetico-possibile: ipotetico.r2 congiuntivo-imperfetto
+@ periodo-ipotetico-irreale: ipotetico.r3 composti
+@ periodo-ipotetico-parlato: ipotetico.r4
+@ concordanza-contemporanea: concordanza.r2
+@ concordanza-posteriore: concordanza.r3
+@ concordanza-anteriore: concordanza.r1
+@ ci-ne-ci-luogo: ci-ne.r1
+@ ci-ne-ci-verbi: ci-ne.r2
+@ ci-ne-ne-quantita: ci-ne.r3
+@ ci-ne-ne-di: ci-ne.r4
+@ ci-ne-ce-ne: ci-ne.r5
+@ relativi-cui: relativi
+@ relativi-il-cui: il-cui relativi.r3
+@ relativi-quello-chi: relativi
+@ relativi-il-quale: il-quale
+@ si-impersonale-accordo: si
+@ si-impersonale-ci-si: si.r3
+@ si-impersonale-passato: si
+@ comparativi-di-che: di-che
+@ comparativi-meglio: migliore.c1
+@ comparativi-superlativo: migliore.c2
+@ alterati-suffissi: alterati
+@ alterati-uso: alterati
+@ alterati-falsi: falsi-alterati
+@ imperativo-tu: imperativo imperativo-irregolare.c1
+@ imperativo-negativo: imperativo-no
+@ imperativo-lei: imperativo.r2 imperativo-irregolare.c2
+@ imperativo-pronomi: imperativo-pronomi combinati
+@ stare-gerundio-forme: stare-gerundio
+@ stare-gerundio-uso: stare-per
+@ stare-gerundio-per: stare-per.r1
+@ verbi-pronominali-ne: andarsene.c1
+@ verbi-pronominali-la: andarsene
+@ verbi-pronominali-ci: volerci
+@ discorso-indiretto-tempi: indiretto-tempi
+@ discorso-indiretto-ordini: indiretto-ordini
+@ discorso-indiretto-marcatori: indiretto-parole
+@ accenti-doppie-monosillabi: accenti
+@ accenti-doppie-doppie: doppie
+@ accenti-doppie-grafia: accento-apostrofo
+@ passivo-venire: passivo.c2
+@ passivo-andare: passivo-andare
+@ passivo-agente: passivo
+@ forme-implicite-participio: implicite.r4
+@ forme-implicite-gerundio: implicite.r2
+@ congiuntivo-relative-ricerca: congiuntivo congiuntivo-irregolare
+@ congiuntivo-relative-superlativo: composti.r5 congiuntivo-irregolare
+@ congiuntivo-relative-indefiniti: congiuntivo congiuntivo-irregolare
+@ frase-marcata-dislocazione: pronomi.c1

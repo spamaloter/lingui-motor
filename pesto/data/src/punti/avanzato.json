@@ -1,0 +1,91 @@
+{
+  "topics": {
+    "passivo": {
+      "passivo-venire": "Venire + participio: l'azione, solo nei tempi semplici",
+      "passivo-andare": "Andare + participio: va fatto = deve essere fatto",
+      "passivo-agente": "Chi fa l'azione: da, non per; essere nei tempi composti"
+    },
+    "congiuntivo-relative": {
+      "congiuntivo-relative-ricerca": "Cerco una casa che abbia… / ho trovato una casa che ha…",
+      "congiuntivo-relative-superlativo": "Il più bello che io abbia mai visto",
+      "congiuntivo-relative-indefiniti": "Chiunque, qualunque, comunque + congiuntivo"
+    },
+    "connettivi-formali": {
+      "connettivi-formali-condizione": "Qualora, purché, a patto che, nel caso in cui",
+      "connettivi-formali-concessive": "Nonostante, malgrado, pur + gerundio",
+      "connettivi-formali-contrasto": "Bensì e laddove: correggere e confrontare"
+    },
+    "forme-implicite": {
+      "forme-implicite-participio": "Il participio assoluto: finita la cena…",
+      "forme-implicite-gerundio": "Il gerundio composto: avendo perso, essendo partiti",
+      "forme-implicite-infinito": "L'infinito come nome: lo stare, il mangiare"
+    },
+    "frase-marcata": {
+      "frase-marcata-scissa": "È stato lui a chiamare: la frase scissa",
+      "frase-marcata-pseudo": "Quello che mi serve sono…; c'è chi…",
+      "frase-marcata-dislocazione": "L'hai visto, il film? L'oggetto alla fine"
+    }
+  },
+  "map": {
+    "passivo-01": "passivo-venire",
+    "passivo-02": "passivo-venire",
+    "passivo-03": "passivo-venire",
+    "passivo-04": "passivo-andare",
+    "passivo-05": "passivo-andare",
+    "passivo-06": "passivo-andare",
+    "passivo-07": "passivo-andare",
+    "passivo-08": "passivo-andare",
+    "passivo-09": "passivo-agente",
+    "passivo-10": "passivo-agente",
+    "passivo-11": "passivo-agente",
+    "passivo-12": "passivo-agente",
+    "congiuntivo-relative-01": "congiuntivo-relative-ricerca",
+    "congiuntivo-relative-02": "congiuntivo-relative-ricerca",
+    "congiuntivo-relative-03": "congiuntivo-relative-ricerca",
+    "congiuntivo-relative-04": "congiuntivo-relative-superlativo",
+    "congiuntivo-relative-05": "congiuntivo-relative-superlativo",
+    "congiuntivo-relative-06": "congiuntivo-relative-superlativo",
+    "congiuntivo-relative-07": "congiuntivo-relative-superlativo",
+    "congiuntivo-relative-08": "congiuntivo-relative-indefiniti",
+    "congiuntivo-relative-09": "congiuntivo-relative-indefiniti",
+    "congiuntivo-relative-10": "congiuntivo-relative-indefiniti",
+    "congiuntivo-relative-11": "congiuntivo-relative-indefiniti",
+    "congiuntivo-relative-12": "congiuntivo-relative-indefiniti",
+    "connettivi-formali-01": "connettivi-formali-condizione",
+    "connettivi-formali-02": "connettivi-formali-condizione",
+    "connettivi-formali-03": "connettivi-formali-condizione",
+    "connettivi-formali-04": "connettivi-formali-condizione",
+    "connettivi-formali-05": "connettivi-formali-condizione",
+    "connettivi-formali-06": "connettivi-formali-concessive",
+    "connettivi-formali-07": "connettivi-formali-concessive",
+    "connettivi-formali-08": "connettivi-formali-concessive",
+    "connettivi-formali-09": "connettivi-formali-concessive",
+    "connettivi-formali-10": "connettivi-formali-concessive",
+    "connettivi-formali-11": "connettivi-formali-contrasto",
+    "connettivi-formali-12": "connettivi-formali-contrasto",
+    "connettivi-formali-13": "connettivi-formali-contrasto",
+    "connettivi-formali-14": "connettivi-formali-contrasto",
+    "forme-implicite-01": "forme-implicite-participio",
+    "forme-implicite-02": "forme-implicite-participio",
+    "forme-implicite-03": "forme-implicite-participio",
+    "forme-implicite-04": "forme-implicite-participio",
+    "forme-implicite-05": "forme-implicite-participio",
+    "forme-implicite-06": "forme-implicite-gerundio",
+    "forme-implicite-07": "forme-implicite-gerundio",
+    "forme-implicite-08": "forme-implicite-gerundio",
+    "forme-implicite-09": "forme-implicite-gerundio",
+    "forme-implicite-10": "forme-implicite-infinito",
+    "forme-implicite-11": "forme-implicite-infinito",
+    "forme-implicite-12": "forme-implicite-infinito",
+    "frase-marcata-01": "frase-marcata-scissa",
+    "frase-marcata-02": "frase-marcata-scissa",
+    "frase-marcata-03": "frase-marcata-scissa",
+    "frase-marcata-04": "frase-marcata-scissa",
+    "frase-marcata-05": "frase-marcata-pseudo",
+    "frase-marcata-06": "frase-marcata-pseudo",
+    "frase-marcata-07": "frase-marcata-pseudo",
+    "frase-marcata-08": "frase-marcata-dislocazione",
+    "frase-marcata-09": "frase-marcata-dislocazione",
+    "frase-marcata-10": "frase-marcata-dislocazione"
+  }
+}

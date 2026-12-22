@@ -1,0 +1,1364 @@
+{
+  "lang": "it",
+  "topics": [
+    {
+      "id": "pronomi-diretti-indiretti",
+      "label": "Pronomi diretti e indiretti"
+    },
+    {
+      "id": "pronomi-combinati",
+      "label": "Pronomi combinati"
+    },
+    {
+      "id": "ci-ne",
+      "label": "Ci e ne"
+    },
+    {
+      "id": "relativi",
+      "label": "I pronomi relativi"
+    },
+    {
+      "id": "si-impersonale",
+      "label": "Il si impersonale e passivante"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pronomi-diretti-indiretti-01",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Conosci Giulia, la sorella di Marco? — Sì, ___ conosco bene.",
+      "options": [
+        "la",
+        "lei",
+        "le",
+        "gli"
+      ],
+      "answers": [
+        "la"
+      ],
+      "explanation": "Conoscere qualcuno: Giulia è oggetto diretto, femminile → la. In portoghese parlato si dice \"conheço ela\", ma in italiano \"lei\" non può fare da oggetto qui. \"Le\" è indiretto (= a lei)."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-02",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Mi piacciono tanto queste scarpe: ___ prendo!",
+      "answers": [
+        "le"
+      ],
+      "explanation": "Le scarpe = femminile plurale, oggetto diretto → le. In portoghese \"as levo\"; in italiano \"le prendo\"."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-03",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Signora, ___ ringrazio per la pazienza.",
+      "options": [
+        "La",
+        "Le",
+        "Gli",
+        "Lei"
+      ],
+      "answers": [
+        "La"
+      ],
+      "explanation": "In italiano si ringrazia qualcuno, senza \"a\": è un oggetto diretto. Con il Lei di cortesia → La ringrazio. In portoghese si dice \"agradeço à senhora\", per questo viene voglia di dire \"Le\", ma è sbagliato."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-04",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "Luca è in ritardo: gli aspetto da mezz'ora davanti alla stazione.",
+      "options": [
+        "è in ritardo",
+        "gli aspetto",
+        "davanti alla stazione"
+      ],
+      "answers": [
+        "gli aspetto"
+      ],
+      "explanation": "Si aspetta qualcuno, senza preposizione: è oggetto diretto → lo aspetto (o l'aspetto). In portoghese \"espero por ele\", in italiano niente \"per\" e niente \"gli\"."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-05",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "transforma",
+      "prompt": "Compro i biglietti online.",
+      "answers": [
+        "Li compro online."
+      ],
+      "instruction": "Sostituisci \"i biglietti\" con un pronome.",
+      "explanation": "I biglietti = maschile plurale, oggetto diretto → li, prima del verbo: li compro."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-06",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Dove sono i miei occhiali? Non ___ trovo più!",
+      "answers": [
+        "li"
+      ],
+      "explanation": "Gli occhiali = maschile plurale, oggetto diretto → li. Attenzione: \"gli\" è l'articolo (gli occhiali), ma come pronome oggetto si usa li."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-07",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Devo parlare con Paolo: ___ telefono stasera.",
+      "options": [
+        "gli",
+        "lo",
+        "le",
+        "li"
+      ],
+      "answers": [
+        "gli"
+      ],
+      "explanation": "In italiano si telefona a qualcuno: è un oggetto indiretto. A lui → gli telefono. Mai \"lo telefono\", anche se in portoghese si dice \"ligo para ele\"."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-08",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Quando vedi la nonna, ___ dici che arrivo domenica?",
+      "answers": [
+        "le"
+      ],
+      "explanation": "Dire qualcosa a qualcuno: a lei (la nonna) → le dici. \"La\" sarebbe oggetto diretto: qui l'oggetto è \"che arrivo domenica\"."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-09",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "I miei amici arrivano a Napoli stasera: ___ ho scritto l'indirizzo dell'albergo.",
+      "options": [
+        "gli",
+        "li",
+        "loro",
+        "le"
+      ],
+      "answers": [
+        "gli"
+      ],
+      "explanation": "A loro → nel parlato si dice gli (gli ho scritto). Esiste anche \"ho scritto loro\", più formale, ma \"loro\" va dopo il verbo, mai prima. \"Li\" è oggetto diretto."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-10",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "Ho incontrato Chiara in piazza e gli ho chiesto il suo numero di telefono.",
+      "options": [
+        "Ho incontrato",
+        "gli ho chiesto",
+        "il suo numero"
+      ],
+      "answers": [
+        "gli ho chiesto"
+      ],
+      "explanation": "Chiedere a Chiara = a lei → le ho chiesto. \"Gli\" è per un uomo (a lui) o per più persone (a loro)."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-11",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Dottore, ___ mando i risultati delle analisi per email?",
+      "answers": [
+        "Le"
+      ],
+      "explanation": "Mandare qualcosa a qualcuno: oggetto indiretto. Con il Lei di cortesia si usa Le, anche se si parla con un uomo: Le mando. In portoghese \"lhe mando\"; in italiano non \"gli\"."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-12",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "transforma",
+      "prompt": "Regalo un libro a Giorgio.",
+      "answers": [
+        "Gli regalo un libro."
+      ],
+      "instruction": "Sostituisci \"a Giorgio\" con un pronome.",
+      "explanation": "A Giorgio = a lui → gli, prima del verbo: gli regalo un libro."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-13",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Il nuovo museo è bellissimo: voglio ___ domani.",
+      "options": [
+        "visitarlo",
+        "lo visitare",
+        "visitare lui"
+      ],
+      "answers": [
+        "visitarlo"
+      ],
+      "explanation": "Con l'infinito il pronome si attacca alla fine e l'infinito perde la -e: visitare + lo → visitarlo. Va bene anche \"lo voglio visitare\", con il pronome prima di \"voglio\"."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-14",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "transforma",
+      "prompt": "La devo chiamare subito.",
+      "answers": [
+        "Devo chiamarla subito."
+      ],
+      "instruction": "Riscrivi la frase con il pronome attaccato all'infinito.",
+      "explanation": "Con dovere, potere e volere il pronome va prima del verbo coniugato (la devo chiamare) o attaccato all'infinito (devo chiamarla). Le due frasi sono giuste."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-15",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "Il film è uscito ieri, ma non posso lo vedere prima di sabato.",
+      "options": [
+        "è uscito",
+        "posso lo vedere",
+        "prima di sabato"
+      ],
+      "answers": [
+        "posso lo vedere"
+      ],
+      "explanation": "Il pronome non va mai tra il verbo e l'infinito. Si dice \"non lo posso vedere\" oppure \"non posso vederlo\"."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-16",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Questa giacca è troppo cara: preferisco non ___.",
+      "options": [
+        "comprarla",
+        "la comprare",
+        "comprare la",
+        "comprarlo"
+      ],
+      "answers": [
+        "comprarla"
+      ],
+      "explanation": "Con preferire + infinito il pronome si attacca sempre all'infinito: preferisco non comprarla (non si dice \"la preferisco non comprare\"). La giacca è femminile → la, non lo."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-17",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Mia sorella è in ospedale: oggi pomeriggio ___ a trovare.",
+      "options": [
+        "la vado",
+        "vado la",
+        "vado lei"
+      ],
+      "answers": [
+        "la vado"
+      ],
+      "explanation": "Si dice \"la vado a trovare\" oppure \"vado a trovarla\". In portoghese parlato \"vou visitar ela\", ma in italiano \"lei\" non fa da oggetto e il pronome non va dopo \"vado\"."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-18",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Hai visto Francesca? — Sì, l'ho ___ ieri sera.",
+      "options": [
+        "vista",
+        "visto",
+        "viste"
+      ],
+      "answers": [
+        "vista"
+      ],
+      "explanation": "Quando lo, la, li, le vengono prima di \"avere\", il participio concorda con il pronome: l' = la (Francesca) → l'ho vista."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-19",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Le cartoline? Le ho ___ (spedire) lunedì.",
+      "answers": [
+        "spedite"
+      ],
+      "explanation": "Le (= le cartoline) è femminile plurale: il participio prende la stessa forma → le ho spedite."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-20",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "I biglietti del concerto? Li ho comprato ieri sera online.",
+      "options": [
+        "I biglietti",
+        "Li ho comprato",
+        "ieri sera online"
+      ],
+      "answers": [
+        "Li ho comprato"
+      ],
+      "explanation": "Con \"li\" prima di \"avere\" il participio va al maschile plurale: li ho comprati. In portoghese il participio non cambia mai (\"os comprei\"); in italiano sì."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-21",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "A2",
+      "type": "transforma",
+      "prompt": "Ho mandato le foto a Paola.",
+      "answers": [
+        "Le ho mandate a Paola."
+      ],
+      "instruction": "Sostituisci \"le foto\" con un pronome.",
+      "explanation": "Le foto → le, prima di \"ho\". E il participio concorda: le ho mandate."
+    },
+    {
+      "id": "pronomi-diretti-indiretti-22",
+      "topic": "pronomi-diretti-indiretti",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Ho incontrato Anna al bar e le ho ___ un caffè.",
+      "options": [
+        "offerto",
+        "offerta",
+        "offerti"
+      ],
+      "answers": [
+        "offerto"
+      ],
+      "explanation": "Qui \"le\" è indiretto (= a lei); l'oggetto è \"un caffè\". Il participio concorda solo con lo, la, li, le diretti, quindi resta offerto."
+    },
+    {
+      "id": "pronomi-combinati-01",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Ti piace il mio libro? Se vuoi, ___ presto.",
+      "options": [
+        "te lo",
+        "ti lo",
+        "lo ti",
+        "me lo"
+      ],
+      "answers": [
+        "te lo"
+      ],
+      "explanation": "Davanti a lo, la, li, le, ne, i pronomi mi, ti, ci, vi diventano me, te, ce, ve. L'indiretto va prima: te lo presto."
+    },
+    {
+      "id": "pronomi-combinati-02",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Chi ti ha dato questi biglietti? — ___ ha dati mio fratello. (a me + li)",
+      "answers": [
+        "Me li"
+      ],
+      "explanation": "A me + i biglietti → me li (mi diventa me). Il participio \"dati\" concorda con li."
+    },
+    {
+      "id": "pronomi-combinati-03",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Se non avete le chiavi di casa, ___ porto io stasera.",
+      "options": [
+        "ve le",
+        "vi le",
+        "le vi",
+        "ce le"
+      ],
+      "answers": [
+        "ve le"
+      ],
+      "explanation": "A voi + le chiavi → ve le: vi diventa ve davanti a le. \"Ce le\" vuol dire \"a noi\"."
+    },
+    {
+      "id": "pronomi-combinati-04",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Il conto? Ci lo porta subito il cameriere.",
+      "options": [
+        "Il conto",
+        "Ci lo porta",
+        "il cameriere"
+      ],
+      "answers": [
+        "Ci lo porta"
+      ],
+      "explanation": "A noi + il conto → ce lo: ci diventa ce davanti a lo. Si dice \"ce lo porta subito il cameriere\"."
+    },
+    {
+      "id": "pronomi-combinati-05",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Luca era stanchissimo e alle dieci ___ andato.",
+      "options": [
+        "se n'è",
+        "si n'è",
+        "se l'è",
+        "ne si è"
+      ],
+      "answers": [
+        "se n'è"
+      ],
+      "explanation": "Andarsene = andare via. Si + ne → se ne, e davanti a \"è\" → se n'è andato. Come mi → me, anche si diventa se."
+    },
+    {
+      "id": "pronomi-combinati-06",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "transforma",
+      "prompt": "Mia nonna mi ha insegnato la ricetta.",
+      "answers": [
+        "Mia nonna me l'ha insegnata.",
+        "Me l'ha insegnata mia nonna."
+      ],
+      "instruction": "Sostituisci \"la ricetta\" con un pronome.",
+      "explanation": "Mi + la → me la, e davanti a \"ha\" → me l'ha. Il participio concorda con la (la ricetta): insegnata."
+    },
+    {
+      "id": "pronomi-combinati-07",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Paolo vuole sapere la verità: ___ dico domani.",
+      "options": [
+        "gliela",
+        "glielo",
+        "gli la",
+        "le la"
+      ],
+      "answers": [
+        "gliela"
+      ],
+      "explanation": "A lui + la verità → gliela, una parola sola. È \"la\" perché \"verità\" è femminile; glielo andrebbe con una parola maschile."
+    },
+    {
+      "id": "pronomi-combinati-08",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Signora, il documento è pronto: ___ mando subito per email. (a Lei + lo)",
+      "answers": [
+        "Glielo"
+      ],
+      "explanation": "A Lei (cortesia) + il documento → Glielo. La forma \"glie-\" serve per lui, lei, Lei e anche loro: sempre una parola sola."
+    },
+    {
+      "id": "pronomi-combinati-09",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Marta mi ha prestato i suoi appunti e domani le li restituisco.",
+      "options": [
+        "mi ha prestato",
+        "i suoi appunti",
+        "le li restituisco"
+      ],
+      "answers": [
+        "le li restituisco"
+      ],
+      "explanation": "A lei + gli appunti → glieli. In italiano \"le lo\", \"le li\" non esistono: anche per una donna si usa glie-: glieli restituisco."
+    },
+    {
+      "id": "pronomi-combinati-10",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "I bambini vogliono il gelato. — Va bene, ___ compro dopo cena.",
+      "options": [
+        "glielo",
+        "loro lo",
+        "lo loro",
+        "li lo"
+      ],
+      "answers": [
+        "glielo"
+      ],
+      "explanation": "A loro + il gelato → nel parlato si dice glielo, come per lui e per lei. \"Loro\" non va mai prima del verbo: \"loro lo\" e \"lo loro\" non esistono."
+    },
+    {
+      "id": "pronomi-combinati-11",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "transforma",
+      "prompt": "Ho restituito le chiavi a Giovanni.",
+      "answers": [
+        "Gliele ho restituite."
+      ],
+      "instruction": "Sostituisci \"le chiavi\" e \"a Giovanni\" con i pronomi.",
+      "explanation": "A lui + le chiavi → gliele, una parola sola, prima di \"ho\". Il participio concorda con le: restituite."
+    },
+    {
+      "id": "pronomi-combinati-12",
+      "topic": "pronomi-combinati",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Tua madre vuole delle arance? — Sì, ___ porto un chilo dal mercato. (a lei + ne)",
+      "answers": [
+        "gliene"
+      ],
+      "explanation": "A lei + ne (= di arance, con una quantità: un chilo) → gliene. Anche gli + ne fa una parola sola."
+    },
+    {
+      "id": "pronomi-combinati-13",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Mi serve il tuo indirizzo: puoi ___ per messaggio?",
+      "options": [
+        "mandarmelo",
+        "me lo mandare",
+        "mandarlomi",
+        "mandare me lo"
+      ],
+      "answers": [
+        "mandarmelo"
+      ],
+      "explanation": "Con l'infinito i due pronomi si attaccano alla fine, l'indiretto prima: mandar-me-lo. Va bene anche \"me lo puoi mandare\", con i pronomi prima di \"puoi\"."
+    },
+    {
+      "id": "pronomi-combinati-14",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Quella penna è mia: ___ subito! (dare, tu + mi + la)",
+      "answers": [
+        "dammela",
+        "ridammela"
+      ],
+      "explanation": "L'imperativo di dare (tu) è da'. Con i pronomi la consonante si raddoppia: da' + me + la → dammela. Lo stesso con dimmi, fammi, stammi."
+    },
+    {
+      "id": "pronomi-combinati-15",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "È una sorpresa per Anna: non glielo dirlo, mi raccomando!",
+      "options": [
+        "È una sorpresa",
+        "non glielo dirlo",
+        "mi raccomando"
+      ],
+      "answers": [
+        "non glielo dirlo"
+      ],
+      "explanation": "Il pronome si mette una volta sola: \"non dirglielo\" oppure \"non glielo dire\". All'imperativo negativo del tu si usa non + infinito."
+    },
+    {
+      "id": "pronomi-combinati-16",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "transforma",
+      "prompt": "Posso spiegartelo domani.",
+      "answers": [
+        "Te lo posso spiegare domani.",
+        "Domani te lo posso spiegare."
+      ],
+      "instruction": "Riscrivi la frase con i pronomi prima di \"posso\".",
+      "explanation": "Con potere, dovere e volere i pronomi vanno prima del verbo coniugato, separati: te lo posso spiegare. Oppure attaccati all'infinito: posso spiegartelo."
+    },
+    {
+      "id": "pronomi-combinati-17",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Se sai dov'è Marco, ___!",
+      "options": [
+        "dimmelo",
+        "dirmelo",
+        "dimmilo",
+        "mi lo di'"
+      ],
+      "answers": [
+        "dimmelo"
+      ],
+      "explanation": "L'imperativo di dire (tu) è di'. Con i pronomi la m si raddoppia e mi diventa me davanti a lo: dimmelo. \"Dirmelo\" è l'infinito."
+    },
+    {
+      "id": "pronomi-combinati-18",
+      "topic": "pronomi-combinati",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Signora, se ha la ricevuta, ___ dia, per favore.",
+      "options": [
+        "me la",
+        "mela",
+        "me lo",
+        "la mi"
+      ],
+      "answers": [
+        "me la"
+      ],
+      "explanation": "Con il Lei di cortesia l'imperativo non attacca i pronomi: vanno prima, separati → me la dia. La ricevuta è femminile → la."
+    },
+    {
+      "id": "ci-ne-01",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Sei mai stata a Venezia? — Sì, ___ sono stata due anni fa.",
+      "options": [
+        "ci",
+        "ne",
+        "la",
+        "lo"
+      ],
+      "answers": [
+        "ci"
+      ],
+      "explanation": "Ci sostituisce un luogo già nominato (a Venezia, in Italia, al mare): ci sono stata = sono stata lì."
+    },
+    {
+      "id": "ci-ne-02",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Vai in farmacia? — Sì, ___ vado adesso. Ti serve qualcosa?",
+      "answers": [
+        "ci"
+      ],
+      "explanation": "Ci = in farmacia. In portoghese si dice \"vou agora\" o \"vou lá\"; in italiano con andare si usa quasi sempre ci: ci vado."
+    },
+    {
+      "id": "ci-ne-03",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Conosci Bologna? Ne vado ogni estate per lavoro.",
+      "options": [
+        "Conosci",
+        "Ne vado",
+        "per lavoro"
+      ],
+      "answers": [
+        "Ne vado"
+      ],
+      "explanation": "Per il luogo dove si va o si sta si usa ci: ci vado ogni estate. \"Ne\" (= da lì) si usa con andarsene o venire via da un posto."
+    },
+    {
+      "id": "ci-ne-04",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "transforma",
+      "prompt": "Domani andiamo al museo con i bambini.",
+      "answers": [
+        "Domani ci andiamo con i bambini.",
+        "Ci andiamo domani con i bambini."
+      ],
+      "instruction": "Sostituisci \"al museo\" con un pronome.",
+      "explanation": "Al museo è un luogo → ci, prima del verbo: ci andiamo."
+    },
+    {
+      "id": "ci-ne-05",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Ti piace Roma? — Moltissimo, ___ abito da dieci anni.",
+      "answers": [
+        "ci"
+      ],
+      "explanation": "Ci = a Roma. Anche con abitare, stare, vivere, il luogo già detto diventa ci: ci abito."
+    },
+    {
+      "id": "ci-ne-06",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Non preoccuparti per la cena: ___ penso io.",
+      "options": [
+        "ci",
+        "ne",
+        "lo",
+        "gli"
+      ],
+      "answers": [
+        "ci"
+      ],
+      "explanation": "Pensare a qualcosa (occuparsene, averlo in mente) → ci penso. \"Ne\" va con pensare di (dare un'opinione: che ne pensi?)."
+    },
+    {
+      "id": "ci-ne-07",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Ho provato ad aprire la finestra, ma non ___ riesco.",
+      "answers": [
+        "ci"
+      ],
+      "explanation": "Riuscire a fare qualcosa → ci riesco, non ci riesco. In portoghese basta \"não consigo\"; in italiano ci vuole ci."
+    },
+    {
+      "id": "ci-ne-08",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Vieni alla mia festa sabato? — Certo, ___ puoi contare!",
+      "options": [
+        "ci",
+        "ne",
+        "lo",
+        "su"
+      ],
+      "answers": [
+        "ci"
+      ],
+      "explanation": "Contare su qualcosa o qualcuno → ci conto, ci puoi contare. Ci sostituisce \"su\" + la cosa."
+    },
+    {
+      "id": "ci-ne-09",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Ha detto che arriva puntuale, ma io non ne credo.",
+      "options": [
+        "Ha detto",
+        "arriva puntuale",
+        "non ne credo"
+      ],
+      "answers": [
+        "non ne credo"
+      ],
+      "explanation": "Credere a qualcosa → ci credo, non ci credo. Si dice anche da solo, per una notizia incredibile: «Non ci credo!»"
+    },
+    {
+      "id": "ci-ne-10",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Al bar Marco dice: «Scusa, oggi non c'ho tempo.» Vuol dire: io oggi non ___ tempo.",
+      "options": [
+        "ho",
+        "c'è",
+        "ci sono",
+        "sono"
+      ],
+      "answers": [
+        "ho"
+      ],
+      "explanation": "Nel parlato \"c'ho\" (averci) vuol dire semplicemente \"ho\". Non è \"c'è\". Si sente moltissimo, ma nei testi scritti si usa \"ho\"."
+    },
+    {
+      "id": "ci-ne-11",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Quanti caffè bevi al giorno? — ___ bevo tre.",
+      "options": [
+        "Ne",
+        "Li",
+        "Ci",
+        "Lo"
+      ],
+      "answers": [
+        "Ne"
+      ],
+      "explanation": "Quando si dice una quantità (tre, molti, un po', nessuno), la cosa si sostituisce con ne: ne bevo tre = bevo tre caffè. In portoghese non c'è pronome (\"bebo três\"); in italiano è obbligatorio."
+    },
+    {
+      "id": "ci-ne-12",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Hai una sigaretta? — No, mi dispiace, non ___ ho neanche una.",
+      "answers": [
+        "ne"
+      ],
+      "explanation": "Neanche una è una quantità → ne: non ne ho neanche una. \"Non le ho\" non va con una quantità."
+    },
+    {
+      "id": "ci-ne-13",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Quanti figli ha Marta? — Li ha tre: due maschi e una femmina.",
+      "options": [
+        "Quanti figli ha",
+        "Li ha tre",
+        "una femmina"
+      ],
+      "answers": [
+        "Li ha tre"
+      ],
+      "explanation": "Con un numero la persona o la cosa si sostituisce con ne: ne ha tre. In portoghese \"tem três\", senza pronome; lo, la, li, le non vanno con una quantità."
+    },
+    {
+      "id": "ci-ne-14",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Ci sono ancora biglietti per stasera? — Sì, ma ___ restano pochi.",
+      "answers": [
+        "ne"
+      ],
+      "explanation": "Pochi è una quantità → ne: ne restano pochi = restano pochi biglietti."
+    },
+    {
+      "id": "ci-ne-15",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "transforma",
+      "prompt": "Compro un chilo di pane.",
+      "answers": [
+        "Ne compro un chilo."
+      ],
+      "instruction": "Sostituisci \"di pane\" con un pronome.",
+      "explanation": "Di pane → ne, prima del verbo; la quantità (un chilo) resta: ne compro un chilo."
+    },
+    {
+      "id": "ci-ne-16",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Ho visto il nuovo film di Sorrentino. — E che ___ pensi?",
+      "options": [
+        "ne",
+        "ci",
+        "lo",
+        "gli"
+      ],
+      "answers": [
+        "ne"
+      ],
+      "explanation": "Pensare di qualcosa = avere un'opinione → che ne pensi? (= che pensi di questo film?). Pensare a (ci) vuol dire avere in mente."
+    },
+    {
+      "id": "ci-ne-17",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Mi presti il caricabatterie? ___ ho bisogno solo per dieci minuti.",
+      "answers": [
+        "Ne"
+      ],
+      "explanation": "Avere bisogno di qualcosa → ne ho bisogno (= ho bisogno di questo). In portoghese \"preciso dele\"; in italiano ne va prima del verbo."
+    },
+    {
+      "id": "ci-ne-18",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Il concerto di ieri? Ci parlano tutti i giornali.",
+      "options": [
+        "Il concerto",
+        "Ci parlano",
+        "tutti i giornali"
+      ],
+      "answers": [
+        "Ci parlano"
+      ],
+      "explanation": "Si parla di qualcosa: di + cosa → ne. Quindi: ne parlano tutti i giornali."
+    },
+    {
+      "id": "ci-ne-19",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "transforma",
+      "prompt": "Non voglio più parlare di questo problema.",
+      "answers": [
+        "Non voglio più parlarne.",
+        "Non ne voglio più parlare.",
+        "Non voglio parlarne più.",
+        "Non ne voglio parlare più."
+      ],
+      "instruction": "Sostituisci \"di questo problema\" con un pronome.",
+      "explanation": "Di questo problema → ne. Con volere va attaccato all'infinito (parlarne) o prima di voglio (non ne voglio più parlare)."
+    },
+    {
+      "id": "ci-ne-20",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "C'è ancora del latte? — Sì, ___ un po' in frigo.",
+      "options": [
+        "ce n'è",
+        "c'è ne",
+        "ci ne è",
+        "ne c'è"
+      ],
+      "answers": [
+        "ce n'è"
+      ],
+      "explanation": "Ci + ne diventa ce ne, e davanti a \"è\" → ce n'è (= c'è un po' di latte). Con il plurale: ce ne sono."
+    },
+    {
+      "id": "ci-ne-21",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Quante farmacie ci sono in paese? — ___ (esserci) due: una in piazza e una vicino alla stazione.",
+      "answers": [
+        "Ce ne sono"
+      ],
+      "explanation": "Per rispondere con un numero si usa ce ne sono (plurale) o ce n'è (singolare). In portoghese \"tem duas\"; in italiano serve anche ne."
+    },
+    {
+      "id": "ci-ne-22",
+      "topic": "ci-ne",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Camere libere? Ci ne sono solo due, signora.",
+      "options": [
+        "Camere libere",
+        "Ci ne sono",
+        "solo due"
+      ],
+      "answers": [
+        "Ci ne sono"
+      ],
+      "explanation": "Davanti a ne, ci diventa ce: ce ne sono solo due."
+    },
+    {
+      "id": "relativi-01",
+      "topic": "relativi",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Questa è la ragazza ___ esco da due mesi.",
+      "options": [
+        "con cui",
+        "con che",
+        "con chi",
+        "che"
+      ],
+      "answers": [
+        "con cui"
+      ],
+      "explanation": "Dopo una preposizione (con, di, a, in, per…) si usa cui, mai che: con cui. In portoghese \"com quem\", ma in italiano \"con chi\" non va dopo una persona già nominata."
+    },
+    {
+      "id": "relativi-02",
+      "topic": "relativi",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Non capisco il motivo per ___ è partito così presto.",
+      "answers": [
+        "cui",
+        "il quale"
+      ],
+      "explanation": "Dopo \"per\" ci vuole cui (o, più formale, il quale): il motivo per cui. In portoghese \"o motivo pelo qual\"."
+    },
+    {
+      "id": "relativi-03",
+      "topic": "relativi",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "La città in che sono nata è piccola, ma bellissima.",
+      "options": [
+        "La città",
+        "in che sono",
+        "bellissima"
+      ],
+      "answers": [
+        "in che sono"
+      ],
+      "explanation": "Che non va mai dopo una preposizione. Si dice \"la città in cui sono nata\" (oppure \"dove sono nata\")."
+    },
+    {
+      "id": "relativi-04",
+      "topic": "relativi",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "È proprio la borsa ___ avevo bisogno!",
+      "options": [
+        "di cui",
+        "che",
+        "cui",
+        "quale"
+      ],
+      "answers": [
+        "di cui"
+      ],
+      "explanation": "Si dice \"avere bisogno di qualcosa\", quindi: la borsa di cui avevo bisogno. Nel portoghese parlato spesso si toglie il \"de\" (\"que eu precisava\"); in italiano la preposizione resta."
+    },
+    {
+      "id": "relativi-05",
+      "topic": "relativi",
+      "level": "B1",
+      "type": "transforma",
+      "prompt": "Ti presento Luca. Lavoro con Luca da anni.",
+      "answers": [
+        "Ti presento Luca, con cui lavoro da anni.",
+        "Ti presento Luca, con il quale lavoro da anni.",
+        "Ti presento Luca, col quale lavoro da anni."
+      ],
+      "instruction": "Unisci le due frasi con un pronome relativo.",
+      "explanation": "Con Luca → con cui (o, più formale, con il quale): Ti presento Luca, con cui lavoro da anni."
+    },
+    {
+      "id": "relativi-06",
+      "topic": "relativi",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Ho conosciuto uno scrittore ___ romanzi sono tradotti in venti lingue.",
+      "options": [
+        "i cui",
+        "il cui",
+        "che i",
+        "di cui i"
+      ],
+      "answers": [
+        "i cui"
+      ],
+      "explanation": "Il cui = cujo. L'articolo concorda con la cosa posseduta, non con il possessore: romanzi → i cui romanzi."
+    },
+    {
+      "id": "relativi-07",
+      "topic": "relativi",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Il sindaco, ___ figlia lavora in Comune, ha dato le dimissioni.",
+      "answers": [
+        "la cui"
+      ],
+      "explanation": "Cujo/cuja → il cui / la cui. Qui la cosa posseduta è \"figlia\", femminile → la cui figlia. In portoghese \"cuja filha\", senza articolo; in italiano l'articolo ci vuole."
+    },
+    {
+      "id": "relativi-08",
+      "topic": "relativi",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "La ragazza il cui genitori abitano a Torino è mia cugina.",
+      "options": [
+        "La ragazza",
+        "il cui genitori",
+        "a Torino"
+      ],
+      "answers": [
+        "il cui genitori"
+      ],
+      "explanation": "L'articolo va con \"genitori\", maschile plurale: i cui genitori."
+    },
+    {
+      "id": "relativi-09",
+      "topic": "relativi",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Scusa, non ho capito ___ hai detto.",
+      "options": [
+        "quello che",
+        "il che",
+        "lo che",
+        "cui"
+      ],
+      "answers": [
+        "quello che"
+      ],
+      "explanation": "O que (= la cosa che) → quello che, oppure ciò che. \"Il che\" si usa solo per riprendere tutta la frase prima; \"lo che\" è spagnolo."
+    },
+    {
+      "id": "relativi-10",
+      "topic": "relativi",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "___ dorme non piglia pesci.",
+      "answers": [
+        "Chi"
+      ],
+      "explanation": "Chi = la persona che (quem). Il verbo va al singolare: chi dorme. È un proverbio: chi non fa niente non ottiene niente."
+    },
+    {
+      "id": "relativi-11",
+      "topic": "relativi",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Quelli chi arrivano tardi non possono entrare in sala.",
+      "options": [
+        "Quelli chi arrivano",
+        "non possono",
+        "in sala"
+      ],
+      "answers": [
+        "Quelli chi arrivano"
+      ],
+      "explanation": "Dopo \"quelli\" si usa che: quelli che arrivano tardi. Chi sta da solo, con il verbo al singolare: chi arriva tardi."
+    },
+    {
+      "id": "relativi-12",
+      "topic": "relativi",
+      "level": "B1",
+      "type": "transforma",
+      "prompt": "Le persone che vogliono il biglietto ridotto devono mostrare un documento.",
+      "answers": [
+        "Chi vuole il biglietto ridotto deve mostrare un documento."
+      ],
+      "instruction": "Riscrivi la frase cominciando con \"Chi\".",
+      "explanation": "Chi = le persone che, ma vuole sempre il verbo al singolare: chi vuole… deve…"
+    },
+    {
+      "id": "relativi-13",
+      "topic": "relativi",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il ministro ha incontrato i sindacati, con ___ discuterà la riforma delle pensioni.",
+      "options": [
+        "i quali",
+        "il quale",
+        "che",
+        "le quali"
+      ],
+      "answers": [
+        "i quali"
+      ],
+      "explanation": "Il quale (= cui, più formale, tipico dei telegiornali) concorda con la parola a cui si riferisce: i sindacati → con i quali."
+    },
+    {
+      "id": "relativi-14",
+      "topic": "relativi",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "La legge, della ___ si parla da mesi, è stata approvata ieri.",
+      "answers": [
+        "quale"
+      ],
+      "explanation": "Della quale = di cui. \"Legge\" è femminile singolare → della quale."
+    },
+    {
+      "id": "relativi-15",
+      "topic": "relativi",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Sono stati arrestati due uomini, i quale avevano rubato in una gioielleria del centro.",
+      "options": [
+        "Sono stati arrestati",
+        "i quale avevano",
+        "del centro"
+      ],
+      "answers": [
+        "i quale avevano"
+      ],
+      "explanation": "Anche \"quale\" va al plurale: i quali. Le forme sono il quale, la quale, i quali, le quali."
+    },
+    {
+      "id": "relativi-16",
+      "topic": "relativi",
+      "level": "B2",
+      "type": "transforma",
+      "prompt": "La piazza in cui si è svolta la manifestazione era piena.",
+      "answers": [
+        "La piazza nella quale si è svolta la manifestazione era piena."
+      ],
+      "instruction": "Sostituisci \"in cui\" con una forma di \"il quale\".",
+      "explanation": "In + la quale → nella quale: la preposizione si unisce all'articolo, come in \"nella piazza\"."
+    },
+    {
+      "id": "si-impersonale-01",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "In questo tabacchi ___ anche i biglietti dell'autobus.",
+      "options": [
+        "si vendono",
+        "si vende",
+        "se vendono"
+      ],
+      "answers": [
+        "si vendono"
+      ],
+      "explanation": "Con il si passivante il verbo concorda con la cosa: i biglietti (plurale) → si vendono. In Brasile si sente \"vende-se casas\", ma in italiano il plurale è obbligatorio."
+    },
+    {
+      "id": "si-impersonale-02",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "In quella trattoria ___ (mangiare) benissimo, ma bisogna prenotare.",
+      "answers": [
+        "si mangia"
+      ],
+      "explanation": "Si + verbo alla 3ª persona singolare = in portoghese \"come-se\" o \"a gente come\": si mangia benissimo. Il pronome è si, non se."
+    },
+    {
+      "id": "si-impersonale-03",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "In Sicilia si produce molti vini famosi.",
+      "options": [
+        "In Sicilia",
+        "si produce",
+        "vini famosi"
+      ],
+      "answers": [
+        "si produce"
+      ],
+      "explanation": "Vini è plurale, quindi il verbo va al plurale: si producono molti vini."
+    },
+    {
+      "id": "si-impersonale-04",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Avviso sul treno: «Si prega ___ non lasciare i bagagli incustoditi.»",
+      "options": [
+        "di",
+        "a",
+        "per",
+        "che"
+      ],
+      "answers": [
+        "di"
+      ],
+      "explanation": "Negli avvisi: si prega di + infinito (si prega di non fumare). In portoghese \"favor não…\" o \"pede-se que…\"; in italiano ci vuole di."
+    },
+    {
+      "id": "si-impersonale-05",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "transforma",
+      "prompt": "Si affitta camera con vista sul mare.",
+      "answers": [
+        "Si affittano camere con vista sul mare."
+      ],
+      "instruction": "Volgi al plurale: \"camera\" → \"camere\".",
+      "explanation": "Camere è plurale, quindi anche il verbo: si affittano."
+    },
+    {
+      "id": "si-impersonale-06",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Con questi amici ___ diverte sempre.",
+      "options": [
+        "ci si",
+        "si si",
+        "se si",
+        "si ci"
+      ],
+      "answers": [
+        "ci si"
+      ],
+      "explanation": "Divertirsi ha già un \"si\". Con il si impersonale non si dice \"si si\": il primo diventa ci → ci si diverte (= a gente se diverte)."
+    },
+    {
+      "id": "si-impersonale-07",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "In vacanza ___ (svegliarsi, forma impersonale) tardi e nessuno ha fretta.",
+      "answers": [
+        "ci si sveglia"
+      ],
+      "explanation": "Svegliarsi è riflessivo: in forma impersonale → ci si sveglia."
+    },
+    {
+      "id": "si-impersonale-08",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "D'inverno, a Milano, si si veste a strati.",
+      "options": [
+        "D'inverno",
+        "si si veste",
+        "a strati"
+      ],
+      "answers": [
+        "si si veste"
+      ],
+      "explanation": "Vestirsi è riflessivo: si + si diventa ci si → ci si veste a strati."
+    },
+    {
+      "id": "si-impersonale-09",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Allora ___ domani alle otto davanti al bar?",
+      "options": [
+        "ci si vede",
+        "si vede",
+        "se vede",
+        "ci vede si"
+      ],
+      "answers": [
+        "ci si vede"
+      ],
+      "explanation": "Nel parlato \"ci si vede\" = ci vediamo (vedersi, riflessivo). \"Si vede\" vuol dire \"è visibile\" o \"è evidente\"."
+    },
+    {
+      "id": "si-impersonale-10",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Quando ___ stanchi, si lavora male.",
+      "options": [
+        "si è",
+        "si sono",
+        "si ha",
+        "si siamo"
+      ],
+      "answers": [
+        "si è"
+      ],
+      "explanation": "Si + essere + aggettivo: il verbo resta al singolare (si è), ma l'aggettivo va al plurale (stanchi)."
+    },
+    {
+      "id": "si-impersonale-11",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Al mare si è più ___ (rilassato) che in città.",
+      "answers": [
+        "rilassati"
+      ],
+      "explanation": "Con si + essere l'aggettivo va al maschile plurale: si è rilassati. Il verbo invece resta singolare."
+    },
+    {
+      "id": "si-impersonale-12",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Al matrimonio di Giulia si è stato molto bene.",
+      "options": [
+        "Al matrimonio",
+        "si è stato",
+        "molto bene"
+      ],
+      "answers": [
+        "si è stato"
+      ],
+      "explanation": "Con i verbi che vogliono essere (stare, andare, arrivare) il participio del si impersonale va al plurale: si è stati molto bene."
+    },
+    {
+      "id": "si-impersonale-13",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Alla riunione ___ molto, ma non si è deciso niente.",
+      "options": [
+        "si è parlato",
+        "si ha parlato",
+        "si sono parlati",
+        "si è parlati"
+      ],
+      "answers": [
+        "si è parlato"
+      ],
+      "explanation": "Al passato il si vuole sempre essere: si è parlato. Parlare di solito usa avere, quindi il participio resta in -o. In portoghese \"falou-se\", ma in italiano mai \"si ha\"."
+    },
+    {
+      "id": "si-impersonale-14",
+      "topic": "si-impersonale",
+      "level": "B2",
+      "type": "transforma",
+      "prompt": "Si mangia benissimo in quel ristorante.",
+      "answers": [
+        "Si è mangiato benissimo in quel ristorante."
+      ],
+      "instruction": "Volgi al passato prossimo.",
+      "explanation": "Si + essere: si è mangiato. Mangiare di solito usa avere, quindi il participio resta mangiato."
+    }
+  ]
+}

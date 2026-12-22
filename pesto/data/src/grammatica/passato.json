@@ -1,0 +1,1192 @@
+{
+ "lang": "it",
+ "topics": [
+  {
+   "id": "ausiliare",
+   "label": "Essere o avere?"
+  },
+  {
+   "id": "participio-accordo",
+   "label": "L'accordo del participio"
+  },
+  {
+   "id": "imperfetto-prossimo",
+   "label": "Imperfetto o passato prossimo?"
+  },
+  {
+   "id": "trapassato",
+   "label": "Il trapassato prossimo"
+  },
+  {
+   "id": "passato-remoto",
+   "label": "Il passato remoto (per leggere)"
+  }
+ ],
+ "questions": [
+  {
+   "id": "ausiliare-01",
+   "topic": "ausiliare",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Ieri sera Paola ___ a casa molto tardi.",
+   "options": [
+    "è tornata",
+    "ha tornato",
+    "è tornato",
+    "ha tornata"
+   ],
+   "answers": [
+    "è tornata"
+   ],
+   "explanation": "«Tornare» indica un movimento, quindi vuole essere. Con essere il participio concorda con il soggetto: Paola → tornata."
+  },
+  {
+   "id": "ausiliare-02",
+   "topic": "ausiliare",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Mia nipote ___ (nascere) la settimana scorsa.",
+   "answers": [
+    "è nata"
+   ],
+   "explanation": "«Nascere» è un cambiamento di stato: vuole essere. In portoghese basta «nasceu», in italiano servono due parole: è nata."
+  },
+  {
+   "id": "ausiliare-03",
+   "topic": "ausiliare",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Stamattina Luca ha uscito di casa senza ombrello.",
+   "options": [
+    "ha uscito",
+    "di casa",
+    "senza ombrello"
+   ],
+   "answers": [
+    "ha uscito"
+   ],
+   "explanation": "«Uscire» indica un movimento: si dice Luca è uscito di casa, non «ha uscito»."
+  },
+  {
+   "id": "ausiliare-04",
+   "topic": "ausiliare",
+   "level": "A2",
+   "type": "transforma",
+   "instruction": "Volgi al passato prossimo.",
+   "prompt": "Le mie amiche rimangono a Bologna due giorni.",
+   "answers": [
+    "Le mie amiche sono rimaste a Bologna due giorni"
+   ],
+   "explanation": "«Rimanere» vuole essere e ha il participio irregolare rimasto. Soggetto femminile plurale: sono rimaste."
+  },
+  {
+   "id": "ausiliare-05",
+   "topic": "ausiliare",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Al matrimonio di Sara gli invitati ___ fino alle tre di notte.",
+   "options": [
+    "si sono divertiti",
+    "hanno divertito",
+    "si hanno divertito",
+    "si sono divertito"
+   ],
+   "answers": [
+    "si sono divertiti"
+   ],
+   "explanation": "«Divertirsi» è riflessivo: i riflessivi vogliono sempre essere. Gli invitati → divertiti (maschile plurale)."
+  },
+  {
+   "id": "ausiliare-06",
+   "topic": "ausiliare",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Io e Giorgio ci ___ (conoscere, passato prossimo) a una festa a Milano.",
+   "answers": [
+    "siamo conosciuti"
+   ],
+   "explanation": "«Ci» qui vuol dire «l'uno con l'altro», come un riflessivo: vuole essere. Nel gruppo c'è un uomo, quindi conosciuti. In portoghese «nos conhecemos»."
+  },
+  {
+   "id": "ausiliare-07",
+   "topic": "ausiliare",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Giulia si ha messa il cappotto ed è uscita.",
+   "options": [
+    "si ha messa",
+    "il cappotto",
+    "è uscita"
+   ],
+   "answers": [
+    "si ha messa"
+   ],
+   "explanation": "Con un verbo riflessivo si usa essere, anche se c'è un oggetto (il cappotto): Giulia si è messa il cappotto."
+  },
+  {
+   "id": "ausiliare-08",
+   "topic": "ausiliare",
+   "level": "A2",
+   "type": "transforma",
+   "instruction": "Volgi al passato prossimo.",
+   "prompt": "Oggi Paolo si sveglia tardi e si veste di corsa.",
+   "answers": [
+    "Oggi Paolo si è svegliato tardi e si è vestito di corsa"
+   ],
+   "explanation": "Svegliarsi e vestirsi sono riflessivi: pronome + essere + participio. Si è svegliato, si è vestito."
+  },
+  {
+   "id": "ausiliare-09",
+   "topic": "ausiliare",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Il biglietto del treno ___ quaranta euro.",
+   "options": [
+    "è costato",
+    "ha costato",
+    "è costata"
+   ],
+   "answers": [
+    "è costato"
+   ],
+   "explanation": "In portoghese «custou»; in italiano «costare» vuole essere. Il biglietto è maschile: è costato."
+  },
+  {
+   "id": "ausiliare-10",
+   "topic": "ausiliare",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Cosa ___ (succedere, passato prossimo)? C'è la polizia davanti al museo.",
+   "answers": [
+    "è successo"
+   ],
+   "explanation": "«Succedere» vuole essere: cosa è successo? (spesso: cos'è successo?). «Ha successo» vuol dire un'altra cosa: riesce bene, piace al pubblico."
+  },
+  {
+   "id": "ausiliare-11",
+   "topic": "ausiliare",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Lo spettacolo di ieri ti ___?",
+   "options": [
+    "è piaciuto",
+    "hai piaciuto",
+    "è piaciuta",
+    "hai piaciuta"
+   ],
+   "answers": [
+    "è piaciuto"
+   ],
+   "explanation": "Con «piacere» il soggetto è la cosa che piace (lo spettacolo), e il verbo vuole essere: ti è piaciuto. In portoghese «você gostou», ma in italiano non si dice «hai piaciuto»."
+  },
+  {
+   "id": "ausiliare-12",
+   "topic": "ausiliare",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Abbiamo discusso per tre ore, ma il tempo non ha bastato per decidere.",
+   "options": [
+    "Abbiamo discusso",
+    "il tempo",
+    "non ha bastato"
+   ],
+   "answers": [
+    "non ha bastato"
+   ],
+   "explanation": "«Bastare» vuole essere, come costare e piacere: il tempo non è bastato. «Abbiamo discusso» è giusto: discutere vuole avere."
+  },
+  {
+   "id": "ausiliare-13",
+   "topic": "ausiliare",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Ieri sera la città mi ___ (sembrare, passato prossimo) più bella del solito.",
+   "answers": [
+    "è sembrata"
+   ],
+   "explanation": "«Sembrare» vuole essere e concorda con il soggetto: la città → mi è sembrata."
+  },
+  {
+   "id": "ausiliare-14",
+   "topic": "ausiliare",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Il concerto ___ con un'ora di ritardo.",
+   "options": [
+    "è cominciato",
+    "ha cominciato",
+    "è cominciata",
+    "ha cominciata"
+   ],
+   "answers": [
+    "è cominciato"
+   ],
+   "explanation": "Qui «cominciare» non ha un oggetto: il concerto comincia da solo, quindi essere. Con un oggetto si usa avere: hanno cominciato il concerto."
+  },
+  {
+   "id": "ausiliare-15",
+   "topic": "ausiliare",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "L'ascensore era rotto e ___ le scale a piedi fino al quinto piano.",
+   "options": [
+    "abbiamo salito",
+    "siamo saliti",
+    "siamo salite"
+   ],
+   "answers": [
+    "abbiamo salito"
+   ],
+   "explanation": "«Salire» con un oggetto (le scale) vuole avere: abbiamo salito le scale. Senza oggetto si usa essere: siamo saliti al quinto piano."
+  },
+  {
+   "id": "ausiliare-16",
+   "topic": "ausiliare",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Le vacanze ___ (finire, passato prossimo) troppo presto.",
+   "answers": [
+    "sono finite"
+   ],
+   "explanation": "Senza oggetto «finire» vuole essere: le vacanze sono finite. Con oggetto: ho finito i compiti."
+  },
+  {
+   "id": "ausiliare-17",
+   "topic": "ausiliare",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Siamo passati una settimana bellissima in Puglia.",
+   "options": [
+    "Siamo passati",
+    "una settimana",
+    "in Puglia"
+   ],
+   "answers": [
+    "Siamo passati"
+   ],
+   "explanation": "«Passare» un periodo di tempo ha un oggetto (una settimana): abbiamo passato. «Siamo passati» si usa per il movimento: siamo passati da Bari."
+  },
+  {
+   "id": "ausiliare-18",
+   "topic": "ausiliare",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Ieri ___ lavorare fino alle dieci di sera.",
+   "options": [
+    "ho dovuto",
+    "sono dovuto",
+    "sono dovuta"
+   ],
+   "answers": [
+    "ho dovuto"
+   ],
+   "explanation": "Il modale prende l'ausiliare del verbo che segue: lavorare vuole avere, quindi ho dovuto lavorare."
+  },
+  {
+   "id": "ausiliare-19",
+   "topic": "ausiliare",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Mi ho dovuta alzare alle cinque per prendere l'aereo.",
+   "options": [
+    "Mi ho dovuta",
+    "alzare",
+    "per prendere l'aereo"
+   ],
+   "answers": [
+    "Mi ho dovuta"
+   ],
+   "explanation": "Con il pronome prima del verbo si usa essere: mi sono dovuta alzare. Con il pronome dopo si usa avere: ho dovuto alzarmi."
+  },
+  {
+   "id": "ausiliare-20",
+   "topic": "ausiliare",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Marta non ___ venire alla cena perché aveva la febbre.",
+   "options": [
+    "è potuta",
+    "è potuto",
+    "ha potuta"
+   ],
+   "answers": [
+    "è potuta"
+   ],
+   "explanation": "«Venire» vuole essere, quindi anche il modale: Marta è potuta venire (concorda: potuta). Si sente e si accetta anche «non ha potuto venire», ma mai «ha potuta»."
+  },
+  {
+   "id": "participio-accordo-01",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Le mie cugine ___ (arrivare, passato prossimo) ieri da Torino.",
+   "answers": [
+    "sono arrivate"
+   ],
+   "explanation": "Con essere il participio concorda con il soggetto, come un aggettivo: le cugine (femminile plurale) → arrivate."
+  },
+  {
+   "id": "participio-accordo-02",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Marco e Chiara ___ in treno fino a Venezia.",
+   "options": [
+    "sono andati",
+    "sono andate",
+    "è andato",
+    "sono andata"
+   ],
+   "answers": [
+    "sono andati"
+   ],
+   "explanation": "Un uomo e una donna insieme: si usa il maschile plurale, andati."
+  },
+  {
+   "id": "participio-accordo-03",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Ieri Francesca è stato male e non è venuta al lavoro.",
+   "options": [
+    "è stato male",
+    "non è venuta",
+    "al lavoro"
+   ],
+   "answers": [
+    "è stato male"
+   ],
+   "explanation": "«Stare» vuole essere, quindi il participio concorda con Francesca: è stata male."
+  },
+  {
+   "id": "participio-accordo-04",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "transforma",
+   "instruction": "Volgi al passato prossimo.",
+   "prompt": "Elena esce alle otto e torna a mezzanotte.",
+   "answers": [
+    "Elena è uscita alle otto ed è tornata a mezzanotte",
+    "Elena è uscita alle otto e è tornata a mezzanotte"
+   ],
+   "explanation": "Uscire e tornare vogliono essere; il soggetto è Elena, quindi uscita e tornata. Davanti a «è» si scrive di solito «ed»."
+  },
+  {
+   "id": "participio-accordo-05",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Signora, a che ora ___ stamattina?",
+   "options": [
+    "è uscita",
+    "è uscito",
+    "ha uscito"
+   ],
+   "answers": [
+    "è uscita"
+   ],
+   "explanation": "Con il Lei il participio segue la persona reale: a una signora si dice è uscita, a un signore è uscito."
+  },
+  {
+   "id": "participio-accordo-06",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Hai visto le foto di Marta? Sì, le ho ___ ieri.",
+   "options": [
+    "viste",
+    "visto",
+    "visti",
+    "vista"
+   ],
+   "answers": [
+    "viste"
+   ],
+   "explanation": "Con avere il participio di solito non cambia, ma cambia se prima c'è lo, la, li, le. Le (le foto) → viste."
+  },
+  {
+   "id": "participio-accordo-07",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Al mercato ho comprate delle pesche buonissime.",
+   "options": [
+    "ho comprate",
+    "delle pesche",
+    "buonissime"
+   ],
+   "answers": [
+    "ho comprate"
+   ],
+   "explanation": "Con avere, senza un pronome prima del verbo, il participio resta in -o: ho comprato delle pesche."
+  },
+  {
+   "id": "participio-accordo-08",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Dov'è la chiave della camera? Non l'ho ___ (trovare).",
+   "answers": [
+    "trovata"
+   ],
+   "explanation": "Qui l' = la (la chiave). Con la prima del verbo il participio concorda: l'ho trovata."
+  },
+  {
+   "id": "participio-accordo-09",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Hai comprato le mozzarelle? Sì, ne ho ___ tre.",
+   "options": [
+    "comprate",
+    "comprati",
+    "comprata"
+   ],
+   "answers": [
+    "comprate"
+   ],
+   "explanation": "Ne sostituisce «delle mozzarelle»: il participio di solito concorda con la cosa contata, femminile plurale → comprate. (Si sente anche «ne ho comprato tre», ma mai «comprati».)"
+  },
+  {
+   "id": "participio-accordo-10",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "transforma",
+   "instruction": "Sostituisci «la torta» con un pronome.",
+   "prompt": "Ho fatto la torta per il compleanno di Luca.",
+   "answers": [
+    "L'ho fatta per il compleanno di Luca"
+   ],
+   "explanation": "La torta → la, che davanti a ho diventa l'. Con il pronome prima, il participio concorda: l'ho fatta."
+  },
+  {
+   "id": "participio-accordo-11",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Prima di mangiare, Giulia si è ___ le mani.",
+   "options": [
+    "lavata",
+    "lavato",
+    "lavati"
+   ],
+   "answers": [
+    "lavata"
+   ],
+   "explanation": "Con i riflessivi l'ausiliare è essere, quindi il participio di solito concorda con il soggetto (Giulia): si è lavata le mani. Non resta mai in -o."
+  },
+  {
+   "id": "participio-accordo-12",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Ragazze, vi ___ (perdersi, passato prossimo) a Venezia?",
+   "answers": [
+    "siete perse",
+    "siete perdute"
+   ],
+   "explanation": "«Perdersi» è riflessivo: essere + participio che concorda. Perdere ha il participio perso (o perduto): ragazze → perse."
+  },
+  {
+   "id": "participio-accordo-13",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Marco e Luisa si sono sposate a giugno in un paesino della Toscana.",
+   "options": [
+    "si sono sposate",
+    "a giugno",
+    "in un paesino"
+   ],
+   "answers": [
+    "si sono sposate"
+   ],
+   "explanation": "Un uomo e una donna: maschile plurale. Si dice Marco e Luisa si sono sposati."
+  },
+  {
+   "id": "participio-accordo-14",
+   "topic": "participio-accordo",
+   "level": "B1",
+   "type": "transforma",
+   "instruction": "Volgi al passato prossimo.",
+   "prompt": "Mia sorella si taglia i capelli corti.",
+   "answers": [
+    "Mia sorella si è tagliata i capelli corti",
+    "Mia sorella si è tagliati i capelli corti"
+   ],
+   "explanation": "Riflessivo → essere; il participio di solito segue il soggetto (mia sorella): si è tagliata. Più raro, ma corretto, l'accordo con l'oggetto: si è tagliati i capelli."
+  },
+  {
+   "id": "imperfetto-prossimo-01",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Quando siamo arrivati a Bergamo, ___ una nebbia fittissima.",
+   "options": [
+    "c'era",
+    "c'è stata",
+    "aveva",
+    "ha avuto"
+   ],
+   "answers": [
+    "c'era"
+   ],
+   "explanation": "La nebbia è lo sfondo della scena: imperfetto. In portoghese «tinha uma neblina», in italiano c'era, non «aveva»."
+  },
+  {
+   "id": "imperfetto-prossimo-02",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Quando sono uscita dall'albergo ___ (piovere) e non avevo l'ombrello.",
+   "answers": [
+    "pioveva",
+    "stava piovendo"
+   ],
+   "explanation": "Il tempo che faceva in quel momento è una descrizione: imperfetto, pioveva."
+  },
+  {
+   "id": "imperfetto-prossimo-03",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Quando siamo entrati, il ristorante è stato pieno e i camerieri correvano da un tavolo all'altro.",
+   "options": [
+    "siamo entrati",
+    "è stato pieno",
+    "i camerieri"
+   ],
+   "answers": [
+    "è stato pieno"
+   ],
+   "explanation": "Com'era il ristorante quando siamo entrati è una descrizione: il ristorante era pieno."
+  },
+  {
+   "id": "imperfetto-prossimo-04",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Quando ___ vent'anni, ho fatto l'Erasmus a Bologna.",
+   "options": [
+    "avevo",
+    "ho avuto",
+    "tenevo",
+    "ero"
+   ],
+   "answers": [
+    "avevo"
+   ],
+   "explanation": "L'età nel passato è una descrizione: imperfetto di avere, avevo vent'anni. «Tenevo» viene dal portoghese «tinha», ma l'età in italiano si dice con avere."
+  },
+  {
+   "id": "imperfetto-prossimo-05",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Da bambino, ogni estate ___ (andare, io) al mare dai nonni in Calabria.",
+   "answers": [
+    "andavo"
+   ],
+   "explanation": "«Ogni estate» indica un'abitudine: imperfetto, andavo. In portoghese «eu ia»."
+  },
+  {
+   "id": "imperfetto-prossimo-06",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Di solito stavamo al mare, ma un'estate ___ (andare, noi) in montagna in Trentino.",
+   "answers": [
+    "siamo andati",
+    "siamo andate"
+   ],
+   "explanation": "«Un'estate» è una volta sola, un fatto preciso: passato prossimo, siamo andati."
+  },
+  {
+   "id": "imperfetto-prossimo-07",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Da bambina, ogni sabato sono andata a danza con mia cugina.",
+   "options": [
+    "Da bambina",
+    "sono andata",
+    "con mia cugina"
+   ],
+   "answers": [
+    "sono andata"
+   ],
+   "explanation": "«Da bambina, ogni sabato» descrive un'abitudine: andavo a danza."
+  },
+  {
+   "id": "imperfetto-prossimo-08",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "transforma",
+   "instruction": "Volgi all'imperfetto, come un'abitudine del passato.",
+   "prompt": "Il sabato mio padre cucina le lasagne per tutti.",
+   "answers": [
+    "Il sabato mio padre cucinava le lasagne per tutti"
+   ],
+   "explanation": "Un'abitudine del passato si racconta all'imperfetto: cucinava."
+  },
+  {
+   "id": "imperfetto-prossimo-09",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Al liceo ___ (uscire, io) tutti i venerdì con gli stessi amici.",
+   "answers": [
+    "uscivo"
+   ],
+   "explanation": "«Tutti i venerdì» è un'abitudine: imperfetto. Uscire fa uscivo, uscivi, usciva."
+  },
+  {
+   "id": "imperfetto-prossimo-10",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Mentre ___ la doccia, è suonato il citofono.",
+   "options": [
+    "facevo",
+    "ho fatto",
+    "feci"
+   ],
+   "answers": [
+    "facevo"
+   ],
+   "explanation": "L'azione lunga, in corso, va all'imperfetto (facevo la doccia); quella che la interrompe al passato prossimo (è suonato). In italiano la doccia si fa, non si prende."
+  },
+  {
+   "id": "imperfetto-prossimo-11",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Stavamo ___ (uscire) quando è cominciato a piovere.",
+   "answers": [
+    "uscendo",
+    "per uscire"
+   ],
+   "explanation": "Stare all'imperfetto + gerundio: un'azione in corso proprio in quel momento, stavamo uscendo. (Stavamo per uscire = eravamo sul punto di uscire.)"
+  },
+  {
+   "id": "imperfetto-prossimo-12",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Mentre ho aspettato l'autobus, ho incontrato un vecchio compagno di scuola.",
+   "options": [
+    "Mentre ho aspettato",
+    "l'autobus",
+    "ho incontrato"
+   ],
+   "answers": [
+    "Mentre ho aspettato"
+   ],
+   "explanation": "Dopo «mentre» va l'azione in corso, all'imperfetto: mentre aspettavo l'autobus."
+  },
+  {
+   "id": "imperfetto-prossimo-13",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Sono ancora distrutto: ieri ___ per otto ore, da Roma a Bolzano.",
+   "options": [
+    "ho guidato",
+    "sono stato guidando",
+    "stavo guidando",
+    "guidavo"
+   ],
+   "answers": [
+    "ho guidato"
+   ],
+   "explanation": "Un'azione lunga ma finita (otto ore, ieri) va al passato prossimo: ho guidato. In portoghese «estive dirigindo oito horas», ma in italiano «sono stato guidando» non esiste, e stare + gerundio non va con una durata chiusa."
+  },
+  {
+   "id": "imperfetto-prossimo-14",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "transforma",
+   "instruction": "Unisci le due frasi con «mentre».",
+   "prompt": "Guardavo un film. È andata via la luce.",
+   "answers": [
+    "Mentre guardavo un film, è andata via la luce",
+    "È andata via la luce mentre guardavo un film",
+    "Mentre stavo guardando un film, è andata via la luce",
+    "È andata via la luce mentre stavo guardando un film"
+   ],
+   "explanation": "«Mentre» va con l'azione lunga all'imperfetto (guardavo); l'interruzione resta al passato prossimo (è andata via la luce)."
+  },
+  {
+   "id": "imperfetto-prossimo-15",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Ieri sera ___ due ore al telefono con mia madre.",
+   "options": [
+    "ho parlato",
+    "parlavo",
+    "parlai",
+    "sono parlata"
+   ],
+   "answers": [
+    "ho parlato"
+   ],
+   "explanation": "Due ore è un tempo chiuso, finito: passato prossimo. In portoghese «falei», ma nel parlato non si dice «parlai» (passato remoto, da libro)."
+  },
+  {
+   "id": "imperfetto-prossimo-16",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Sabato scorso ___ (vedere, noi) un film bellissimo al cinema.",
+   "answers": [
+    "abbiamo visto",
+    "abbiamo veduto"
+   ],
+   "explanation": "Un fatto finito e recente si racconta al passato prossimo: abbiamo visto (il participio di vedere è visto). Non «vedemmo», che è passato remoto."
+  },
+  {
+   "id": "imperfetto-prossimo-17",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Stamattina andai in farmacia a comprare l'aspirina.",
+   "options": [
+    "andai",
+    "in farmacia",
+    "a comprare"
+   ],
+   "answers": [
+    "andai"
+   ],
+   "explanation": "Per un fatto di oggi si usa il passato prossimo: stamattina sono andato/a in farmacia. «Andai» è passato remoto: si trova nei libri, e anche in Toscana, dove si sente parlando, non si usa per stamattina."
+  },
+  {
+   "id": "imperfetto-prossimo-18",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "transforma",
+   "instruction": "Volgi al passato prossimo.",
+   "prompt": "Oggi Luca prende il treno delle otto e arriva a Firenze alle dieci.",
+   "answers": [
+    "Oggi Luca ha preso il treno delle otto ed è arrivato a Firenze alle dieci",
+    "Oggi Luca ha preso il treno delle otto e è arrivato a Firenze alle dieci"
+   ],
+   "explanation": "Prendere → ha preso (participio irregolare, con avere); arrivare → è arrivato (movimento, con essere)."
+  },
+  {
+   "id": "imperfetto-prossimo-19",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "___ partire ieri, ma c'era lo sciopero dei treni e sono rimasta a Milano.",
+   "options": [
+    "Dovevo",
+    "Sono dovuta",
+    "Ho dovuto",
+    "Dovetti"
+   ],
+   "answers": [
+    "Dovevo"
+   ],
+   "explanation": "Dovevo = era il programma, ma non è successo. Sono dovuta partire = sono partita davvero. In portoghese «eu ia partir»."
+  },
+  {
+   "id": "imperfetto-prossimo-20",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Ieri ___ che Giorgio si sposa a maggio: me l'ha detto sua sorella.",
+   "options": [
+    "ho saputo",
+    "sapevo",
+    "seppi",
+    "sono saputo"
+   ],
+   "answers": [
+    "ho saputo"
+   ],
+   "explanation": "Scoprire una notizia in un momento preciso: ho saputo (il portoghese «soube»). Sapevo = lo sapevo già. «Seppi» è passato remoto, da libro."
+  },
+  {
+   "id": "imperfetto-prossimo-21",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Non ___ (sapere, io) che il museo era chiuso il lunedì, e ci sono andato per niente.",
+   "answers": [
+    "sapevo"
+   ],
+   "explanation": "Un'informazione che avevi (o non avevi) in quel periodo è uno stato: imperfetto, non sapevo."
+  },
+  {
+   "id": "imperfetto-prossimo-22",
+   "topic": "imperfetto-prossimo",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Conoscevo Marta a una festa a casa di Luca e siamo diventate subito amiche.",
+   "options": [
+    "Conoscevo Marta",
+    "a una festa",
+    "siamo diventate"
+   ],
+   "answers": [
+    "Conoscevo Marta"
+   ],
+   "explanation": "Incontrare una persona per la prima volta è un fatto preciso: ho conosciuto Marta. Conoscevo = sapevo già chi era."
+  },
+  {
+   "id": "trapassato-01",
+   "topic": "trapassato",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Quando siamo arrivati al cinema, il film ___ (cominciare) da un quarto d'ora.",
+   "answers": [
+    "era cominciato",
+    "era già cominciato"
+   ],
+   "explanation": "Il film comincia prima del nostro arrivo: trapassato. Senza oggetto, cominciare vuole essere: era cominciato (non «aveva cominciato»)."
+  },
+  {
+   "id": "trapassato-02",
+   "topic": "trapassato",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Il giorno dopo la festa, Marta mi ha detto che ___ moltissimo.",
+   "options": [
+    "si era divertita",
+    "si aveva divertito",
+    "si era divertito"
+   ],
+   "answers": [
+    "si era divertita"
+   ],
+   "explanation": "Divertirsi è riflessivo: anche al trapassato vuole essere, e il participio concorda con Marta. In portoghese «tinha se divertido», ma in italiano non si usa avere: si era divertita."
+  },
+  {
+   "id": "trapassato-03",
+   "topic": "trapassato",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Quando sono arrivata a casa sua, Giulia aveva già uscita.",
+   "options": [
+    "sono arrivata",
+    "aveva già uscita",
+    "a casa sua"
+   ],
+   "answers": [
+    "aveva già uscita"
+   ],
+   "explanation": "Il trapassato usa lo stesso ausiliare del passato prossimo: uscire vuole essere. Giulia era già uscita."
+  },
+  {
+   "id": "trapassato-04",
+   "topic": "trapassato",
+   "level": "B1",
+   "type": "transforma",
+   "instruction": "Volgi al trapassato prossimo.",
+   "prompt": "Le ragazze sono partite alle sei.",
+   "answers": [
+    "Le ragazze erano partite alle sei"
+   ],
+   "explanation": "Basta mettere l'ausiliare all'imperfetto: sono → erano. Il participio resta uguale: partite."
+  },
+  {
+   "id": "trapassato-05",
+   "topic": "trapassato",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Quando sono arrivato, c'era la polizia, ma nessuno voleva dirmi che cosa ___.",
+   "options": [
+    "era successo",
+    "aveva successo",
+    "aveva succeduto",
+    "ha successo"
+   ],
+   "answers": [
+    "era successo"
+   ],
+   "explanation": "Succedere vuole essere anche al trapassato: era successo. In portoghese «o que tinha acontecido», ma «aveva successo» vuol dire che una cosa riusciva bene, piaceva al pubblico."
+  },
+  {
+   "id": "trapassato-06",
+   "topic": "trapassato",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Quando sono arrivato alla stazione, il treno ___.",
+   "options": [
+    "era già partito",
+    "aveva già partito",
+    "già partiva"
+   ],
+   "answers": [
+    "era già partito"
+   ],
+   "explanation": "La partenza viene prima del mio arrivo: trapassato. Partire vuole essere: era già partito."
+  },
+  {
+   "id": "trapassato-07",
+   "topic": "trapassato",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Ho riconosciuto subito la piazza: ci ___ (essere, io) da bambina.",
+   "answers": [
+    "ero stata",
+    "ero già stata"
+   ],
+   "explanation": "Essere lì da bambina viene prima del riconoscere: trapassato. Essere usa essere: ero stata (femminile, perché «da bambina»)."
+  },
+  {
+   "id": "trapassato-08",
+   "topic": "trapassato",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Quando ho chiamato Sara, lei ha già finito di lavorare.",
+   "options": [
+    "ho chiamato",
+    "ha già finito",
+    "di lavorare"
+   ],
+   "answers": [
+    "ha già finito"
+   ],
+   "explanation": "Sara finisce prima della mia telefonata, che è già nel passato: serve il trapassato, aveva già finito."
+  },
+  {
+   "id": "trapassato-09",
+   "topic": "trapassato",
+   "level": "B1",
+   "type": "transforma",
+   "instruction": "Unisci le due frasi con «perché» e metti il secondo verbo al trapassato prossimo.",
+   "prompt": "Ero stanchissima. Non ho dormito tutta la notte.",
+   "answers": [
+    "Ero stanchissima perché non avevo dormito tutta la notte"
+   ],
+   "explanation": "La notte senza dormire viene prima della stanchezza: non avevo dormito."
+  },
+  {
+   "id": "trapassato-10",
+   "topic": "trapassato",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Sono tornato a Napoli dopo vent'anni: la città ___ molto.",
+   "options": [
+    "era cambiata",
+    "aveva cambiato",
+    "cambiava"
+   ],
+   "answers": [
+    "era cambiata"
+   ],
+   "explanation": "Il cambiamento è avvenuto prima del mio ritorno: trapassato. Senza oggetto cambiare vuole essere: la città era cambiata."
+  },
+  {
+   "id": "passato-remoto-01",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Nel 1934 Luigi Pirandello ___ il premio Nobel per la letteratura.",
+   "options": [
+    "ebbe",
+    "avé",
+    "avette",
+    "avesse"
+   ],
+   "answers": [
+    "ebbe"
+   ],
+   "explanation": "Il passato remoto di avere è irregolare: ebbi, avesti, ebbe… ebbero. Ebbe = ha avuto."
+  },
+  {
+   "id": "passato-remoto-02",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Quella notte nessuno ___ (fare, passato remoto) rumore.",
+   "answers": [
+    "fece"
+   ],
+   "explanation": "Fare al passato remoto: feci, facesti, fece… fecero. Fece = ha fatto."
+  },
+  {
+   "id": "passato-remoto-03",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Quando vedette la lettera, la contessa diventò pallida.",
+   "options": [
+    "vedette",
+    "la lettera",
+    "diventò pallida"
+   ],
+   "answers": [
+    "vedette"
+   ],
+   "explanation": "Vedere ha il passato remoto irregolare: vidi, vedesti, vide. Quando vide la lettera."
+  },
+  {
+   "id": "passato-remoto-04",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Il nonno di Carlo ___ in guerra nel 1943.",
+   "options": [
+    "morì",
+    "morse",
+    "moriò",
+    "morette"
+   ],
+   "answers": [
+    "morì"
+   ],
+   "explanation": "Morire → morì (con l'accento). Attenzione: «morse» viene da mordere: il cane lo morse."
+  },
+  {
+   "id": "passato-remoto-05",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Italo Svevo ___ a Trieste nel 1861.",
+   "options": [
+    "nacque",
+    "nascé",
+    "nascette",
+    "nasceva"
+   ],
+   "answers": [
+    "nacque"
+   ],
+   "explanation": "Nascere ha il passato remoto irregolare: nacqui, nascesti, nacque. Nacque = è nato."
+  },
+  {
+   "id": "passato-remoto-06",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "La sera del 31 dicembre 1999 il presidente ___ alla nazione in televisione.",
+   "options": [
+    "parlò",
+    "parlo",
+    "parlé",
+    "parlì"
+   ],
+   "answers": [
+    "parlò"
+   ],
+   "explanation": "I verbi in -are fanno -ò alla terza persona: parlò. Senza accento, «parlo» è il presente (io parlo)."
+  },
+  {
+   "id": "passato-remoto-07",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "I soldati ___ (entrare, passato remoto) in città all'alba.",
+   "answers": [
+    "entrarono"
+   ],
+   "explanation": "Terza persona plurale dei verbi in -are: -arono, entrarono (come il portoghese «entraram»)."
+  },
+  {
+   "id": "passato-remoto-08",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "La nave partò da Genova e arrivò a New York dopo tre settimane.",
+   "options": [
+    "partò",
+    "da Genova",
+    "arrivò"
+   ],
+   "answers": [
+    "partò"
+   ],
+   "explanation": "I verbi in -ire fanno -ì, non -ò: la nave partì. -ò è solo per i verbi in -are (arrivò)."
+  },
+  {
+   "id": "passato-remoto-09",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "transforma",
+   "instruction": "Volgi al presente.",
+   "prompt": "Luigi aprì la finestra e guardò la piazza.",
+   "answers": [
+    "Luigi apre la finestra e guarda la piazza"
+   ],
+   "explanation": "Aprì (aprire) → apre; guardò (guardare) → guarda. L'accento finale è il segno del passato remoto."
+  },
+  {
+   "id": "passato-remoto-10",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "transforma",
+   "instruction": "Racconta la stessa cosa al passato prossimo, come in una conversazione.",
+   "prompt": "I miei nonni vennero in Brasile nel 1950.",
+   "answers": [
+    "I miei nonni sono venuti in Brasile nel 1950"
+   ],
+   "explanation": "Vennero è il passato remoto di venire. Parlando si dice sono venuti (essere + participio venuto)."
+  },
+  {
+   "id": "passato-remoto-11",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Ieri pomeriggio ___ Giulia al bar e abbiamo preso un caffè insieme.",
+   "options": [
+    "ho incontrato",
+    "incontrai",
+    "incontravo",
+    "incontrò"
+   ],
+   "answers": [
+    "ho incontrato"
+   ],
+   "explanation": "In una conversazione su ieri si usa il passato prossimo, come nel resto della frase (abbiamo preso). Il passato remoto si legge nei libri e nei racconti di storia; a voce lo usano soprattutto in Toscana e al Sud."
+  },
+  {
+   "id": "passato-remoto-12",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "In un romanzo: «Quella sera Lucia chiuse la porta e pianse.» Raccontandolo a voce, «pianse» diventa ___.",
+   "options": [
+    "ha pianto",
+    "piange",
+    "piangeva"
+   ],
+   "answers": [
+    "ha pianto"
+   ],
+   "explanation": "Pianse è il passato remoto di piangere (piansi, piangesti, pianse): nel parlato diventa ha pianto. Non è il presente (piange) né l'imperfetto (piangeva)."
+  },
+  {
+   "id": "passato-remoto-13",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Nel 1946 gli italiani votarono e scelgono la repubblica.",
+   "options": [
+    "votarono",
+    "scelgono",
+    "la repubblica"
+   ],
+   "answers": [
+    "scelgono"
+   ],
+   "explanation": "Nello stesso racconto storico non si mescola il presente con il passato remoto: votarono e scelsero (scegliere → scelse, scelsero)."
+  },
+  {
+   "id": "passato-remoto-14",
+   "topic": "passato-remoto",
+   "level": "B2",
+   "type": "transforma",
+   "instruction": "Volgi al passato remoto, come in un libro di storia.",
+   "prompt": "Nel 1861 Torino è diventata la prima capitale d'Italia.",
+   "answers": [
+    "Nel 1861 Torino diventò la prima capitale d'Italia",
+    "Nel 1861 Torino divenne la prima capitale d'Italia"
+   ],
+   "explanation": "Diventare è regolare: diventò, con l'accento. Nei libri si trova anche divenne (da divenire)."
+  }
+ ]
+}

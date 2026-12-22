@@ -1,0 +1,823 @@
+{
+ "subjonctif-necessite-volonte": {
+  "quand": "Après une obligation, un ordre ou un désir (« il faut que », « vouloir que », « exiger que », « souhaiter que »), le verbe se met au subjonctif : l'action est voulue, pas encore réelle.",
+  "forme": "Radical de « ils » au présent + -e, -es, -e, -ions, -iez, -ent : ils prennent → que je prenne. Irréguliers : être → que je sois ; avoir → que j'aie ; aller → que j'aille, que nous allions ; faire → que je fasse ; pouvoir → que je puisse ; savoir → que je sache ; venir → que je vienne, que nous venions.",
+  "exemples": [
+   "Il faut que tu lises ce rapport avant la réunion.",
+   "Ma mère souhaite que nous passions Noël chez elle.",
+   "Le directeur exige que chacun soit à l'heure."
+  ],
+  "pieges": [
+   "Même sujet des deux côtés : infinitif. « Je veux partir », jamais « je veux que je parte ».",
+   "Pas de futur : « il faut que tu partes demain », pas « que tu partiras » (comme “é preciso que você venha”).",
+   "« nous » et « vous » prennent souvent le radical de « nous » (que nous venions, que vous preniez) ; mais : que vous soyez, fassiez, puissiez, sachiez."
+  ],
+  "voir": "subjonctif-opinion-indicatif"
+ },
+ "subjonctif-sentiment": {
+  "quand": "Après un sentiment ou une réaction (être content, ravi, triste, surpris, déçu que ; avoir peur que ; regretter que ; c'est dommage que), le verbe se met au subjonctif : on réagit au fait, on ne l'annonce pas.",
+  "forme": "Fait simultané ou à venir : subjonctif présent (qu'il pleuve, que tu partes). Fait déjà accompli : subjonctif passé = « avoir » ou « être » au subjonctif + participe passé (qu'il ait dit, qu'elle soit partie). Avec être, le participe s'accorde avec le sujet : que vous soyez parties.",
+  "exemples": [
+   "Je suis désolée que tu sois malade.",
+   "Ils ont peur que le train parte sans eux.",
+   "Nous regrettons qu'elle ait quitté l'entreprise.",
+   "C'est dommage que vous ne puissiez pas rester."
+  ],
+  "pieges": [
+   "Le subjonctif reste même si le fait est certain : « je suis contente qu'il soit là » (il est bien là).",
+   "Fait passé → subjonctif passé, pas imparfait : « déçue qu'il n'ait pas appelé », jamais « qu'il n'appelait pas » (ne calquez pas “que ele não ligasse”).",
+   "Même sujet : de + infinitif. « Je suis contente de partir », « ravie d'être venue »."
+  ]
+ },
+ "subjonctif-opinion-niee": {
+  "quand": "Penser, croire, trouver, être sûr, il est certain que… prennent l'indicatif à l'affirmative. Mais à la forme négative (je ne pense pas que) ou dans une question par inversion (croyez-vous que… ?), la phrase exprime un doute : on emploie alors en général le subjonctif.",
+  "forme": "Fait présent ou futur : subjonctif présent (qu'il vienne, qu'elle sache). Fait passé : subjonctif passé (qu'il ait compris, qu'elle soit partie).",
+  "exemples": [
+   "Je ne crois pas qu'il sache la réponse.",
+   "Il n'est pas sûr que la réunion ait lieu.",
+   "Pensez-vous qu'il faille attendre ?",
+   "Je ne pense pas qu'elle soit déjà partie."
+  ],
+  "pieges": [
+   "Seules la négation et l'inversion déclenchent le subjonctif. « Tu crois qu'il viendra ? » (question par l'intonation) garde normalement l'indicatif.",
+   "L'indicatif reste possible après la négation quand on tient le fait pour réel ; à l'écrit soigné et en exercice, choisissez le subjonctif.",
+   "Fait passé : « je ne crois pas qu'il ait compris », pas « qu'il comprenait »."
+  ],
+  "voir": "subjonctif-opinion-indicatif"
+ },
+ "subjonctif-opinion-indicatif": {
+  "quand": "Quand on présente un fait comme sûr ou probable, on emploie l'indicatif à la forme affirmative : opinion (penser, croire, trouver, il me semble que), certitude (il est évident, certain, sûr que), probabilité (il est probable que), espoir (espérer que), supposition (je suppose que).",
+  "forme": "Indicatif au temps demandé par le sens : présent (elle est là), passé composé (il a gagné), futur (il viendra).",
+  "exemples": [
+   "Je trouve que ce film est trop long.",
+   "Il est sûr qu'elle viendra.",
+   "J'espère que tu as bien dormi.",
+   "Il est probable que les prix augmenteront."
+  ],
+  "pieges": [
+   "« Espérer que » + indicatif, alors que « souhaiter que » + subjonctif. Le portugais dit “espero que você venha”, le français « j'espère que tu viendras ».",
+   "« Probable » → indicatif, mais « possible » → subjonctif.",
+   "« Il me semble que » → indicatif, « il semble que » (sans pronom) → le plus souvent subjonctif. « Je suppose que » → indicatif, « supposons que » → subjonctif."
+  ],
+  "voir": "subjonctif-opinion-niee"
+ },
+ "subjonctif-possibilite-doute": {
+  "quand": "Quand on présente un fait comme seulement possible, douteux ou imaginé, on emploie le subjonctif : il est possible que, il se peut que, il est peu probable que, douter que, supposons que, à supposer que.",
+  "forme": "Subjonctif présent (qu'il pleuve, que tu aies tort, qu'elle parte) ; subjonctif passé pour un fait déjà accompli (qu'il ait oublié).",
+  "exemples": [
+   "Il se peut que nous arrivions un peu tard.",
+   "Je doute qu'elle ait compris la question.",
+   "Supposons que la banque accepte le prêt : que fait-on ensuite ?",
+   "Il est peu probable qu'il vienne."
+  ],
+  "pieges": [
+   "« Possible » → subjonctif, « probable » → indicatif ; mais « peu probable » → subjonctif (on doute).",
+   "« Douter que » + subjonctif, mais « se douter que » (= deviner, soupçonner) + indicatif : « je me doutais qu'il viendrait ».",
+   "« Je suppose que » (= je pense) → indicatif ; seule l'hypothèse « supposons que, à supposer que » demande le subjonctif."
+  ],
+  "voir": "subjonctif-opinion-indicatif"
+ },
+ "subjonctif-concession": {
+  "quand": "Pour dire « malgré ce fait » (la concession), on emploie le subjonctif après « bien que » et « quoique » (= “embora”), « quoi que » (= “o que quer que”), « qui que », « où que », et « si / aussi / quelque + adjectif + que » (= “por mais … que”).",
+  "forme": "Subjonctif présent pour un fait simultané (bien qu'il soit tard) ; subjonctif passé pour un fait antérieur ou achevé (bien qu'elle soit partie, bien qu'il ait menti). Si + adjectif + que + subjonctif : si fort qu'il soit.",
+  "exemples": [
+   "Bien qu'elle soit fatiguée, elle continue à écrire.",
+   "Quoi qu'il arrive, appelle-moi.",
+   "Si difficile que soit l'examen, tu le réussiras.",
+   "Bien qu'il ait neigé toute la nuit, les routes sont ouvertes."
+  ],
+  "pieges": [
+   "« Quoique » en un mot (= bien que) et « quoi que » en deux mots (= quelle que soit la chose que) n'ont pas le même sens, mais tous deux prennent le subjonctif.",
+   "« Même si » (= “mesmo que”) prend l'indicatif : « même s'il pleut », jamais « même s'il pleuve ».",
+   "Fait passé : « bien qu'il ait gagné », pas « bien qu'il a gagné »."
+  ],
+  "voir": "subjonctif-conjonctions"
+ },
+ "subjonctif-conjonctions": {
+  "quand": "Ces conjonctions présentent un fait pas (encore) réel et demandent le subjonctif : « avant que », « jusqu'à ce que », « en attendant que », « sans que », « à moins que » (= “a não ser que”), « pourvu que » (= “contanto que”, “tomara que”).",
+  "forme": "Sujets différents : conjonction + subjonctif (avant que tu sortes). Même sujet : avant de, sans, à moins de, en attendant de + infinitif (avant de sortir). Après « avant que » et « à moins que », on ajoute souvent un « ne » qui ne nie rien (ne explétif) : avant qu'il ne parte = avant qu'il parte.",
+  "exemples": [
+   "Range ta chambre avant que tes grands-parents arrivent.",
+   "Je resterai ici jusqu'à ce que tu reviennes.",
+   "Il est parti sans que personne le remarque.",
+   "Nous irons à la plage, à moins qu'il ne fasse trop froid."
+  ],
+  "pieges": [
+   "Même sujet → infinitif : « je me suis lavé les mains avant de manger », pas « avant que je mange ».",
+   "Le « ne » explétif n'est pas une négation : « à moins qu'il ne neige » = “a não ser que neve”, et non “que não neve”."
+  ],
+  "voir": "subjonctif-apres-que-tant-que"
+ },
+ "subjonctif-apres-que-tant-que": {
+  "quand": "« Après que » présente un fait déjà accompli, donc réel : la norme demande l'indicatif. « Tant que » (= aussi longtemps que, “enquanto”) introduit aussi un fait réel : indicatif.",
+  "forme": "Après que + temps composé de l'indicatif, antérieur au verbe principal : après qu'il a payé (passé composé), après qu'il eut payé (passé antérieur, écrit soutenu), après que tu auras fini (futur antérieur). Tant que + présent, futur ou imparfait : tant qu'il fait jour, tant qu'il pleuvra.",
+  "exemples": [
+   "Après que tout le monde est sorti, elle a éteint les lumières.",
+   "Nous dînerons après que les enfants se seront couchés.",
+   "Tant qu'il y aura de la lumière, on continuera à jouer.",
+   "Tant que tu n'as pas fini, tu ne sors pas."
+  ],
+  "pieges": [
+   "Le subjonctif après « après que » (« après qu'il soit parti ») est très fréquent, même chez les Français, mais il est critiqué : à l'écrit et à l'examen, indicatif.",
+   "« Avant que » → subjonctif (fait pas encore réel), mais « après que » → indicatif (fait accompli).",
+   "« Tant que » → indicatif, mais « jusqu'à ce que » → subjonctif."
+  ],
+  "voir": "subjonctif-conjonctions"
+ },
+ "subjonctif-relative-antecedent-negatif": {
+  "quand": "Dans une relative (introduite par qui, que, où…), le verbe se met au subjonctif quand le mot que le relatif remplace est nié ou présenté comme introuvable : il n'y a personne qui…, je ne connais rien qui…, il n'existe aucun… que. On doute que cette personne ou cette chose existe.",
+  "forme": "Personne / rien / aucun / pas un + qui ou que + subjonctif : il n'y a personne qui veuille…, je ne vois rien qui convienne…",
+  "exemples": [
+   "Je ne connais personne qui sache réparer ce vieux piano.",
+   "Il n'y a rien ici qui me plaise.",
+   "Il n'existe aucune solution qui convienne à tout le monde."
+  ],
+  "pieges": [
+   "Quand l'existence est affirmée, indicatif : « je connais quelqu'un qui peut t'aider ».",
+   "Le subjonctif apparaît aussi quand on cherche quelque chose qu'on n'a pas encore trouvé (« je cherche un appartement qui ait un balcon ») et après un superlatif (« le meilleur film que j'aie vu ») ; dans ces deux cas, l'indicatif reste possible."
+  ]
+ },
+ "subjonctif-le-fait-que": {
+  "quand": "« Le fait que » introduit un fait réel. Mais quand il ouvre la phrase, on commente ce fait plus qu'on ne l'annonce : on emploie alors le plus souvent le subjonctif. Plus loin dans la phrase, l'usage hésite entre les deux modes.",
+  "forme": "Le fait que + subjonctif (présent ou passé) + verbe principal : le fait qu'elle soit partie sans rien dire a surpris tout le monde.",
+  "exemples": [
+   "Le fait qu'elle parle cinq langues a impressionné les recruteurs.",
+   "Le fait que la loi ait été votée si vite étonne les juristes.",
+   "Le fait que tu sois là me rassure."
+  ],
+  "pieges": [
+   "Ce n'est pas une règle absolue : l'indicatif reste correct pour insister sur la réalité du fait (« le fait qu'il est malade explique tout »). Mais en tête de phrase, le subjonctif est le choix le plus naturel.",
+   "Même logique avec « que » seul en tête de phrase, qui demande toujours le subjonctif : « Qu'il soit en retard ne m'étonne pas »."
+  ]
+ },
+ "passif-temps-simples": {
+  "quand": "Le passif met en avant celui ou ce qui subit l'action : « le gâteau est préparé par le chef ». On l'emploie quand l'objet compte plus que l'auteur, ou pour un style plus formel (presse, administration, histoire).",
+  "forme": "Être au même temps et au même mode que le verbe actif + participe passé accordé avec le sujet. Présent : est vendue ; imparfait : étaient reçus ; futur : sera ouvert ; passé simple : fut, furent construits ; subjonctif : (qu'il) soit envoyé ; conditionnel : serait choisi.",
+  "exemples": [
+   "Les colis sont livrés le matin.",
+   "Autrefois, les lettres étaient écrites à la plume.",
+   "Le nouveau maire sera élu en mars.",
+   "Il faut que la facture soit payée avant la fin du mois."
+  ],
+  "pieges": [
+   "Le temps du verbe actif passe sur « être » ; derrière, on a toujours le participe passé : on fermera → sera fermé, on fermait → était fermé.",
+   "Le participe s'accorde avec le nouveau sujet : « les maisons sont vendues ».",
+   "Ne confondez pas « être + participe » au passif (la porte est fermée par le gardien) et le passé composé des verbes de mouvement avec être (elle est arrivée)."
+  ],
+  "voir": "passif-temps-composes"
+ },
+ "passif-temps-composes": {
+  "quand": "Pour un passif à un temps composé (passé composé, plus-que-parfait, futur antérieur, conditionnel passé, subjonctif passé), on met « être » lui-même à ce temps composé. Comme « être » se conjugue avec « avoir », on obtient « avoir été + participe ».",
+  "forme": "Passé composé : a été réparé(e) ; plus-que-parfait : avait été vendu ; futur antérieur : aura été livré ; conditionnel passé : aurait été annulé ; subjonctif passé : qu'il ait été vu. Le participe s'accorde avec le sujet ; « été » ne s'accorde jamais.",
+  "exemples": [
+   "Le musée a été rénové l'an dernier.",
+   "Les billets avaient été vendus en une heure.",
+   "Sans ce vaccin, des milliers de personnes auraient été contaminées.",
+   "Le contrat aura été signé avant lundi."
+  ],
+  "pieges": [
+   "Jamais « est été » ni « sont été » : être se conjugue avec avoir. Le portugais “foi” se dit « a été » en français courant ; « fut » (passé simple) est réservé à l'écrit littéraire ou historique.",
+   "« Été » reste invariable ; seul le participe qui suit s'accorde : « elles ont été invitées »."
+  ],
+  "voir": "passif-temps-simples"
+ },
+ "passif-semi-auxiliaire": {
+  "quand": "Quand le verbe est précédé de devoir, pouvoir, aller ou venir de, c'est « être » qui se met à l'infinitif derrière eux. Pour une action subie en train de se faire : « être en train d'être ».",
+  "forme": "Semi-auxiliaire conjugué + être + participe : le projet doit être voté, devrait être accepté, peut être modifié, va être publié, vient d'être lancé. Action en cours : être en train d'être + participe (le dossier est en train d'être examiné).",
+  "exemples": [
+   "Le rapport va être présenté demain matin.",
+   "Cette décision peut être contestée en justice.",
+   "Le contrat vient d'être signé.",
+   "Le pont est en train d'être repeint."
+  ],
+  "pieges": [
+   "N'oubliez pas « être » : « le projet devrait accepter » est actif (le projet accepterait quelque chose !) ; il faut « devrait être accepté ».",
+   "Le participe s'accorde avec le sujet : « les décisions doivent être prises ».",
+   "« En train d'être » est correct mais un peu lourd : à l'oral, on préfère souvent l'actif avec « on » (on est en train d'examiner le dossier)."
+  ]
+ },
+ "passif-accord-sujet": {
+  "quand": "Au passif, le participe passé se comporte comme un adjectif : il s'accorde toujours avec le sujet, en genre et en nombre, à tous les temps.",
+  "forme": "Publié, publiée, publiés, publiées ; écrit, écrite ; pris, prise ; ouvert, ouverte. « Été » reste invariable : elles ont été brisées.",
+  "exemples": [
+   "Les candidates ont été reçues par le jury.",
+   "Cette lettre sera lue à voix haute.",
+   "Les portes sont fermées chaque soir par le gardien.",
+   "Ces œuvres ont été vendues aux enchères."
+  ],
+  "pieges": [
+   "Le « a » de « a été » ne bloque pas l'accord : « la porte a été ouverte », jamais « a été ouvert ».",
+   "Accordez avec le vrai sujet, même s'il est loin : « les vitres de ce vieux bâtiment ont été nettoyées ».",
+   "Beaucoup d'accords ne s'entendent pas (publié, publiées) ; mais écrite, prise, ouverte s'entendent : la faute se remarque même à l'oral."
+  ],
+  "voir": "accord-pp-etre-sujet"
+ },
+ "passif-on-sans-agent": {
+  "quand": "Quand le sujet actif est « on » (une personne quelconque ou inconnue), le passif se fait sans complément d'agent : on ne dit pas « par on ». Ce passif sert justement quand l'auteur est inconnu ou sans importance.",
+  "forme": "Le COD (ce qui subit l'action) devient sujet et « on » disparaît : on a réparé l'ascenseur → l'ascenseur a été réparé ; on servira le dîner → le dîner sera servi. Le temps reste celui du verbe actif.",
+  "exemples": [
+   "On a annulé le concert. → Le concert a été annulé.",
+   "On repeindra la façade au printemps. → La façade sera repeinte au printemps.",
+   "On avait fermé la route. → La route avait été fermée."
+  ],
+  "pieges": [
+   "Jamais « par on » : la phrase s'arrête après le participe (ou continue avec un autre complément).",
+   "Gardez le temps : on a vendu → a été vendue (passé composé) ; on vendra → sera vendue (futur).",
+   "À l'oral, le français garde volontiers « on » : « on m'a volé ma voiture » est plus naturel que le passif, qui est plus écrit."
+  ],
+  "voir": "passif-objet-direct-sujet"
+ },
+ "passif-agent-par-de": {
+  "quand": "Le complément d'agent (celui qui fait l'action) est introduit par « par » pour une action concrète et ponctuelle. Il est souvent introduit par « de » quand le participe décrit un état ou un sentiment plutôt qu'une action.",
+  "forme": "Par : bombardé, annulé, écrit, arrêté par… De (état) : couvert, rempli, entouré, orné, accompagné de… De ou par (sentiment) : aimé, respecté, admiré, détesté, craint de / par…",
+  "exemples": [
+   "Le voleur a été arrêté par deux policiers.",
+   "La table était couverte de papiers.",
+   "Cette chanteuse est adorée de son public.",
+   "Le ministre est arrivé, accompagné de ses conseillers."
+  ],
+  "pieges": [
+   "Action ponctuelle → par : « arrêté par la police », jamais « de la police ».",
+   "Le même participe peut changer selon le sens : « la ville est entourée de montagnes » (état), mais « la maison a été entourée par la police » (action).",
+   "Après ce « de », pas d'article indéfini ni partitif : « couvert de neige », « rempli d'eau », pas « de la neige »."
+  ],
+  "voir": "articles-apres-preposition-de"
+ },
+ "passif-pronominal": {
+  "quand": "Le passif pronominal (se + verbe) présente un usage, une règle, une habitude ou une possibilité, sans dire qui agit : « ce fromage se mange frais » = on le mange frais. Le sujet est en général une chose.",
+  "forme": "Se + verbe, surtout à la 3e personne : se vend, se mange, se dit, se porte. Aux temps composés, auxiliaire être et accord avec le sujet : ces chaussures se sont vite vendues.",
+  "exemples": [
+   "Ce plat se mange avec les doigts.",
+   "Cette expression ne se dit plus.",
+   "Les billets se réservent en ligne.",
+   "Sa maison s'est vendue en une semaine."
+  ],
+  "pieges": [
+   "Pas de complément d'agent : « la décision s'est prise par le maire » est faux → « a été prise par le maire ».",
+   "Le participe s'accorde avec le sujet : « ces expressions se sont perdues ».",
+   "Le “vende-se casa” du portugais ne se traduit pas mot à mot : on écrit « maison à vendre », et « cette maison se vend bien » pour l'usage."
+  ],
+  "voir": "passif-on-sans-agent"
+ },
+ "passif-se-faire-se-voir": {
+  "quand": "« Se faire + infinitif » et « se voir + infinitif » remplacent le passif quand le sujet subit l'action. « Se faire » suggère souvent la malchance ou une part de responsabilité (se faire voler), ou un service demandé (se faire opérer). « Se voir » est plus soutenu (se voir refuser, confier, décerner).",
+  "forme": "Toujours + infinitif, jamais + participe. Aux temps composés, auxiliaire être ; « fait » reste invariable : ils se sont fait avoir. « Vu » reste aussi invariable ici, car le sujet ne fait pas l'action de l'infinitif : elle s'est vu offrir un poste (mais « elle s'est vue vieillir » : c'est elle qui vieillit).",
+  "exemples": [
+   "Il s'est fait arrêter à la frontière.",
+   "Je me suis fait couper les cheveux hier.",
+   "Elle s'est vu confier la direction du projet.",
+   "Nous nous sommes fait surprendre par l'orage."
+  ],
+  "pieges": [
+   "« Fait » + infinitif ne s'accorde jamais : « elle s'est fait gronder », pas « s'est faite gronder ».",
+   "Infinitif, pas participe : « se faire siffler », pas « se faire sifflé ».",
+   "Sans infinitif, l'accord revient : « elle s'est faite belle »."
+  ],
+  "voir": "accord-pp-fait-infinitif"
+ },
+ "passif-objet-direct-sujet": {
+  "quand": "En français, seul le complément d'objet direct (sans préposition) peut devenir sujet du passif. Le complément indirect (à quelqu'un) ne le peut pas : « j'ai été donné une chance » est impossible. Si l'objet est un infinitif ou une proposition (décider de…, annoncer que…), on emploie le passif impersonnel avec « il ».",
+  "forme": "On m'a envoyé une lettre → une lettre m'a été envoyée (le COI reste un pronom). On a prévu de partir → il a été prévu de partir. On a annoncé que… → il a été annoncé que…",
+  "exemples": [
+   "Une médaille lui a été remise par le maire.",
+   "On lui a demandé de partir. → Il lui a été demandé de partir.",
+   "Il a été convenu que la réunion aurait lieu lundi.",
+   "Un poste à Paris m'a été proposé."
+  ],
+  "pieges": [
+   "Calque de l'anglais à éviter (« I was given… ») : dites « on m'a donné… » ou « … m'a été donné ».",
+   "Le COI reste un pronom devant l'auxiliaire : « ce poste lui a été proposé ».",
+   "Au passif impersonnel, « il » ne remplace rien et le participe reste au masculin singulier : « il a été prévu »."
+  ],
+  "voir": "passif-on-sans-agent"
+ },
+ "accord-pp-etre-sujet": {
+  "quand": "Avec l'auxiliaire « être » (aller, venir, arriver, partir, naître, mourir, rester, tomber, entrer, sortir…), le participe passé s'accorde avec le sujet, comme un adjectif.",
+  "forme": "Il est venu ; elle est venue ; ils sont venus ; elles sont venues. Groupe mixte (masculin + féminin) : masculin pluriel. Avec « vous » de politesse ou « on » (= nous), on accorde en général selon le sens : vous êtes arrivée (une femme), on est partis.",
+  "exemples": [
+   "Mes cousines sont venues dîner hier.",
+   "Ma grand-mère est née à Porto.",
+   "Paul et Léa sont partis très tôt.",
+   "Madame, vous êtes arrivée la première."
+  ],
+  "pieges": [
+   "L'accord ne s'entend pas toujours, mais il s'écrit : « elle est tombée », « elles sont restées ».",
+   "Un seul masculin suffit pour le masculin pluriel : « Marie et Paul sont arrivés ».",
+   "Avec un COD, monter, descendre, sortir, rentrer prennent « avoir » et ne s'accordent plus avec le sujet : « elles sont montées », mais « elles ont monté les valises »."
+  ],
+  "voir": "accord-pp-avoir-cod-avant"
+ },
+ "accord-pp-avoir-cod-avant": {
+  "quand": "Avec « avoir », le participe passé ne s'accorde jamais avec le sujet. Il s'accorde avec le complément d'objet direct (COD : ce qu'on a fait, sans préposition), et seulement si ce COD est placé AVANT le verbe.",
+  "forme": "Le COD placé avant est souvent : le relatif « que » (les cartes que j'ai envoyées), un pronom le, la, les, me, te, nous, vous (je les ai lavées), ou « combien de / quel » (quelles villes as-tu visitées ?). COD placé après : pas d'accord (j'ai envoyé les cartes).",
+  "exemples": [
+   "Quelles robes as-tu choisies ?",
+   "Cette chanson, je l'ai entendue à la radio.",
+   "Les clés que tu as perdues étaient dans ta poche.",
+   "Elles ont acheté des fleurs au marché."
+  ],
+  "pieges": [
+   "Jamais d'accord avec le sujet : « elles ont mangé », pas « elles ont mangées ».",
+   "Trouvez le vrai COD : dans « la lettre que tu m'as écrite », « que » = la lettre (COD) ; « m' » = à moi (indirect) ne compte pas.",
+   "Avec certains verbes, l'accord s'entend : prise, faite, écrite, mise, ouverte. « La porte qu'il a ouverte »."
+  ],
+  "voir": "accord-pp-invariable-en-neutre"
+ },
+ "accord-pp-duree-vrai-cod": {
+  "quand": "Après dormir, durer, courir, coûter, valoir, peser, régner, une durée, un prix ou une mesure répond à « combien (de temps) ? » : ce n'est pas un COD, donc pas d'accord, même placé avant. Si le verbe a un vrai COD (courir un danger), règle normale.",
+  "forme": "Les quatre-vingts kilos qu'il a pesé (combien ? → invariable). Les valises qu'il a pesées (peser quoi ? → COD → accord).",
+  "exemples": [
+   "Les dix euros que ce livre m'a coûté sont bien dépensés.",
+   "Les efforts que ce projet lui a coûtés l'ont épuisée.",
+   "Les trois années qu'il a régné ont été calmes.",
+   "Les nuits qu'il a dormi dehors l'ont marqué."
+  ],
+  "pieges": [
+   "« Coûter », « valoir » : invariables pour un prix, accordés au sens figuré (« les efforts que ça m'a coûtés »).",
+   "« Courir » seul n'a pas de COD : « les dix kilomètres qu'il a couru » ; « courir un risque » en a un : « les risques qu'il a courus ».",
+   "« Vivre » : pour une durée, l'usage hésite (« les dix ans qu'il a vécu » ou « vécus ») ; pour une expérience, accord : « les moments que nous avons vécus »."
+  ]
+ },
+ "accord-pp-invariable-en-neutre": {
+  "quand": "Dans quatre cas, le participe avec « avoir » reste invariable malgré un pronom placé avant : ce pronom ne transmet ni genre ni nombre, ou il n'est pas le COD du participe.",
+  "forme": "1) Avec « en » : des cerises, j'en ai mangé. 2) Avec « l' » neutre (= cela, une idée, pas un nom) : c'est plus facile que je ne l'avais pensé. 3) Verbe impersonnel (il a fait, il a fallu, il y a eu) : les tempêtes qu'il y a eu. 4) Infinitif sous-entendu après pu, dû, voulu, cru, su : toutes les démarches que j'ai dû (faire).",
+  "exemples": [
+   "Des erreurs, il en a commis beaucoup.",
+   "Cette pièce est moins difficile que je ne l'avais cru.",
+   "Les grosses pluies qu'il a fallu affronter ont ralenti le chantier.",
+   "Il a lu tous les livres qu'il a voulu."
+  ],
+  "pieges": [
+   "« En » ne déclenche pas l'accord : « des fleurs, j'en ai cueilli » (règle recommandée, même si l'accord se rencontre).",
+   "Après pu, dû, voulu, cherchez l'infinitif manquant : « les livres qu'il a voulu (lire) » → invariable ; mais « les livres qu'il a voulus » = qu'il désirait avoir."
+  ],
+  "voir": "accord-pp-avoir-cod-avant"
+ },
+ "accord-pp-pronominal-se-cod": {
+  "quand": "Les verbes pronominaux (se laver, se lever, s'embrasser) prennent « être », mais leur participe ne suit pas automatiquement le sujet. Quand « se » est le COD (on lave qui ? soi-même), ce COD est placé avant : le participe s'accorde avec « se », donc avec le sujet.",
+  "forme": "Test : remplacez « être » par « avoir » et demandez « qui ? quoi ? ». Elle a coiffé qui ? elle-même → « se » est COD → elle s'est coiffée. On aime quelqu'un → ils se sont aimés.",
+  "exemples": [
+   "Les enfants se sont couchés tard.",
+   "Nous nous sommes rencontrés à Lisbonne.",
+   "Elle s'est regardée dans le miroir.",
+   "Les deux amies se sont aidées pendant l'examen."
+  ],
+  "pieges": [
+   "« Se » n'est pas toujours COD : on parle À quelqu'un, donc « elles se sont parlé » reste invariable. Faites le test du verbe à chaque fois.",
+   "Si un COD suit le verbe (se laver les mains), « se » devient indirect : plus d'accord.",
+   "« Se faire » + adjectif s'accorde (elle s'est faite discrète) ; « se faire » + infinitif, jamais (elle s'est fait couper les cheveux)."
+  ],
+  "voir": "accord-pp-pronominal-se-coi"
+ },
+ "accord-pp-pronominal-se-coi": {
+  "quand": "Quand « se » est un complément indirect (« à soi », « l'un à l'autre »), il ne commande pas l'accord. S'il n'y a pas d'autre COD placé avant le verbe, le participe reste invariable.",
+  "forme": "1) Verbe construit avec « à » : se parler, se téléphoner, se sourire, se nuire, se plaire, se succéder, se ressembler → elles se sont souri. 2) COD placé après : elle s'est brossé les dents, ils se sont envoyé des messages, ils se sont rendu compte (COD : « compte »), ils se sont permis de… (COD : l'infinitif).",
+  "exemples": [
+   "Ils se sont écrit pendant des années.",
+   "Elles se sont acheté une maison à la campagne.",
+   "Les jours se sont succédé sans nouvelles.",
+   "Elle s'est cassé la jambe au ski."
+  ],
+  "pieges": [
+   "Pièges classiques : succédé, rendu (compte), permis restent invariables.",
+   "Test : remplacez « être » par « avoir ». Ils ont souri à qui ? → « se » est indirect → pas d'accord.",
+   "Le même verbe change selon la phrase : « elle s'est coupée » (se = COD), mais « elle s'est coupé les cheveux » (le COD, les cheveux, est après)."
+  ],
+  "voir": "accord-pp-pronominal-cod-avant"
+ },
+ "accord-pp-pronominal-cod-avant": {
+  "quand": "Quand « se » est indirect (à soi, l'un à l'autre) et que le vrai COD est placé avant le verbe, le participe s'accorde avec ce COD, exactement comme avec « avoir ». Cela arrive surtout avec le relatif « que » et les pronoms le, la, les.",
+  "forme": "Ils se sont envoyé des lettres (COD après → invariable). Les lettres qu'ils se sont envoyées (que = les lettres, placé avant → accord). Ils se les sont envoyées.",
+  "exemples": [
+   "Les promesses qu'ils se sont faites n'ont pas duré.",
+   "La maison qu'elles se sont achetée est en Bretagne.",
+   "Ces vacances, nous nous les sommes offertes.",
+   "Les questions qu'elle s'est posées l'ont fait réfléchir."
+  ],
+  "pieges": [
+   "C'est le COD qui commande, pas le sujet : « les photos qu'ils se sont échangées » (féminin, à cause de « photos », même avec un sujet masculin).",
+   "Ne confondez pas : dans « elles se sont lavées », l'accord vient de « se » ; dans « les mains qu'elle s'est lavées », il vient de « que ».",
+   "« Fait » + infinitif reste invariable même ici : « la robe qu'elle s'est fait faire »."
+  ],
+  "voir": "accord-pp-pronominal-se-coi"
+ },
+ "accord-pp-essentiellement-pronominal": {
+  "quand": "Certains verbes n'existent qu'à la forme pronominale (s'évanouir, s'enfuir, se souvenir, s'absenter, se méfier, s'écrier, s'efforcer) ou y prennent un sens propre (s'apercevoir de = se rendre compte). Avec eux, le participe s'accorde avec le sujet.",
+  "forme": "Être + participe accordé avec le sujet : elle s'est enfuie, ils se sont absentés, elles se sont souvenues de tout, elle s'est écriée.",
+  "exemples": [
+   "Les prisonniers se sont enfuis pendant la nuit.",
+   "Elle s'est souvenue de son nom au dernier moment.",
+   "Mes collègues se sont moqués de mon accent.",
+   "Nous nous sommes méfiés de cette offre."
+  ],
+  "pieges": [
+   "« S'apercevoir de » s'accorde avec le sujet : « elle s'est aperçue du piège », même si « apercevoir » (= voir de loin) existe aussi.",
+   "Exception célèbre : « s'arroger » s'accorde avec le COD placé avant : « ils se sont arrogé des droits », « les droits qu'ils se sont arrogés ».",
+   "Ne pas confondre avec « se rendre compte » : dans « elle s'est rendu compte », le COD est « compte », d'où l'invariable."
+  ],
+  "voir": "accord-pp-pronominal-se-cod"
+ },
+ "accord-pp-fait-infinitif": {
+  "quand": "Le participe « fait » suivi directement d'un infinitif (faire construire, se faire opérer, se faire faire) est toujours invariable, avec « avoir » comme avec « être », même si un COD est placé avant.",
+  "forme": "La piscine qu'il a fait creuser. Elle s'est fait vacciner. Les costumes qu'ils se sont fait faire. Raison : le COD dépend de l'infinitif (on creuse la piscine), pas de « faire ».",
+  "exemples": [
+   "Les rideaux qu'elle a fait poser sont magnifiques.",
+   "Ils se sont fait livrer des pizzas.",
+   "Les lunettes que je me suis fait prescrire sont trop fortes."
+  ],
+  "pieges": [
+   "Sans infinitif, « fait » suit la règle normale : « la robe qu'elle a faite », « elle s'est faite belle ».",
+   "La faute s'entend : on dit « elle s'est fait vacciner » [fɛ], pas « faite vacciner » [fɛt].",
+   "Depuis les rectifications de 1990, « laissé » + infinitif est aussi invariable : « elle s'est laissé tomber » (l'accord traditionnel, « laissée », reste accepté)."
+  ],
+  "voir": "accord-pp-perception-infinitif"
+ },
+ "accord-pp-perception-infinitif": {
+  "quand": "Avec un participe suivi d'un infinitif (entendu, vu, regardé, senti, écouté + infinitif), on accorde seulement si le COD placé avant fait lui-même l'action de l'infinitif. S'il la subit, pas d'accord.",
+  "forme": "Test : reformulez avec « qui ». La pianiste que j'ai entendue jouer → j'ai entendu la pianiste qui jouait (elle fait l'action) → accord. La sonate que j'ai entendu jouer → la sonate ne joue pas, quelqu'un la joue → invariable.",
+  "exemples": [
+   "Les enfants que j'ai vus jouer riaient très fort.",
+   "Les arbres que j'ai vu abattre avaient cent ans.",
+   "Cette actrice, je l'ai vue danser à Paris.",
+   "La pièce que nous avons vu jouer hier était drôle."
+  ],
+  "pieges": [
+   "Demandez-vous « qui fait l'action de l'infinitif ? » : le COD lui-même → accord ; quelqu'un d'autre → invariable.",
+   "« Fait » + infinitif échappe à cette règle : toujours invariable.",
+   "Pour « laissé » + infinitif, l'orthographe rectifiée de 1990 permet l'invariable dans tous les cas (« elle s'est laissé tomber ») ; l'accord selon cette règle (« laissée ») reste correct. La réforme ne touche que « laissé »."
+  ],
+  "voir": "accord-pp-fait-infinitif"
+ },
+ "articles-quantite-de": {
+  "quand": "Après un mot de quantité, on met « de » seul (d' devant voyelle), sans article, quand le nom n'est pas précisé : adverbe (beaucoup, peu, trop, assez, tant, énormément, combien), mesure ou contenant (un kilo, une bouteille), nom collectif (une foule, un tas, une dizaine), « nombre de ».",
+  "forme": "Beaucoup d'idées, peu d'argent, un litre de lait, un paquet de riz, une foule de touristes, nombre de lecteurs. Si le nom est précisé, l'article défini revient : beaucoup des livres que j'ai lus (= parmi ces livres-là).",
+  "exemples": [
+   "Il y a trop de bruit dans ce café.",
+   "Elle boit deux tasses de thé par jour.",
+   "Un tas de vêtements traînait par terre.",
+   "Combien de langues parles-tu ?"
+  ],
+  "pieges": [
+   "Pour “muitos turistas”, c'est « beaucoup de touristes », pas « beaucoup des touristes ».",
+   "Contenant + nom : « un verre d'eau fraîche », pas « de l'eau fraîche ».",
+   "Exceptions : « la plupart des », « bien des »."
+  ],
+  "voir": "articles-plupart-bien-des"
+ },
+ "articles-plupart-bien-des": {
+  "quand": "Quelques expressions de quantité sont suivies de « de + article défini » (du, de la, des) et non de « de » seul : « la plupart », « bien » (au sens de beaucoup), et les mots qui désignent une partie d'un ensemble précis (la moitié, une partie, la majorité, le reste).",
+  "forme": "La plupart des élèves, la plupart du temps. Bien des fois, bien du courage, bien de la chance. La moitié des invités de la noce, une partie du public. Comparez : beaucoup de gens / bien des gens.",
+  "exemples": [
+   "La plupart des magasins ferment le dimanche.",
+   "Cet enfant m'a donné bien du souci.",
+   "La moitié du gâteau a déjà disparu.",
+   "Une partie des invités est restée jusqu'à minuit."
+  ],
+  "pieges": [
+   "« La plupart de touristes » est faux : toujours « la plupart des » (et « la plupart du temps »).",
+   "« Bien » (= beaucoup) prend l'article : « bien des fois » ; « beaucoup » ne le prend pas : « beaucoup de fois ».",
+   "Après « la plupart des », le verbe se met au pluriel : « la plupart des invités sont partis »."
+  ],
+  "voir": "articles-quantite-de"
+ },
+ "articles-negation-de": {
+  "quand": "Dans une phrase négative (ne… pas, ne… jamais, ne… plus, ne… aucun), l'article indéfini (un, une, des) et le partitif (du, de la, de l') deviennent « de » (d' devant voyelle) : on nie l'existence d'une quantité. Avec « ni… ni », ils disparaissent complètement.",
+  "forme": "J'ai une voiture → je n'ai pas de voiture. Il boit du café → il ne boit jamais de café. Elle a de l'argent → elle n'a plus d'argent. Il mange du pain et du fromage → il ne mange ni pain ni fromage. L'article défini ne change pas : je n'aime pas le café ; je n'aime ni le vin ni la bière.",
+  "exemples": [
+   "Il n'y a plus de lait dans le frigo.",
+   "Nous n'avons pas d'animaux à la maison.",
+   "Elle ne mange jamais de viande rouge.",
+   "Je n'ai ni frère ni sœur."
+  ],
+  "pieges": [
+   "« Je n'ai pas des amis ici » est faux : « je n'ai pas d'amis ici ».",
+   "Après « c'est » et avec « ne… que », l'article ne change pas : « ce n'est pas du vin », « il ne boit que du vin »."
+  ],
+  "voir": "articles-maintien-ce-nest-pas"
+ },
+ "articles-maintien-ce-nest-pas": {
+  "quand": "La règle « négation → de » a deux grandes exceptions. Avec « être » (ce n'est pas, ce ne sont pas), on ne nie pas une quantité, on corrige une identification : l'article reste. Avec « ne… que » (= seulement), il n'y a pas de vraie négation : l'article reste aussi.",
+  "forme": "C'est du sucre → ce n'est pas du sucre. Ce sont des voisins → ce ne sont pas des voisins. Il mange des fruits → il ne mange que des fruits.",
+  "exemples": [
+   "Ce ne sont pas des erreurs, ce sont des choix.",
+   "Ce n'est pas de la paresse, c'est de la fatigue.",
+   "Elle ne lit que des romans policiers.",
+   "Il n'a que de la monnaie sur lui."
+  ],
+  "pieges": [
+   "« Ce ne sont pas d'erreurs » est faux : l'article reste après « être ».",
+   "« Ne… que » n'est pas une négation : « il ne boit que de l'eau » (= il boit seulement de l'eau), jamais « que d'eau ».",
+   "L'article reste aussi quand on oppose deux choses : « je n'ai pas acheté du vin, mais de la bière »."
+  ],
+  "voir": "articles-negation-de"
+ },
+ "articles-de-adjectif-antepose": {
+  "quand": "À l'écrit soigné, l'article pluriel « des » devient « de » quand un adjectif est placé avant le nom. Si l'adjectif est après le nom, « des » reste.",
+  "forme": "Des amis fidèles / de vrais amis. Des villes intéressantes / de jolies villes. Des résultats excellents / d'excellents résultats. Des autres → d'autres (pluriel de « un autre »). Exception : adjectif + nom qui forment un seul mot (des jeunes gens, des grands-parents, des petits-enfants, des petits pois).",
+  "exemples": [
+   "Elle a de longs cheveux noirs.",
+   "Nous avons passé de merveilleuses vacances.",
+   "J'ai d'autres projets pour l'été.",
+   "Ils ont des petits-enfants adorables."
+  ],
+  "pieges": [
+   "À l'oral, « des bons restaurants » est très courant ; à l'écrit et à l'examen, choisissez « de bons restaurants ».",
+   "Avec « nombreux » placé avant : « de nombreux pays », pas « des nombreux ».",
+   "« D'autres » (= outros) ≠ « des autres » (= de + les autres) : « je parle des autres élèves » = des élèves qui restent."
+  ],
+  "voir": "adjectifs-bel-vieil"
+ },
+ "articles-apres-preposition-de": {
+  "quand": "Quand un verbe, un adjectif ou une expression demande « de » (avoir besoin de, parler de, entouré de, plein de, à cause de), cette préposition « avale » l'article indéfini et le partitif : « de » seul. L'article défini reste (et se contracte : du, des).",
+  "forme": "Nom non précisé : j'ai besoin de temps, d'idées (de + des → de), couvert de neige. Nom précisé : j'ai besoin du temps qu'il me reste, des idées de mon équipe (des = de + les), à cause de la pluie d'hier.",
+  "exemples": [
+   "La salle était pleine de jeunes.",
+   "Il parle souvent de voyages lointains.",
+   "Je me souviens des vacances chez mes grands-parents.",
+   "Elle a besoin d'aide pour déménager."
+  ],
+  "pieges": [
+   "« Il parle des voyages de son père » = de + les voyages (des voyages précis). Pour “fala de viagens” en général : « il parle de voyages ».",
+   "Le nom est-il précisé (celui que…, de mon voisin…) ? Oui → article défini ; non → de seul.",
+   "Jamais « de du », « de de la » ni « de des » : la préposition absorbe le partitif."
+  ],
+  "voir": "articles-avec-sans"
+ },
+ "articles-avec-sans": {
+  "quand": "Après « sans », le nom non précisé s'emploie sans article. Après « avec », un nom abstrait employé seul pour dire la manière s'emploie aussi sans article (avec calme, avec patience). Mais si le nom est qualifié par un adjectif ou un complément, l'article revient.",
+  "forme": "Sans sucre, sans hésitation, sans enfants. Avec soin, avec plaisir. Nom qualifié : avec un soin extrême, avec une patience infinie. Nom concret de quantité après « avec » : le partitif reste (un café avec du lait).",
+  "exemples": [
+   "Il travaille avec méthode.",
+   "Elle est sortie sans parapluie.",
+   "Il a parlé avec une franchise surprenante.",
+   "Je prends mon thé avec du citron."
+  ],
+  "pieges": [
+   "« Sans du sucre » est faux : « sans sucre ».",
+   "N'enlevez pas l'article partout après « avec » : pour une quantité concrète, il reste (avec du sucre, avec des amis).",
+   "Dès qu'on ajoute un adjectif, l'article réapparaît : « avec patience », mais « avec une grande patience »."
+  ],
+  "voir": "articles-apres-preposition-de"
+ },
+ "articles-partitif": {
+  "quand": "Pour une chose en général, surtout avec les verbes de goût (aimer, adorer, préférer, détester) : article défini (le, la, les). Pour une quantité non comptée ou non précisée (manger, boire, acheter, avoir, faire) : partitif (du, de la, de l', des).",
+  "forme": "Du (masculin), de la (féminin), de l' (devant voyelle ou h muet), des (pluriel). J'adore le poisson / je mange du poisson. Elle aime la musique / elle fait de la musique. Avoir de la chance, du temps. Faire du piano, de la natation.",
+  "exemples": [
+   "Elle déteste le café, mais elle boit du thé.",
+   "Il faut du courage pour dire ça.",
+   "Tu fais de la danse depuis longtemps ?",
+   "Les enfants aiment les bonbons."
+  ],
+  "pieges": [
+   "Le portugais n'a pas de partitif (“tenho sorte”) ; le français exige un article : « j'ai de la chance ».",
+   "Verbes de goût → défini : « j'adore le chocolat », pas « j'adore du chocolat ».",
+   "Le genre décide de la forme et peut différer du portugais : « du beurre » (“a manteiga”), « du sable » (“a areia”)."
+  ]
+ },
+ "articles-jour-habitude": {
+  "quand": "Devant un jour de la semaine, l'article « le » indique une habitude (le samedi = tous les samedis). Sans article, le jour désigne un jour précis, le plus proche, passé ou à venir.",
+  "forme": "Le samedi = chaque samedi. Samedi = ce samedi-ci (samedi dernier ou samedi prochain selon le temps du verbe). Même logique avec les moments de la journée : le soir, je lis (habitude).",
+  "exemples": [
+   "Le dimanche, nous déjeunons chez ma mère.",
+   "Je t'appelle lundi, d'accord ?",
+   "Le mercredi, les enfants n'ont pas école.",
+   "Il est passé jeudi, mais tu n'étais pas là."
+  ],
+  "pieges": [
+   "Pas de « au » : “aos sábados” se dit « le samedi », pas « au samedi ».",
+   "« Samedi » seul ne veut jamais dire “aos sábados” : il désigne un seul samedi.",
+   "On peut aussi dire « tous les samedis » ou « chaque samedi » pour l'habitude."
+  ]
+ },
+ "articles-defini-corps": {
+  "quand": "Quand le possesseur d'une partie du corps est déjà clair (par le sujet, « se » ou un pronom comme me, lui), le français emploie l'article défini, pas le possessif : il s'est foulé la cheville, il lève la main.",
+  "forme": "Se + verbe + le, la, les + partie du corps : je me lave les mains, il s'est cassé la jambe. Avec un pronom COI : on lui a soigné le genou. Verbe seul : il ferme les yeux, elle a mal à la tête.",
+  "exemples": [
+   "Je me suis cogné la tête contre la porte.",
+   "L'infirmière lui a pris la main.",
+   "Ouvre la bouche, s'il te plaît.",
+   "J'ai mal au dos depuis ce matin."
+  ],
+  "pieges": [
+   "« Il s'est lavé ses mains » est un calque : le « se » dit déjà à qui sont les mains.",
+   "Le participe reste invariable : « elle s'est cassé le bras » (le COD, « le bras », est placé après).",
+   "Le possessif revient quand la partie du corps est sujet ou décrite : « ses yeux sont bleus », « j'aime ses mains »."
+  ],
+  "voir": "accord-pp-pronominal-se-coi"
+ },
+ "mise-en-relief-qui-ou-que": {
+  "quand": "« C'est… qui » et « c'est… que » servent à souligner un élément de la phrase (comme “é… que” / “foi… quem” en portugais). On choisit « qui » si l'élément souligné est le sujet du verbe qui suit, « que » s'il en est un complément (COD, lieu, temps, cause…).",
+  "forme": "Sujet : Paul a gagné → c'est Paul qui a gagné. COD : j'ai vu ce film → c'est ce film que j'ai vu. Complément : à cause de lui, on a perdu → c'est à cause de lui qu'on a perdu. Test : si le verbe qui suit a déjà un sujet (je, il…), c'est « que ».",
+  "exemples": [
+   "C'est mon frère qui conduit ce soir.",
+   "C'est cette robe que je voulais acheter.",
+   "C'est demain que les résultats sortent.",
+   "Ce sont les voisins qui ont appelé la police."
+  ],
+  "pieges": [
+   "Pour le sujet, toujours « qui » : « c'est lui qui paie » (et non le “que” de “é ele que paga”).",
+   "Après un complément, « que » et non « qui » : « c'est par erreur qu'il est entré »."
+  ],
+  "voir": "mise-en-relief-complement-que"
+ },
+ "mise-en-relief-complement-que": {
+  "quand": "Pour mettre en relief un complément avec préposition (à, de, pour, en, avec…), on garde la préposition dans la partie soulignée et on ferme par « que », sans répéter la préposition dans le relatif (pas de « à qui », « dont », « où »).",
+  "forme": "C'est + préposition + élément + que : c'est à mon père que…, c'est de ce film que…, c'est à Rome que…, c'est en 2010 que…, c'est pour cela que…",
+  "exemples": [
+   "C'est avec ce couteau qu'il faut couper le pain.",
+   "C'est de toi que je parlais.",
+   "C'est en été que la ville est la plus belle.",
+   "C'est pour ses enfants qu'elle travaille autant."
+  ],
+  "pieges": [
+   "Jamais la préposition deux fois : « c'est à mon père à qui » → « c'est à mon père que ». (« C'est mon père à qui… » est une tournure classique, vieillie.)",
+   "Lieu et temps : « c'est à Rome que », « c'est en mai que », pas « où » ni « quand » (le portugais dit souvent “foi em Roma onde…”, pas le français).",
+   "« C'est de ça dont on parle » est fréquent à l'oral mais critiqué : écrivez « c'est de ça qu'on parle »."
+  ],
+  "voir": "mise-en-relief-qui-ou-que"
+ },
+ "mise-en-relief-accord-qui": {
+  "quand": "Dans « c'est… qui », le pronom « qui » reprend l'élément mis en relief. Le verbe qui suit s'accorde donc avec cet élément (en personne et en nombre), et non avec « c'est ».",
+  "forme": "C'est moi qui suis, c'est toi qui as, c'est lui qui est, c'est nous qui avons, c'est vous qui êtes, ce sont eux qui ont. Groupes : toi et moi = nous ; toi et lui = vous ; lui et elle = eux.",
+  "exemples": [
+   "C'est toi qui choisis le film ce soir.",
+   "C'est vous qui m'avez recommandé ce livre.",
+   "C'est moi qui fais la vaisselle aujourd'hui.",
+   "Ce sont mes parents qui paient le voyage."
+  ],
+  "pieges": [
+   "« C'est moi qui a », « c'est toi qui a » sont des fautes très fréquentes : « c'est moi qui ai », « c'est toi qui as ».",
+   "La négation ne change rien : « ce n'est pas toi qui as menti ».",
+   "Ne calquez pas “fui eu quem fez” (3e personne) : en français, « c'est moi qui ai fait »."
+  ],
+  "voir": "mise-en-relief-cest-ce-sont"
+ },
+ "mise-en-relief-cest-ce-sont": {
+  "quand": "Devant un nom pluriel ou devant « eux » et « elles », la langue soignée emploie « ce sont » ; « c'est » + pluriel est courant à l'oral. Devant « nous » et « vous », on emploie toujours « c'est ».",
+  "forme": "C'est moi, c'est toi, c'est lui, c'est elle, c'est nous, c'est vous ; ce sont eux, ce sont elles ; ce sont mes voisins (à l'oral : c'est mes voisins). Au passé : c'était / c'étaient ; à la négative : ce n'est pas / ce ne sont pas.",
+  "exemples": [
+   "Ce sont elles qui ont gagné le match.",
+   "C'est vous qui décidez.",
+   "Ce sont des amis de ma sœur.",
+   "C'étaient de belles années."
+  ],
+  "pieges": [
+   "« Ce sont nous » est faux : avec nous et vous, toujours « c'est ».",
+   "À l'oral, « c'est mes amis » est normal ; à l'écrit (et au DALF), préférez « ce sont mes amis »."
+  ],
+  "voir": "mise-en-relief-accord-qui"
+ },
+ "mise-en-relief-ce-que-ce-dont": {
+  "quand": "« Ce que…, c'est… » annonce le thème, puis met l'élément important après « c'est ». Le relatif dépend du verbe de la première partie : verbe direct → « ce que » ; sujet → « ce qui » ; verbe en « de » → « ce dont » ; verbe en « à » → « ce à quoi ».",
+  "forme": "Ce que j'aime, c'est la mer. Ce qui m'inquiète, c'est le prix. Ce dont j'ai peur, c'est de l'avion. Ce à quoi je pense, c'est à mes vacances. Après « c'est », on répète souvent la préposition.",
+  "exemples": [
+   "Ce que je préfère, c'est le petit-déjeuner.",
+   "Ce dont il se plaint, c'est du bruit.",
+   "Ce qui me surprend, c'est son silence.",
+   "Ce à quoi je tiens, c'est à ma liberté."
+  ],
+  "pieges": [
+   "Le portugais oral dit souvent “o que eu preciso é…” sans “de” ; en français, la préposition est obligatoire : « ce dont j'ai besoin ».",
+   "Partez du verbe, pas du sens : se plaindre de → ce dont ; s'attendre à → ce à quoi.",
+   "« Ce qui » ou « ce que » ? Si le verbe a déjà un sujet (je, il), c'est « ce que » ; sinon, « ce qui »."
+  ]
+ },
+ "mise-en-relief-subjonctif": {
+  "quand": "Dans « ce que je veux, c'est que… », la proposition après « c'est que » dépend toujours du premier verbe. Si ce verbe demande le subjonctif (volonté, souhait, crainte, demande), le subjonctif reste, même séparé par « c'est ».",
+  "forme": "Ce que + verbe de volonté ou de crainte…, c'est que + subjonctif : ce que je veux, c'est que tu reviennes ; ce que je crains, c'est qu'il pleuve. Si le premier verbe demande l'indicatif, on garde l'indicatif : ce que je sais, c'est qu'il est parti.",
+  "exemples": [
+   "Ce que je souhaite, c'est que vous réussissiez.",
+   "Ce qu'elle demande, c'est qu'on la laisse tranquille.",
+   "Ce que je redoute, c'est qu'il fasse mauvais.",
+   "Ce que je pense, c'est qu'il a raison."
+  ],
+  "pieges": [
+   "« C'est » n'efface pas le subjonctif : « ce que j'aimerais, c'est que tu viennes », pas « que tu viens ».",
+   "Le mode dépend du premier verbe : vouloir, souhaiter, craindre → subjonctif ; savoir, penser, espérer → indicatif."
+  ],
+  "voir": "subjonctif-necessite-volonte"
+ },
+ "mise-en-relief-dislocation": {
+  "quand": "Pour mettre un élément en valeur, on peut le détacher en tête (ou en fin) de phrase, avec une virgule, puis le reprendre par un pronom. Ce pronom dépend de la fonction de l'élément, c'est-à-dire de la construction du verbe.",
+  "forme": "Verbe direct (voir quelque chose) → le, la, l', les : ce livre, je l'ai lu. Personne avec « à » (téléphoner à quelqu'un) → lui, leur. Chose avec « à » (croire à, penser à) → y. Complément avec « de » (parler de, avoir besoin de) → en.",
+  "exemples": [
+   "Cette série, je la regarde tous les soirs.",
+   "Ton frère, je lui ai écrit hier.",
+   "Ce voyage, j'en rêve depuis des années.",
+   "Ce projet, elle y pense jour et nuit."
+  ],
+  "pieges": [
+   "Avec « de », c'est « en », pas « le » : « ce scandale, on en parle partout ».",
+   "Pronom COD placé avant « avoir » → le participe s'accorde : « ces lettres, je les ai relues »."
+  ],
+  "voir": "accord-pp-avoir-cod-avant"
+ },
+ "adjectifs-sens-figure-avant": {
+  "quand": "Certains adjectifs changent de sens selon leur place. Après le nom, ils gardent leur sens concret, objectif. Avant le nom, ils prennent un sens figuré, affectif ou de jugement.",
+  "forme": "grand : un homme grand (taille) / un grand homme (illustre). cher : une voiture chère (coûteuse) / ma chère amie (aimée). pauvre : un homme pauvre (sans argent) / un pauvre homme (malheureux). brave : un soldat brave (courageux) / un brave homme (bon, honnête). curieux : une personne curieuse (qui veut tout savoir) / une curieuse personne (bizarre).",
+  "exemples": [
+   "Mon cher Paul, merci pour ta lettre.",
+   "C'est une famille pauvre qui vit au bout de la rue.",
+   "La pauvre fille ! Elle a raté son train.",
+   "C'est un homme grand : il mesure deux mètres."
+  ],
+  "pieges": [
+   "« Brave » n'est pas “bravo” (en colère) : « un brave homme » est gentil et honnête ; « un homme brave » est courageux.",
+   "« Une grande femme » désigne le plus souvent la taille (le sens « illustre » vient surtout avec un complément : « une grande femme d'État ») ; pour le prestige, on dit volontiers « une grande dame »."
+  ],
+  "voir": "adjectifs-seul-propre-meme"
+ },
+ "adjectifs-ancien-dernier": {
+  "quand": "« Ancien » et « dernier » changent de sens selon qu'ils sont avant ou après le nom.",
+  "forme": "ancien après le nom = vieux, qui date d'autrefois : une maison ancienne, des meubles anciens. Avant = qui ne l'est plus (= “ex-”) : mon ancien patron, une ancienne usine. dernier après le nom = celui qui précède le moment présent : la semaine dernière, l'an dernier. Avant = le dernier d'une série : la dernière semaine des vacances, le dernier jour du mois.",
+  "exemples": [
+   "Mon ancienne école est devenue une bibliothèque.",
+   "Il collectionne les livres anciens.",
+   "Je l'ai vu mardi dernier.",
+   "C'est le dernier métro de la nuit."
+  ],
+  "pieges": [
+   "“Ex-marido” se dit « son ancien mari », avec « ancien » avant le nom, pas « son mari ancien ».",
+   "« La semaine dernière » (= “semana passada”) ≠ « la dernière semaine » (de juillet, des vacances).",
+   "« Prochain » suit la même logique : « la semaine prochaine » (celle qui vient) / « la prochaine fois » (la suivante dans une série)."
+  ]
+ },
+ "adjectifs-seul-propre-meme": {
+  "quand": "Comme grand ou ancien, plusieurs adjectifs très fréquents changent de sens selon leur place : seul, propre, même, certain, simple.",
+  "forme": "seul : une femme seule (solitaire) / la seule femme (unique). propre : des mains propres (pas sales) / mes propres mains (à moi). même : le même soir (identique) / le soir même (ce soir-là précisément). certain : un succès certain (sûr) / un certain succès (un peu de succès). simple : un repas simple (pas compliqué) / un simple repas (rien de plus).",
+  "exemples": [
+   "C'est la seule boulangerie ouverte le dimanche.",
+   "Il a construit sa propre maison.",
+   "Elle est partie le soir même.",
+   "Une simple question : tu viens ?"
+  ],
+  "pieges": [
+   "« Un seul invité » = “um único convidado” ; « un invité seul » = “sozinho”. On peut aussi dire « seul un invité » (= “só um convidado”).",
+   "« Une chambre propre » = “limpa” ; « ma propre chambre » = “meu próprio quarto”.",
+   "« La même semaine » = “a mesma semana” ; « la semaine même » = “naquela mesma semana”, sans délai."
+  ],
+  "voir": "adjectifs-sens-figure-avant"
+ },
+ "adjectifs-bel-vieil": {
+  "quand": "Beau, vieux et nouveau ont une forme spéciale au masculin singulier devant un nom qui commence par une voyelle ou un h muet, pour éviter la rencontre de deux voyelles : bel, vieil, nouvel.",
+  "forme": "Un beau livre / un bel arbre, un bel hôtel ; un vieux livre / un vieil ami ; un nouveau film / un nouvel appartement. Féminin : belle, vieille, nouvelle. Pluriel masculin : toujours beaux, vieux, nouveaux (de beaux jardins, de nouveaux voisins).",
+  "exemples": [
+   "Nous avons un nouvel employé depuis lundi.",
+   "C'est un bel endroit pour pique-niquer.",
+   "Il habite un vieil immeuble du centre.",
+   "Elle a de vieux amis à Lyon."
+  ],
+  "pieges": [
+   "Seulement devant le nom : après le nom, on garde « beau » (« un homme beau et élégant »).",
+   "« Bels », « vieils », « nouvels » n'existent pas : au pluriel, beaux, vieux, nouveaux.",
+   "Devant un h aspiré, pas de forme spéciale : « un beau héros », « un vieux hibou »."
+  ],
+  "voir": "articles-de-adjectif-antepose"
+ },
+ "adjectifs-formes-irregulieres": {
+  "quand": "La plupart des adjectifs font leur féminin en ajoutant -e et leur pluriel en ajoutant -s. Mais beaucoup d'adjectifs fréquents ont des formes irrégulières qu'il faut apprendre par cœur.",
+  "forme": "Consonne doublée : gentil → gentille, pareil → pareille, cruel → cruelle, bon → bonne, gros → grosse. Formes spéciales : fou → folle, mou → molle, vieux → vieille, bénin → bénigne, malin → maligne, frais → fraîche, sec → sèche, long → longue, doux → douce. Pluriel en -al : -aux (national → nationaux), sauf naval, banal, fatal, natal, bancal → -als.",
+  "exemples": [
+   "Elle a une voix très douce.",
+   "Il a eu une réaction cruelle.",
+   "Les accidents fatals sont rares sur cette route.",
+   "Elle porte une longue robe blanche."
+  ],
+  "pieges": [
+   "« Gentile » est faux : gentil double le l, « gentille ».",
+   "« Bénin » ne fait pas « bénine » mais « bénigne », comme « malin » → « maligne ».",
+   "Les -als (navals, banals, fatals) sont l'exception : la règle reste -aux (« des problèmes nationaux »)."
+  ]
+ },
+ "adjectifs-couleur": {
+  "quand": "Un adjectif de couleur simple (bleu, vert, noir, blanc) s'accorde normalement avec le nom. Mais un nom de chose employé comme couleur (marron, orange, cerise, turquoise) reste invariable, et une couleur faite de deux mots (bleu clair, vert foncé, bleu-vert) aussi.",
+  "forme": "Simple : des fleurs jaunes, des robes vertes. Nom de chose : des sacs marron, des rideaux orange. Exceptions qui s'accordent : rose, mauve, pourpre, fauve, écarlate (des nappes roses). Composé : une robe bleu marine, des yeux vert clair, des murs gris foncé.",
+  "exemples": [
+   "Elle a acheté des sandales blanches.",
+   "Il a les cheveux châtain clair.",
+   "J'ai deux pulls orange et un pull vert.",
+   "Les volets mauves donnent du charme à la maison."
+  ],
+  "pieges": [
+   "« Marron » et « orange » ne prennent ni -e ni -s : « des yeux marron ».",
+   "Dès qu'il y a deux mots, plus d'accord : « une jupe vert foncé », pas « verte foncée ».",
+   "« Rose » et « mauve » font exception et s'accordent : « des joues roses »."
+  ]
+ },
+ "adjectifs-ordre": {
+  "quand": "La plupart des adjectifs se placent après le nom. Quelques adjectifs courts et fréquents vont avant : beau, joli, bon, mauvais, grand, petit, gros, jeune, vieux, nouveau. Un nom peut en avoir un avant et un après.",
+  "forme": "Une petite maison blanche. Si un adjectif forme un bloc avec le nom (jeune fille, petit garçon), l'autre adjectif se place devant tout le bloc : un gentil petit garçon. Le nombre vient avant premier et dernier : les trois premières pages, les deux dernières semaines.",
+  "exemples": [
+   "Ils ont adopté un petit chien noir.",
+   "Elle porte une jolie robe rouge.",
+   "Nous avons passé les dix derniers jours à Rome.",
+   "J'ai raté les cinq premières minutes du film."
+  ],
+  "pieges": [
+   "Comme en portugais (“os três primeiros”), le nombre vient d'abord : « les trois premiers », jamais « les premiers trois ».",
+   "Deux adjectifs du même côté se relient souvent par « et » : « une ville ancienne et calme ».",
+   "Les adjectifs de couleur, de forme et de nationalité se placent après le nom : « une voiture rouge », « un vin français »."
+  ],
+  "voir": "adjectifs-sens-figure-avant"
+ }
+}

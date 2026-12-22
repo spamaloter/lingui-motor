@@ -1,0 +1,168 @@
+{
+ "preposizioni-articolate-forme": {
+  "quando": "Le preposizioni di, a, da, in, su si uniscono all'articolo determinativo e diventano una parola sola. L'articolo è lo stesso che si usa davanti al nome: il, lo, l', la, i, gli, le.",
+  "forma": "di → del, dello, dell', della, dei, degli, delle · a → al, allo, all', alla, ai, agli, alle · da → dal, dallo, dall', dalla, dai, dagli, dalle · in → nel, nello, nell', nella, nei, negli, nelle · su → sul, sullo, sull', sulla, sui, sugli, sulle",
+  "esempi": [
+   "Il treno parte dal binario 3.",
+   "Le chiavi sono sullo scaffale.",
+   "È il regalo degli studenti.",
+   "Il museo è aperto dalle nove alle sei."
+  ],
+  "trappole": [
+   "Prima si sceglie l'articolo (lo zio, gli studenti, l'armadio), poi si unisce: dello zio, degli studenti, nell'armadio. In portoghese c'è solo «do / dos», in italiano no.",
+   "Con le ore ci vuole l'articolo: alle otto, dalle nove (in portoghese «às oito», «das nove»)."
+  ],
+  "vedi": "partitivo-del"
+ },
+ "preposizioni-articolate-conper": {
+  "quando": "Con e per oggi restano quasi sempre separati dall'articolo. Si scrive con il, con la, per il, per gli.",
+  "forma": "con il, con lo, con l', con la, con i, con gli, con le · per il, per lo, per l', per la, per i, per gli, per le",
+  "esempi": [
+   "Grazie per l'aiuto!",
+   "Esco con gli amici.",
+   "Vado al lavoro con l'autobus.",
+   "Questo è per i bambini."
+  ],
+  "trappole": [
+   "In portoghese «pelo, pela» sono una parola: in italiano «pel, pei» sono forme vecchie. Si dice per il, per i.",
+   "Nel parlato si sentono ancora col e coi (col treno), ma colla, cogli, pel sono vecchie: meglio con la, con gli, per il."
+  ]
+ },
+ "preposizioni-articolate-paesi": {
+  "quando": "Con i nomi di paesi e regioni, da soli, si usa in senza articolo: in Italia, in Brasile, in Toscana. L'articolo torna quando il nome è plurale (gli Stati Uniti) o ha un'altra parola che lo precisa (l'Italia del Sud). Con i nomi comuni e il possessivo l'articolo resta: nella mia borsa.",
+  "forma": "in Italia · negli Stati Uniti · nell'Italia del Sud · nella mia borsa",
+  "esempi": [
+   "Mia sorella vive in Germania.",
+   "Andiamo negli Stati Uniti a luglio.",
+   "Ho viaggiato nell'Italia del Sud.",
+   "Il passaporto è nella mia borsa."
+  ],
+  "trappole": [
+   "In portoghese «na Itália, no Brasil»: in italiano in Italia, in Brasile, senza articolo.",
+   "Il possessivo con un nome comune vuole l'articolo: nella mia borsa, non «in mia borsa»."
+  ],
+  "vedi": "preposizioni-uso-luoghi"
+ },
+ "preposizioni-uso-dainf": {
+  "quando": "Dopo un nome o parole come qualcosa, niente, molto, si usa da + infinito per dire che una cosa si può o si deve fare.",
+  "forma": "nome / qualcosa / niente + da + infinito",
+  "esempi": [
+   "Hai qualcosa da bere?",
+   "Non ho niente da fare.",
+   "Ho una macchina da vendere.",
+   "Ci sono molte cose da vedere a Napoli."
+  ],
+  "trappole": [
+   "In portoghese «algo para beber», «nada para fazer»: in italiano non si usa per, ma da.",
+   "Non si usa nemmeno di: qualcosa da mangiare, non «di mangiare»."
+  ]
+ },
+ "preposizioni-uso-datempo": {
+  "quando": "Per un'azione che è cominciata nel passato e continua ancora oggi, si usa il presente + da + tempo. Da qui vuol dire «desde» o «há».",
+  "forma": "presente + da + tempo · presente + da quando… · sono + tempo + che + presente",
+  "esempi": [
+   "Abito qui da tre anni.",
+   "Aspetto l'autobus da mezz'ora.",
+   "Conosco Marco da quando eravamo bambini.",
+   "Sono due settimane che non vedo Laura."
+  ],
+  "trappole": [
+   "In portoghese «moro aqui há três anos»: in italiano non si usa ha, ma da.",
+   "Il verbo resta al presente: studio italiano da due anni, non «ho studiato da due anni»."
+  ],
+  "vedi": "preposizioni-uso-frafa"
+ },
+ "preposizioni-uso-frafa": {
+  "quando": "Fra (o tra) + tempo indica un momento nel futuro: fra un'ora = daqui a uma hora. Tempo + fa indica un momento nel passato: un'ora fa = há uma hora.",
+  "forma": "fra / tra + tempo (futuro) · tempo + fa (passato)",
+  "esempi": [
+   "Il treno parte fra dieci minuti.",
+   "Ci vediamo tra un'ora.",
+   "Ho visto Paola due ore fa.",
+   "Sono arrivata a Roma una settimana fa."
+  ],
+  "trappole": [
+   "«Daqui a uma hora» non è «da un'ora»: da un'ora vuol dire «há uma hora e ainda continua».",
+   "Fa va dopo il tempo (due ore fa), e non si dice «ha due ore»."
+  ],
+  "vedi": "preposizioni-uso-datempo"
+ },
+ "preposizioni-uso-luoghi": {
+  "quando": "Con alcuni luoghi molto comuni si usa a o in senza articolo. Non c'è una regola sicura: bisogna impararli come espressioni fisse.",
+  "forma": "a casa, a scuola, a teatro, a letto, a destra, a sinistra · in ufficio, in banca, in farmacia, in centro, in cucina, in bagno, in vacanza",
+  "esempi": [
+   "Torno a casa a piedi.",
+   "Lavoro in ufficio dalle nove.",
+   "Giri a destra dopo la farmacia.",
+   "Devo andare in bagno."
+  ],
+  "trappole": [
+   "In portoghese «no escritório, na escola, ao centro»: in italiano in ufficio, a scuola, in centro, senza articolo.",
+   "«De férias» non è «di vacanza»: si dice in vacanza.",
+   "«À direita» si dice a destra, non «alla destra»."
+  ],
+  "vedi": "preposizioni-articolate-paesi"
+ },
+ "preposizioni-uso-pensare": {
+  "quando": "Pensare a + qualcuno o qualcosa = pensar em. Pensare di + infinito = avere l'idea di fare una cosa. Con essere l'origine si dice con di (sono di Napoli), con venire con da (vengo da Napoli). Per le parti del giorno si dice di mattina, di sera, di notte.",
+  "forma": "pensare a + nome · pensare di + infinito · essere di + città · venire da + città · di mattina / di sera / di notte",
+  "esempi": [
+   "Penso spesso a mia nonna.",
+   "Pensiamo di andare in Puglia.",
+   "Sono di Torino, ma vengo da Milano.",
+   "Di sera non esco mai."
+  ],
+  "trappole": [
+   "In portoghese «pensar em»: in italiano non si usa mai in con pensare.",
+   "In portoghese «vem de», in italiano viene da.",
+   "«À noite» si dice di notte (o la notte), non «a notte»."
+  ]
+ },
+ "partitivo-del": {
+  "quando": "Il partitivo è di + articolo (del, dello, della, dei, degli, delle). Vuol dire «un po' di» con le cose che non si contano (del pane) e «alcuni, alcune» con il plurale (degli amici).",
+  "forma": "del, dello, dell', della (singolare) · dei, degli, delle (plurale)",
+  "esempi": [
+   "Compro del pane e dello zucchero.",
+   "Stasera vengono degli amici.",
+   "Ho preso delle mele al mercato.",
+   "Vuoi dei biscotti?"
+  ],
+  "trappole": [
+   "In portoghese si dice «compro pão» o «uns amigos»: in italiano si usa spesso del pane, degli amici.",
+   "L'articolo segue le regole solite: gli spinaci → degli spinaci, non «dei spinaci»."
+  ],
+  "vedi": "preposizioni-articolate-forme"
+ },
+ "partitivo-qualche": {
+  "quando": "Qualche ha un senso plurale (alguns), ma vuole sempre il nome e il verbo al singolare. Alcuni / alcune vanno con il plurale. Un po' di = um pouco de.",
+  "forma": "qualche + nome singolare · alcuni + maschile plurale · alcune + femminile plurale · un po' di + nome",
+  "esempi": [
+   "Resto qui qualche giorno.",
+   "C'è qualche ragazza nuova nel corso.",
+   "Ho visitato alcuni musei.",
+   "Mi dai un po' d'acqua?"
+  ],
+  "trappole": [
+   "In portoghese «alguns dias»: in italiano qualche giorno, non «qualche giorni».",
+   "Po' si scrive con l'apostrofo, non con l'accento: un po', non «un pò»."
+  ],
+  "vedi": "partitivo-del"
+ },
+ "partitivo-negazione": {
+  "quando": "Nella frase negativa di solito il partitivo sparisce: il nome va da solo. Per dire «nemmeno uno» si usa nessun / nessuno / nessuna + singolare, con la stessa forma di un / uno / una.",
+  "forma": "non + verbo + nome senza articolo · non + verbo + nessun / nessuno / nessuna + singolare",
+  "esempi": [
+   "Non ho pane.",
+   "In frigo non c'è latte.",
+   "Non ci sono biglietti.",
+   "Non c'è nessun treno dopo mezzanotte.",
+   "Non ho nessun dubbio."
+  ],
+  "trappole": [
+   "Come in francese si direbbe «pas de pain», ma in italiano non si usa di: non ho pane.",
+   "Nessuno davanti a un nome si comporta come uno: nessun treno, nessuno studente, nessuna farmacia.",
+   "Il genere è quello italiano: nessun dubbio (in portoghese «nenhuma dúvida»)."
+  ],
+  "vedi": "partitivo-del"
+ }
+}

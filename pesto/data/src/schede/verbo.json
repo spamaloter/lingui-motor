@@ -1,0 +1,207 @@
+{
+  "imperativo-tu": {
+    "quando": "Per dare un ordine, un consiglio o un'indicazione a una persona a cui dai del tu, a più persone (voi) o per fare una proposta (noi).",
+    "forma": "Verbi in -are: tu parla, noi parliamo, voi parlate. Verbi in -ere e -ire: tu prendi / senti, noi prendiamo / sentiamo, voi prendete / sentite. Noi e voi sono uguali al presente.",
+    "esempi": [
+      "Prendi un taxi, è tardi!",
+      "Senti, hai cinque minuti?",
+      "Andiamo a mangiare una pizza!",
+      "Ragazzi, aspettate qui."
+    ],
+    "trappole": [
+      "Con tu, i verbi in -ere e -ire finiscono in -i: prendi, scrivi, senti. In portoghese si dice «bebe!», «escreve!», ma in italiano beve e scrive sono le forme di lui/lei.",
+      "Solo i verbi in -are finiscono in -a: parla, guarda, aspetta."
+    ],
+    "vedi": "imperativo-lei"
+  },
+  "imperativo-negativo": {
+    "quando": "Per dire a qualcuno di non fare una cosa.",
+    "forma": "Tu: non + infinito (non parlare, non andare). Noi e voi: non + la forma normale (non parliamo, non parlate). Lei: non + la forma di Lei (non si preoccupi).",
+    "esempi": [
+      "Non toccare, scotta!",
+      "Non ti preoccupare, ci penso io.",
+      "Non preoccuparti, arrivo subito.",
+      "Non fate rumore, il bambino dorme."
+    ],
+    "trappole": [
+      "In portoghese «não fale», «não diga»: in italiano con tu si usa l'infinito, non parlare, non dire. Non parli e non dica sono con Lei.",
+      "Non + infinito vale solo per tu: con voi si dice non parlate.",
+      "Il pronome può andare prima o dopo: non ti preoccupare = non preoccuparti."
+    ],
+    "vedi": "imperativo-tu"
+  },
+  "imperativo-lei": {
+    "quando": "Con Lei, la forma di cortesia: con persone che non conosci, in negozio, in albergo, dal medico, con le persone più anziane.",
+    "forma": "Le vocali si scambiano: verbi in -are → -i (scusi, aspetti, guardi, si accomodi); verbi in -ere e -ire → -a (prenda, senta, scriva). Molti irregolari vengono dalla prima persona del presente: vengo → venga, faccio → faccia, dico → dica, vado → vada.",
+    "esempi": [
+      "Mi scusi, sa che ore sono?",
+      "Senta, quanto costa questo?",
+      "Prego, si accomodi.",
+      "Venga pure, la stavamo aspettando."
+    ],
+    "trappole": [
+      "Scusa e senti sono con tu; scusi e senta sono con Lei. È il contrario di quello che sembra.",
+      "In portoghese «desculpe», «fale»: in italiano scusi, parli (con la -i).",
+      "Si dice venga, non venghi: venghi è un errore comune."
+    ],
+    "vedi": "imperativo-tu"
+  },
+  "imperativo-pronomi": {
+    "quando": "Quando l'imperativo ha un pronome (mi, lo, gli, ci, ne...).",
+    "forma": "Con tu, noi e voi il pronome si attacca alla fine: chiamami, facciamolo, ditemi. Dopo i cinque imperativi corti (da', di', fa', sta', va') la consonante del pronome raddoppia: dammi, dimmi, fammi, stammi bene, vacci. Con Lei il pronome va prima: mi dica, me lo dia.",
+    "esempi": [
+      "Dimmi tutto!",
+      "Fammi sapere quando arrivi.",
+      "Il conto? Me lo porti, per favore.",
+      "Stammi bene!"
+    ],
+    "trappole": [
+      "Con gli non c'è raddoppio: digli, fagli, dagli.",
+      "Mi, ti, ci diventano me, te, ce davanti a lo, la, li, le, ne: dammelo, me lo dica.",
+      "In portoghese il pronome va spesso prima («me diz»); in italiano con tu va dopo: dimmi."
+    ],
+    "vedi": "imperativo-lei"
+  },
+  "stare-gerundio-forme": {
+    "quando": "Per un'azione in corso in un momento preciso, adesso o nel passato.",
+    "forma": "stare (sto, stai, sta, stiamo, state, stanno; imperfetto stavo, stavi, stava...) + gerundio. Gerundio: -are → -ando (parlando); -ere e -ire → -endo (prendendo, partendo). Irregolari: fare → facendo, dire → dicendo, bere → bevendo, tradurre → traducendo.",
+    "esempi": [
+      "Sto facendo la doccia, ti richiamo.",
+      "Cosa stai dicendo?",
+      "Stavamo bevendo un caffè quando è arrivato Luca.",
+      "I bambini stanno dormendo."
+    ],
+    "trappole": [
+      "Si usa stare, non essere: sto mangiando, non sono mangiando.",
+      "Fare, dire, bere e i verbi in -durre prendono la forma antica: facendo, dicendo, bevendo, traducendo.",
+      "Stanno si scrive con due n."
+    ],
+    "vedi": "stare-gerundio-uso"
+  },
+  "stare-gerundio-uso": {
+    "quando": "In italiano stare + gerundio si usa meno che in portoghese: solo per un'azione che succede proprio in quel momento. Per abitudini, lavoro e situazioni che durano si usa il presente.",
+    "forma": "Con da + tempo, per una situazione stabile (casa, lavoro, studio), si usa il presente semplice: abito qui da tre anni. Per un'azione in corso proprio adesso va bene anche stare: ti sto aspettando da un'ora!",
+    "esempi": [
+      "Abito a Torino da due anni.",
+      "Lavoro in un albergo.",
+      "— Dov'è Marco? — Sta parlando al telefono.",
+      "Il sabato vado sempre in piscina."
+    ],
+    "trappole": [
+      "In portoghese «estou morando em Roma»: in italiano abito a Roma.",
+      "«Estou trabalhando num restaurante» (cioè: è il mio lavoro) = lavoro in un ristorante. Sto lavorando vuol dire «proprio adesso».",
+      "Per le abitudini (di solito, ogni giorno) mai stare + gerundio: di solito vado in palestra, non sto andando."
+    ],
+    "vedi": "stare-gerundio-per"
+  },
+  "stare-gerundio-per": {
+    "quando": "Stare per + infinito: un'azione che succede tra pochissimo (in portoghese «estar prestes a», «estar quase»). All'imperfetto (stavo per) spesso indica una cosa che poi non è successa, perché qualcosa l'ha fermata.",
+    "forma": "stare (sto, stavo...) + per + infinito.",
+    "esempi": [
+      "Il treno sta per partire.",
+      "Stavo per chiamarti!",
+      "Stiamo per arrivare, ancora cinque minuti.",
+      "Il film sta per cominciare."
+    ],
+    "trappole": [
+      "Dopo per ci vuole l'infinito: sto per arrivare, non sto per arrivando.",
+      "Sta a partire è il portoghese del Portogallo: in italiano sta partendo (adesso) o sta per partire (tra poco)."
+    ],
+    "vedi": "stare-gerundio-forme"
+  },
+  "verbi-pronominali-ne": {
+    "quando": "Alcuni verbi molto comuni nel parlato hanno due pronomi: un pronome riflessivo + ne. Andarsene = andare via; fregarsene = non dare importanza (colloquiale, un po' forte).",
+    "forma": "me ne vado, te ne vai, se ne va, ce ne andiamo, ve ne andate, se ne vanno. Passato con essere: se n'è andato / andata. Imperativo: vattene, andiamocene, andatevene.",
+    "esempi": [
+      "Questa festa è noiosa, me ne vado.",
+      "Se n'è andata senza salutare.",
+      "Vattene!",
+      "Me ne frego di quello che dice la gente."
+    ],
+    "trappole": [
+      "Davanti a ne: mi → me, ti → te, si → se, ci → ce, vi → ve. Mai mi ne vado.",
+      "In portoghese «me vou», «vou embora»: in italiano mi vado non esiste.",
+      "Fregarsene è informale: con persone che non conosci è meglio dire non mi importa."
+    ],
+    "vedi": "verbi-pronominali-la"
+  },
+  "verbi-pronominali-la": {
+    "quando": "Espressioni del parlato con il pronome la, che non indica niente di preciso. Farcela = riuscire; cavarsela = riuscire abbastanza bene («se virar»); prendersela = offendersi; avercela con qualcuno = essere arrabbiato con qualcuno; smetterla = smettere di fare una cosa che dà fastidio.",
+    "forma": "ce la faccio, me la cavo, te la prendi, ce l'ho con te, smettila! Al passato il participio finisce in -a, perché concorda con la: ce l'ho fatta, se l'è presa.",
+    "esempi": [
+      "Non ce la faccio più!",
+      "In cucina me la cavo.",
+      "Non te la prendere, scherzavo.",
+      "Ce l'hai con me?"
+    ],
+    "trappole": [
+      "Al passato: ce l'abbiamo fatta, te la sei presa, mai fatto o preso.",
+      "Ogni verbo ha il suo pronome fisso: ce la (farcela, avercela), me la / te la / se la (cavarsela, prendersela).",
+      "Smettila (tu), smettetela (voi): la si attacca alla fine."
+    ],
+    "vedi": "verbi-pronominali-ne"
+  },
+  "verbi-pronominali-ci": {
+    "quando": "Per dire quanto tempo o quante cose servono. Con volerci il soggetto è il tempo o la cosa (ci vuole un'ora). Con metterci il soggetto è la persona (ci metto un'ora).",
+    "forma": "Volerci: ci vuole + singolare, ci vogliono + plurale; passato con essere: ci è voluta un'ora, ci sono volute due ore. Metterci: ci metto, ci metti, ci mette...; passato con avere: ci ho messo due ore.",
+    "esempi": [
+      "Ci vuole pazienza.",
+      "Ci vogliono due ore da Milano a Venezia.",
+      "Quanto ci metti ad arrivare?",
+      "Ci abbiamo messo mezz'ora a trovare parcheggio."
+    ],
+    "trappole": [
+      "In portoghese «leva duas horas»: in italiano ci vogliono due ore (plurale), oppure ci metto due ore (con la persona).",
+      "Con volerci il participio concorda con il tempo: ci sono volute tre ore.",
+      "Non mescolare i due verbi: io ci metto, non io ci voglio."
+    ]
+  },
+  "discorso-indiretto-tempi": {
+    "quando": "Quando racconti quello che qualcuno ha detto nel passato (ha detto che..., ha promesso che...), il tempo del verbo cambia.",
+    "forma": "presente → imperfetto (sono stanco → era stanco); passato prossimo → trapassato (ho mangiato → aveva mangiato); futuro → condizionale passato (verrò → sarebbe venuto).",
+    "esempi": [
+      "Ha detto che sarebbe arrivato alle otto.",
+      "Mi ha detto che era stanca.",
+      "Il ministro ha promesso che le tasse non sarebbero aumentate.",
+      "Ha detto che aveva già pagato."
+    ],
+    "trappole": [
+      "In portoghese «disse que viria» (condizionale semplice); in italiano ha detto che sarebbe venuto (condizionale passato). Verrebbe qui è sbagliato.",
+      "Nel condizionale passato serve l'ausiliare giusto: sarebbe partito (essere), avrebbe chiamato (avere).",
+      "Nel parlato, al posto del condizionale passato si sente spesso l'imperfetto: mi ha detto che veniva."
+    ],
+    "vedi": "discorso-indiretto-marcatori"
+  },
+  "discorso-indiretto-ordini": {
+    "quando": "Per riferire un ordine, un consiglio o una domanda.",
+    "forma": "Ordine: dire di + infinito («Aspetta!» → mi ha detto di aspettare). Domanda sì/no: chiedere se («Vieni?» → mi ha chiesto se venivo). Altre domande: la stessa parola interrogativa (dove, quando, perché, cosa).",
+    "esempi": [
+      "Il medico mi ha detto di bere molta acqua.",
+      "Mi ha chiesto se avevo fame.",
+      "Ci hanno chiesto dove abitavamo.",
+      "Il vigile ci ha detto di non parcheggiare lì."
+    ],
+    "trappole": [
+      "In portoghese «disse para esperar»: in italiano mi ha detto di aspettare, non per aspettare.",
+      "Anche nelle domande cambia il tempo: «Hai mangiato?» → mi ha chiesto se avevo mangiato.",
+      "In un italiano più formale, dopo chiedere se si usa anche il congiuntivo: mi ha chiesto se avessi mangiato."
+    ],
+    "vedi": "discorso-indiretto-tempi"
+  },
+  "discorso-indiretto-marcatori": {
+    "quando": "Quando riferisci le parole di un altro, cambiano anche le persone (io → lui, ti → la / lo) e le parole di tempo e di luogo, perché il punto di vista è diverso. Nelle notizie si usano molto secondo X e stando a quanto riferisce X.",
+    "forma": "oggi → quel giorno; domani → il giorno dopo / l'indomani; ieri → il giorno prima; qui → lì; questo → quello. Notizie: secondo la polizia..., stando a quanto riferisce..., X ha dichiarato che...",
+    "esempi": [
+      "Ha detto che sarebbe tornato il giorno dopo.",
+      "Mi ha detto che lì si mangiava benissimo.",
+      "Secondo la polizia, l'incendio è partito dalla cucina.",
+      "Il sindaco ha dichiarato che la strada sarebbe stata chiusa."
+    ],
+    "trappole": [
+      "Domani dipende da quando la persona ha parlato: se ha parlato una settimana fa, si dice il giorno dopo.",
+      "Secondo quanto oppure stando a quanto: mai secondo a quanto.",
+      "Attenzione ai pronomi: «Ti aspetto» detto a Laura → che la aspettava (aspettare qualcuno: complemento diretto)."
+    ],
+    "vedi": "discorso-indiretto-tempi"
+  }
+}

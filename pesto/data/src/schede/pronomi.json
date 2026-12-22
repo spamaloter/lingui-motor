@@ -1,0 +1,288 @@
+{
+  "pronomi-diretti-indiretti-diretto": {
+    "quando": "Lo, la, li, le sostituiscono la persona o la cosa che riceve l'azione direttamente, senza preposizione (vedo Marco → lo vedo). Si usa La anche nel Lei di cortesia.",
+    "forma": "lo (maschile), la (femminile), li (maschile plurale), le (femminile plurale). Davanti a vocale o h: l' (l'aspetto, l'ho vista). Cortesia: La.",
+    "esempi": [
+      "Il caffè? Lo prendo al bar.",
+      "Conosci Sara? Sì, la conosco.",
+      "I documenti li porto domani.",
+      "Signora, La aspetto all'ingresso."
+    ],
+    "trappole": [
+      "In portoghese parlato si dice \"vi ele\", \"conheço ela\": in italiano lui e lei non fanno da oggetto qui → lo vedo, la conosco.",
+      "Aspettare, ringraziare, aiutare, ascoltare vogliono l'oggetto diretto: lo aspetto, la ringrazio (in portoghese \"espero por ele\", \"agradeço a ela\").",
+      "Gli è l'articolo di \"gli occhiali\", ma come pronome oggetto plurale si usa li."
+    ],
+    "vedi": "pronomi-diretti-indiretti-indiretto"
+  },
+  "pronomi-diretti-indiretti-indiretto": {
+    "quando": "Gli e le sostituiscono la persona a cui si dà, si dice, si scrive qualcosa (a Marco, a Sara). In italiano tanti verbi vogliono \"a\": telefonare a, rispondere a, chiedere a, dire a, scrivere a.",
+    "forma": "gli = a lui (e, nel parlato, a loro); le = a lei; Le = a Lei (cortesia, anche per un uomo); loro (dopo il verbo) = a loro, più formale.",
+    "esempi": [
+      "Telefono a Paolo → gli telefono.",
+      "Dico a Chiara di venire → le dico di venire.",
+      "Ho scritto ai ragazzi → gli ho scritto (parlato) / ho scritto loro (formale).",
+      "Dottore, Le mando i documenti."
+    ],
+    "trappole": [
+      "Telefonare vuole \"a\": gli telefono, le telefono. Mai \"lo telefono\", anche se in portoghese \"ligo para ele\".",
+      "Le è a lei; gli è a lui. Non usare gli per una donna.",
+      "Con le indiretto il participio non cambia: le ho telefonato, le ho offerto un caffè."
+    ],
+    "vedi": "pronomi-diretti-indiretti-diretto"
+  },
+  "pronomi-diretti-indiretti-posizione": {
+    "quando": "Il pronome va prima del verbo coniugato (lo vedo, non lo vedo). Con l'infinito si attacca alla fine (vederlo). Con dovere, potere, volere e con andare a + infinito si può scegliere.",
+    "forma": "lo vedo · voglio vederlo = lo voglio vedere · vado a trovarla = la vado a trovare · preferisco non saperlo. L'infinito perde la -e: vedere → vederlo.",
+    "esempi": [
+      "Lo devo chiamare. / Devo chiamarlo.",
+      "Il museo? Voglio visitarlo domani.",
+      "La nonna? La vado a trovare domenica.",
+      "Questo libro? Preferisco non leggerlo."
+    ],
+    "trappole": [
+      "Mai il pronome tra il verbo e l'infinito: non \"posso lo vedere\".",
+      "In portoghese parlato il pronome va spesso dopo o si usa \"ele/ela\" (\"vou ver ela\"): in italiano o prima del verbo coniugato o attaccato all'infinito.",
+      "Con preferire, sperare, pensare di il pronome va solo attaccato all'infinito: preferisco non saperlo."
+    ],
+    "vedi": "pronomi-combinati-posizione"
+  },
+  "pronomi-diretti-indiretti-participio": {
+    "quando": "Al passato prossimo con avere, se prima c'è lo, la, li o le, il participio concorda con il pronome (genere e numero).",
+    "forma": "l'ho visto (lui) · l'ho vista (lei) · li ho visti · le ho viste. Lo e la davanti a ho diventano l'.",
+    "esempi": [
+      "La lettera? L'ho spedita ieri.",
+      "I biglietti li ho comprati online.",
+      "Le chiavi? Le ho lasciate in macchina."
+    ],
+    "trappole": [
+      "In portoghese il participio non cambia (\"eu as comprei\"); in italiano sì: le ho comprate.",
+      "Con gli e le indiretti non c'è concordanza: le ho scritto, gli ho telefonato."
+    ],
+    "vedi": "pronomi-diretti-indiretti-diretto"
+  },
+  "pronomi-combinati-forma": {
+    "quando": "Quando ci sono due pronomi insieme (a chi + che cosa), l'indiretto va prima. Mi, ti, ci, vi, si cambiano la -i in -e.",
+    "forma": "me lo, me la, me li, me le, me ne · te lo… · ce lo… · ve lo… · se lo, se ne. Davanti a vocale: me l'ha detto, se n'è andato.",
+    "esempi": [
+      "Ti presto la bici → te la presto.",
+      "Ci porta il conto → ce lo porta.",
+      "Mi ha regalato i fiori → me li ha regalati.",
+      "Alle dieci se n'è andato."
+    ],
+    "trappole": [
+      "Non esiste \"mi lo\", \"ti la\": davanti a lo, la, li, le, ne si dice me, te, ce, ve, se.",
+      "L'ordine è sempre indiretto + diretto: te lo, non \"lo te\"."
+    ],
+    "vedi": "pronomi-combinati-glielo"
+  },
+  "pronomi-combinati-glielo": {
+    "quando": "Gli e le + lo, la, li, le, ne formano una parola sola che comincia con glie-. Vale per lui, lei, Lei (cortesia) e, nel parlato, loro.",
+    "forma": "glielo, gliela, glieli, gliele, gliene. La seconda parte concorda con la cosa: la verità → gliela; i libri → glieli.",
+    "esempi": [
+      "Lo dico a Marco → glielo dico.",
+      "Porto le rose a Sara → gliele porto.",
+      "Signora, glielo spedisco oggi.",
+      "Ne parlo ai miei genitori → gliene parlo."
+    ],
+    "trappole": [
+      "Anche per una donna si dice glielo: non esiste \"le lo\".",
+      "Si scrive tutto attaccato: glielo, non \"gli lo\".",
+      "Attenzione al genere della cosa: la verità → gliela, il libro → glielo."
+    ],
+    "vedi": "pronomi-combinati-forma"
+  },
+  "pronomi-combinati-posizione": {
+    "quando": "I pronomi combinati vanno prima del verbo coniugato (te lo dico), ma si attaccano all'infinito e all'imperativo con tu, noi e voi (dirtelo, dimmelo). Con il Lei vanno prima (me lo dica).",
+    "forma": "te lo posso dire = posso dirtelo · dammelo, dimmelo, fammelo (da', di', fa' raddoppiano la consonante) · non dirmelo = non me lo dire · me lo dia, me lo dica (Lei).",
+    "esempi": [
+      "Te lo devo spiegare. / Devo spiegartelo.",
+      "Dammelo, per favore!",
+      "Diglielo tu, io non ho coraggio.",
+      "Signora, me lo ripeta, per favore."
+    ],
+    "trappole": [
+      "Il pronome si mette una volta sola: non \"glielo dirlo\".",
+      "Con da', di', fa', sta', va' la consonante si raddoppia: dammi, dimmelo, fammi, vacci.",
+      "Con il Lei i pronomi vanno prima: \"me lo dia\". \"Datemelo\" è per voi."
+    ],
+    "vedi": "pronomi-diretti-indiretti-posizione"
+  },
+  "ci-ne-ci-luogo": {
+    "quando": "Ci sostituisce un luogo già nominato: a Roma, in Italia, al mare, dal medico. Con andare, stare, abitare, tornare si usa quasi sempre.",
+    "forma": "ci + verbo: ci vado, ci sono stata, ci abito. Con l'infinito: andarci, voglio andarci.",
+    "esempi": [
+      "Vai al mare? Sì, ci vado domani.",
+      "Sei mai stato in Puglia? Ci sono stato l'anno scorso.",
+      "Milano mi piace, ci abito da tre anni.",
+      "Al museo? Ci andiamo con i bambini."
+    ],
+    "trappole": [
+      "In portoghese si dice \"vou amanhã\" senza niente o \"vou lá\": in italiano si dice ci vado.",
+      "Ne non va per il luogo dove si va; si usa per \"da lì\" (me ne vado = vado via)."
+    ],
+    "vedi": "ci-ne-ci-verbi"
+  },
+  "ci-ne-ci-verbi": {
+    "quando": "Ci sostituisce anche \"a + cosa\" o \"su + cosa\" con verbi come pensare a, credere a, riuscire a, contare su. Nel parlato si sente anche \"c'ho\" (= ho).",
+    "forma": "ci penso, non ci credo, non ci riesco, ci puoi contare. Parlato: c'ho fame = ho fame (si scrive raramente).",
+    "esempi": [
+      "Il regalo per la mamma? Ci penso io.",
+      "Ha vinto la lotteria? Non ci credo!",
+      "È troppo difficile, non ci riesco.",
+      "Oggi non c'ho voglia di uscire. (parlato)"
+    ],
+    "trappole": [
+      "In portoghese basta \"não consigo\": in italiano non ci riesco.",
+      "Pensare a → ci penso (avere in mente); pensare di → che ne pensi? (opinione).",
+      "C'ho vuol dire ho, non c'è."
+    ],
+    "vedi": "ci-ne-ne-di"
+  },
+  "ci-ne-ne-quantita": {
+    "quando": "Ne sostituisce una cosa quando si dice quanta ce n'è: un numero, molto, poco, un po', un chilo, nessuno.",
+    "forma": "ne + verbo + quantità: ne voglio due, non ne ho, quanti ne hai? Al passato il participio di solito concorda con la cosa: ne ho mangiate tre (paste).",
+    "esempi": [
+      "Quante sorelle hai? Ne ho due.",
+      "Vuoi del vino? Sì, ne prendo un bicchiere.",
+      "Di posti liberi ne restano pochi.",
+      "Le pesche? Ne ho comprate cinque."
+    ],
+    "trappole": [
+      "In portoghese non c'è pronome (\"tenho duas\"): in italiano ne ho due.",
+      "Con una quantità non si usa lo, la, li, le: non \"li bevo tre\"."
+    ],
+    "vedi": "ci-ne-ce-ne"
+  },
+  "ci-ne-ne-di": {
+    "quando": "Ne sostituisce \"di + cosa o persona\" con verbi come parlare di, pensare di (opinione), avere bisogno di, sapere di.",
+    "forma": "ne + verbo: ne parliamo, che ne pensi?, non ne so niente, ne ho bisogno. Con l'infinito: parlarne.",
+    "esempi": [
+      "Che ne pensi di questo ristorante?",
+      "Non ne so niente, chiedi a Luca.",
+      "È un problema serio: ne parliamo domani.",
+      "Il passaporto? Sì, ne ho bisogno per il viaggio."
+    ],
+    "trappole": [
+      "Parlare di → ne, non ci: ne parlano tutti.",
+      "Che ne pensi? (= opinione) è diverso da ci penso (= me ne occupo)."
+    ],
+    "vedi": "ci-ne-ci-verbi"
+  },
+  "ci-ne-ce-ne": {
+    "quando": "Ce n'è e ce ne sono rispondono a c'è / ci sono con una quantità: c'è latte? Sì, ce n'è un po'.",
+    "forma": "ci + ne → ce ne: ce n'è (singolare), ce ne sono (plurale), non ce n'è (non c'è niente).",
+    "esempi": [
+      "C'è pane? Sì, ce n'è ancora.",
+      "Ci sono taxi alla stazione? Ce ne sono tanti.",
+      "Mi dispiace, non ce n'è più."
+    ],
+    "trappole": [
+      "Non \"ci ne sono\": davanti a ne, ci diventa ce.",
+      "In portoghese \"tem dois\": in italiano ce ne sono due, non solo \"ci sono due\"."
+    ],
+    "vedi": "ci-ne-ne-quantita"
+  },
+  "relativi-cui": {
+    "quando": "Che collega due frasi ed è soggetto o oggetto (il libro che leggo). Dopo una preposizione (con, di, a, in, per, da, su, tra) si usa cui.",
+    "forma": "con cui, di cui, a cui, in cui, per cui, da cui, su cui. Il giorno in cui, il motivo per cui, la persona di cui ti ho parlato.",
+    "esempi": [
+      "Il ragazzo che hai conosciuto è mio cugino.",
+      "La ragazza con cui esco è di Bari.",
+      "Il giorno in cui sono arrivata pioveva.",
+      "È il libro di cui tutti parlano."
+    ],
+    "trappole": [
+      "Mai una preposizione + che: non \"in che\", \"con che\".",
+      "Nel portoghese parlato spesso la preposizione sparisce (\"o livro que eu preciso\"): in italiano resta → il libro di cui ho bisogno.",
+      "\"Com quem\" non è \"con chi\": la persona con cui parlo."
+    ],
+    "vedi": "relativi-il-quale"
+  },
+  "relativi-il-cui": {
+    "quando": "Il cui vuol dire cujo: indica di chi è una cosa. Si usa soprattutto nello scritto e nei notiziari.",
+    "forma": "articolo + cui + nome. L'articolo concorda con la cosa posseduta: il cui nome, la cui casa, i cui figli, le cui opere.",
+    "esempi": [
+      "È una scrittrice i cui libri sono famosi.",
+      "Il ragazzo, la cui madre è medico, studia a Padova.",
+      "Un paese le cui spiagge sono bellissime."
+    ],
+    "trappole": [
+      "In portoghese \"cujo\" non ha articolo; in italiano sì: la cui figlia.",
+      "L'articolo segue la cosa, non la persona: la ragazza i cui genitori."
+    ]
+  },
+  "relativi-quello-chi": {
+    "quando": "Quello che (o ciò che) vuol dire \"o que\" / \"a coisa que\". Chi vuol dire \"a pessoa que\" / \"quem\" e si usa da solo.",
+    "forma": "quello che, ciò che (più formale) · chi + verbo al singolare. Dopo quelli, le persone, tutti si usa che.",
+    "esempi": [
+      "Fai quello che vuoi.",
+      "Non è ciò che ho detto.",
+      "Chi arriva tardi non entra.",
+      "Tutti quelli che vengono portano qualcosa."
+    ],
+    "trappole": [
+      "\"O que\" non si traduce \"il che\" né \"lo che\": si dice quello che.",
+      "Chi vuole il verbo al singolare: chi vuole, non \"chi vogliono\".",
+      "Non \"quelli chi\": quelli che."
+    ]
+  },
+  "relativi-il-quale": {
+    "quando": "Il quale sostituisce che o cui in un italiano più formale: telegiornale, giornali, documenti. Concorda con la parola a cui si riferisce.",
+    "forma": "il quale, la quale, i quali, le quali. Con preposizione: del quale, alla quale, nei quali, con le quali.",
+    "esempi": [
+      "Il ministro, il quale ha parlato ieri, oggi è a Bruxelles.",
+      "La riforma, della quale si parla da settimane, arriva in Parlamento.",
+      "I tifosi, ai quali la polizia aveva chiesto calma, sono usciti dallo stadio."
+    ],
+    "trappole": [
+      "Anche quale va al plurale: i quali, le quali.",
+      "In + la quale = nella quale; di + il quale = del quale."
+    ],
+    "vedi": "relativi-cui"
+  },
+  "si-impersonale-accordo": {
+    "quando": "Si + verbo serve per dire che cosa fa la gente in generale (si mangia bene). Se c'è una cosa al plurale, il verbo va al plurale (si vendono case). Si usa molto in cartelli e avvisi.",
+    "forma": "si + 3ª persona: si parla italiano · si vendono biglietti · si affittano camere · si prega di non fumare.",
+    "esempi": [
+      "In Italia si cena tardi.",
+      "Qui si parla inglese.",
+      "Si cercano camerieri per l'estate.",
+      "Si prega di non disturbare."
+    ],
+    "trappole": [
+      "In Brasile si sente \"vende-se casas\": in italiano il plurale è obbligatorio → si vendono case.",
+      "Il pronome è si, non se: si mangia."
+    ],
+    "vedi": "si-impersonale-passato"
+  },
+  "si-impersonale-ci-si": {
+    "quando": "Con un verbo riflessivo (divertirsi, svegliarsi, vestirsi, vedersi) il si impersonale diventa ci si, per non dire \"si si\".",
+    "forma": "ci si + 3ª persona singolare: ci si diverte, ci si sveglia, ci si veste. Parlato: ci si vede! (= ci vediamo).",
+    "esempi": [
+      "A Napoli ci si diverte sempre.",
+      "In montagna ci si alza presto.",
+      "Ci si vede domani in ufficio!"
+    ],
+    "trappole": [
+      "Non esiste \"si si diverte\": ci si diverte.",
+      "\"Si vede\" vuol dire \"è evidente\"; \"ci si vede\" è \"ci vediamo\"."
+    ],
+    "vedi": "si-impersonale-accordo"
+  },
+  "si-impersonale-passato": {
+    "quando": "Con essere + aggettivo e al passato prossimo, il si impersonale ha regole speciali: il verbo resta singolare, ma l'aggettivo va al plurale. Al passato si usa sempre essere.",
+    "forma": "si è stanchi, si è felici · verbi con avere → si è + participio in -o (si è parlato, si è mangiato) · verbi con essere → participio al plurale (si è andati, si è stati).",
+    "esempi": [
+      "Quando si è giovani, si ha tanta energia.",
+      "Ieri sera si è mangiato benissimo.",
+      "Alla festa si è stati bene.",
+      "Si è parlato molto della crisi."
+    ],
+    "trappole": [
+      "Mai \"si ha parlato\": al passato il si vuole essere.",
+      "L'aggettivo è plurale anche se il verbo è singolare: si è stanchi, non \"si è stanco\"."
+    ],
+    "vedi": "si-impersonale-accordo"
+  }
+}

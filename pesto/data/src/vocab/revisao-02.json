@@ -1,0 +1,167 @@
+{"changes": [
+  {"id": "v-gioco", "action": "drop", "why": "transparente (jogo) na frase; a família já está em giocare"},
+  {"id": "v-mangiare", "action": "drop", "why": "transparente (manjar; a frase entrega) e explicação falsa («non ha parenti»)"},
+  {"id": "v-fortuna", "action": "drop", "why": "transparente: em pt «fortuna» também é sorte; explicação falsa (em it. também é riqueza: costa una fortuna)"},
+  {"id": "v-scoprire", "action": "drop", "why": "transparente (scoperto ~ descoberto)"},
+  {"id": "v-cielo", "action": "drop", "why": "transparente (céu; esp. cielo)"},
+  {"id": "v-bagno", "action": "drop", "why": "transparente (banho → banheiro na frase)"},
+  {"id": "v-cambiare", "action": "drop", "why": "transparente (cambiar, câmbio; cambiare treno = trocar de trem)"},
+  {"id": "v-permesso", "action": "drop", "why": "transparente (permissão → com licença); a opção certa «con licenza» nem é italiano idiomático"},
+  {"id": "v-pezzo", "action": "drop", "why": "transparente (peça/pedaço) e a frase entrega («un altro ___ di torta»)"},
+  {"id": "v-colpo", "action": "drop", "why": "transparente (golpe forte na porta); distratores absurdos (sorriso, telefonata)"},
+  {"id": "v-oppure", "action": "drop", "why": "a frase entrega: «Vieni con noi ___ resti a casa?» só pode ser «ou»"},
+  {"id": "v-zio", "action": "drop", "why": "transparente (tio)"},
+  {"id": "v-legge", "action": "drop", "why": "transparente (lei, legal) e a frase entrega (Parlamento approva)"},
+  {"id": "v-pieno", "action": "drop", "why": "transparente (pleno) e a frase entrega (non c'è un posto libero)"},
+  {"id": "v-diverso", "action": "drop", "why": "transparente: em pt «diverso» também é diferente"},
+  {"id": "v-sparare", "action": "drop", "why": "transparente (spara contro ~ dispara contra)"},
+  {"id": "v-nero", "action": "drop", "why": "transparente (nera ~ negra); explicação falsa («non ha parenti»)"},
+  {"id": "v-carta", "action": "drop", "why": "transparente nesta frase (carta de vinhos existe em pt); explicação confusa"},
+  {"id": "v-partita", "action": "drop", "why": "transparente: partida de futebol; a explicação (não é «partida») é falsa"},
+  {"id": "v-scappare", "action": "drop", "why": "transparente (escapar)"},
+  {"id": "v-luogo", "action": "drop", "why": "transparente (lugar)"},
+  {"id": "v-ne", "action": "drop", "why": "transparente (né carne né pesce = nem carne nem peixe)"},
+  {"id": "v-ballo", "action": "drop", "why": "transparente (baile)"},
+  {"id": "v-ritardo", "action": "drop", "why": "transparente (retardo, retardar; tre ore di ritardo no aeroporto)"},
+  {"id": "v-nonno", "action": "drop", "why": "duplicata de nonna (mesmo lema no masculino, mesma pergunta)"},
+
+  {"id": "v-verso", "action": "fix", "set": {
+    "options": ["in direzione di", "lungo la riva di", "lontano da", "accanto a"],
+    "answers": ["in direzione di"]}},
+  {"id": "v-domanda", "action": "fix", "set": {
+    "explanation": "Domanda = ciò che si chiede a qualcuno: fare una domanda = fazer uma pergunta. Corrisponde a «demanda» solo in economia (domanda e offerta); un pedido formale è una richiesta."}},
+  {"id": "v-squadra", "action": "fix", "set": {
+    "explanation": "Squadra = gruppo di persone che lavorano o giocano insieme: la squadra di calcio = o time. Non fa pensare alla «esquadra» navale: quella in italiano è la flotta."}},
+  {"id": "v-cena", "action": "fix", "set": {
+    "options": ["pasto della sera", "spettacolo a teatro", "aperitivo al bar", "festa tra amici"],
+    "answers": ["pasto della sera"],
+    "explanation": "Cena = il pasto della sera (jantar). Non è la «cena» portoghese: quella in italiano è la scena."}},
+  {"id": "v-voglia", "action": "fix", "set": {
+    "options": ["tempo", "desiderio", "coraggio", "permesso"],
+    "answers": ["desiderio"],
+    "explanation": "Avere voglia di + verbo = ter vontade de, estar a fim de. «Non ho voglia» = não estou a fim."}},
+  {"id": "v-smettere", "action": "fix", "set": {
+    "options": ["non farlo più", "farlo di meno", "farlo fuori casa", "farlo più tardi"],
+    "answers": ["non farlo più"]}},
+  {"id": "v-oddio", "action": "fix", "set": {
+    "options": ["mamma mia!", "che rabbia!", "meno male!", "pazienza!"],
+    "answers": ["mamma mia!"],
+    "explanation": "Oddio! = «o Dio!»: esprime spavento o sorpresa, come mamma mia. Non c'entra con «ódio»: quello in italiano è odio."}},
+  {"id": "v-diventare", "action": "fix", "set": {
+    "options": ["arrivare a essere", "tornare a essere", "fingere di essere", "dire di essere"],
+    "answers": ["arrivare a essere"],
+    "explanation": "Diventare = cominciare a essere qualcosa di nuovo (tornar-se, virar). Al passato vuole essere: è diventato medico."}},
+  {"id": "v-giornata", "action": "fix", "set": {
+    "options": ["giorno intero", "viaggio a piedi", "settimana piena", "riunione di lavoro"],
+    "answers": ["giorno intero"],
+    "explanation": "Giornata = il giorno visto come tempo che si vive: Buona giornata! = Tenha um bom dia. Non è la «jornada» come viaggio: quella in italiano è un viaggio o un percorso."}},
+  {"id": "v-restare", "action": "fix", "set": {
+    "options": ["uscire per divertirsi", "fermarsi in un posto", "tornare indietro", "riposarsi un po'"],
+    "answers": ["fermarsi in un posto"],
+    "explanation": "Restare = non andare via (ficar): resto a casa = fico em casa. Come «restar» vuol dire anche avanzare (mi restano dieci euro), ma il senso più comune è «ficar»."}},
+  {"id": "v-lontano", "action": "fix", "set": {
+    "options": ["a grande distanza", "a due passi", "proprio accanto", "ben collegato"],
+    "answers": ["a grande distanza"]}},
+  {"id": "v-capelli", "action": "fix", "set": {
+    "options": ["peli della testa", "peli della barba", "unghie delle mani", "ciglia degli occhi"],
+    "answers": ["peli della testa"],
+    "explanation": "Capelli = i peli della testa (cabelos); il parente portoghese è «capilar». Attenzione: il cappello, con due p, è o chapéu."}},
+  {"id": "v-cibo", "action": "fix", "set": {
+    "explanation": "Cibo = ciò che si mangia (comida). In portoghese «cibo» esiste ma è raro; in italiano è la parola normale."}},
+  {"id": "v-fretta", "action": "fix", "set": {
+    "options": ["bisogno di far presto", "lavoro da finire", "freddo addosso", "gente che aspetta"],
+    "answers": ["bisogno di far presto"]}},
+  {"id": "v-camera", "action": "fix", "set": {
+    "explanation": "Camera = stanza, soprattutto da letto o d'albergo (quarto). Non è la «câmera» fotografica: quella è la macchina fotografica. La Camera dei deputati è la Câmara.",
+    "translation": "quarto"}},
+  {"id": "v-giocare", "action": "fix", "set": {
+    "options": ["divertirsi insieme", "litigare tra loro", "riposarsi all'ombra", "lavorare la terra"],
+    "answers": ["divertirsi insieme"],
+    "explanation": "Giocare = divertirsi con un gioco o fare uno sport (giocare a calcio). Copre sia «jogar» sia «brincar»."}},
+  {"id": "v-mattina", "action": "fix", "set": {
+    "options": ["prima parte del giorno", "ora di pranzo", "tardo pomeriggio", "piena notte"],
+    "answers": ["prima parte del giorno"],
+    "explanation": "Mattina = la parte del giorno fino a mezzogiorno (manhã), parente di «matinal». Domani mattina = amanhã de manhã."}},
+  {"id": "v-fermare", "action": "fix", "set": {
+    "options": ["bloccare subito", "spostare di lato", "accendere subito", "rendere stabile"],
+    "answers": ["bloccare subito"],
+    "explanation": "Fermare = far smettere di muoversi (parar): Fermati! = Pare! Non è «firmar» (rendere stabile); assinare in italiano è firmare."}},
+  {"id": "v-carino", "action": "fix", "set": {
+    "options": ["grazioso, bellino", "costoso, caro", "affettuoso, tenero", "vecchio, antico"],
+    "answers": ["grazioso, bellino"]}},
+  {"id": "v-brutto", "action": "fix", "set": {"topic": "natura"}},
+  {"id": "v-zitto", "action": "fix", "set": {
+    "options": ["muto, in silenzio", "fermo, immobile", "calmo, tranquillo", "attento, concentrato"],
+    "answers": ["muto, in silenzio"]}},
+  {"id": "v-rapporto", "action": "fix", "set": {
+    "options": ["legame, relazione", "documento scritto", "convivenza in casa", "differenza d'età"],
+    "answers": ["legame, relazione"]}},
+  {"id": "v-peggio", "action": "fix", "set": {
+    "options": ["più male", "un po' meglio", "allo stesso modo", "più stanco"],
+    "answers": ["più male"],
+    "explanation": "Peggio = più male, il contrario di meglio (pior). L'aggettivo è peggiore: il giorno peggiore."}},
+  {"id": "v-addosso", "action": "fix", "set": {"translation": "no corpo; sobre si"}},
+  {"id": "v-rimanere", "action": "fix", "set": {
+    "explanation": "Rimanere = non andare via (ficar), come restare. È irregolare: rimango, rimasto. Vale anche «sobrar»: è rimasta un po' di torta."}},
+  {"id": "v-chiudere", "action": "fix", "set": {
+    "options": ["non lasciare aperta", "coprire con la tenda", "pulire con cura", "aprire di più"],
+    "answers": ["non lasciare aperta"]}},
+  {"id": "v-mancare", "action": "fix", "set": {
+    "options": ["far sentire l'assenza", "dare molto fastidio", "fare molta pena", "stare molto a cuore"],
+    "answers": ["far sentire l'assenza"]}},
+  {"id": "v-peccato", "action": "fix", "set": {
+    "pos": "inter.",
+    "options": ["che dispiacere", "meno male", "colpa grave", "che sorpresa"],
+    "answers": ["che dispiacere"],
+    "explanation": "Peccato! = que pena!: si dice quando una cosa va male. Il senso religioso di «pecado» esiste, ma nella conversazione è quasi sempre questo."}},
+  {"id": "v-compleanno", "action": "fix", "set": {
+    "options": ["anniversario della nascita", "anniversario di nozze", "giorno del diploma", "festa del paese"],
+    "answers": ["anniversario della nascita"],
+    "explanation": "Compleanno = il giorno in cui si compiono gli anni: Buon compleanno! = Feliz aniversário! Attenzione: l'anniversario in italiano è di matrimonio o di un evento, non della nascita."}},
+  {"id": "v-spalla", "action": "fix", "set": {
+    "options": ["parte bassa della schiena", "parte tra collo e braccio", "parte dietro il collo", "parte alta del petto"],
+    "answers": ["parte tra collo e braccio"],
+    "explanation": "Spalla = ombro. Al plurale vale anche la parte alta della schiena: voltare le spalle = virar as costas; alle spalle = atrás."}},
+  {"id": "v-fronte", "action": "fix", "set": {
+    "options": ["parte alta del viso", "parte bassa del viso", "parte dietro la testa", "parte sotto gli occhi"],
+    "answers": ["parte alta del viso"]}},
+  {"id": "v-ricerca", "action": "fix", "set": {
+    "options": ["studio scientifico", "campagna pubblicitaria", "rivista mensile", "circolare interna"],
+    "answers": ["studio scientifico"]}},
+  {"id": "v-altrimenti", "action": "fix", "set": {
+    "options": ["per fortuna, meno male", "anche così, comunque", "di nuovo, ancora", "se no, in caso contrario"],
+    "answers": ["se no, in caso contrario"]}},
+  {"id": "v-lettera", "action": "fix", "set": {
+    "explanation": "Lettera = «carta» (missiva) che si spedisce. È anche la «letra» dell'alfabeto: la A è una lettera."}},
+  {"id": "v-regalo", "action": "fix", "set": {
+    "explanation": "Regalo = presente, cosa che si dà a qualcuno; il verbo è regalare. In portoghese «regalo» è piacere, delizia: in italiano è sempre il dono."}},
+  {"id": "v-stamattina", "action": "fix", "set": {
+    "options": ["questa mattina", "ieri mattina", "ieri sera", "l'altro ieri"],
+    "answers": ["questa mattina"],
+    "explanation": "Stamattina = questa mattina (hoje de manhã). «Sta-» viene da questa, come in stasera e stanotte."}},
+  {"id": "v-dunque", "action": "fix", "set": {
+    "options": ["forse, magari", "perfino, addirittura", "allora, bene", "intanto, nel frattempo"],
+    "answers": ["allora, bene"]}},
+  {"id": "v-affatto", "action": "fix", "set": {
+    "explanation": "Non... affatto = per niente (nem um pouco, de jeito nenhum). Da solo, come risposta, vale «per niente»: «Ti disturbo?» «Affatto!»."}},
+  {"id": "v-sedersi", "action": "fix", "set": {
+    "options": ["prendere posto", "alzarsi in piedi", "sdraiarsi un po'", "fermarsi un attimo"],
+    "answers": ["prendere posto"]}},
+  {"id": "v-scommettere", "action": "fix", "set": {
+    "options": ["puntare dei soldi", "pagare in anticipo", "regalare dei soldi", "chiedere in prestito"],
+    "answers": ["puntare dei soldi"]}},
+  {"id": "v-scarpa", "action": "fix", "set": {
+    "options": ["calzature da strada", "calzini di lana", "pantaloni lunghi", "solette interne"],
+    "answers": ["calzature da strada"],
+    "explanation": "Scarpa = sapato (plurale scarpe): un paio di scarpe. Le scarpe da ginnastica = os tênis."}},
+  {"id": "v-mica", "action": "fix", "set": {
+    "options": ["davvero, sul serio", "per niente, affatto", "sempre, spesso", "anche, pure"],
+    "answers": ["per niente, affatto"]}},
+  {"id": "v-sinistra", "action": "fix", "set": {
+    "options": ["lato opposto alla destra", "lato della mano destra", "senso contrario, indietro", "dietro l'angolo"],
+    "answers": ["lato opposto alla destra"],
+    "explanation": "Sinistra = esquerda: gira a sinistra = vire à esquerda. In portoghese «sinistro» fa pensare a un incidente o a qualcosa di cupo; qui è solo il lato. Anche la sinistra politica."}},
+  {"id": "v-scorso", "action": "fix", "set": {
+    "options": ["appena passato", "che deve venire", "in corso adesso", "più caldo dell'anno"],
+    "answers": ["appena passato"]}}
+]}

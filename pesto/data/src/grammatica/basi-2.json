@@ -1,0 +1,665 @@
+{
+  "lang": "it",
+  "topics": [
+    {"id": "possessivi", "label": "I possessivi"},
+    {"id": "pronomi-soggetto-riflessivi", "label": "Pronomi soggetto e verbi riflessivi"},
+    {"id": "interrogativi", "label": "Le domande"},
+    {"id": "negazione", "label": "La negazione"},
+    {"id": "numeri-ore", "label": "Numeri, ore e date"},
+    {"id": "piacere", "label": "Mi piace, mi piacciono"},
+    {"id": "passato-prossimo-base", "label": "Il primo passato: passato prossimo"}
+  ],
+  "questions": [
+    {
+      "id": "possessivi-01", "topic": "possessivi", "level": "A1", "type": "escolha",
+      "prompt": "Grazie per ___ fiori, sono bellissimi!",
+      "options": ["i tuoi", "le tue", "tuoi", "il tuo"],
+      "answers": ["i tuoi"],
+      "explanation": "«Fiore» in italiano è maschile (il fiore, i fiori), anche se in portoghese «flor» è femminile. Il possessivo segue la cosa, quindi: i tuoi fiori."
+    },
+    {
+      "id": "possessivi-02", "topic": "possessivi", "level": "A1", "type": "escolha",
+      "prompt": "Stasera ceno ___ fratello: fa le lasagne.",
+      "options": ["da mio", "dal mio", "da il mio"],
+      "answers": ["da mio"],
+      "explanation": "Con un parente al singolare (madre, fratello, zia…) non c'è l'articolo: «mio fratello». Quindi niente «dal» (= da + il): «ceno da mio fratello». In portoghese «na casa do meu irmão» (de + o), in italiano no."
+    },
+    {
+      "id": "possessivi-03", "topic": "possessivi", "level": "A1", "type": "escolha",
+      "prompt": "Aiuto, non trovo ___ passaporto!",
+      "options": ["il mio", "mio", "la mia", "il mia"],
+      "answers": ["il mio"],
+      "explanation": "Con le cose il possessivo vuole sempre l'articolo: «il mio passaporto». In portoghese si può dire «meu passaporte» senza articolo, in italiano no."
+    },
+    {
+      "id": "possessivi-04", "topic": "possessivi", "level": "A1", "type": "escolha",
+      "prompt": "Marco e Giulia hanno venduto ___ macchina: ora vanno al lavoro in bici.",
+      "options": ["la loro", "la sua", "sua", "loro"],
+      "answers": ["la loro"],
+      "explanation": "La macchina è di Marco e Giulia, cioè di due persone: «la loro macchina». In Brasile si dice «o seu carro» anche per «deles», ma in italiano «suo» è per una persona sola. «Loro» non cambia e vuole l'articolo."
+    },
+    {
+      "id": "possessivi-05", "topic": "possessivi", "level": "A1", "type": "lacuna",
+      "prompt": "Luca, qual è ___ colore preferito? (tuo)",
+      "answers": ["il tuo"],
+      "explanation": "«Colore» è maschile in italiano (il colore), mentre in portoghese «cor» è femminile. E con le cose ci vuole l'articolo: il tuo colore."
+    },
+    {
+      "id": "possessivi-06", "topic": "possessivi", "level": "A1", "type": "lacuna",
+      "prompt": "Marco e Giulia abitano ancora con ___ madre. (loro)",
+      "answers": ["la loro"],
+      "explanation": "«Loro» vuole sempre l'articolo, anche con i parenti: «la loro madre». E «loro» non cambia mai: la loro casa, i loro figli."
+    },
+    {
+      "id": "possessivi-07", "topic": "possessivi", "level": "A1", "type": "lacuna",
+      "prompt": "Ti mando ___ indirizzo su WhatsApp. (mio)",
+      "answers": ["il mio"],
+      "explanation": "Con le cose l'articolo c'è sempre: «il mio indirizzo» (non «mio indirizzo»). L'articolo va con la parola che viene subito dopo: «mio» comincia con una consonante, quindi «il», non «l'»."
+    },
+    {
+      "id": "possessivi-08", "topic": "possessivi", "level": "A1", "type": "escolha",
+      "prompt": "Auguri, Matteo! Come festeggi ___ compleanno?",
+      "options": ["il tuo", "il suo", "tuo", "la tua"],
+      "answers": ["il tuo"],
+      "explanation": "A un amico si dà del «tu», quindi il possessivo è «tuo»: «il tuo compleanno». In Brasile «seu aniversário» si dice anche a un amico, ma in italiano «suo» è per lui, lei o il Lei di cortesia."
+    },
+    {
+      "id": "possessivi-09", "topic": "possessivi", "level": "A1", "type": "lacuna",
+      "prompt": "Questo è ___ fratellino: ha solo sei anni. (mio)",
+      "answers": ["il mio"],
+      "explanation": "«Fratellino» è «fratello» + «-ino» (piccolo). Con queste parole cambiate l'articolo torna: «il mio fratellino». Ma senza «-ino»: «mio fratello»."
+    },
+    {
+      "id": "possessivi-10", "topic": "possessivi", "level": "A1", "type": "erro",
+      "prompt": "Ho finito di organizzare la mia viaggio: parto lunedì.",
+      "options": ["Ho finito", "la mia", "parto lunedì"],
+      "answers": ["la mia"],
+      "explanation": "«Viaggio» è maschile in italiano (il viaggio), anche se «viagem» in portoghese è femminile. Si dice: «il mio viaggio»."
+    },
+    {
+      "id": "possessivi-11", "topic": "possessivi", "level": "A1", "type": "erro",
+      "prompt": "La mia sorella vive a Milano con suo marito.",
+      "options": ["La mia sorella", "vive a Milano", "con suo marito"],
+      "answers": ["La mia sorella"],
+      "explanation": "Parente al singolare: niente articolo. Si dice «Mia sorella vive a Milano». Anche «con suo marito» è giusto per la stessa regola."
+    },
+    {
+      "id": "possessivi-12", "topic": "possessivi", "level": "A1", "type": "erro",
+      "prompt": "Mia valigia è ancora sul treno.",
+      "options": ["Mia valigia", "è ancora", "sul treno"],
+      "answers": ["Mia valigia"],
+      "explanation": "Con le cose ci vuole l'articolo: «La mia valigia è ancora sul treno». Senza articolo vanno solo i parenti al singolare (mia madre, mio zio)."
+    },
+    {
+      "id": "possessivi-13", "topic": "possessivi", "level": "A1", "type": "escolha",
+      "prompt": "Ragazzi, questa è ___ camera: la 204, al secondo piano.",
+      "options": ["la vostra", "la sua", "la loro", "il vostro"],
+      "answers": ["la vostra"],
+      "explanation": "Si parla a più persone (voi), quindi «vostro/vostra»: la vostra camera. In Brasile «seu» vuol dire anche «de vocês»; in italiano «suo» è solo per una persona (lui, lei o Lei)."
+    },
+    {
+      "id": "possessivi-14", "topic": "possessivi", "level": "A1", "type": "transforma",
+      "instruction": "Volgi al plurale.",
+      "prompt": "Il mio amico abita a Bologna.",
+      "answers": ["I miei amici abitano a Bologna"],
+      "explanation": "Il plurale di «il mio» è «i miei» (non «i mii»). Lo stesso con tuo e suo: i tuoi, i suoi. Anche il verbo va al plurale: abitano."
+    },
+    {
+      "id": "possessivi-15", "topic": "possessivi", "level": "A1", "type": "transforma",
+      "instruction": "Volgi al plurale.",
+      "prompt": "Mio cugino studia a Padova.",
+      "answers": ["I miei cugini studiano a Padova"],
+      "explanation": "Al singolare il parente non vuole l'articolo (mio cugino), ma al plurale l'articolo torna: «i miei cugini»."
+    },
+    {
+      "id": "possessivi-16", "topic": "possessivi", "level": "A2", "type": "erro",
+      "prompt": "Signor Rossi, ecco la tua carta d'imbarco.",
+      "options": ["Signor Rossi", "ecco", "la tua", "carta d'imbarco"],
+      "answers": ["la tua"],
+      "explanation": "Con il «signor Rossi» si usa il «Lei», e il possessivo del Lei è «suo»: «ecco la Sua carta d'imbarco» (= o cartão do senhor). «Tuo» è solo per il «tu»."
+    },
+
+    {
+      "id": "pronomi-soggetto-riflessivi-01", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "escolha",
+      "prompt": "— Andiamo al museo? — No, il lunedì ___ chiuso.",
+      "options": ["è", "lui è", "sta", "lui sta"],
+      "answers": ["è"],
+      "explanation": "Per una cosa in italiano non si dice «lui» o «lei»: basta il verbo, «è chiuso». E con «chiuso» si usa «essere», non «stare» (in portoghese «está fechado»)."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-02", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "escolha",
+      "prompt": "___, signore, sa a che ora parte l'ultimo autobus?",
+      "options": ["Scusi", "Scusa", "Scusate", "Scusami"],
+      "answers": ["Scusi"],
+      "explanation": "A un signore che non conosci si dà del «Lei», e con il Lei si dice «scusi» (come «sa», 3ª persona). «Scusa» e «scusami» sono per il «tu», «scusate» per più persone. In Brasile «desculpa» va bene con tutti, in italiano no."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-03", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "escolha",
+      "prompt": "Quando la Roma perde, Luca ___ moltissimo.",
+      "options": ["si arrabbia", "arrabbia", "è bravo", "sta bravo"],
+      "answers": ["si arrabbia"],
+      "explanation": "«Arrabbiarsi» (= ficar bravo, zangado) è riflessivo: Luca si arrabbia. Attenzione: in italiano «bravo» vuol dire «bom, capaz», non «zangado»."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-04", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "lacuna",
+      "prompt": "La mattina io e Paolo ___ (vestirsi) in fretta e usciamo.",
+      "answers": ["ci vestiamo"],
+      "explanation": "«Io e Paolo» = noi, e con «noi» il pronome riflessivo è «ci»: ci vestiamo. Non «si vestiamo» (come nel portoghese «a gente se veste»)."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-05", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "lacuna",
+      "prompt": "Signor Bianchi, ___ (volere, Lei) un caffè?",
+      "answers": ["vuole", "Lei vuole"],
+      "explanation": "Il «Lei» di cortesia usa il verbo della 3ª persona: «vuole», come per «lui» e «lei». Non «volete»: il «voi» è per più persone."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-06", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "erro",
+      "prompt": "Ho comprato un telefono nuovo, ma lui non funziona.",
+      "options": ["Ho comprato", "un telefono nuovo", "lui non funziona"],
+      "answers": ["lui non funziona"],
+      "explanation": "Per una cosa non si usa «lui»: «ma non funziona». In portoghese si dice «ele não funciona», in italiano basta il verbo."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-07", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "lacuna",
+      "prompt": "Tu a che ora ___ (alzarsi) la domenica?",
+      "answers": ["ti alzi"],
+      "explanation": "Con «tu» il pronome è «ti» e il verbo finisce in -i: ti alzi. In alcune parti del Brasile si dice «tu se levanta», ma in italiano «si» è solo per lui, lei, Lei e loro."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-08", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "lacuna",
+      "prompt": "Quando sono stanca, ___ (addormentarsi, io) sul divano davanti alla TV.",
+      "answers": ["mi addormento"],
+      "explanation": "«Addormentarsi» (= pegar no sono) è riflessivo: mi addormento. In portoghese «durmo no sofá» va senza pronome, in italiano il «mi» ci vuole."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-09", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "erro",
+      "prompt": "Scusi, signora, dove abiti?",
+      "options": ["Scusi", "signora", "dove abiti"],
+      "answers": ["dove abiti"],
+      "explanation": "«Scusi» e «signora» sono del «Lei», quindi anche il verbo va alla 3ª persona: «dove abita?». «Abiti» è del «tu»."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-10", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "escolha",
+      "prompt": "— Sono stanchissima. — Anche ___!",
+      "options": ["io", "me", "a me"],
+      "answers": ["io"],
+      "explanation": "Qui la parola è il soggetto (sono stanca anch'io), quindi «anche io» o «anch'io». Non «anche me» come il francese «moi aussi». «Anche a me» si dice dopo «mi piace»."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-11", "topic": "pronomi-soggetto-riflessivi", "level": "A2", "type": "escolha",
+      "prompt": "Non ___ di lui: dice sempre bugie.",
+      "options": ["mi fido", "fido", "confido", "mi confido"],
+      "answers": ["mi fido"],
+      "explanation": "«Fidarsi di qualcuno» (= confiar em alguém) è riflessivo: non mi fido di lui. In portoghese «não confio nele» va senza «me»."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-12", "topic": "pronomi-soggetto-riflessivi", "level": "A2", "type": "erro",
+      "prompt": "Scusa, mi sono ritardata per colpa del traffico.",
+      "options": ["Scusa", "mi sono ritardata", "per colpa del traffico"],
+      "answers": ["mi sono ritardata"],
+      "explanation": "In portoghese «me atrasei», ma in italiano «ritardarsi» non esiste. Si dice «sono in ritardo» o «ho fatto tardi per colpa del traffico»."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-13", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "transforma",
+      "instruction": "Volgi alla persona «noi».",
+      "prompt": "Mi sveglio alle sette e mi faccio la doccia.",
+      "answers": ["Ci svegliamo alle sette e ci facciamo la doccia"],
+      "explanation": "Con «noi» il pronome è «ci» e il verbo finisce in -iamo: mi sveglio → ci svegliamo, mi faccio → ci facciamo."
+    },
+    {
+      "id": "pronomi-soggetto-riflessivi-14", "topic": "pronomi-soggetto-riflessivi", "level": "A1", "type": "transforma",
+      "instruction": "Passa dal «tu» al «Lei».",
+      "prompt": "Come ti chiami e di dove sei?",
+      "answers": ["Come si chiama e di dov'è", "Come si chiama e di dove è", "Lei come si chiama e di dov'è", "Lei come si chiama e di dove è", "Come si chiama Lei e di dov'è", "Come si chiama Lei e di dove è"],
+      "explanation": "Con il «Lei» il verbo va alla 3ª persona: «ti chiami» → «si chiama», «sei» → «è». «Di dove è» si scrive di solito «di dov'è»."
+    },
+
+    {
+      "id": "interrogativi-01", "topic": "interrogativi", "level": "A1", "type": "erro",
+      "prompt": "Qual'è il binario per Firenze?",
+      "options": ["Qual'è", "il binario", "per Firenze"],
+      "answers": ["Qual'è"],
+      "explanation": "Si scrive «qual è», senza apostrofo: «qual» è una forma corta che esiste anche da sola, come «buon» in «buon viaggio». Invece «com'è» e «dov'è» vogliono l'apostrofo, perché cade una vocale (come è, dove è)."
+    },
+    {
+      "id": "interrogativi-02", "topic": "interrogativi", "level": "A1", "type": "lacuna",
+      "prompt": "___ colori ci sono nella bandiera italiana? (quanto)",
+      "answers": ["Quanti"],
+      "explanation": "«Quanto» segue il nome: «colore» è maschile in italiano (il colore, i colori), quindi «quanti colori». In portoghese «quantas cores», ma qui non va «quante»."
+    },
+    {
+      "id": "interrogativi-03", "topic": "interrogativi", "level": "A1", "type": "lacuna",
+      "prompt": "— Marco mi scrive tutto il giorno. — Ah sì? ___ messaggi ti ha mandato oggi? (quanto)",
+      "answers": ["Quanti"],
+      "explanation": "«Messaggio» è maschile in italiano (il messaggio, i messaggi), anche se in portoghese «mensagem» è femminile. «Quanto» segue il nome: «quanti messaggi», non «quante»."
+    },
+    {
+      "id": "interrogativi-04", "topic": "interrogativi", "level": "A1", "type": "transforma",
+      "instruction": "Fai la domanda che ha questa risposta. Dai del «tu».",
+      "prompt": "Ho trentadue anni.",
+      "answers": ["Quanti anni hai", "Tu quanti anni hai", "Quanti anni hai tu"],
+      "explanation": "L'età si chiede con «avere»: «Quanti anni hai?». «Anno» è maschile, quindi «quanti»."
+    },
+    {
+      "id": "interrogativi-05", "topic": "interrogativi", "level": "A1", "type": "escolha",
+      "prompt": "— ___ fai stasera? — Vado al cinema con Sara.",
+      "options": ["Che cosa", "Quello che", "Chi", "Quale"],
+      "answers": ["Che cosa"],
+      "explanation": "Per chiedere una cosa o un'azione si usa «che cosa» (o solo «cosa», o solo «che»): «Che cosa fai?». Il portoghese «o que» non diventa «quello che»: «quello che» vuol dire «aquilo que» e non serve per domandare."
+    },
+    {
+      "id": "interrogativi-06", "topic": "interrogativi", "level": "A1", "type": "erro",
+      "prompt": "Per che sei arrivata così tardi?",
+      "options": ["Per che", "sei arrivata", "così tardi"],
+      "answers": ["Per che"],
+      "explanation": "«Perché» è una parola sola, con l'accento: «Perché sei arrivata così tardi?». In portoghese «por que» per domandare e «porque» per rispondere; in italiano è sempre «perché»: «Perché ho perso l'autobus»."
+    },
+    {
+      "id": "interrogativi-07", "topic": "interrogativi", "level": "A1", "type": "lacuna",
+      "prompt": "— ___ ha chiamato? — Tua sorella, ti richiama dopo.",
+      "answers": ["Chi"],
+      "explanation": "«Chi» vuol dire «quem». Attenzione: «che» si legge come il portoghese «que», ma «chi» è per le persone."
+    },
+    {
+      "id": "interrogativi-08", "topic": "interrogativi", "level": "A1", "type": "escolha",
+      "prompt": "___ sei ancora qui? Non dovevi partire stamattina?",
+      "options": ["Come mai", "Come", "Quando", "Quale"],
+      "answers": ["Come mai"],
+      "explanation": "«Come mai?» nel parlato vuol dire «perché?», spesso con un po' di sorpresa: «Come mai sei ancora qui?». «Come» da solo chiede il modo."
+    },
+    {
+      "id": "interrogativi-09", "topic": "interrogativi", "level": "A1", "type": "escolha",
+      "prompt": "— ___ sei? — Sono di Recife, in Brasile.",
+      "options": ["Di dove", "Da dove", "Dove", "Da dov'è"],
+      "answers": ["Di dove"],
+      "explanation": "L'origine si chiede con «di»: «Di dove sei?» — «Sono di Recife». In portoghese «de onde você é?», ma «da dove» in italiano chiede da quale posto arrivi adesso: «Da dove arrivi?»."
+    },
+    {
+      "id": "interrogativi-10", "topic": "interrogativi", "level": "A1", "type": "transforma",
+      "instruction": "Fai la domanda che ha questa risposta. Usa «a che ora».",
+      "prompt": "Il treno per Napoli parte alle nove.",
+      "answers": ["A che ora parte il treno per Napoli", "Il treno per Napoli a che ora parte", "A che ora parte il treno", "Il treno a che ora parte"],
+      "explanation": "La preposizione va all'inizio («a che ora»), e il soggetto di solito va dopo il verbo: «A che ora parte il treno?». In Brasile si dice spesso «que horas o trem sai?», senza «a»."
+    },
+    {
+      "id": "interrogativi-11", "topic": "interrogativi", "level": "A2", "type": "lacuna",
+      "prompt": "— ___ quanto tempo abiti a Roma? — Sono arrivato nel 2023.",
+      "answers": ["Da"],
+      "explanation": "Per chiedere quanto dura una cosa che continua ancora: «Da quanto tempo abiti a Roma?», con il presente. In portoghese «Há quanto tempo você mora…?», ma in italiano non si usa «ha»: ci vuole «da»."
+    },
+    {
+      "id": "interrogativi-12", "topic": "interrogativi", "level": "A1", "type": "escolha",
+      "prompt": "Scusi, ___ il bagno?",
+      "options": ["dov'è", "dove", "dove c'è", "dove ha"],
+      "answers": ["dov'è"],
+      "explanation": "«Dov'è il bagno?» (dove + è). In Brasile si dice «onde tem banheiro?», ma in italiano «avere» non si usa così: per chiedere se c'è, «C'è un bagno?»."
+    },
+
+    {
+      "id": "negazione-01", "topic": "negazione", "level": "A1", "type": "lacuna",
+      "prompt": "Ho chiamato tre volte in albergo, ma non ha risposto ___.",
+      "answers": ["nessuno"],
+      "explanation": "«Nessuno» = ninguém. Quando viene dopo il verbo, ci vuole anche «non»: «non ha risposto nessuno». È la doppia negazione, come in portoghese «não respondeu ninguém»."
+    },
+    {
+      "id": "negazione-02", "topic": "negazione", "level": "A1", "type": "escolha",
+      "prompt": "Grazie, ma non voglio ___: ho appena mangiato.",
+      "options": ["niente", "nessuno", "qualcosa", "nada"],
+      "answers": ["niente"],
+      "explanation": "«Niente» = nada: «non voglio niente». «Nessuno» è per le persone, «nada» è spagnolo, e con «non» non si dice «qualcosa»."
+    },
+    {
+      "id": "negazione-03", "topic": "negazione", "level": "A1", "type": "erro",
+      "prompt": "Da gennaio Luca non fuma di più.",
+      "options": ["Da gennaio", "non fuma", "di più"],
+      "answers": ["di più"],
+      "explanation": "«Não fuma mais» in italiano è «non fuma più», senza «di». «Di più» vuol dire «mais quantidade»: «mangia di più»."
+    },
+    {
+      "id": "negazione-04", "topic": "negazione", "level": "A1", "type": "lacuna",
+      "prompt": "Mia nonna non ha ___ preso l'aereo in vita sua.",
+      "answers": ["mai"],
+      "explanation": "«Mai» = nunca. In portoghese «nunca pegou» va senza «não»; in italiano, con «mai» dopo il verbo, il «non» ci vuole: «non ha mai preso». Con il passato prossimo «mai» va tra «avere/essere» e il participio."
+    },
+    {
+      "id": "negazione-05", "topic": "negazione", "level": "A1", "type": "escolha",
+      "prompt": "— Non ho capito niente. — ___ io!",
+      "options": ["Neanche", "Anche", "Né", "Non"],
+      "answers": ["Neanche"],
+      "explanation": "Per dire «nem eu» si usa «neanche io» (o «nemmeno io»). «Anche io» va dopo una frase positiva; «né» si usa solo in «né… né»."
+    },
+    {
+      "id": "negazione-06", "topic": "negazione", "level": "A1", "type": "erro",
+      "prompt": "Nessuno non è venuto alla riunione.",
+      "options": ["Nessuno", "non è venuto", "alla riunione"],
+      "answers": ["non è venuto"],
+      "explanation": "Quando «nessuno» è all'inizio, prima del verbo, il «non» non serve: «Nessuno è venuto alla riunione». Con «nessuno» dopo il verbo, invece: «Non è venuto nessuno»."
+    },
+    {
+      "id": "negazione-07", "topic": "negazione", "level": "A1", "type": "transforma",
+      "instruction": "Comincia la frase con «Nessuno».",
+      "prompt": "Non mi ha detto niente nessuno.",
+      "answers": ["Nessuno mi ha detto niente", "Nessuno mi ha detto nulla"],
+      "explanation": "Con «nessuno» all'inizio il «non» sparisce: «Nessuno mi ha detto niente». «Niente», che viene dopo il verbo, resta."
+    },
+    {
+      "id": "negazione-08", "topic": "negazione", "level": "A1", "type": "lacuna",
+      "prompt": "— Sai a che ora chiude la farmacia? — No, non ___ so.",
+      "answers": ["lo"],
+      "explanation": "Quando rispondi a una domanda precisa si dice quasi sempre «non lo so»: «lo» (= isso) è la cosa chiesta. In portoghese basta «não sei»."
+    },
+    {
+      "id": "negazione-09", "topic": "negazione", "level": "A1", "type": "transforma",
+      "instruction": "Rendi negativa la frase.",
+      "prompt": "Ci vediamo stasera.",
+      "answers": ["Non ci vediamo stasera", "Stasera non ci vediamo"],
+      "explanation": "«Non» va prima di tutto il gruppo del verbo, quindi anche prima di «ci», «mi», «lo»: «non ci vediamo», non «ci non vediamo»."
+    },
+    {
+      "id": "negazione-10", "topic": "negazione", "level": "A2", "type": "escolha",
+      "prompt": "«Non è mica caro!» Cioè: non è ___ caro.",
+      "options": ["per niente", "un po'", "molto", "già"],
+      "answers": ["per niente"],
+      "explanation": "Nel parlato «mica» rafforza «non»: «non è mica caro» = «non è per niente caro» (não é nada caro). Basta riconoscerlo."
+    },
+    {
+      "id": "negazione-11", "topic": "negazione", "level": "A2", "type": "escolha",
+      "prompt": "«Mica male, questa pizza!» Cioè: la pizza è ___.",
+      "options": ["buona", "cattiva", "fredda", "piccola"],
+      "answers": ["buona"],
+      "explanation": "«Mica male!» = «non è per niente male», quindi è buona. È un complimento molto comune nel parlato."
+    },
+    {
+      "id": "negazione-12", "topic": "negazione", "level": "A2", "type": "escolha",
+      "prompt": "«Hai mica visto le mie chiavi?» Cioè: hai visto le mie chiavi, ___?",
+      "options": ["per caso", "molte volte", "ieri", "mai"],
+      "answers": ["per caso"],
+      "explanation": "Nelle domande «mica» vuol dire «per caso» (por acaso): «Hai mica visto…?» = «Hai visto per caso…?»."
+    },
+
+    {
+      "id": "numeri-ore-01", "topic": "numeri-ore", "level": "A1", "type": "lacuna",
+      "prompt": "Mia figlia ha ___ anni. (28)",
+      "answers": ["ventotto"],
+      "explanation": "Con «uno» e «otto» la vocale finale di «venti», «trenta»… cade: ventotto, ventuno, trentotto. Non «ventiotto»."
+    },
+    {
+      "id": "numeri-ore-02", "topic": "numeri-ore", "level": "A1", "type": "erro",
+      "prompt": "Il biglietto del museo costa ventiuno euro.",
+      "options": ["Il biglietto", "del museo", "costa", "ventiuno"],
+      "answers": ["ventiuno"],
+      "explanation": "Si dice «ventuno»: davanti a «uno» la «i» di «venti» cade. Lo stesso con trentuno, quarantuno."
+    },
+    {
+      "id": "numeri-ore-03", "topic": "numeri-ore", "level": "A1", "type": "escolha",
+      "prompt": "Il volo per Tokyo costa ___ euro: è carissimo! (2000)",
+      "options": ["duemila", "due mille", "duemille", "due mila"],
+      "answers": ["duemila"],
+      "explanation": "«Mille» è solo per 1000; dopo si dice «-mila», tutto attaccato: duemila, tremila, diecimila."
+    },
+    {
+      "id": "numeri-ore-04", "topic": "numeri-ore", "level": "A1", "type": "transforma",
+      "instruction": "Scrivi i numeri in lettere.",
+      "prompt": "Ho 21 anni e mia sorella 38.",
+      "answers": ["Ho ventuno anni e mia sorella trentotto", "Ho ventun anni e mia sorella trentotto"],
+      "explanation": "21 = ventuno (o «ventun» davanti al nome: ventun anni), 38 = trentotto. Con «uno» e «otto» cade la vocale."
+    },
+    {
+      "id": "numeri-ore-05", "topic": "numeri-ore", "level": "A1", "type": "lacuna",
+      "prompt": "— Che ore sono? — Sono ___ tre e un quarto.",
+      "answers": ["le"],
+      "explanation": "Le ore vogliono l'articolo femminile: «sono le tre» (= le ore tre). In portoghese «são três», senza articolo."
+    },
+    {
+      "id": "numeri-ore-06", "topic": "numeri-ore", "level": "A1", "type": "escolha",
+      "prompt": "Il museo apre ___ nove e chiude alle sette.",
+      "options": ["alle", "a", "le", "às"],
+      "answers": ["alle"],
+      "explanation": "«A che ora?» → «alle nove» (a + le). In portoghese «às nove»; in italiano la preposizione si unisce all'articolo: alle."
+    },
+    {
+      "id": "numeri-ore-07", "topic": "numeri-ore", "level": "A1", "type": "erro",
+      "prompt": "Ci vediamo alle mezzogiorno davanti al Duomo.",
+      "options": ["Ci vediamo", "alle mezzogiorno", "davanti al Duomo"],
+      "answers": ["alle mezzogiorno"],
+      "explanation": "«Mezzogiorno» e «mezzanotte» non hanno articolo: «a mezzogiorno», «è mezzogiorno». Ma: «alle dodici»."
+    },
+    {
+      "id": "numeri-ore-08", "topic": "numeri-ore", "level": "A1", "type": "escolha",
+      "prompt": "Il treno parte ___ e dieci, non perderlo!",
+      "options": ["all'una", "alle una", "a una", "alla una"],
+      "answers": ["all'una"],
+      "explanation": "L'una è singolare: «è l'una», «all'una» (a + l'). Dalle due in poi è plurale: «sono le due», «alle due»."
+    },
+    {
+      "id": "numeri-ore-09", "topic": "numeri-ore", "level": "A1", "type": "escolha",
+      "prompt": "Il concerto è ___ 5 maggio, all'Arena di Verona.",
+      "options": ["il", "nel", "a", "di"],
+      "answers": ["il"],
+      "explanation": "Le date vogliono l'articolo «il»: «il 5 maggio». In portoghese «no dia 5 de maio», ma in italiano non serve «giorno» e non si dice «nel»: solo «il 5 maggio»."
+    },
+    {
+      "id": "numeri-ore-10", "topic": "numeri-ore", "level": "A1", "type": "erro",
+      "prompt": "In Italia molti musei sono chiusi nel lunedì.",
+      "options": ["molti musei", "sono chiusi", "nel lunedì"],
+      "answers": ["nel lunedì"],
+      "explanation": "Con i giorni della settimana non si usa «in»: «il lunedì» (o «di lunedì») = ogni lunedì; «lunedì» = questo lunedì. In portoghese «na segunda», ma in italiano «nel lunedì» non va."
+    },
+    {
+      "id": "numeri-ore-11", "topic": "numeri-ore", "level": "A1", "type": "lacuna",
+      "prompt": "La festa dei lavoratori in Italia è il ___ maggio. (1)",
+      "answers": ["primo"],
+      "explanation": "Il primo giorno del mese si dice con il numero ordinale: «il primo maggio» (non «l'uno maggio»). Per gli altri giorni: il due, il tre…"
+    },
+    {
+      "id": "numeri-ore-12", "topic": "numeri-ore", "level": "A1", "type": "escolha",
+      "prompt": "Le Olimpiadi invernali di Milano e Cortina si sono svolte ___ 2026.",
+      "options": ["nel", "in", "il", "a"],
+      "answers": ["nel"],
+      "explanation": "Con gli anni si usa «nel» (in + il): «nel 2026». In portoghese «em 2026», senza articolo."
+    },
+
+    {
+      "id": "piacere-01", "topic": "piacere", "level": "A1", "type": "lacuna",
+      "prompt": "Mi ___ tanto le canzoni di Lucio Dalla. (piacere)",
+      "answers": ["piacciono"],
+      "explanation": "In italiano la cosa che piace è il soggetto: «le canzoni» è plurale, quindi «mi piacciono». In portoghese «eu gosto das músicas», ma qui il verbo segue le canzoni."
+    },
+    {
+      "id": "piacere-02", "topic": "piacere", "level": "A1", "type": "escolha",
+      "prompt": "Ti ___ camminare in montagna?",
+      "options": ["piace", "piacciono", "piaci", "gusta"],
+      "answers": ["piace"],
+      "explanation": "Con un verbo all'infinito (camminare, leggere, viaggiare) si usa sempre «piace», al singolare. «Piaci» vuol dire che tu piaci a qualcuno."
+    },
+    {
+      "id": "piacere-03", "topic": "piacere", "level": "A1", "type": "erro",
+      "prompt": "Mi piace molto i musei di Firenze.",
+      "options": ["Mi piace", "molto", "i musei di Firenze"],
+      "answers": ["Mi piace"],
+      "explanation": "«I musei» è plurale, e il verbo segue la cosa che piace: «Mi piacciono molto i musei di Firenze»."
+    },
+    {
+      "id": "piacere-04", "topic": "piacere", "level": "A1", "type": "transforma",
+      "instruction": "Volgi al plurale la cosa che piace.",
+      "prompt": "Mi piace questo ristorante.",
+      "answers": ["Mi piacciono questi ristoranti"],
+      "explanation": "Se la cosa diventa plurale, cambia anche il verbo: «questi ristoranti» → «mi piacciono». «Mi» resta uguale: la persona è sempre io."
+    },
+    {
+      "id": "piacere-05", "topic": "piacere", "level": "A1", "type": "escolha",
+      "prompt": "Sara è vegetariana: non ___ piace la carne.",
+      "options": ["le", "gli", "la", "lei"],
+      "answers": ["le"],
+      "explanation": "Con «piacere» la persona è «a qualcuno»: a lei = «le», a lui = «gli». Quindi «non le piace» (= a lei non piace). «La» e «lei» qui non vanno."
+    },
+    {
+      "id": "piacere-06", "topic": "piacere", "level": "A1", "type": "erro",
+      "prompt": "Io piace molto Roma, è la mia città preferita.",
+      "options": ["Io piace", "molto Roma", "la mia città preferita"],
+      "answers": ["Io piace"],
+      "explanation": "La persona non è il soggetto: si dice «Mi piace molto Roma» o, per insistere, «A me piace molto Roma». Mai «io piace»."
+    },
+    {
+      "id": "piacere-07", "topic": "piacere", "level": "A1", "type": "lacuna",
+      "prompt": "Marco odia il calcio, ma a ___ piace tantissimo. (io)",
+      "answers": ["me"],
+      "explanation": "Per mettere in contrasto si usa «a me piace», «a te piace»… (non «a io»). In portoghese diresti «mas eu adoro»."
+    },
+    {
+      "id": "piacere-08", "topic": "piacere", "level": "A1", "type": "lacuna",
+      "prompt": "Il film di ieri sera mi è ___ molto. (piacere)",
+      "answers": ["piaciuto"],
+      "explanation": "Al passato «piacere» vuole «essere», non «avere»: «mi è piaciuto». In portoghese «gostei muito», ma in italiano non si dice «ho piaciuto»."
+    },
+    {
+      "id": "piacere-09", "topic": "piacere", "level": "A2", "type": "escolha",
+      "prompt": "La mostra al Museo del Novecento? Mi è ___ tantissimo!",
+      "options": ["piaciuta", "piaciuto", "piaciuti", "piacuta"],
+      "answers": ["piaciuta"],
+      "explanation": "Con «essere» il participio segue la cosa che è piaciuta: «la mostra» è femminile, quindi «mi è piaciuta»."
+    },
+    {
+      "id": "piacere-10", "topic": "piacere", "level": "A2", "type": "erro",
+      "prompt": "Mi hanno piaciuto molto le spiagge della Sardegna.",
+      "options": ["Mi hanno piaciuto", "molto", "le spiagge della Sardegna"],
+      "answers": ["Mi hanno piaciuto"],
+      "explanation": "«Piacere» vuole «essere», e il participio segue «le spiagge» (femminile plurale): «Mi sono piaciute molto le spiagge della Sardegna»."
+    },
+    {
+      "id": "piacere-11", "topic": "piacere", "level": "A1", "type": "escolha",
+      "prompt": "Scusi, ___ un caricabatterie per il telefono: ne ha uno?",
+      "options": ["mi serve", "servo", "ho bisogno", "mi servono"],
+      "answers": ["mi serve"],
+      "explanation": "«Mi serve» (= preciso de) funziona come «mi piace»: la cosa è il soggetto. «Un caricabatterie» è singolare, quindi «mi serve». «Ho bisogno» vorrebbe «di»: ho bisogno di un caricabatterie."
+    },
+    {
+      "id": "piacere-12", "topic": "piacere", "level": "A1", "type": "lacuna",
+      "prompt": "Vivo a Bologna da un anno e ___ tanto i miei amici di Recife. (mancare)",
+      "answers": ["mi mancano"],
+      "explanation": "«Mancare» funziona come «piacere»: «i miei amici mancano a me» → «mi mancano». In portoghese «sinto falta dos meus amigos», in italiano i soggetti sono gli amici."
+    },
+    {
+      "id": "piacere-13", "topic": "piacere", "level": "A1", "type": "transforma",
+      "instruction": "Riscrivi la frase con «servire».",
+      "prompt": "Ho bisogno di due biglietti per Napoli.",
+      "answers": ["Mi servono due biglietti per Napoli"],
+      "explanation": "Con «servire» la cosa è il soggetto: «due biglietti» è plurale, quindi «mi servono due biglietti»."
+    },
+    {
+      "id": "piacere-14", "topic": "piacere", "level": "A1", "type": "escolha",
+      "prompt": "Questi pantaloni ___ un po' stretti: provo la taglia più grande.",
+      "options": ["mi sembrano", "mi sembra", "sembro", "mi piace"],
+      "answers": ["mi sembrano"],
+      "explanation": "«Mi sembra» funziona come «mi piace»: il verbo segue la cosa. «I pantaloni» è plurale, quindi «mi sembrano»."
+    },
+
+    {
+      "id": "passato-prossimo-base-01", "topic": "passato-prossimo-base", "level": "A2", "type": "lacuna",
+      "prompt": "Ieri sera ___ (mangiare, noi) in una trattoria vicino al Duomo.",
+      "answers": ["abbiamo mangiato"],
+      "explanation": "Il passato prossimo è «avere» o «essere» + participio. «Mangiare» vuole «avere»: abbiamo mangiato. In portoghese «comemos», una parola sola."
+    },
+    {
+      "id": "passato-prossimo-base-02", "topic": "passato-prossimo-base", "level": "A2", "type": "escolha",
+      "prompt": "L'anno scorso ___ molto: Giappone, Messico, Islanda.",
+      "options": ["ho viaggiato", "sono viaggiato", "sono viaggiata", "ho viaggiata"],
+      "answers": ["ho viaggiato"],
+      "explanation": "«Viaggiare» vuole «avere», anche se parla di movimento: ho viaggiato. Con «avere» il participio non cambia: sempre «viaggiato»."
+    },
+    {
+      "id": "passato-prossimo-base-03", "topic": "passato-prossimo-base", "level": "A2", "type": "erro",
+      "prompt": "Stanotte non sono dormito bene per il caldo.",
+      "options": ["Stanotte", "non sono dormito", "per il caldo"],
+      "answers": ["non sono dormito"],
+      "explanation": "«Dormire» vuole «avere»: «non ho dormito bene». «Essere» va con i verbi di movimento verso un posto (andare, arrivare) e di stato (restare, stare)."
+    },
+    {
+      "id": "passato-prossimo-base-04", "topic": "passato-prossimo-base", "level": "A2", "type": "transforma",
+      "instruction": "Volgi al passato prossimo.",
+      "prompt": "Marta compra il pane e paga con la carta.",
+      "answers": ["Marta ha comprato il pane e ha pagato con la carta", "Marta ha comprato il pane e pagato con la carta"],
+      "explanation": "«Comprare» e «pagare» vogliono «avere»: ha comprato, ha pagato. Il participio dei verbi in -are finisce in -ato."
+    },
+    {
+      "id": "passato-prossimo-base-05", "topic": "passato-prossimo-base", "level": "A2", "type": "escolha",
+      "prompt": "Sabato Paolo ___ al mare con i cugini.",
+      "options": ["è andato", "ha andato", "è andata", "ha andata"],
+      "answers": ["è andato"],
+      "explanation": "«Andare» è un verbo di movimento verso un posto: vuole «essere». E con «essere» il participio segue il soggetto: Paolo → andato."
+    },
+    {
+      "id": "passato-prossimo-base-06", "topic": "passato-prossimo-base", "level": "A2", "type": "lacuna",
+      "prompt": "Ieri ___ (restare, io) a casa tutto il giorno: pioveva.",
+      "answers": ["sono restato", "sono restata"],
+      "explanation": "«Restare» (= ficar) è un verbo di stato e vuole «essere»: sono restato (uomo) o sono restata (donna). Non «ho restato»."
+    },
+    {
+      "id": "passato-prossimo-base-07", "topic": "passato-prossimo-base", "level": "A2", "type": "erro",
+      "prompt": "Cos'ha successo? Perché c'è la polizia?",
+      "options": ["Cos'ha successo", "Perché", "c'è la polizia"],
+      "answers": ["Cos'ha successo"],
+      "explanation": "«Succedere» (= acontecer) vuole «essere»: «Cos'è successo?». «Avere successo» vuol dire un'altra cosa: fare carriera, essere famosi."
+    },
+    {
+      "id": "passato-prossimo-base-08", "topic": "passato-prossimo-base", "level": "A2", "type": "escolha",
+      "prompt": "Mio nonno ___ a Lecce nel 1950.",
+      "options": ["è nato", "ha nato", "è nascito", "ha nascito"],
+      "answers": ["è nato"],
+      "explanation": "«Nascere» vuole «essere» e ha il participio irregolare «nato»: «è nato a Lecce»."
+    },
+    {
+      "id": "passato-prossimo-base-09", "topic": "passato-prossimo-base", "level": "A2", "type": "lacuna",
+      "prompt": "Giulia ___ (partire) stamattina per Parigi.",
+      "answers": ["è partita"],
+      "explanation": "«Partire» vuole «essere», e con «essere» il participio concorda con il soggetto, come un aggettivo: Giulia → partita."
+    },
+    {
+      "id": "passato-prossimo-base-10", "topic": "passato-prossimo-base", "level": "A2", "type": "escolha",
+      "prompt": "Le mie amiche ___ tardi dalla discoteca.",
+      "options": ["sono tornate", "sono tornati", "hanno tornato", "sono tornato"],
+      "answers": ["sono tornate"],
+      "explanation": "«Tornare» vuole «essere», e il participio segue il soggetto: «le amiche» è femminile plurale, quindi «tornate»."
+    },
+    {
+      "id": "passato-prossimo-base-11", "topic": "passato-prossimo-base", "level": "A2", "type": "erro",
+      "prompt": "Ieri io e Chiara siamo arrivato in ritardo al cinema.",
+      "options": ["io e Chiara", "siamo arrivato", "in ritardo"],
+      "answers": ["siamo arrivato"],
+      "explanation": "Con «essere» il participio concorda con il soggetto: «noi» è plurale, quindi «siamo arrivati» (o «siamo arrivate», se siete due donne)."
+    },
+    {
+      "id": "passato-prossimo-base-12", "topic": "passato-prossimo-base", "level": "A2", "type": "transforma",
+      "instruction": "Volgi al passato prossimo.",
+      "prompt": "Le ragazze escono alle dieci.",
+      "answers": ["Le ragazze sono uscite alle dieci"],
+      "explanation": "«Uscire» vuole «essere», e il participio segue «le ragazze» (femminile plurale): sono uscite."
+    },
+    {
+      "id": "passato-prossimo-base-13", "topic": "passato-prossimo-base", "level": "A2", "type": "lacuna",
+      "prompt": "Ho ___ (chiudere) la finestra perché faceva freddo.",
+      "answers": ["chiuso"],
+      "explanation": "Il participio di «chiudere» è irregolare: «chiuso» (non «chiudito»). Lo stesso succede con «aprire» → «aperto»."
+    },
+    {
+      "id": "passato-prossimo-base-14", "topic": "passato-prossimo-base", "level": "A2", "type": "escolha",
+      "prompt": "Dove hai ___ le chiavi della macchina?",
+      "options": ["messo", "mettuto", "mettito", "misto"],
+      "answers": ["messo"],
+      "explanation": "«Mettere» ha il participio irregolare «messo»: «dove hai messo le chiavi?». Il portoghese qui non aiuta («onde você pôs»)."
+    },
+    {
+      "id": "passato-prossimo-base-15", "topic": "passato-prossimo-base", "level": "A2", "type": "lacuna",
+      "prompt": "Stamattina ___ (prendere, io) un taxi per l'aeroporto.",
+      "answers": ["ho preso"],
+      "explanation": "«Prendere» ha il participio irregolare «preso»: ho preso un taxi. Non «prenduto»."
+    },
+    {
+      "id": "passato-prossimo-base-16", "topic": "passato-prossimo-base", "level": "A2", "type": "erro",
+      "prompt": "Ho leggiuto tutto il libro in due giorni.",
+      "options": ["Ho leggiuto", "tutto il libro", "in due giorni"],
+      "answers": ["Ho leggiuto"],
+      "explanation": "«Leggere» ha il participio irregolare «letto»: «Ho letto tutto il libro» (= li o livro todo). Qui il portoghese non aiuta: bisogna impararlo a memoria."
+    }
+  ]
+}

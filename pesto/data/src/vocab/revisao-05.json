@@ -1,0 +1,945 @@
+{
+ "changes": [
+  {
+   "id": "v-complimenti",
+   "action": "drop",
+   "why": "transparente (meus cumprimentos = parabéns); a explicação comparava com «complementos», que não tem nada a ver"
+  },
+  {
+   "id": "v-vicenda",
+   "action": "fix",
+   "set": {
+    "options": [
+     "storia, faccenda",
+     "bugia, menzogna",
+     "lite, discussione",
+     "truffa, frode"
+    ],
+    "answers": [
+     "storia, faccenda"
+    ]
+   }
+  },
+  {
+   "id": "v-argomento",
+   "action": "fix",
+   "set": {
+    "explanation": "Argomento è soprattutto il tema di cui si parla: «cambiare argomento» = mudar de assunto. Può voler dire anche «ragionamento», come il portoghese «argumento», ma qui no."
+   }
+  },
+  {
+   "id": "v-firmare",
+   "action": "drop",
+   "why": "transparente (firmar um contrato, reconhecer firma); a explicação dizia que «firmar» não é assinar, o que é falso"
+  },
+  {
+   "id": "v-auguri",
+   "action": "fix",
+   "set": {
+    "options": [
+     "buon compleanno!",
+     "mi dispiace tanto!",
+     "davvero?",
+     "che peccato!"
+    ],
+    "answers": [
+     "buon compleanno!"
+    ]
+   }
+  },
+  {
+   "id": "v-abito",
+   "action": "fix",
+   "set": {
+    "translation": "roupa; terno; vestido"
+   }
+  },
+  {
+   "id": "v-ginocchio",
+   "action": "fix",
+   "set": {
+    "options": [
+     "parte a metà della gamba",
+     "parte a metà del braccio",
+     "parte tra gamba e piede",
+     "parte tra braccio e mano"
+    ],
+    "answers": [
+     "parte a metà della gamba"
+    ]
+   }
+  },
+  {
+   "id": "v-galera",
+   "action": "fix",
+   "set": {
+    "options": [
+     "festa, baldoria",
+     "prigione, carcere",
+     "multa, sanzione",
+     "vergogna, disonore"
+    ],
+    "answers": [
+     "prigione, carcere"
+    ]
+   }
+  },
+  {
+   "id": "v-sparire",
+   "action": "fix",
+   "set": {
+    "explanation": "Sparire = non esserci più, scomparire all’improvviso: «è sparito» = sumiu."
+   }
+  },
+  {
+   "id": "v-bosco",
+   "action": "drop",
+   "why": "transparente (bosque); a explicação dizia que não tem parente em português"
+  },
+  {
+   "id": "v-magazzino",
+   "action": "fix",
+   "set": {
+    "options": [
+     "deposito di merci",
+     "negozio di vestiti",
+     "ufficio postale",
+     "sala riunioni"
+    ],
+    "answers": [
+     "deposito di merci"
+    ],
+    "explanation": "Magazzino = il deposito dove si tengono le merci (armazém, estoque). Non è un negozio come il «magazine» brasiliano: solo i «grandi magazzini» sono negozi."
+   }
+  },
+  {
+   "id": "v-coloro",
+   "action": "fix",
+   "set": {
+    "options": [
+     "quelle persone",
+     "alcune persone",
+     "altre persone",
+     "certe persone"
+    ],
+    "answers": [
+     "quelle persone"
+    ],
+    "explanation": "«Coloro che» = quelle persone che, quelli che. È formale: si trova in avvisi, leggi e testi scritti; nel parlato si dice «quelli che». Al singolare: colui, colei.",
+    "translation": "aqueles que; os que; quem"
+   }
+  },
+  {
+   "id": "v-spesa",
+   "action": "fix",
+   "set": {
+    "options": [
+     "comprare il cibo",
+     "vendere la verdura",
+     "fare colazione",
+     "fare due passi"
+    ],
+    "answers": [
+     "comprare il cibo"
+    ],
+    "translation": "compras (de mercado); despesa, gasto"
+   }
+  },
+  {
+   "id": "v-mezzanotte",
+   "action": "drop",
+   "why": "transparente (mezzo + notte = meia-noite)"
+  },
+  {
+   "id": "v-caspita",
+   "action": "drop",
+   "why": "frase pouco natural («Non pensavo così»), e contexts é travado"
+  },
+  {
+   "id": "v-indossare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "mettersi addosso",
+     "comprarsi in fretta",
+     "farsi prestare",
+     "tirare fuori"
+    ],
+    "answers": [
+     "mettersi addosso"
+    ]
+   }
+  },
+  {
+   "id": "v-incubo",
+   "action": "fix",
+   "set": {
+    "options": [
+     "sogno spaventoso",
+     "crampo doloroso",
+     "attacco di panico",
+     "sogno ricorrente"
+    ],
+    "answers": [
+     "sogno spaventoso"
+    ]
+   }
+  },
+  {
+   "id": "v-babbo",
+   "action": "fix",
+   "set": {
+    "explanation": "Babbo = papà, molto usato in Toscana e in altre regioni. In tutta Italia, Papai Noel è «Babbo Natale»."
+   }
+  },
+  {
+   "id": "v-tasca",
+   "action": "fix",
+   "set": {
+    "options": [
+     "sacchetto nei vestiti",
+     "borsa da viaggio",
+     "cassetto del mobile",
+     "scatola con serratura"
+    ],
+    "answers": [
+     "sacchetto nei vestiti"
+    ],
+    "explanation": "La tasca è il sacchetto cucito nei pantaloni o nella giacca: «in tasca» = no bolso."
+   }
+  },
+  {
+   "id": "v-cima",
+   "action": "drop",
+   "why": "transparente («in cima alla montagna» = em cima da montanha)"
+  },
+  {
+   "id": "v-bersaglio",
+   "action": "fix",
+   "set": {
+    "options": [
+     "punto da colpire",
+     "tronco d'albero",
+     "palloncino rosso",
+     "cartello stradale"
+    ],
+    "answers": [
+     "punto da colpire"
+    ],
+    "topic": "notizie",
+    "explanation": "Il bersaglio è ciò che si vuole colpire (alvo). Si usa anche in senso figurato: «essere il bersaglio delle critiche»."
+   }
+  },
+  {
+   "id": "v-buttare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "gettare",
+     "nascondere",
+     "cercare",
+     "lasciare"
+    ],
+    "answers": [
+     "gettare"
+    ],
+    "explanation": "Buttare = gettare, lanciare; «buttare via» = jogar fora. Somiglia a «botar», ma vuol dire jogar, non colocar."
+   }
+  },
+  {
+   "id": "v-spingere",
+   "action": "fix",
+   "set": {
+    "options": [
+     "premere, dare spinte",
+     "correre, affrettarsi",
+     "gridare, urlare",
+     "tirare, strattonare"
+    ],
+    "answers": [
+     "premere, dare spinte"
+    ]
+   }
+  },
+  {
+   "id": "v-passeggiata",
+   "action": "drop",
+   "why": "transparente (passeio)"
+  },
+  {
+   "id": "v-impazzire",
+   "action": "fix",
+   "set": {
+    "options": [
+     "perdere la testa",
+     "perdere la voce",
+     "perdere le forze",
+     "perdere il lavoro"
+    ],
+    "answers": [
+     "perdere la testa"
+    ]
+   }
+  },
+  {
+   "id": "v-costume",
+   "action": "fix",
+   "set": {
+    "explanation": "In vacanza, il costume è quello da bagno (maiô, sunga, biquíni). Vuol dire anche «usanza», come in portoghese, e «costume di Carnevale» = fantasia.",
+    "translation": "roupa de banho; fantasia; costume"
+   }
+  },
+  {
+   "id": "v-prete",
+   "action": "fix",
+   "set": {
+    "options": [
+     "sacerdote cattolico",
+     "pastore protestante",
+     "sindaco del paese",
+     "padre della sposa"
+    ],
+    "answers": [
+     "sacerdote cattolico"
+    ],
+    "explanation": "Il prete è il sacerdote cattolico (o padre). Attenzione: in italiano «padre» è soprattutto il pai; per il prete si dice «padre» solo davanti al nome, o «don»."
+   }
+  },
+  {
+   "id": "v-assicurazione",
+   "action": "drop",
+   "why": "transparente (assegurar → seguro do carro)"
+  },
+  {
+   "id": "v-cieco",
+   "action": "drop",
+   "why": "transparente (cego)"
+  },
+  {
+   "id": "v-assegno",
+   "action": "fix",
+   "set": {
+    "options": [
+     "foglio da incassare",
+     "bonifico dal telefono",
+     "biglietto da cento euro",
+     "buono del supermercato"
+    ],
+    "answers": [
+     "foglio da incassare"
+    ],
+    "explanation": "L’assegno è il foglio firmato con cui si paga prendendo i soldi dal proprio conto (cheque). Vuol dire anche una somma data con regolarità: «assegno di mantenimento» = pensão alimentícia.",
+    "translation": "cheque; pensão, auxílio"
+   }
+  },
+  {
+   "id": "v-pulire",
+   "action": "fix",
+   "set": {
+    "options": [
+     "togliere lo sporco",
+     "ridipingere le pareti",
+     "svuotare le stanze",
+     "arredare di nuovo"
+    ],
+    "answers": [
+     "togliere lo sporco"
+    ],
+    "explanation": "Pulire = togliere lo sporco, fare le pulizie (limpar). Somiglia a «polir», ma vuol dire limpar."
+   }
+  },
+  {
+   "id": "v-ascensore",
+   "action": "drop",
+   "why": "transparente (ascensor, ascensorista)"
+  },
+  {
+   "id": "v-fiero",
+   "action": "fix",
+   "set": {
+    "explanation": "Fiero = orgoglioso, contento di qualcuno o di sé: «sono fiero di te» = tenho orgulho de você."
+   }
+  },
+  {
+   "id": "v-impegno",
+   "action": "fix",
+   "set": {
+    "options": [
+     "obbligo da rispettare",
+     "problema da risolvere",
+     "contratto a termine",
+     "progetto da finire"
+    ],
+    "answers": [
+     "obbligo da rispettare"
+    ]
+   }
+  },
+  {
+   "id": "v-zucchero",
+   "action": "drop",
+   "why": "transparente na frase (café + duas colherinhas; zucchero ~ açúcar)"
+  },
+  {
+   "id": "v-pazzesco",
+   "action": "fix",
+   "set": {
+    "options": [
+     "incredibile, folle",
+     "normale, prevedibile",
+     "ingiusto, scorretto",
+     "noioso, deludente"
+    ],
+    "answers": [
+     "incredibile, folle"
+    ]
+   }
+  },
+  {
+   "id": "v-benzina",
+   "action": "drop",
+   "why": "transparente (benzina/gasolina; «al distributore… sta finendo»)"
+  },
+  {
+   "id": "v-confine",
+   "action": "drop",
+   "why": "transparente (confins = limites); a explicação tratava «confim» como armadilha, o que é falso"
+  },
+  {
+   "id": "v-specchio",
+   "action": "drop",
+   "why": "transparente na frase (espelho; «si è guardata allo specchio… pettinatura»)"
+  },
+  {
+   "id": "v-venerdi",
+   "action": "fix",
+   "set": {
+    "options": [
+     "il giorno prima del sabato",
+     "il giorno dopo il sabato",
+     "il giorno dopo il lunedì",
+     "il giorno prima del giovedì"
+    ],
+    "answers": [
+     "il giorno prima del sabato"
+    ]
+   }
+  },
+  {
+   "id": "v-convenire",
+   "action": "drop",
+   "why": "transparente («ti conviene» = te convém); a explicação comparava com «convir» de forma errada"
+  },
+  {
+   "id": "v-influenza",
+   "action": "fix",
+   "set": {
+    "options": [
+     "malattia con febbre",
+     "potere sugli altri",
+     "mal di schiena forte",
+     "allergia alla polvere"
+    ],
+    "answers": [
+     "malattia con febbre"
+    ]
+   }
+  },
+  {
+   "id": "v-tedesco",
+   "action": "fix",
+   "set": {
+    "options": [
+     "della Germania",
+     "della Francia",
+     "della Spagna",
+     "dell'Inghilterra"
+    ],
+    "answers": [
+     "della Germania"
+    ],
+    "explanation": "Tedesco = della Germania (alemão); è anche il nome della lingua."
+   }
+  },
+  {
+   "id": "v-piacevole",
+   "action": "fix",
+   "set": {
+    "options": [
+     "gradevole, bella",
+     "lunga, movimentata",
+     "costosa, elegante",
+     "rumorosa, vivace"
+    ],
+    "answers": [
+     "gradevole, bella"
+    ]
+   }
+  },
+  {
+   "id": "v-agio",
+   "action": "fix",
+   "set": {
+    "options": [
+     "comodità, serenità",
+     "importanza, rispetto",
+     "libertà, autonomia",
+     "curiosità, interesse"
+    ],
+    "answers": [
+     "comodità, serenità"
+    ]
+   }
+  },
+  {
+   "id": "v-maglietta",
+   "action": "fix",
+   "set": {
+    "options": [
+     "maglia a maniche corte",
+     "canottiera senza maniche",
+     "camicia di lino",
+     "felpa leggera"
+    ],
+    "answers": [
+     "maglia a maniche corte"
+    ]
+   }
+  },
+  {
+   "id": "v-guadagnare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "ricevere come paga",
+     "spendere per vivere",
+     "risparmiare da parte",
+     "pagare di affitto"
+    ],
+    "answers": [
+     "ricevere come paga"
+    ]
+   }
+  },
+  {
+   "id": "v-grasso",
+   "action": "fix",
+   "set": {
+    "options": [
+     "unta, pesante",
+     "salata, piccante",
+     "cruda, poco cotta",
+     "dura, secca"
+    ],
+    "answers": [
+     "unta, pesante"
+    ],
+    "explanation": "Grasso = che ha molto grasso: gorduroso (cibo) o gordo (persona). Il contrario è «magro»."
+   }
+  },
+  {
+   "id": "v-ragazzino",
+   "action": "fix",
+   "set": {
+    "options": [
+     "bambino già grande",
+     "uomo anziano",
+     "turista straniero",
+     "vigile urbano in servizio"
+    ],
+    "answers": [
+     "bambino già grande"
+    ]
+   }
+  },
+  {
+   "id": "v-levare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "togliersi, spostarsi",
+     "fermarsi, aspettare",
+     "girarsi, voltarsi",
+     "sbrigarsi, correre via"
+    ],
+    "answers": [
+     "togliersi, spostarsi"
+    ]
+   }
+  },
+  {
+   "id": "v-consegnare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "dare al destinatario",
+     "ritirare dal mittente",
+     "imballare con cura",
+     "rimandare indietro"
+    ],
+    "answers": [
+     "dare al destinatario"
+    ]
+   }
+  },
+  {
+   "id": "v-legno",
+   "action": "fix",
+   "set": {
+    "explanation": "Legno = il materiale degli alberi (madeira), con cui si fanno mobili e case. Somiglia a «lenha», ma la lenha da bruciare si dice «legna»."
+   }
+  },
+  {
+   "id": "v-fegato",
+   "action": "fix",
+   "set": {
+    "options": [
+     "organo che fa la bile",
+     "organo che pompa il sangue",
+     "organo che fa respirare",
+     "organo che fa la pipì"
+    ],
+    "answers": [
+     "organo che fa la bile"
+    ],
+    "explanation": "Il fegato è il fígado: l’organo che fa la bile e soffre con l’alcol. «Avere fegato» = avere coraggio."
+   }
+  },
+  {
+   "id": "v-fermata",
+   "action": "fix",
+   "set": {
+    "options": [
+     "punto di sosta del bus",
+     "uscita dell'autostrada",
+     "piazza del mercato",
+     "curva a sinistra"
+    ],
+    "answers": [
+     "punto di sosta del bus"
+    ]
+   }
+  },
+  {
+   "id": "v-adatto",
+   "action": "drop",
+   "why": "transparente (adaptado/adequado; «non è adatto ai bambini»); as opções ainda se eliminavam pela frase"
+  },
+  {
+   "id": "v-gridare",
+   "action": "drop",
+   "why": "transparente (gritar)"
+  },
+  {
+   "id": "v-chiacchiera",
+   "action": "fix",
+   "set": {
+    "options": [
+     "parole inutili",
+     "bugie inventate",
+     "lamentele continue",
+     "scuse ufficiali"
+    ],
+    "answers": [
+     "parole inutili"
+    ]
+   }
+  },
+  {
+   "id": "v-intanto",
+   "action": "fix",
+   "set": {
+    "options": [
+     "nel frattempo",
+     "più tardi",
+     "di nuovo",
+     "prima di tutto"
+    ],
+    "answers": [
+     "nel frattempo"
+    ]
+   }
+  },
+  {
+   "id": "v-ammazzare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "uccidere, far fuori",
+     "buttare fuori di casa",
+     "lasciare senza cena",
+     "mettere in punizione"
+    ],
+    "answers": [
+     "uccidere, far fuori"
+    ]
+   }
+  },
+  {
+   "id": "v-lassu",
+   "action": "fix",
+   "set": {
+    "options": [
+     "là in alto",
+     "là in fondo",
+     "là a destra",
+     "là dietro"
+    ],
+    "answers": [
+     "là in alto"
+    ],
+    "topic": "tempo"
+   }
+  },
+  {
+   "id": "v-preside",
+   "action": "fix",
+   "set": {
+    "explanation": "Il preside è chi dirige una scuola (diretor). Viene da «presiedere», come «presidente», ma si usa solo per la scuola."
+   }
+  },
+  {
+   "id": "v-becco",
+   "action": "drop",
+   "why": "transparente (bico; «l’uccellino teneva nel becco…»)"
+  },
+  {
+   "id": "v-mutande",
+   "action": "fix",
+   "set": {
+    "options": [
+     "biancheria intima",
+     "calze di lana grossa",
+     "pantaloncini corti",
+     "costumi da bagno"
+    ],
+    "answers": [
+     "biancheria intima"
+    ]
+   }
+  },
+  {
+   "id": "v-nastro",
+   "action": "fix",
+   "set": {
+    "options": [
+     "striscia di stoffa",
+     "filo di ferro sottile",
+     "elastico di gomma",
+     "spago da cucina"
+    ],
+    "answers": [
+     "striscia di stoffa"
+    ],
+    "explanation": "Un nastro è una striscia lunga e stretta, per esempio per un regalo. «Nastro adesivo» = fita adesiva."
+   }
+  },
+  {
+   "id": "v-penna",
+   "action": "fix",
+   "set": {
+    "options": [
+     "oggetto per scrivere",
+     "gomma per cancellare",
+     "foglio di carta bianca",
+     "righello di plastica"
+    ],
+    "answers": [
+     "oggetto per scrivere"
+    ],
+    "explanation": "Penna = caneta; vuol dire anche la piuma degli uccelli, come «pena» in portoghese. La «pena» di dó in italiano ha una n sola: «mi fa pena»."
+   }
+  },
+  {
+   "id": "v-cameriere",
+   "action": "fix",
+   "set": {
+    "explanation": "Il cameriere serve ai tavoli in un ristorante o in un bar (garçom); la donna è «cameriera». Non è il «camareiro» d’albergo."
+   }
+  },
+  {
+   "id": "v-miliardo",
+   "action": "fix",
+   "set": {
+    "options": [
+     "mille milioni",
+     "un milione",
+     "un migliaio",
+     "mille miliardi"
+    ],
+    "answers": [
+     "mille milioni"
+    ],
+    "explanation": "Miliardo = mille milioni (bilhão). Non confonderlo con «milhar» (= mille). E il «bilione» italiano è mille miliardi: o trilhão brasileiro."
+   }
+  },
+  {
+   "id": "v-coda",
+   "action": "fix",
+   "set": {
+    "options": [
+     "fila d'attesa",
+     "ritardo improvviso",
+     "pausa pranzo",
+     "lavoro in più"
+    ],
+    "answers": [
+     "fila d'attesa"
+    ]
+   }
+  },
+  {
+   "id": "v-rifiutare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "dire di no a",
+     "chiedere di cambiare",
+     "discutere a lungo",
+     "rimandare a dopo"
+    ],
+    "answers": [
+     "dire di no a"
+    ],
+    "explanation": "Rifiutare = non accettare, dire di no (recusar). Attenzione: «i rifiuti» sono la spazzatura."
+   }
+  },
+  {
+   "id": "v-litigare",
+   "action": "drop",
+   "why": "transparente (litigar, litígio; irmãos e o controle remoto)"
+  },
+  {
+   "id": "v-commissario",
+   "action": "fix",
+   "set": {
+    "topic": "notizie"
+   }
+  },
+  {
+   "id": "v-sciocco",
+   "action": "fix",
+   "set": {
+    "options": [
+     "stupido, ingenuo",
+     "timido, insicuro",
+     "geloso, sospettoso",
+     "permaloso, offeso"
+    ],
+    "answers": [
+     "stupido, ingenuo"
+    ]
+   }
+  },
+  {
+   "id": "v-noioso",
+   "action": "fix",
+   "set": {
+    "options": [
+     "monotono, pesante",
+     "disgustoso, schifoso",
+     "triste, commovente",
+     "strano, confuso"
+    ],
+    "answers": [
+     "monotono, pesante"
+    ],
+    "explanation": "Noioso = che annoia, poco interessante (chato). Non è «nojento»: quello si dice «schifoso»."
+   }
+  },
+  {
+   "id": "v-folla",
+   "action": "fix",
+   "set": {
+    "options": [
+     "massa di gente",
+     "festa di strada",
+     "fila di auto",
+     "barriera di metallo"
+    ],
+    "answers": [
+     "massa di gente"
+    ]
+   }
+  },
+  {
+   "id": "v-piantare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "smettere di",
+     "cercare di",
+     "fingere di",
+     "decidere di"
+    ],
+    "answers": [
+     "smettere di"
+    ],
+    "word": "piantarla",
+    "pos": "v. pron.",
+    "explanation": "«Piantala!» = smettila!, basta! È colloquiale. «Piantare» da solo vuol dire mettere nella terra (plantar) o lasciare qualcuno (largar).",
+    "translation": "parar (com algo); chega!"
+   }
+  },
+  {
+   "id": "v-miele",
+   "action": "drop",
+   "why": "transparente (mel; chá, abelhas, garganta)"
+  },
+  {
+   "id": "v-destro",
+   "action": "drop",
+   "why": "transparente (destro, mão destra)"
+  },
+  {
+   "id": "v-torto",
+   "action": "fix",
+   "set": {
+    "translation": "(estar) errado; injustiça"
+   }
+  },
+  {
+   "id": "v-raccogliere",
+   "action": "drop",
+   "why": "transparente (recolher, colher); a explicação negava o parentesco com «recolher»"
+  },
+  {
+   "id": "v-bruciare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "far diventare nero",
+     "far seccare troppo",
+     "far attaccare alla teglia",
+     "far perdere il sugo"
+    ],
+    "answers": [
+     "far diventare nero"
+    ]
+   }
+  },
+  {
+   "id": "v-incastrare",
+   "action": "fix",
+   "set": {
+    "translation": "armar para (alguém), incriminar; encaixar"
+   }
+  },
+  {
+   "id": "v-vasca",
+   "action": "fix",
+   "set": {
+    "options": [
+     "contenitore in bagno",
+     "piscina dell'albergo",
+     "fontana della piazza",
+     "lago di montagna"
+    ],
+    "answers": [
+     "contenitore in bagno"
+    ],
+    "explanation": "La vasca (da bagno) è la banheira, dove ci si sdraia nell’acqua. Vuol dire anche tanque: «la vasca dei pesci»."
+   }
+  }
+ ]
+}

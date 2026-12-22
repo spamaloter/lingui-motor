@@ -1,0 +1,124 @@
+{
+  "ausiliare-movimento": {
+    "quando": "Molti verbi che indicano un movimento (andare, venire, partire, arrivare, uscire, tornare) o un cambiamento (nascere, morire, diventare) usano essere al passato prossimo. Anche stare, restare e rimanere usano essere.",
+    "forma": "essere + participio: sono andato/a, è partito/a, siamo tornati/e. Il participio concorda con il soggetto, come un aggettivo.",
+    "esempi": ["Sono arrivata a Roma ieri sera.", "Il treno è partito in ritardo.", "Mio figlio è diventato medico.", "Siamo rimasti a casa tutto il giorno."],
+    "trappole": ["In portoghese basta una parola («fui», «saiu»); in italiano ne servono due: sono andato, è uscito.", "Non si dice «ho andato» né «ho uscito».", "Non tutti i verbi «di strada» vogliono essere: camminare, viaggiare e ballare usano avere (ho camminato, ho viaggiato)."],
+    "vedi": "ausiliare-doppio"
+  },
+  "ausiliare-riflessivi": {
+    "quando": "I verbi con mi, ti, si, ci, vi (alzarsi, svegliarsi, divertirsi, vestirsi) usano sempre essere al passato prossimo. Vale anche quando il senso è «l'uno con l'altro»: ci siamo conosciuti.",
+    "forma": "pronome + essere + participio: mi sono alzato/a, si è vestita, ci siamo visti.",
+    "esempi": ["Stamattina mi sono svegliata alle sei.", "Vi siete divertiti alla festa?", "Ci siamo conosciuti all'università.", "Paolo si è messo la giacca."],
+    "trappole": ["In portoghese «me levantei»: il pronome c'è, ma il verbo è uno solo. In italiano: mi sono alzata (mai «mi ho alzata»).", "Anche con un oggetto si usa essere: si è messa il cappotto, mi sono lavato le mani."],
+    "vedi": "participio-accordo-riflessivi"
+  },
+  "ausiliare-speciali": {
+    "quando": "Alcuni verbi che non indicano movimento usano comunque essere: piacere, costare, durare, succedere, bastare, sembrare, servire.",
+    "forma": "Il participio concorda con il soggetto, cioè con la cosa che piace, costa o dura: la pizza mi è piaciuta; i biglietti sono costati tanto.",
+    "esempi": ["Quanto è costata la cena?", "Il viaggio è durato dodici ore.", "Cos'è successo?", "Non mi è sembrato giusto."],
+    "trappole": ["In portoghese «gostei do filme»; in italiano il film è il soggetto: il film mi è piaciuto, non «ho piaciuto».", "Non si dice «ha costato», «ha bastato», «mi ha sembrato»: è costato, è bastato, mi è sembrato.", "«Ha successo» esiste, ma vuol dire un'altra cosa (riesce bene, piace al pubblico): per un fatto si dice è successo."]
+  },
+  "ausiliare-doppio": {
+    "quando": "Alcuni verbi (cominciare, finire, salire, scendere, passare, cambiare) usano avere quando hanno un oggetto diretto, ed essere quando non lo hanno.",
+    "forma": "con oggetto → avere: ho cominciato il corso. Senza oggetto → essere: il corso è cominciato.",
+    "esempi": ["Ho finito il lavoro. / Il lavoro è finito.", "Ho salito le scale. / Sono salita sul treno.", "Abbiamo passato l'estate in Puglia. / Siamo passati in farmacia.", "Hai cambiato casa? / Com'è cambiata la città!"],
+    "trappole": ["Fai la domanda «che cosa?». Se c'è una risposta (il film, le scale, una settimana), usa avere.", "«Passare» un periodo di tempo vuole avere: abbiamo passato una bella serata. «Sono passato» è un movimento: sono passato da te."],
+    "vedi": "ausiliare-movimento"
+  },
+  "ausiliare-modali": {
+    "quando": "Con dovere, potere e volere seguiti da un altro verbo, di solito si usa l'ausiliare del secondo verbo.",
+    "forma": "ho dovuto lavorare (lavorare → avere); sono dovuta partire (partire → essere). Quando il secondo verbo vuole essere, si sente spesso anche avere: «non ho potuto venire» è corretto.",
+    "esempi": ["Ho dovuto prendere un taxi.", "Non sono potuto venire alla festa.", "Mi sono dovuta alzare presto. = Ho dovuto alzarmi presto.", "Ha voluto pagare lui."],
+    "trappole": ["Se il secondo verbo vuole avere, il modale non può prendere essere: «sono dovuto lavorare» è sbagliato.", "Con un riflessivo conta il posto del pronome: mi sono dovuto alzare (pronome prima → essere), ho dovuto alzarmi (pronome dopo → avere). «Mi ho dovuto» è sempre sbagliato."]
+  },
+  "participio-accordo-essere": {
+    "quando": "Quando l'ausiliare è essere, il participio cambia come un aggettivo: maschile o femminile, singolare o plurale, come il soggetto.",
+    "forma": "-o, -a, -i, -e: Luca è partito, Anna è partita, i ragazzi sono partiti, le ragazze sono partite.",
+    "esempi": ["Mia madre è nata a Lecce.", "I miei amici sono venuti a trovarmi.", "Signora, è mai stata a Venezia?", "Marco e Lucia sono andati via presto."],
+    "trappole": ["In portoghese «ela foi», «elas foram»: il verbo non cambia per il genere. In italiano sì: è andata, sono andate.", "Se nel gruppo c'è almeno un uomo, si usa il maschile plurale: Marco e le sue sorelle sono arrivati.", "Con il Lei si guarda la persona reale: Signora, è uscita? / Dottore, è uscito?"],
+    "vedi": "participio-accordo-pronome"
+  },
+  "participio-accordo-pronome": {
+    "quando": "Con avere il participio di solito non cambia: ho visto Maria, ho comprato le mele. Cambia solo quando prima del verbo c'è lo, la, li, le oppure ne.",
+    "forma": "la → -a: l'ho vista; li → -i: li ho visti; le → -e: le ho viste; ne → di solito come la cosa contata: ne ho comprate due (di mele); si sente anche ne ho comprato due. Lo e la davanti a ho diventano l'.",
+    "esempi": ["La pizza? L'ho già ordinata.", "I biglietti li ho presi online.", "Le chiavi? Non le ho trovate.", "Di birre ne abbiamo bevute tre."],
+    "trappole": ["Senza pronome prima, niente accordo: «ho comprate le pesche» è sbagliato, si dice ho comprato le pesche.", "L'ho può essere lo o la: guarda la cosa di cui parli (il libro → l'ho letto; la lettera → l'ho letta)."],
+    "vedi": "participio-accordo-essere"
+  },
+  "participio-accordo-riflessivi": {
+    "quando": "I verbi riflessivi usano essere, quindi il participio di solito concorda con il soggetto, anche quando c'è un oggetto (le mani, i capelli).",
+    "forma": "Giulia si è lavata le mani; Paolo si è lavato le mani; le ragazze si sono preparate.",
+    "esempi": ["Mia sorella si è tagliata i capelli.", "Ci siamo divertiti un sacco.", "Vi siete perse in città?", "Luca si è rotto la gamba sugli sci."],
+    "trappole": ["Di solito si guarda chi fa l'azione, non l'oggetto: Anna si è lavata le mani (Anna è femminile singolare). L'accordo con l'oggetto (si è lavate le mani) esiste, ma è più raro; il participio in -o (si è lavato, per Anna) è sbagliato.", "Un uomo e una donna: maschile plurale. Marco e Luisa si sono sposati."],
+    "vedi": "ausiliare-riflessivi"
+  },
+  "imperfetto-prossimo-sfondo": {
+    "quando": "L'imperfetto descrive la scena del passato: il tempo che faceva, l'ora, l'età, com'erano le persone e i luoghi, che cosa c'era. Non dice che cosa è successo, ma com'era.",
+    "forma": "-avo, -evo, -ivo: parlavo, avevo, dormivo. Irregolari: ero, facevo, dicevo, bevevo. C'era / c'erano.",
+    "esempi": ["Era tardi e la strada era vuota.", "C'erano tanti turisti in piazza.", "Quando avevo dieci anni abitavo a Bari.", "Pioveva e faceva freddo."],
+    "trappole": ["In portoghese «tinha muita gente»; in italiano c'era tanta gente, non «aveva».", "L'età si dice con avere: avevo vent'anni (non «ero vent'anni»)."],
+    "vedi": "imperfetto-prossimo-conversazione"
+  },
+  "imperfetto-prossimo-abitudine": {
+    "quando": "L'imperfetto racconta quello che succedeva spesso, come un'abitudine (di solito, ogni estate, il sabato, da bambino). Il passato prossimo racconta un fatto preciso, successo una volta.",
+    "forma": "abitudine: andavo, uscivamo, cucinava. Una volta: sono andato, siamo usciti, ha cucinato.",
+    "esempi": ["Ogni domenica mangiavamo dalla nonna.", "Una domenica, invece, siamo andati al lago.", "Al liceo giocavo a pallavolo.", "Il sabato mio padre faceva la pizza."],
+    "trappole": ["Con «da bambino», «ogni sabato», «di solito» si usa l'imperfetto.", "Il portoghese fa la stessa differenza: «eu ia» → andavo, «eu fui» → sono andato. Il difficile sono le forme italiane."],
+    "vedi": "imperfetto-prossimo-sfondo"
+  },
+  "imperfetto-prossimo-interruzione": {
+    "quando": "Quando un'azione era in corso e ne arriva un'altra, l'azione lunga va all'imperfetto e quella che interrompe al passato prossimo. Stavo + gerundio dice che l'azione era in corso proprio in quel momento.",
+    "forma": "mentre + imperfetto: mentre cucinavo, è suonato il telefono. Stare all'imperfetto + gerundio: stavo cucinando, stavamo uscendo.",
+    "esempi": ["Mentre facevo la doccia, è suonato il citofono.", "Stavo dormendo quando hai chiamato.", "Mentre aspettavamo il treno, abbiamo visto Paolo.", "È andata via la luce mentre guardavo un film."],
+    "trappole": ["Dopo «mentre» va quasi sempre l'imperfetto: «mentre ho aspettato» è sbagliato.", "«Estava saindo» si dice stavo uscendo; «sono stato uscendo» non esiste."]
+  },
+  "imperfetto-prossimo-conversazione": {
+    "quando": "Per raccontare un fatto finito (ieri, sabato scorso, l'anno scorso, per due ore), nella lingua parlata si usa il passato prossimo. Il passato remoto (andai, mangiai) si trova soprattutto nei libri e nella storia.",
+    "forma": "avere o essere + participio: ho mangiato, sono andata, abbiamo visto.",
+    "esempi": ["Ieri ho mangiato una pizza buonissima.", "L'estate scorsa siamo andati in Sicilia.", "Ho dormito dieci ore.", "Stamattina ho preso il treno delle sette."],
+    "trappole": ["Il pretérito perfeito portoghese (comi, fui) è una parola sola e sembra il passato remoto, ma nel parlato corrisponde al passato prossimo: ho mangiato, sono andato.", "Un'azione lunga ma chiusa (due ore, tutta la sera) vuole il passato prossimo: ho parlato due ore al telefono.", "«Estive dirigindo o dia todo» non si traduce con stare + gerundio: si dice ho guidato tutto il giorno («sono stato guidando» non esiste)."],
+    "vedi": "passato-remoto-uso"
+  },
+  "imperfetto-prossimo-modali": {
+    "quando": "Con dovere, volere, potere, sapere e conoscere i due tempi cambiano il senso. Imperfetto: un programma, un'intenzione, una cosa che sapevi già. Passato prossimo: è successo davvero, o l'hai scoperto in quel momento.",
+    "forma": "",
+    "esempi": ["Dovevo partire, ma ho perso il treno. (non sono partita)", "Sono dovuta partire all'improvviso. (sono partita)", "Sapevo che era chiuso. / Ieri ho saputo che è chiuso.", "Conoscevo già Paolo. / Ho conosciuto Paolo a una festa."],
+    "trappole": ["Il portoghese «soube» si dice ho saputo, non «seppi» (passato remoto, da libro).", "Ho conosciuto = ho incontrato per la prima volta; conoscevo = sapevo già chi era."]
+  },
+  "trapassato-forma": {
+    "quando": "Il trapassato prossimo corrisponde al portoghese «tinha feito», «tinha ido».",
+    "forma": "imperfetto di avere o essere + participio: avevo mangiato, ero partita, eravamo usciti. L'ausiliare è lo stesso del passato prossimo, e con essere il participio concorda.",
+    "esempi": ["Avevo già pagato il conto.", "Erano partiti la sera prima.", "Non avevamo mai visto Venezia.", "Lei era già uscita."],
+    "trappole": ["In portoghese si usa sempre «ter» («tinha saído»); in italiano, se il verbo vuole essere, anche qui essere: era uscita, non «aveva uscita».", "Non si dice «ho avuto mangiato»: si dice avevo mangiato."],
+    "vedi": "trapassato-prima"
+  },
+  "trapassato-prima": {
+    "quando": "Si usa per un fatto avvenuto prima di un altro fatto già passato. Spesso con già, mai, prima, perché.",
+    "forma": "Quando sono arrivato (fatto 2), il treno era già partito (fatto 1).",
+    "esempi": ["Quando l'ho chiamata, aveva già cenato.", "Non ero mai stata in Sardegna prima.", "Ero stanco perché avevo lavorato tutto il giorno.", "Mi ha restituito i soldi che gli avevo prestato."],
+    "trappole": ["Con «già» e un altro fatto passato, il passato prossimo non basta: quando ho chiamato, aveva già finito (non «ha già finito»).", "Il portoghese scritto ha anche una parola sola («partira»); l'italiano usa solo era partito."],
+    "vedi": "trapassato-forma"
+  },
+  "passato-remoto-irregolari": {
+    "quando": "Molti verbi frequenti hanno un passato remoto irregolare. Conviene saperli riconoscere: compaiono in ogni romanzo e in ogni biografia.",
+    "forma": "essere → fu, furono; avere → ebbe, ebbero; fare → fece; dire → disse; venire → venne; nascere → nacque; vedere → vide; scrivere → scrisse; prendere → prese; piangere → pianse; scegliere → scelse.",
+    "esempi": ["Pirandello ebbe il premio Nobel nel 1934.", "Grazia Deledda nacque a Nuoro nel 1871.", "Quando vide la lettera, diventò pallida.", "Nessuno disse niente."],
+    "trappole": ["«Morse» è il passato remoto irregolare di mordere (il cane lo morse); morire invece è regolare: morì.", "Molte forme irregolari finiscono in -e alla terza persona (ebbe, fece, venne) e in -ero al plurale (ebbero, fecero, vennero)."],
+    "vedi": "passato-remoto-regolari"
+  },
+  "passato-remoto-regolari": {
+    "quando": "Nei verbi regolari la terza persona singolare del passato remoto ha l'accento sull'ultima vocale.",
+    "forma": "-are: parlò, parlarono; -ere: credé (o credette), crederono (o credettero); -ire: partì, partirono.",
+    "esempi": ["Il presidente parlò alla nazione.", "La nave partì da Genova.", "Il nonno morì nel 1943.", "Aprì la finestra e guardò fuori."],
+    "trappole": ["L'accento cambia tutto: parlo = io, adesso; parlò = lui o lei, nel passato.", "-ò è solo per i verbi in -are; i verbi in -ire fanno -ì (partì, non «partò»).", "Al plurale -arono, -erono, -irono, vicini al portoghese -aram, -eram, -iram."],
+    "vedi": "passato-remoto-irregolari"
+  },
+  "passato-remoto-uso": {
+    "quando": "Il passato remoto si usa nei romanzi, nelle fiabe, nei libri di storia e nelle biografie, per fatti lontani e chiusi. Nella conversazione di tutti i giorni si usa il passato prossimo; in Toscana e in parte del Sud (soprattutto in Sicilia) il remoto si sente anche parlando.",
+    "forma": "Nei racconti: passato remoto per i fatti, imperfetto per la scena. «Entrò. Pioveva.»",
+    "esempi": ["Nel 1946 gli italiani scelsero la repubblica.", "Nel 1860 Garibaldi partì da Quarto con circa mille volontari.", "Si alzò, prese il cappello e uscì.", "Ieri ho incontrato Giulia al bar. (conversazione)"],
+    "trappole": ["Non mescolare i tempi nello stesso racconto: «venne a cena e abbiamo parlato» suona male.", "Per leggere basta riconoscerlo e tradurlo nel tempo che usi parlando: disse = ha detto, fece = ha fatto."],
+    "vedi": "imperfetto-prossimo-conversazione"
+  }
+}

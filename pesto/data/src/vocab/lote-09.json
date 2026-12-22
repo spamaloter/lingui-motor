@@ -1,0 +1,2760 @@
+{
+ "questions": [
+  {
+   "id": "v-serratura",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 6638,
+   "word": "serratura",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Non riesco a entrare: la chiave non gira nella serratura.",
+     "form": "serratura"
+    }
+   ],
+   "options": [
+    "dove si preme il campanello",
+    "dove si gira la chiave",
+    "dove si appende il cappotto",
+    "dove si posa lo zerbino"
+   ],
+   "answers": [
+    "dove si gira la chiave"
+   ],
+   "explanation": "La serratura è il meccanismo della porta in cui si gira la chiave.",
+   "translation": "fechadura"
+  },
+  {
+   "id": "v-zampa",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 6642,
+   "word": "zampa",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Il cane mi ha dato la zampa e voleva giocare.",
+     "form": "zampa"
+    }
+   ],
+   "options": [
+    "il piede del cane",
+    "la coda del cane",
+    "il muso del cane",
+    "l'orecchio del cane"
+   ],
+   "answers": [
+    "il piede del cane"
+   ],
+   "explanation": "La zampa è il piede di un animale (cane, gatto, orso).",
+   "translation": "pata; patinha"
+  },
+  {
+   "id": "v-incasinato",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 6644,
+   "word": "incasinato",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Oggi ho una giornata incasinata, non ho un attimo libero.",
+     "form": "incasinata"
+    }
+   ],
+   "options": [
+    "molto lungo e noioso",
+    "molto calmo e leggero",
+    "molto bello e felice",
+    "pieno di confusione"
+   ],
+   "answers": [
+    "pieno di confusione"
+   ],
+   "explanation": "Incasinato (da casino) = in disordine, complicato. È un po' familiare.",
+   "translation": "bagunçado; enrolado"
+  },
+  {
+   "id": "v-bancone",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 6649,
+   "word": "bancone",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mi siedo al bancone e ordino un caffè e una brioche.",
+     "form": "bancone"
+    }
+   ],
+   "options": [
+    "il tavolo in fondo al locale",
+    "la cassa del bar centrale",
+    "il piano del barista",
+    "la porta d'ingresso"
+   ],
+   "answers": [
+    "il piano del barista"
+   ],
+   "explanation": "Il bancone è il piano lungo del bar o del negozio. Non è il portoghese «banco».",
+   "translation": "balcão"
+  },
+  {
+   "id": "v-catena",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 6662,
+   "word": "catena",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Ha legato la bicicletta a un palo con una catena.",
+     "form": "catena"
+    }
+   ],
+   "options": [
+    "un lucchetto di sicurezza",
+    "anelli di metallo uniti",
+    "una corda di nylon",
+    "un nastro di stoffa"
+   ],
+   "answers": [
+    "anelli di metallo uniti"
+   ],
+   "explanation": "Catena = serie di anelli di metallo; anche «catena di negozi» o di montagne.",
+   "translation": "corrente; cadeia"
+  },
+  {
+   "id": "v-comodo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 6677,
+   "word": "comodo",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Questo divano è molto comodo, ci dormirei volentieri.",
+     "form": "comodo"
+    }
+   ],
+   "options": [
+    "che dà agio",
+    "molto vecchio e rovinato",
+    "troppo caro per noi",
+    "pieno di polvere"
+   ],
+   "answers": [
+    "che dà agio"
+   ],
+   "explanation": "Comodo = confortevole, pratico. Non è il portoghese «cômodo» (um cômodo da casa = stanza).",
+   "translation": "confortável; cômodo"
+  },
+  {
+   "id": "v-soffitto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 6698,
+   "word": "soffitto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "C'è una macchia di umidità sul soffitto del bagno.",
+     "form": "soffitto"
+    }
+   ],
+   "options": [
+    "la parte bassa della stanza",
+    "la parete accanto alla porta",
+    "la finestra sopra il letto",
+    "la parte alta della stanza"
+   ],
+   "answers": [
+    "la parte alta della stanza"
+   ],
+   "explanation": "Il soffitto è la superficie in alto di una stanza.",
+   "translation": "teto (interno)"
+  },
+  {
+   "id": "v-brivido",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 6704,
+   "word": "brivido",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Quella voce nel buio mi ha fatto venire un brivido.",
+     "form": "brivido"
+    }
+   ],
+   "options": [
+    "sorriso per timidezza o gioia",
+    "dolore alla testa o allo stomaco",
+    "tremito per paura o freddo",
+    "sonno improvviso dopo pranzo"
+   ],
+   "answers": [
+    "tremito per paura o freddo"
+   ],
+   "explanation": "Brivido = tremito improvviso per freddo o paura. «Un brivido lungo la schiena».",
+   "translation": "arrepio; calafrio"
+  },
+  {
+   "id": "v-mattinata",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 6713,
+   "word": "mattinata",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Ho passato tutta la mattinata in coda all'ufficio postale.",
+     "form": "mattinata"
+    }
+   ],
+   "options": [
+    "le ore della notte",
+    "le ore della mattina",
+    "le ore del pomeriggio",
+    "le ore della cena"
+   ],
+   "answers": [
+    "le ore della mattina"
+   ],
+   "explanation": "Mattinata = la mattina vista come durata, dall'alba a mezzogiorno. Non è «matinê».",
+   "translation": "manhã (inteira)"
+  },
+  {
+   "id": "v-riscatto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 6715,
+   "word": "riscatto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "I rapitori hanno chiesto un riscatto di due milioni di euro.",
+     "form": "riscatto"
+    }
+   ],
+   "options": [
+    "soldi per un ostaggio",
+    "soldi per una multa",
+    "soldi per un premio",
+    "soldi per un prestito"
+   ],
+   "answers": [
+    "soldi per un ostaggio"
+   ],
+   "explanation": "Il riscatto è il prezzo per liberare un rapito. Non è il «risco» portoghese.",
+   "translation": "resgate"
+  },
+  {
+   "id": "v-soffiata",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 6722,
+   "word": "soffiata",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La polizia è arrivata dopo una soffiata anonima.",
+     "form": "soffiata"
+    }
+   ],
+   "options": [
+    "lettera ufficiale della polizia",
+    "chiamata al numero d'emergenza",
+    "foto sfocata del sospetto",
+    "informazione data di nascosto"
+   ],
+   "answers": [
+    "informazione data di nascosto"
+   ],
+   "explanation": "Soffiata = informazione riservata data a polizia o giornalisti, da «soffiare».",
+   "translation": "dica; delação"
+  },
+  {
+   "id": "v-menzogna",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 6730,
+   "word": "menzogna",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Mi ha guardato negli occhi e mi ha detto una menzogna.",
+     "form": "menzogna"
+    }
+   ],
+   "options": [
+    "promessa non mantenuta mai",
+    "vecchio segreto di famiglia",
+    "cosa falsa detta apposta",
+    "scusa sincera e umile"
+   ],
+   "answers": [
+    "cosa falsa detta apposta"
+   ],
+   "explanation": "Menzogna = bugia, detta con intenzione di ingannare. Parola più formale di «bugia».",
+   "translation": "mentira"
+  },
+  {
+   "id": "v-domandare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 6731,
+   "word": "domandare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Se non sei sicuro, domanda al ragazzo della reception.",
+     "form": "domanda"
+    }
+   ],
+   "options": [
+    "esigere con forza",
+    "fare una domanda",
+    "dare un ordine",
+    "rispondere con calma"
+   ],
+   "answers": [
+    "fare una domanda"
+   ],
+   "explanation": "Domandare = fare una domanda. Non è «demandar» (exigir, processar): in italiano è «pretendere».",
+   "translation": "perguntar"
+  },
+  {
+   "id": "v-fulmine",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 6734,
+   "word": "fulmine",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Un fulmine ha colpito l'albero davanti a casa.",
+     "form": "fulmine"
+    }
+   ],
+   "options": [
+    "scarica del temporale",
+    "vento del temporale",
+    "grandine del temporale",
+    "nuvola del temporale"
+   ],
+   "answers": [
+    "scarica del temporale"
+   ],
+   "explanation": "Il fulmine è la scarica di luce di un temporale; il suono è il tuono.",
+   "translation": "raio"
+  },
+  {
+   "id": "v-pompiere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 6747,
+   "word": "pompiere",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "I pompieri sono arrivati in cinque minuti e hanno spento l'incendio.",
+     "form": "pompieri"
+    }
+   ],
+   "options": [
+    "chi guida l'ambulanza",
+    "chi controlla il traffico",
+    "chi cura i feriti",
+    "chi spegne gli incendi"
+   ],
+   "answers": [
+    "chi spegne gli incendi"
+   ],
+   "explanation": "Pompiere (o «vigile del fuoco») = chi spegne gli incendi.",
+   "translation": "bombeiro"
+  },
+  {
+   "id": "v-grigio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 6760,
+   "word": "grigio",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Il cielo era grigio e tutti avevano l'ombrello.",
+     "form": "grigio"
+    }
+   ],
+   "options": [
+    "molto chiaro e luminoso",
+    "di colore rosso fuoco",
+    "tra il bianco e il nero",
+    "pieno di stelle"
+   ],
+   "answers": [
+    "tra il bianco e il nero"
+   ],
+   "explanation": "Grigio è il colore tra il bianco e il nero, come le nuvole di pioggia.",
+   "translation": "cinza"
+  },
+  {
+   "id": "v-avvenire",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 6764,
+   "word": "avvenire",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Non sappiamo ancora dove sia avvenuto l'incidente.",
+     "form": "avvenuto"
+    }
+   ],
+   "options": [
+    "finire, smettere",
+    "succedere, capitare",
+    "tornare indietro",
+    "nascondersi bene"
+   ],
+   "answers": [
+    "succedere, capitare"
+   ],
+   "explanation": "Avvenire = accadere, succedere (participio: avvenuto). Come nome è anche «il futuro».",
+   "translation": "acontecer; ocorrer"
+  },
+  {
+   "id": "v-asciugamano",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 6768,
+   "word": "asciugamano",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "In hotel c'è un asciugamano pulito per ogni ospite.",
+     "form": "asciugamano"
+    }
+   ],
+   "options": [
+    "telo per asciugarsi",
+    "sapone per le mani",
+    "tappeto per il bagno",
+    "cappello per la doccia"
+   ],
+   "answers": [
+    "telo per asciugarsi"
+   ],
+   "explanation": "Asciugamano = telo per asciugarsi dopo la doccia (da «asciugare» + «mano»).",
+   "translation": "toalha (de banho/rosto)"
+  },
+  {
+   "id": "v-sosta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 6799,
+   "word": "sosta",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Facciamo una breve sosta all'autogrill e poi ripartiamo.",
+     "form": "sosta"
+    }
+   ],
+   "options": [
+    "coda di traffico",
+    "cambio di strada",
+    "fine della corsa",
+    "pausa del viaggio"
+   ],
+   "answers": [
+    "pausa del viaggio"
+   ],
+   "explanation": "Sosta = fermata o pausa. Sui cartelli: «divieto di sosta» = proibido estacionar.",
+   "translation": "parada; pausa"
+  },
+  {
+   "id": "v-campana",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 6821,
+   "word": "campana",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La campana della chiesa suona ogni ora.",
+     "form": "campana"
+    }
+   ],
+   "options": [
+    "strumento a corde",
+    "orologio da torre",
+    "strumento di metallo che suona",
+    "porta dell'altare"
+   ],
+   "answers": [
+    "strumento di metallo che suona"
+   ],
+   "explanation": "La campana è lo strumento di bronzo delle chiese. Non è la «campainha»: quella in italiano è il campanello.",
+   "translation": "sino"
+  },
+  {
+   "id": "v-sollevare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 6823,
+   "word": "sollevare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Aiutami a sollevare la valigia: è pesantissima.",
+     "form": "sollevare"
+    }
+   ],
+   "options": [
+    "spingere avanti",
+    "alzare da terra",
+    "trascinare via",
+    "aprire con forza"
+   ],
+   "answers": [
+    "alzare da terra"
+   ],
+   "explanation": "Sollevare = alzare qualcosa; anche «sollevare qualcuno da un peso» = aliviar.",
+   "translation": "levantar; aliviar"
+  },
+  {
+   "id": "v-sciopero",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 6824,
+   "word": "sciopero",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Domani sciopero dei treni: informatevi prima di partire.",
+     "form": "sciopero"
+    }
+   ],
+   "options": [
+    "blocco del lavoro",
+    "guasto ai binari",
+    "ritardo dei treni",
+    "aumento dei prezzi"
+   ],
+   "answers": [
+    "blocco del lavoro"
+   ],
+   "explanation": "Lo sciopero è lo stop collettivo del lavoro. In viaggio: controlla sempre se c'è sciopero!",
+   "translation": "greve"
+  },
+  {
+   "id": "v-bussare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 6825,
+   "word": "bussare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Qualcuno ha bussato alla porta mentre cenavamo.",
+     "form": "bussato"
+    }
+   ],
+   "options": [
+    "suonare il telefono",
+    "chiudere a chiave",
+    "entrare senza permesso",
+    "battere alla porta"
+   ],
+   "answers": [
+    "battere alla porta"
+   ],
+   "explanation": "Bussare = battere con la mano per farsi aprire. Non è «buscar».",
+   "translation": "bater (à porta)"
+  },
+  {
+   "id": "v-giudice",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 6839,
+   "word": "giudice",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il giudice ha rinviato l'udienza a gennaio.",
+     "form": "giudice"
+    }
+   ],
+   "options": [
+    "chi difende l'imputato",
+    "chi scrive la legge",
+    "chi decide nel processo",
+    "chi arresta i colpevoli"
+   ],
+   "answers": [
+    "chi decide nel processo"
+   ],
+   "explanation": "Il giudice decide nel processo, in tribunale.",
+   "translation": "juiz"
+  },
+  {
+   "id": "v-godere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 6855,
+   "word": "godere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Goditi la vacanza, al lavoro ci pensiamo noi!",
+     "form": "Goditi"
+    }
+   ],
+   "options": [
+    "stare molto attento",
+    "provare piacere",
+    "fare molta fatica",
+    "perdere il tempo"
+   ],
+   "answers": [
+    "provare piacere"
+   ],
+   "explanation": "Godere = provare piacere, apprezzare. Non è solo il «gozar» brasiliano.",
+   "translation": "aproveitar; desfrutar"
+  },
+  {
+   "id": "v-salita",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 6860,
+   "word": "salita",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La strada è una salita ripida: porta la bici a mano.",
+     "form": "salita"
+    }
+   ],
+   "options": [
+    "strada che sale",
+    "strada con le buche",
+    "incrocio senza semaforo",
+    "curva molto stretta"
+   ],
+   "answers": [
+    "strada che sale"
+   ],
+   "explanation": "Salita = strada che sale, il contrario di «discesa».",
+   "translation": "subida; ladeira"
+  },
+  {
+   "id": "v-provino",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 6863,
+   "word": "provino",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Domani ho un provino per una parte in un film.",
+     "form": "provino"
+    }
+   ],
+   "options": [
+    "contratto per attori",
+    "lezione per attori",
+    "intervista per attori",
+    "prova per attori"
+   ],
+   "answers": [
+    "prova per attori"
+   ],
+   "explanation": "Il provino è una prova per attori, cantanti o calciatori che vogliono essere scelti.",
+   "translation": "teste; audição"
+  },
+  {
+   "id": "v-versare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 6893,
+   "word": "versare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Posso versarti un po' di vino?",
+     "form": "versarti"
+    }
+   ],
+   "options": [
+    "togliere dal tavolo con cura",
+    "mettere nel frigo di casa",
+    "far scendere un liquido",
+    "mescolare con un cucchiaio"
+   ],
+   "answers": [
+    "far scendere un liquido"
+   ],
+   "explanation": "Versare = far cadere o scorrere un liquido da un recipiente. Non è «versar» (estudar a fundo).",
+   "translation": "despejar; servir"
+  },
+  {
+   "id": "v-deludere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 6895,
+   "word": "deludere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Non voglio deludere i miei genitori, devo passare l'esame.",
+     "form": "deludere"
+    }
+   ],
+   "options": [
+    "far arrabbiare di proposito",
+    "non essere all'altezza",
+    "far ridere con una battuta",
+    "far spaventare nel buio"
+   ],
+   "answers": [
+    "non essere all'altezza"
+   ],
+   "explanation": "Deludere = non essere all'altezza delle aspettative. Non è «iludir».",
+   "translation": "decepcionar"
+  },
+  {
+   "id": "v-affinche",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 6900,
+   "word": "affinché",
+   "pos": "cong.",
+   "contexts": [
+    {
+     "text": "Te lo ripeto affinché tu non lo dimentichi più.",
+     "form": "affinché"
+    }
+   ],
+   "options": [
+    "allo scopo che",
+    "anche se fosse",
+    "dopo che arriviamo",
+    "a meno che non"
+   ],
+   "answers": [
+    "allo scopo che"
+   ],
+   "explanation": "Affinché introduce uno scopo e vuole il congiuntivo: «affinché tu capisca».",
+   "translation": "para que"
+  },
+  {
+   "id": "v-dipingere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 6901,
+   "word": "dipingere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Vorrei dipingere la cucina di giallo questo fine settimana.",
+     "form": "dipingere"
+    }
+   ],
+   "options": [
+    "pulire con acqua e sapone",
+    "ristrutturare tutti i muri",
+    "coprire con la carta",
+    "colorare con la vernice"
+   ],
+   "answers": [
+    "colorare con la vernice"
+   ],
+   "explanation": "Dipingere = fare un quadro o colorare una superficie con la pittura.",
+   "translation": "pintar"
+  },
+  {
+   "id": "v-sfruttare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 6910,
+   "word": "sfruttare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Sfruttano i lavoratori pagandoli pochissimo.",
+     "form": "Sfruttano"
+    }
+   ],
+   "options": [
+    "pagare molto bene",
+    "licenziare tutti insieme",
+    "usare per guadagnare",
+    "formare con pazienza"
+   ],
+   "answers": [
+    "usare per guadagnare"
+   ],
+   "explanation": "Sfruttare = usare qualcosa o qualcuno fino in fondo; ha spesso senso negativo (explorar).",
+   "translation": "explorar; aproveitar"
+  },
+  {
+   "id": "v-tasso",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 6914,
+   "word": "tasso",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "La banca centrale ha alzato il tasso d'interesse.",
+     "form": "tasso"
+    }
+   ],
+   "options": [
+    "tassa da pagare allo Stato",
+    "percentuale di misura",
+    "prestito di una banca",
+    "moneta di un altro paese"
+   ],
+   "answers": [
+    "percentuale di misura"
+   ],
+   "explanation": "Tasso = percentuale (di interesse, di disoccupazione). È anche un animale, il texugo.",
+   "translation": "taxa; índice"
+  },
+  {
+   "id": "v-palo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 6923,
+   "word": "palo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "La macchina ha urtato un palo della luce.",
+     "form": "palo"
+    }
+   ],
+   "options": [
+    "asta piantata a terra",
+    "muro di cemento armato",
+    "cartello con le indicazioni",
+    "albero basso e storto"
+   ],
+   "answers": [
+    "asta piantata a terra"
+   ],
+   "explanation": "Il palo è un'asta lunga e dritta; nel calcio è anche il «palo della porta».",
+   "translation": "poste; estaca"
+  },
+  {
+   "id": "v-ape",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 6936,
+   "word": "ape",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Un'ape si è posata sul mio gelato.",
+     "form": "ape"
+    }
+   ],
+   "options": [
+    "insetto che vola di notte",
+    "uccello molto piccolo",
+    "farfalla dai colori vivi",
+    "insetto che fa il miele"
+   ],
+   "answers": [
+    "insetto che fa il miele"
+   ],
+   "explanation": "L'ape è l'insetto che fa il miele e punge se la disturbi.",
+   "translation": "abelha"
+  },
+  {
+   "id": "v-sacchetto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 6949,
+   "word": "sacchetto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mi dà un sacchetto per la frutta, per favore?",
+     "form": "sacchetto"
+    }
+   ],
+   "options": [
+    "cestino di vimini intrecciato",
+    "scatola di cartone rigido",
+    "piccola borsa di carta",
+    "vassoio di metallo lucido"
+   ],
+   "answers": [
+    "piccola borsa di carta"
+   ],
+   "explanation": "Sacchetto = piccolo sacco, di carta o plastica, come quelli del supermercato.",
+   "translation": "saquinho; sacola"
+  },
+  {
+   "id": "v-ragno",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 6956,
+   "word": "ragno",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ho paura dei ragni: ce n'è uno sul muro!",
+     "form": "ragni"
+    }
+   ],
+   "options": [
+    "insetto con sei ali sottili",
+    "animale con otto zampe",
+    "serpente piccolo e verde",
+    "verme di terra umida"
+   ],
+   "answers": [
+    "animale con otto zampe"
+   ],
+   "explanation": "Il ragno fa la ragnatela e ha otto zampe.",
+   "translation": "aranha"
+  },
+  {
+   "id": "v-torcia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 6984,
+   "word": "torcia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Prendi la torcia: nel rifugio non c'è luce elettrica.",
+     "form": "torcia"
+    }
+   ],
+   "options": [
+    "lampada portatile",
+    "coperta di lana pesante",
+    "carta geografica del posto",
+    "borraccia d'acqua fresca"
+   ],
+   "answers": [
+    "lampada portatile"
+   ],
+   "explanation": "Torcia (elettrica) = lanterna portatile. Anche il fuoco acceso su un bastone.",
+   "translation": "lanterna; tocha"
+  },
+  {
+   "id": "v-portiere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 7011,
+   "word": "portiere",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il portiere ha parato il rigore all'ultimo minuto.",
+     "form": "portiere"
+    }
+   ],
+   "options": [
+    "chi arbitra la partita",
+    "chi tira i rigori",
+    "chi allena la squadra",
+    "chi difende la porta"
+   ],
+   "answers": [
+    "chi difende la porta"
+   ],
+   "explanation": "Nel calcio il portiere è il goleiro; in un palazzo è anche il porteiro.",
+   "translation": "goleiro; porteiro"
+  },
+  {
+   "id": "v-scheda",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 7027,
+   "word": "scheda",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Ho comprato una scheda SIM all'aeroporto per usare internet.",
+     "form": "scheda"
+    }
+   ],
+   "options": [
+    "telefono di riserva",
+    "caricabatterie da viaggio",
+    "tessera o modulo",
+    "cuffia per il telefono"
+   ],
+   "answers": [
+    "tessera o modulo"
+   ],
+   "explanation": "Scheda = cartolina o tessera; «scheda SIM» = chip do celular, «scheda elettorale» = cédula.",
+   "translation": "ficha; cartão; chip"
+  },
+  {
+   "id": "v-comparire",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 7031,
+   "word": "comparire",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Il suo nome non compare nella lista dei passeggeri.",
+     "form": "compare"
+    }
+   ],
+   "options": [
+    "sparire del tutto",
+    "farsi vedere",
+    "cambiare in fretta",
+    "finire presto"
+   ],
+   "answers": [
+    "farsi vedere"
+   ],
+   "explanation": "Comparire = apparire, farsi vedere. Non è «comparecer».",
+   "translation": "aparecer; surgir"
+  },
+  {
+   "id": "v-volerci",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 7042,
+   "word": "volerci",
+   "pos": "v. pron.",
+   "contexts": [
+    {
+     "text": "Per arrivare in centro ci vogliono venti minuti a piedi.",
+     "form": "vogliono"
+    }
+   ],
+   "options": [
+    "essere necessario",
+    "essere molto possibile",
+    "essere sempre vietato",
+    "essere meglio così"
+   ],
+   "answers": [
+    "essere necessario"
+   ],
+   "explanation": "Volerci = essere necessario (tempo, cose): «ci vuole un'ora», «ci vogliono due uova».",
+   "translation": "ser preciso; levar (tempo)"
+  },
+  {
+   "id": "v-rospo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 7043,
+   "word": "rospo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Nel giardino c'è un rospo che salta vicino al laghetto.",
+     "form": "rospo"
+    }
+   ],
+   "options": [
+    "pesce di fiume grande",
+    "uccello che vive sull'acqua",
+    "serpente verde e lungo",
+    "animale simile alla rana"
+   ],
+   "answers": [
+    "animale simile alla rana"
+   ],
+   "explanation": "Il rospo è un anfibio, parente della rana, più grosso e meno liscio.",
+   "translation": "sapo"
+  },
+  {
+   "id": "v-pompa",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 7052,
+   "word": "pompa",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Devo gonfiare le gomme: dov'è la pompa della bici?",
+     "form": "pompa"
+    }
+   ],
+   "options": [
+    "attrezzo che avvita i bulloni",
+    "attrezzo che ripara le forature",
+    "attrezzo che gonfia",
+    "attrezzo che lega la bici"
+   ],
+   "answers": [
+    "attrezzo che gonfia"
+   ],
+   "explanation": "Pompa = macchina che spinge aria o liquidi; «pompa di benzina» = distributore. Non è la «pompa» portoghese (fasto).",
+   "translation": "bomba (de ar, de água)"
+  },
+  {
+   "id": "v-appendere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 7078,
+   "word": "appendere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Vorrei appendere questo quadro sopra il divano.",
+     "form": "appendere"
+    }
+   ],
+   "options": [
+    "poggiare su un tavolo",
+    "fissare in alto, sospeso",
+    "nascondere in un cassetto",
+    "coprire con un telo"
+   ],
+   "answers": [
+    "fissare in alto, sospeso"
+   ],
+   "explanation": "Appendere = attaccare qualcosa in alto in modo che penda; «appendere i panni».",
+   "translation": "pendurar"
+  },
+  {
+   "id": "v-fallire",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 7092,
+   "word": "fallire",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "L'azienda è fallita e centinaia di persone hanno perso il lavoro.",
+     "form": "fallita"
+    }
+   ],
+   "options": [
+    "andare in bancarotta",
+    "essere venduta all'estero",
+    "cambiare sede in centro",
+    "aprire nuove filiali"
+   ],
+   "answers": [
+    "andare in bancarotta"
+   ],
+   "explanation": "Fallire = non riuscire; per una ditta, fare bancarotta (quebrar). «Fallimento» = falência.",
+   "translation": "falhar; fracassar; falir"
+  },
+  {
+   "id": "v-sceneggiatura",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 7124,
+   "word": "sceneggiatura",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Ha scritto la sceneggiatura di tre film e di una serie.",
+     "form": "sceneggiatura"
+    }
+   ],
+   "options": [
+    "musica di un film",
+    "critica di un film",
+    "manifesto di un film",
+    "testo di un film"
+   ],
+   "answers": [
+    "testo di un film"
+   ],
+   "explanation": "La sceneggiatura è il testo di un film o di una serie, con scene e dialoghi.",
+   "translation": "roteiro"
+  },
+  {
+   "id": "v-delusione",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 7137,
+   "word": "delusione",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Che delusione, il concerto è stato annullato all'ultimo momento!",
+     "form": "delusione"
+    }
+   ],
+   "options": [
+    "gioia per un regalo",
+    "paura di un rumore",
+    "tristezza per un'attesa",
+    "sorpresa piacevole"
+   ],
+   "answers": [
+    "tristezza per un'attesa"
+   ],
+   "explanation": "Delusione = quello che si sente quando qualcosa va peggio del previsto. Non è «ilusão» (in italiano: illusione).",
+   "translation": "decepção; frustração"
+  },
+  {
+   "id": "v-scossa",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 7139,
+   "word": "scossa",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Una scossa di terremoto ha svegliato mezza città.",
+     "form": "scossa"
+    }
+   ],
+   "options": [
+    "rumore lontano e basso",
+    "colpo improvviso e forte",
+    "vento caldo del sud",
+    "pioggia violenta e fredda"
+   ],
+   "answers": [
+    "colpo improvviso e forte"
+   ],
+   "explanation": "Scossa = colpo improvviso: di terremoto, o elettrica (choque).",
+   "translation": "abalo; choque"
+  },
+  {
+   "id": "v-raffreddore",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 7145,
+   "word": "raffreddore",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ho il raffreddore e non smetto di starnutire.",
+     "form": "raffreddore"
+    }
+   ],
+   "options": [
+    "malattia del naso chiuso",
+    "dolore alla schiena forte",
+    "mal di pancia da cena",
+    "febbre altissima da giorni"
+   ],
+   "answers": [
+    "malattia del naso chiuso"
+   ],
+   "explanation": "Il raffreddore è la malattia del naso chiuso e degli starnuti; non è «refrescante».",
+   "translation": "resfriado"
+  },
+  {
+   "id": "v-schianto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 7147,
+   "word": "schianto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Si è sentito uno schianto e poi l'autobus si è fermato.",
+     "form": "schianto"
+    }
+   ],
+   "options": [
+    "suono dolce e basso",
+    "fischio lungo del treno",
+    "colpo di tosse secca",
+    "rumore forte di urto"
+   ],
+   "answers": [
+    "rumore forte di urto"
+   ],
+   "explanation": "Schianto = urto violento con grande rumore; si dice anche di un incidente.",
+   "translation": "batida; estrondo"
+  },
+  {
+   "id": "v-estraneo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 7167,
+   "word": "estraneo",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Un uomo estraneo alla famiglia è entrato in casa.",
+     "form": "estraneo"
+    }
+   ],
+   "options": [
+    "che è molto anziano",
+    "che è molto ricco",
+    "che non è del gruppo",
+    "che è troppo stanco"
+   ],
+   "answers": [
+    "che non è del gruppo"
+   ],
+   "explanation": "Estraneo = che non fa parte del gruppo o non c'entra. Non è «estranho» (strano).",
+   "translation": "alheio; desconhecido"
+  },
+  {
+   "id": "v-piovere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 7169,
+   "word": "piovere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Domani dovrebbe piovere tutto il giorno, porta l'ombrello.",
+     "form": "piovere"
+    }
+   ],
+   "options": [
+    "soffiare forte il vento",
+    "cadere acqua dal cielo",
+    "fare molto freddo",
+    "uscire il sole fra le nuvole"
+   ],
+   "answers": [
+    "cadere acqua dal cielo"
+   ],
+   "explanation": "Piovere = cadere la pioggia. «Piove!» = Está chovendo!",
+   "translation": "chover"
+  },
+  {
+   "id": "v-tacco",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 7171,
+   "word": "tacco",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Cammino male con i tacchi alti, mi fanno male i piedi.",
+     "form": "tacchi"
+    }
+   ],
+   "options": [
+    "parte rialzata della scarpa",
+    "suola molto sottile e bassa",
+    "laccio lungo della scarpa",
+    "lingua di cuoio della scarpa"
+   ],
+   "answers": [
+    "parte rialzata della scarpa"
+   ],
+   "explanation": "Il tacco è la parte rialzata sotto il tallone della scarpa. Non è «taco».",
+   "translation": "salto (de sapato)"
+  },
+  {
+   "id": "v-scommessa",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 7189,
+   "word": "scommessa",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Facciamo una scommessa: scommetto dieci euro che vince lui.",
+     "form": "scommessa"
+    }
+   ],
+   "options": [
+    "patto di amicizia vera",
+    "regalo di compleanno caro",
+    "promessa di matrimonio",
+    "soldi puntati su un esito"
+   ],
+   "answers": [
+    "soldi puntati su un esito"
+   ],
+   "explanation": "Scommessa = quando si puntano soldi o qualcosa su un risultato.",
+   "translation": "aposta"
+  },
+  {
+   "id": "v-volpe",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 7190,
+   "word": "volpe",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Di notte una volpe passa vicino al pollaio.",
+     "form": "volpe"
+    }
+   ],
+   "options": [
+    "grande uccello della notte",
+    "cane che vive in casa",
+    "animale astuto del bosco",
+    "topo che vive nei campi"
+   ],
+   "answers": [
+    "animale astuto del bosco"
+   ],
+   "explanation": "La volpe è un animale selvatico, simbolo di astuzia.",
+   "translation": "raposa"
+  },
+  {
+   "id": "v-inchiesta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 7196,
+   "word": "inchiesta",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La procura ha aperto un'inchiesta sull'appalto della scuola.",
+     "form": "inchiesta"
+    }
+   ],
+   "options": [
+    "festa di inaugurazione ufficiale",
+    "indagine su fatti oscuri",
+    "sentenza finale del processo",
+    "legge nuova del governo"
+   ],
+   "answers": [
+    "indagine su fatti oscuri"
+   ],
+   "explanation": "L'inchiesta è un'indagine di magistrati o giornalisti. «Un'inchiesta giornalistica» = apuração.",
+   "translation": "inquérito; apuração"
+  },
+  {
+   "id": "v-soprannome",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 7198,
+   "word": "soprannome",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Tutti lo chiamano con un soprannome, nessuno usa il suo vero nome.",
+     "form": "soprannome"
+    }
+   ],
+   "options": [
+    "nome scherzoso",
+    "nome di famiglia",
+    "nome di battesimo",
+    "titolo di studio"
+   ],
+   "answers": [
+    "nome scherzoso"
+   ],
+   "explanation": "Soprannome = apelido. Non è «sobrenome»: il cognome in italiano è «cognome».",
+   "translation": "apelido"
+  },
+  {
+   "id": "v-ciambella",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 7254,
+   "word": "ciambella",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "A colazione mangio una ciambella con il cappuccino.",
+     "form": "ciambella"
+    }
+   ],
+   "options": [
+    "panino con il prosciutto cotto",
+    "fetta di torta alla crema",
+    "biscotto salato al formaggio",
+    "dolce a forma di anello"
+   ],
+   "answers": [
+    "dolce a forma di anello"
+   ],
+   "explanation": "La ciambella è un dolce a forma di anello; la «ciambella» è anche il salva-gente.",
+   "translation": "rosquinha; bolo em anel"
+  },
+  {
+   "id": "v-prosciutto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 7257,
+   "word": "prosciutto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Un panino con prosciutto e mozzarella, per favore.",
+     "form": "prosciutto"
+    }
+   ],
+   "options": [
+    "formaggio stagionato a lungo",
+    "pesce affumicato di lago",
+    "salume di maiale",
+    "pane tostato con olio"
+   ],
+   "answers": [
+    "salume di maiale"
+   ],
+   "explanation": "Il prosciutto (cotto o crudo) è un salume di maiale: in portoghese «presunto».",
+   "translation": "presunto"
+  },
+  {
+   "id": "v-cenere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 7260,
+   "word": "cenere",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Dopo il falò è rimasta solo la cenere.",
+     "form": "cenere"
+    }
+   ],
+   "options": [
+    "legna bagnata dalla pioggia",
+    "polvere grigia del fuoco",
+    "fumo nero del camino",
+    "carbone ancora acceso"
+   ],
+   "answers": [
+    "polvere grigia del fuoco"
+   ],
+   "explanation": "La cenere è la polvere che resta dopo che qualcosa brucia.",
+   "translation": "cinza; cinzas"
+  },
+  {
+   "id": "v-onorevole",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 7270,
+   "word": "onorevole",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "L'onorevole ha votato contro la riforma in Parlamento.",
+     "form": "onorevole"
+    }
+   ],
+   "options": [
+    "membro del Parlamento",
+    "giudice del tribunale civile",
+    "sindaco della grande città",
+    "capo della polizia locale"
+   ],
+   "answers": [
+    "membro del Parlamento"
+   ],
+   "explanation": "In Italia «onorevole» è il titolo dei deputati. Anche l'aggettivo: persona onorata.",
+   "translation": "deputado; parlamentar"
+  },
+  {
+   "id": "v-mancia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 7274,
+   "word": "mancia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Al cameriere ho lasciato una mancia di cinque euro.",
+     "form": "mancia"
+    }
+   ],
+   "options": [
+    "conto finale del ristorante",
+    "sconto speciale sul prezzo",
+    "tassa di soggiorno comunale",
+    "soldi extra per il servizio"
+   ],
+   "answers": [
+    "soldi extra per il servizio"
+   ],
+   "explanation": "La mancia è il denaro che si lascia a chi ci serve; in Italia è facoltativa.",
+   "translation": "gorjeta"
+  },
+  {
+   "id": "v-nascondiglio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 7278,
+   "word": "nascondiglio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "I ladri avevano un nascondiglio nel bosco.",
+     "form": "nascondiglio"
+    }
+   ],
+   "options": [
+    "strada principale del paese",
+    "casa data in affitto",
+    "posto dove ci si nasconde",
+    "negozio ormai abbandonato"
+   ],
+   "answers": [
+    "posto dove ci si nasconde"
+   ],
+   "explanation": "Nascondiglio = luogo segreto per nascondere cose o persone.",
+   "translation": "esconderijo"
+  },
+  {
+   "id": "v-finestrino",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 7285,
+   "word": "finestrino",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Posso aprire il finestrino? Qui dentro fa troppo caldo.",
+     "form": "finestrino"
+    }
+   ],
+   "options": [
+    "porta della macchina rossa",
+    "finestra di un veicolo",
+    "tetto del vagone vecchio",
+    "specchietto laterale rotto"
+   ],
+   "answers": [
+    "finestra di un veicolo"
+   ],
+   "explanation": "Il finestrino è la finestra di un veicolo (treno, auto, bus).",
+   "translation": "janela (de veículo)"
+  },
+  {
+   "id": "v-panchina",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 7296,
+   "word": "panchina",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Ci siamo seduti su una panchina del parco a mangiare.",
+     "form": "panchina"
+    }
+   ],
+   "options": [
+    "sedile lungo all'aperto",
+    "tavolo di pietra rotondo",
+    "fontana pubblica del parco",
+    "prato curato del parco"
+   ],
+   "answers": [
+    "sedile lungo all'aperto"
+   ],
+   "explanation": "La panchina è il sedile di parchi e fermate; anche la panchina dei calciatori di riserva.",
+   "translation": "banco (de praça)"
+  },
+  {
+   "id": "v-contadino",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 7302,
+   "word": "contadino",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il contadino porta le olive al frantoio ogni autunno.",
+     "form": "contadino"
+    }
+   ],
+   "options": [
+    "chi vende al mercato rionale",
+    "chi guida i treni in città",
+    "chi fa il pane a mano",
+    "chi lavora la terra"
+   ],
+   "answers": [
+    "chi lavora la terra"
+   ],
+   "explanation": "Contadino = chi lavora in campagna. Non è «contador» (in italiano «ragioniere» o «commercialista»).",
+   "translation": "camponês; agricultor"
+  },
+  {
+   "id": "v-ditta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 7319,
+   "word": "ditta",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Lavoro per una ditta che produce macchine per il caffè.",
+     "form": "ditta"
+    }
+   ],
+   "options": [
+    "scuola di lingue straniere",
+    "ufficio pubblico del comune",
+    "impresa commerciale",
+    "associazione di quartiere"
+   ],
+   "answers": [
+    "impresa commerciale"
+   ],
+   "explanation": "Ditta = azienda, impresa (spesso piccola o familiare). Non c'entra con «ditado».",
+   "translation": "empresa; firma"
+  },
+  {
+   "id": "v-rilasciare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 7344,
+   "word": "rilasciare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Il comune rilascia il certificato in pochi giorni.",
+     "form": "rilascia"
+    }
+   ],
+   "options": [
+    "rifiutare una domanda scritta",
+    "consegnare un documento",
+    "cercare un documento perso",
+    "strappare un foglio di carta"
+   ],
+   "answers": [
+    "consegnare un documento"
+   ],
+   "explanation": "Rilasciare = consegnare ufficialmente (documenti) o lasciar andare (un prigioniero).",
+   "translation": "emitir; liberar"
+  },
+  {
+   "id": "v-pollice",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 7353,
+   "word": "pollice",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mi sono schiacciato il pollice nella porta della macchina.",
+     "form": "pollice"
+    }
+   ],
+   "options": [
+    "il dito grosso della mano",
+    "il dito più lungo della mano",
+    "il dito grosso del piede",
+    "il dito dell'anello"
+   ],
+   "answers": [
+    "il dito grosso della mano"
+   ],
+   "explanation": "Il pollice è il dito grosso della mano; è anche una misura (polegada).",
+   "translation": "polegar; polegada"
+  },
+  {
+   "id": "v-quassu",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 7360,
+   "word": "quassù",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Che bella vista quassù, si vede tutta la valle!",
+     "form": "quassù"
+    }
+   ],
+   "options": [
+    "in quel posto lontano da qui",
+    "qui sotto in basso a destra",
+    "laggiù in fondo alla valle",
+    "in questo luogo in alto"
+   ],
+   "answers": [
+    "in questo luogo in alto"
+   ],
+   "explanation": "Quassù = qui in alto (da «qua» + «su»). Il contrario è «quaggiù».",
+   "translation": "aqui em cima"
+  },
+  {
+   "id": "v-mutandine",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 7370,
+   "word": "mutandine",
+   "pos": "s. f. pl.",
+   "contexts": [
+    {
+     "text": "Ho dimenticato le mutandine nella valigia dell'albergo.",
+     "form": "mutandine"
+    }
+   ],
+   "options": [
+    "calze lunghe da uomo",
+    "maglietta da notte corta",
+    "biancheria intima da donna",
+    "gonna corta di cotone"
+   ],
+   "answers": [
+    "biancheria intima da donna"
+   ],
+   "explanation": "Le mutandine sono la biancheria intima femminile (di sotto).",
+   "translation": "calcinha"
+  },
+  {
+   "id": "v-faccende",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 7378,
+   "word": "faccende",
+   "pos": "s. f. pl.",
+   "contexts": [
+    {
+     "text": "Il sabato mattina sbrigo le faccende di casa.",
+     "form": "faccende"
+    }
+   ],
+   "options": [
+    "feste con gli amici",
+    "lavoretti da fare",
+    "compiti di scuola",
+    "visite dal medico di famiglia"
+   ],
+   "answers": [
+    "lavoretti da fare"
+   ],
+   "explanation": "Le faccende sono i piccoli lavori quotidiani, in genere di casa.",
+   "translation": "afazeres; tarefas"
+  },
+  {
+   "id": "v-squillo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 7386,
+   "word": "squillo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ho sentito lo squillo del telefono, ma non ho fatto in tempo a rispondere.",
+     "form": "squillo"
+    }
+   ],
+   "options": [
+    "suono acuto del telefono",
+    "messaggio scritto lungo",
+    "chiamata persa ieri",
+    "vibrazione lunga e bassa"
+   ],
+   "answers": [
+    "suono acuto del telefono"
+   ],
+   "explanation": "Lo squillo è il suono del telefono (o di un campanello).",
+   "translation": "toque (de telefone)"
+  },
+  {
+   "id": "v-bestiame",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 7426,
+   "word": "bestiame",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il bestiame pascola sui prati sopra il paese.",
+     "form": "bestiame"
+    }
+   ],
+   "options": [
+    "animali selvatici del bosco",
+    "uccelli migratori d'inverno",
+    "pesci di lago e fiume",
+    "animali da allevamento"
+   ],
+   "answers": [
+    "animali da allevamento"
+   ],
+   "explanation": "Il bestiame è l'insieme degli animali di una fattoria (mucche, pecore).",
+   "translation": "gado; rebanho"
+  },
+  {
+   "id": "v-lite",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 7428,
+   "word": "lite",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Hanno avuto una lite furiosa per i soldi dell'affitto.",
+     "form": "lite"
+    }
+   ],
+   "options": [
+    "partita a carte",
+    "festa tra amici di sempre",
+    "discussione con rabbia",
+    "viaggio insieme in macchina"
+   ],
+   "answers": [
+    "discussione con rabbia"
+   ],
+   "explanation": "Lite = discussione rabbiosa tra due o più persone. Non ha parenti in portoghese.",
+   "translation": "briga; discussão"
+  },
+  {
+   "id": "v-muso",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 7434,
+   "word": "muso",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il cane mi ha appoggiato il muso sulle gambe.",
+     "form": "muso"
+    }
+   ],
+   "options": [
+    "la coda del cane",
+    "la faccia del cane",
+    "il collo del cane",
+    "la pancia del cane"
+   ],
+   "answers": [
+    "la faccia del cane"
+   ],
+   "explanation": "Il muso è la parte davanti della testa degli animali. «Fare il muso» = ficar emburrado.",
+   "translation": "focinho; cara fechada"
+  },
+  {
+   "id": "v-beh",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 7438,
+   "word": "beh",
+   "pos": "inter.",
+   "contexts": [
+    {
+     "text": "Beh, non so cosa dirti, ci devo pensare un attimo.",
+     "form": "Beh"
+    }
+   ],
+   "options": [
+    "allora, dunque",
+    "mi dispiace tanto",
+    "per fortuna sì",
+    "grazie mille"
+   ],
+   "answers": [
+    "allora, dunque"
+   ],
+   "explanation": "Beh (da «bene») è una parola per iniziare una risposta o prendere tempo.",
+   "translation": "bem; então; bom"
+  },
+  {
+   "id": "v-benone",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 7439,
+   "word": "benone",
+   "pos": "inter.",
+   "contexts": [
+    {
+     "text": "«Come stai?» «Benone, grazie, e tu?»",
+     "form": "Benone"
+    }
+   ],
+   "options": [
+    "proprio male",
+    "così così, dai",
+    "a dire il vero no",
+    "molto bene"
+   ],
+   "answers": [
+    "molto bene"
+   ],
+   "explanation": "Benone = molto bene (da «bene» + -one). È informale.",
+   "translation": "ótimo; muito bem"
+  },
+  {
+   "id": "v-caviglia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 7445,
+   "word": "caviglia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Sono caduto dalle scale e mi sono storto la caviglia.",
+     "form": "caviglia"
+    }
+   ],
+   "options": [
+    "articolazione del gomito",
+    "articolazione della spalla",
+    "articolazione del piede",
+    "articolazione del ginocchio"
+   ],
+   "answers": [
+    "articolazione del piede"
+   ],
+   "explanation": "La caviglia è l'articolazione tra la gamba e il piede.",
+   "translation": "tornozelo"
+  },
+  {
+   "id": "v-giubbotto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 7449,
+   "word": "giubbotto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Metti il giubbotto, fuori fa freddo e c'è vento.",
+     "form": "giubbotto"
+    }
+   ],
+   "options": [
+    "maglia leggera di cotone",
+    "giacca imbottita",
+    "cappello di lana pesante",
+    "ombrello pieghevole nero"
+   ],
+   "answers": [
+    "giacca imbottita"
+   ],
+   "explanation": "Il giubbotto è una giacca corta e pesante; «giubbotto di salvataggio» = colete salva-vidas.",
+   "translation": "jaqueta; colete"
+  },
+  {
+   "id": "v-rossetto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 7456,
+   "word": "rossetto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ha usato un rossetto rosso per la serata di gala.",
+     "form": "rossetto"
+    }
+   ],
+   "options": [
+    "cosmetico per le labbra",
+    "crema per il viso secco",
+    "profumo da sera",
+    "smalto per le unghie"
+   ],
+   "answers": [
+    "cosmetico per le labbra"
+   ],
+   "explanation": "Il rossetto è il cosmetico che colora le labbra, di solito di rosso.",
+   "translation": "batom"
+  },
+  {
+   "id": "v-pecora",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 7461,
+   "word": "pecora",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Le pecore pascolano sulla collina insieme al pastore.",
+     "form": "pecore"
+    }
+   ],
+   "options": [
+    "animale da corsa",
+    "uccello di montagna",
+    "cavallo di piccola taglia",
+    "animale con la lana"
+   ],
+   "answers": [
+    "animale con la lana"
+   ],
+   "explanation": "La pecora è l'animale della lana; il suo cucciolo è l'agnello.",
+   "translation": "ovelha"
+  },
+  {
+   "id": "v-scambiare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 7478,
+   "word": "scambiare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Ti ho scambiato per tuo fratello: siete identici!",
+     "form": "scambiato"
+    }
+   ],
+   "options": [
+    "non salutare mai nessuno",
+    "riconoscere subito da lontano",
+    "prendere per un altro",
+    "aspettare a lungo fuori"
+   ],
+   "answers": [
+    "prendere per un altro"
+   ],
+   "explanation": "Scambiare = dare una cosa e riceverne un'altra, oppure confondere una cosa con un'altra.",
+   "translation": "trocar; confundir"
+  },
+  {
+   "id": "v-maglione",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 7481,
+   "word": "maglione",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Porta un maglione pesante: la sera in montagna fa freddo.",
+     "form": "maglione"
+    }
+   ],
+   "options": [
+    "giacca impermeabile gialla",
+    "indumento di lana",
+    "sciarpa leggera di seta",
+    "camicia di cotone bianca"
+   ],
+   "answers": [
+    "indumento di lana"
+   ],
+   "explanation": "Il maglione è un indumento di lana che si porta quando fa freddo.",
+   "translation": "suéter; blusão"
+  },
+  {
+   "id": "v-tana",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 7489,
+   "word": "tana",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La volpe è tornata nella sua tana con i cuccioli.",
+     "form": "tana"
+    }
+   ],
+   "options": [
+    "rifugio di un animale",
+    "gabbia dello zoo cittadino",
+    "pozzo d'acqua nel bosco",
+    "ramo di un albero alto"
+   ],
+   "answers": [
+    "rifugio di un animale"
+   ],
+   "explanation": "La tana è il rifugio scavato di un animale selvatico.",
+   "translation": "toca"
+  },
+  {
+   "id": "v-sputare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 7494,
+   "word": "sputare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Gli ha sputato per terra davanti a tutti.",
+     "form": "sputato"
+    }
+   ],
+   "options": [
+    "mandar fuori acqua calda",
+    "mandar fuori aria fredda",
+    "mandar fuori cibo rotto",
+    "mandar fuori saliva"
+   ],
+   "answers": [
+    "mandar fuori saliva"
+   ],
+   "explanation": "Sputare = mandar fuori la saliva dalla bocca.",
+   "translation": "cuspir"
+  },
+  {
+   "id": "v-vigilia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 7499,
+   "word": "vigilia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Alla vigilia di Natale tutta la famiglia cena insieme.",
+     "form": "vigilia"
+    }
+   ],
+   "options": [
+    "giorno dopo una grande festa",
+    "notte senza dormire mai",
+    "giorno prima di una festa",
+    "settimana di digiuno e preghiera"
+   ],
+   "answers": [
+    "giorno prima di una festa"
+   ],
+   "explanation": "La vigilia è il giorno prima (di Natale, di una partita). Non è la «vigília» portoghese, che in italiano è «veglia».",
+   "translation": "véspera"
+  },
+  {
+   "id": "v-sasso",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 7501,
+   "word": "sasso",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il bambino ha tirato un sasso nel lago.",
+     "form": "sasso"
+    }
+   ],
+   "options": [
+    "ramo secco dell'albero",
+    "pezzo piccolo di roccia",
+    "foglia grande e verde",
+    "pugno di sabbia bagnata"
+   ],
+   "answers": [
+    "pezzo piccolo di roccia"
+   ],
+   "explanation": "Il sasso è una pietra piccola o media. «Pietra» è più generico.",
+   "translation": "pedra"
+  },
+  {
+   "id": "v-vescovo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 7507,
+   "word": "vescovo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il vescovo ha celebrato la messa in cattedrale.",
+     "form": "vescovo"
+    }
+   ],
+   "options": [
+    "capo di una diocesi",
+    "sacerdote di campagna",
+    "monaco di clausura severa",
+    "sindaco del paese vicino"
+   ],
+   "answers": [
+    "capo di una diocesi"
+   ],
+   "explanation": "Il vescovo guida una diocesi; è sopra il prete e sotto il cardinale.",
+   "translation": "bispo"
+  },
+  {
+   "id": "v-stufato",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 7508,
+   "word": "stufato",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Stasera la nonna ha fatto lo stufato con le patate.",
+     "form": "stufato"
+    }
+   ],
+   "options": [
+    "pesce fritto molto caldo",
+    "insalata di verdure crude",
+    "dolce freddo con la panna",
+    "carne cotta lentamente"
+   ],
+   "answers": [
+    "carne cotta lentamente"
+   ],
+   "explanation": "Lo stufato è carne cotta a lungo con verdure e salsa.",
+   "translation": "ensopado"
+  },
+  {
+   "id": "v-cognato",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 7526,
+   "word": "cognato",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mio cognato viene a pranzo con mia sorella.",
+     "form": "cognato"
+    }
+   ],
+   "options": [
+    "padre di mia moglie",
+    "cugino di mia madre",
+    "marito di mia sorella",
+    "amico di mio padre"
+   ],
+   "answers": [
+    "marito di mia sorella"
+   ],
+   "explanation": "Il cognato è il marito della sorella o il fratello del coniuge. Non è il «cognato» della linguistica: è «cunhado».",
+   "translation": "cunhado"
+  },
+  {
+   "id": "v-piega",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 7532,
+   "word": "piega",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Stira bene la camicia: ha una piega sul davanti.",
+     "form": "piega"
+    }
+   ],
+   "options": [
+    "macchia di sudore sulla stoffa",
+    "segno lasciato sul tessuto",
+    "buco nel tessuto vecchio",
+    "bottone mancante in basso"
+   ],
+   "answers": [
+    "segno lasciato sul tessuto"
+   ],
+   "explanation": "La piega è il segno di un tessuto piegato. Anche «prendere una brutta piega» = tomar mau rumo.",
+   "translation": "dobra; vinco"
+  },
+  {
+   "id": "v-riposare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 7562,
+   "word": "riposare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Dopo il pranzo vado a riposare un po' sul divano.",
+     "form": "riposare"
+    }
+   ],
+   "options": [
+    "fermarsi a recuperare",
+    "uscire a fare una passeggiata",
+    "cominciare a cucinare per tutti",
+    "mettersi a studiare a lungo"
+   ],
+   "answers": [
+    "fermarsi a recuperare"
+   ],
+   "explanation": "Riposare = fermarsi e recuperare le forze, anche dormendo un po'.",
+   "translation": "descansar"
+  },
+  {
+   "id": "v-ascia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 7599,
+   "word": "ascia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Con l'ascia ha spaccato la legna per il camino.",
+     "form": "ascia"
+    }
+   ],
+   "options": [
+    "strumento per misurare i muri",
+    "attrezzo per scavare la terra",
+    "arnese per cucire i panni",
+    "attrezzo per tagliare la legna"
+   ],
+   "answers": [
+    "attrezzo per tagliare la legna"
+   ],
+   "explanation": "L'ascia è un attrezzo con la lama per spaccare il legno.",
+   "translation": "machado"
+  },
+  {
+   "id": "v-vigliacco",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 7602,
+   "word": "vigliacco",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Sei un vigliacco: hai lasciato i tuoi amici da soli nei guai!",
+     "form": "vigliacco"
+    }
+   ],
+   "options": [
+    "molto furbo e falso",
+    "troppo avaro",
+    "senza coraggio",
+    "sempre in ritardo"
+   ],
+   "answers": [
+    "senza coraggio"
+   ],
+   "explanation": "Vigliacco = che non ha coraggio, spesso con senso di disprezzo.",
+   "translation": "covarde"
+  },
+  {
+   "id": "v-sorso",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 7627,
+   "word": "sorso",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ho preso solo un sorso di vino: devo guidare.",
+     "form": "sorso"
+    }
+   ],
+   "options": [
+    "poco pane da mangiare",
+    "poco liquido da bere",
+    "un bicchiere intero",
+    "una goccia di sudore"
+   ],
+   "answers": [
+    "poco liquido da bere"
+   ],
+   "explanation": "Il sorso è una piccola quantità di liquido che si beve in una volta.",
+   "translation": "gole; trago"
+  },
+  {
+   "id": "v-razzo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 7644,
+   "word": "razzo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il razzo è partito da Cape Canaveral alle sei del mattino.",
+     "form": "razzo"
+    }
+   ],
+   "options": [
+    "veicolo per lo spazio",
+    "aereo a elica rumoroso",
+    "satellite già in orbita",
+    "treno ad alta velocità"
+   ],
+   "answers": [
+    "veicolo per lo spazio"
+   ],
+   "explanation": "Il razzo è il veicolo spinto da un motore a reazione; esiste anche il razzo dei fuochi d'artificio.",
+   "translation": "foguete"
+  },
+  {
+   "id": "v-scadenza",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 7651,
+   "word": "scadenza",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La scadenza per presentare la domanda è il 31 marzo.",
+     "form": "scadenza"
+    }
+   ],
+   "options": [
+    "data di partenza prevista",
+    "data di nascita ufficiale",
+    "data del pagamento ricevuto",
+    "data limite"
+   ],
+   "answers": [
+    "data limite"
+   ],
+   "explanation": "La scadenza è il giorno in cui qualcosa finisce o va consegnato. Su un alimento: data de validade.",
+   "translation": "prazo; vencimento"
+  },
+  {
+   "id": "v-afferrare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 7664,
+   "word": "afferrare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Ha afferrato la borsa e ha cominciato a correre.",
+     "form": "afferrato"
+    }
+   ],
+   "options": [
+    "lasciar cadere a terra",
+    "spingere via lontano",
+    "prendere con forza",
+    "guardare da lontano"
+   ],
+   "answers": [
+    "prendere con forza"
+   ],
+   "explanation": "Afferrare = prendere con la mano e tenere con decisione.",
+   "translation": "agarrar"
+  },
+  {
+   "id": "v-balla",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 7676,
+   "word": "balla",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Ma smettila, sono tutte balle: non ti credo!",
+     "form": "balle"
+    }
+   ],
+   "options": [
+    "cosa molto bella ma cara",
+    "cosa non vera",
+    "cosa molto antica",
+    "cosa molto pesante"
+   ],
+   "answers": [
+    "cosa non vera"
+   ],
+   "explanation": "Balla (fam.) = bugia, fandonia. Non è la «bala» portoghese: il proiettile è «pallottola».",
+   "translation": "mentira; lorota"
+  },
+  {
+   "id": "v-macellaio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 7687,
+   "word": "macellaio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Dal macellaio compro sempre la carne per il ragù.",
+     "form": "macellaio"
+    }
+   ],
+   "options": [
+    "chi vende la carne",
+    "chi vende il pane caldo",
+    "chi vende il pesce fresco",
+    "chi vende la frutta matura"
+   ],
+   "answers": [
+    "chi vende la carne"
+   ],
+   "explanation": "Il macellaio vende la carne in una macelleria (açougue).",
+   "translation": "açougueiro"
+  },
+  {
+   "id": "v-capanno",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 7693,
+   "word": "capanno",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Gli attrezzi del giardino sono nel capanno in fondo al prato.",
+     "form": "capanno"
+    }
+   ],
+   "options": [
+    "grande palazzo storico",
+    "torre di avvistamento",
+    "garage di cemento",
+    "piccola costruzione"
+   ],
+   "answers": [
+    "piccola costruzione"
+   ],
+   "explanation": "Il capanno è una piccola costruzione, di legno o lamiera, per gli attrezzi o per cacciare.",
+   "translation": "galpão; cabana"
+  },
+  {
+   "id": "v-barattolo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 7701,
+   "word": "barattolo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Apri un barattolo di pomodori pelati per il sugo.",
+     "form": "barattolo"
+    }
+   ],
+   "options": [
+    "sacchetto di carta marrone",
+    "cassetta di legno vecchio",
+    "contenitore di vetro",
+    "bottiglia di plastica blu"
+   ],
+   "answers": [
+    "contenitore di vetro"
+   ],
+   "explanation": "Il barattolo è un contenitore di vetro o latta per conserve.",
+   "translation": "pote; lata"
+  },
+  {
+   "id": "v-derubare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 7716,
+   "word": "derubare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Due ragazzi hanno derubato una turista in pieno centro.",
+     "form": "derubato"
+    }
+   ],
+   "options": [
+    "aiutare con gentilezza",
+    "rubare con la violenza",
+    "salutare con rispetto",
+    "inseguire con la macchina"
+   ],
+   "answers": [
+    "rubare con la violenza"
+   ],
+   "explanation": "Derubare = rubare a qualcuno i suoi beni.",
+   "translation": "roubar; assaltar"
+  },
+  {
+   "id": "v-manica",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 7721,
+   "word": "manica",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Questa camicia ha la manica troppo corta per me.",
+     "form": "manica"
+    }
+   ],
+   "options": [
+    "parte per il braccio",
+    "parte per il collo alto",
+    "parte per la gamba",
+    "parte per la vita stretta"
+   ],
+   "answers": [
+    "parte per il braccio"
+   ],
+   "explanation": "La manica è la parte del vestito che copre il braccio. Non è il frutto, che in italiano è «mango».",
+   "translation": "manga (de roupa)"
+  }
+ ]
+}

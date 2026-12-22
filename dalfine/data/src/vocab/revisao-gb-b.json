@@ -1,0 +1,294 @@
+{
+ "changes": [
+  {
+   "id": "v-tortiller",
+   "action": "fix",
+   "set": {
+    "options": [
+     "nouer en serrant très fort",
+     "froisser en boule dans le creux de la main",
+     "plier en deux bien à plat",
+     "tordre plusieurs fois sur soi-même"
+    ],
+    "answers": [
+     "tordre plusieurs fois sur soi-même"
+    ]
+   },
+   "why": "«enrouler en spirale» não descreve o vermeil torcido nem os cordões que se torcem ao vento; a certa passa a ser «tordre sur soi-même»"
+  },
+  {
+   "id": "v-denicher",
+   "action": "fix",
+   "set": {
+    "options": [
+     "trouver après avoir longtemps cherché",
+     "exhiber en public comme des curiosités",
+     "tenir cachés jusqu'ici, à l'abri",
+     "dresser et former à grand-peine"
+    ],
+    "answers": [
+     "trouver après avoir longtemps cherché"
+    ]
+   },
+   "why": "distratores «applaudir»/«imiter» não combinavam com «Où ont-ils...?»; novos distratores cabem na frase (exibir, esconder, adestrar)"
+  },
+  {
+   "id": "v-croc",
+   "action": "fix",
+   "set": {
+    "options": [
+     "crochet, pointe relevée et recourbée",
+     "brosse drue, poils taillés très court",
+     "désordre, poils hérissés en tous sens",
+     "pointe tombant de chaque côté de la bouche"
+    ],
+    "answers": [
+     "crochet, pointe relevée et recourbée"
+    ]
+   },
+   "why": "opções descreviam a moustache (adjetivos no feminino) e não o substantivo croc; reescritas como substantivos que completam «moustache en ...» (en croc / en brosse / en bataille / tombante)"
+  },
+  {
+   "id": "v-mufle",
+   "action": "fix",
+   "set": {
+    "options": [
+     "nuque épaisse et musclée",
+     "front large, bas et bombé",
+     "fanon de peau qui pend sous le cou",
+     "museau épais d'animal, ou face bestiale"
+    ],
+    "answers": [
+     "museau épais d'animal, ou face bestiale"
+    ],
+    "translation": "focinho, fuça"
+   },
+   "why": "na frase de Germinal o mufle é o rosto de uma mulher (pejorativo), a certa só falava do focinho animal; distrator «corne» se eliminava com «il ne lui manque que des cornes»"
+  },
+  {
+   "id": "v-insouciant",
+   "action": "fix",
+   "set": {
+    "options": [
+     "qui agit par calcul intéressé",
+     "qui agit toujours avec une grande prudence",
+     "qui ne s'inquiète pas des suites",
+     "qui garde rancune longtemps"
+    ],
+    "answers": [
+     "qui ne s'inquiète pas des suites"
+    ]
+   },
+   "why": "distrator «qui manque de générosité» se eliminava com «une insouciante générosité»"
+  },
+  {
+   "id": "v-chatouiller",
+   "action": "fix",
+   "set": {
+    "options": [
+     "gratter avec les ongles pour soulager",
+     "irriter vivement, mettre en colère",
+     "titiller, exciter agréablement",
+     "pincer fort pour faire mal"
+    ],
+    "answers": [
+     "titiller, exciter agréablement"
+    ]
+   },
+   "why": "a certa só cobria o sentido físico; duas frases são figuradas (chatouiller l'amour-propre, les côtes d'aise)"
+  },
+  {
+   "id": "v-cassette",
+   "action": "fix",
+   "set": {
+    "options": [
+     "tiroir secret d'un meuble précieux",
+     "écritoire portative à plusieurs tiroirs",
+     "rente viagère servie chaque année",
+     "coffret à argent; par ext., le pécule"
+    ],
+    "answers": [
+     "coffret à argent; par ext., le pécule"
+    ],
+    "translation": "cofrinho, pé-de-meia"
+   },
+   "why": "a frase de Bel-Ami («me créer une petite cassette») é o sentido de pecúlio; a certa passa a cobrir os dois e um distrator (rente) cabe nessa frase; os antigos (caixa de música, estojo de óculos) eram eliminados por ela"
+  },
+  {
+   "id": "v-feuilleton",
+   "action": "fix",
+   "set": {
+    "options": [
+     "bas du journal, réservé au roman et à la chronique",
+     "recueil de poèmes",
+     "éditorial politique publié en tête de la première page",
+     "supplément illustré, vendu à part, le dimanche matin"
+    ],
+    "answers": [
+     "bas du journal, réservé au roman et à la chronique"
+    ]
+   },
+   "why": "em Bovary o feuilleton traz anedotas do grand monde (crônica), não só romance em capítulos; a certa agora cobre os dois e deixa de ser a mais longa"
+  },
+  {
+   "id": "v-hacher",
+   "action": "fix",
+   "set": {
+    "options": [
+     "murmurer d'une voix presque éteinte",
+     "répéter sans fin, comme un refrain",
+     "entrecouper sans cesse, rendre saccadé",
+     "ralentir en pesant chaque mot avec soin"
+    ],
+    "answers": [
+     "entrecouper sans cesse, rendre saccadé"
+    ],
+    "translation": "entrecortar"
+   },
+   "why": "opções estavam no particípio feminino plural (coupées, murmurées...) para um verbo; padronizadas no infinitivo; tradução só no sentido figurado das frases"
+  },
+  {
+   "id": "v-monceau",
+   "action": "fix",
+   "set": {
+    "options": [
+     "foule serrée et compacte",
+     "rangée de corps alignés côte à côte sur le sol",
+     "fossé creusé à la hâte",
+     "amas de choses ou de corps entassés"
+    ],
+    "answers": [
+     "amas de choses ou de corps entassés"
+    ]
+   },
+   "why": "a frase é «monceau de morts»; a certa falava só de «choses»"
+  },
+  {
+   "id": "v-rongeur",
+   "action": "fix",
+   "set": {
+    "options": [
+     "qui pique par accès",
+     "qui use et détruit peu à peu",
+     "qui aveugle et égare l'esprit",
+     "qui paralyse d'un seul coup et pour toujours"
+    ],
+    "answers": [
+     "qui use et détruit peu à peu"
+    ]
+   },
+   "why": "distrator «qui hurle sans cesse» não cabia em «ver rongeur» nem em «irritation rongeuse»"
+  },
+  {
+   "id": "v-stationner",
+   "action": "drop",
+   "why": "transparente para brasileiro: «estacionar» também é ficar parado num lugar, que é exatamente a certa"
+  },
+  {
+   "id": "v-consommateur",
+   "action": "drop",
+   "why": "transparente (consumidor = quem consome no café) e os distratores se eliminavam com «assis... buvait sa bière»"
+  },
+  {
+   "id": "v-patee",
+   "action": "fix",
+   "set": {
+    "options": [
+     "ration de pain sec et d'eau claire",
+     "bouillie grossière, comme pour les bêtes",
+     "viande hachée et rôtie au four",
+     "boisson chaude et sucrée"
+    ],
+    "answers": [
+     "bouillie grossière, comme pour les bêtes"
+    ]
+   },
+   "why": "em Germinal quem come a pâtée são os Maheu; a certa falava só de comida de animal"
+  },
+  {
+   "id": "v-coursier",
+   "action": "fix",
+   "set": {
+    "options": [
+     "cheval de trait robuste et lent",
+     "poney de selle, petit et docile",
+     "noble bête de selle, fougueuse",
+     "mulet de bât au pied sûr"
+    ],
+    "answers": [
+     "noble bête de selle, fougueuse"
+    ]
+   },
+   "why": "«palefrenier» e «jeune valet» se eliminavam com «monté sur un superbe coursier»; agora todos são montarias"
+  },
+  {
+   "id": "v-devaliser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "menacer avec une arme",
+     "voler tout, sans rien laisser",
+     "ruiner par des procès",
+     "prendre en otage"
+    ],
+    "answers": [
+     "voler tout, sans rien laisser"
+    ]
+   },
+   "why": "«voler tout ce que possède» ficava incompleto e não cobria «dévaliser le buffet»"
+  },
+  {
+   "id": "v-luron",
+   "action": "fix",
+   "set": {
+    "options": [
+     "personne avare et soupçonneuse",
+     "personne hardie, gaie et sans gêne",
+     "personne timide, réservée et rangée",
+     "personne bigote, d'une piété outrée"
+    ],
+    "answers": [
+     "personne hardie, gaie et sans gêne"
+    ]
+   },
+   "why": "a 3ª frase tem «luronnes» (feminino) e a certa dizia «garçon»; todas as opções agora começam por «personne»"
+  },
+  {
+   "id": "v-benjamin",
+   "action": "fix",
+   "set": {
+    "options": [
+     "le fils aîné, héritier du nom et des biens",
+     "le confident discret de toutes les intrigues",
+     "le favori, comme le plus jeune d'une famille",
+     "le filleul d'un parrain riche et influent"
+    ],
+    "answers": [
+     "le favori, comme le plus jeune d'une famille"
+    ]
+   },
+   "why": "em «le Benjamin de l'abbé Pirard» é o protegido favorito, não o caçula; a certa põe o favorito em primeiro"
+  },
+  {
+   "id": "v-quenouille",
+   "action": "fix",
+   "set": {
+    "options": [
+     "peigne à carder la laine",
+     "aiguille à tricoter",
+     "bâton garni de fibres qu'on tord en fil",
+     "navette de tisserand qui passe entre les fils"
+    ],
+    "answers": [
+     "bâton garni de fibres qu'on tord en fil"
+    ]
+   },
+   "why": "«qu'on dévide» não descreve a roca (fia-se a partir dela, não se dobina); evita «file», que está na frase"
+  },
+  {
+   "id": "v-maroquin",
+   "action": "drop",
+   "why": "transparente: «marroquim»/«marroquinaria» têm o mesmo sentido em português"
+  }
+ ]
+}

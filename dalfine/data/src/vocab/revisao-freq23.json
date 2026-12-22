@@ -1,0 +1,887 @@
+{
+ "changes": [
+  {
+   "id": "v-coffre",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: cofre (o cofre/os cofres do defunto)"
+  },
+  {
+   "id": "v-batir",
+   "action": "drop",
+   "why": "básica demais (qualquer B2 sabe); distratores fracos (démolir, réparer)"
+  },
+  {
+   "id": "v-timbre",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: timbre de voz"
+  },
+  {
+   "id": "v-foire",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: feira"
+  },
+  {
+   "id": "v-contrarier",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: contrariar/contrariado"
+  },
+  {
+   "id": "v-insense",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: insensato"
+  },
+  {
+   "id": "v-impatienter",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: impacientar"
+  },
+  {
+   "id": "v-suer",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: suar; básica"
+  },
+  {
+   "id": "v-subit",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: súbito"
+  },
+  {
+   "id": "v-manier",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: manejar/manusear (manejar o mosquete)"
+  },
+  {
+   "id": "v-decharge",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: descarga (de fuzis)"
+  },
+  {
+   "id": "v-renfort",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: reforço"
+  },
+  {
+   "id": "v-encadrer",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: enquadrar; e a certa repetia o radical (cadre) e a palavra «bordure» da frase"
+  },
+  {
+   "id": "v-viser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "valider un document par une mention officielle",
+     "lire un document à voix haute",
+     "recopier un document en double exemplaire",
+     "sceller une lettre avec de la cire"
+    ],
+    "answers": [
+     "valider un document par une mention officielle"
+    ]
+   },
+   "why": "a certa («apposer un visa») repetia o radical de viser"
+  },
+  {
+   "id": "v-aviser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "prévenir quelqu'un d'un danger proche",
+     "demander conseil à quelqu'un",
+     "différer une décision",
+     "réfléchir à ce qu'il faut faire"
+    ],
+    "answers": [
+     "réfléchir à ce qu'il faut faire"
+    ]
+   },
+   "why": "distrator «donner un conseil» não cabia em «aviser à ce que»; trocado por «demander conseil», que cabe na frase e está errado; equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-troupeau",
+   "action": "fix",
+   "set": {
+    "options": [
+     "enclos où l'on rentre les bêtes",
+     "bande d'oiseaux en vol",
+     "groupe d'animaux gardés ensemble",
+     "attelage de bêtes de trait"
+    ],
+    "answers": [
+     "groupe d'animaux gardés ensemble"
+    ]
+   },
+   "why": "distrator «ensemble des volailles de la basse-cour» também servia para «troupeau d'oies»; equilíbrio de comprimento (a certa nunca era a mais longa no arquivo)"
+  },
+  {
+   "id": "v-semer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "répandre çà et là, éparpiller",
+     "laisser tomber par mégarde",
+     "enfiler un à un sur un fil",
+     "cacher avec adresse"
+    ],
+    "answers": [
+     "répandre çà et là, éparpiller"
+    ]
+   },
+   "why": "distratores fracos (rassembler, compter); novos são confusões plausíveis com as pérolas de Buckingham"
+  },
+  {
+   "id": "v-cachette",
+   "action": "fix",
+   "set": {
+    "options": [
+     "endroit secret où l'on se dissimule",
+     "passage secret menant dehors",
+     "réduit où l'on range le linge",
+     "porte dissimulée dans un mur"
+    ],
+    "answers": [
+     "endroit secret où l'on se dissimule"
+    ]
+   },
+   "why": "a certa («où l'on se cache») repetia o radical; distrator «chambre où l'on dort» fraco"
+  },
+  {
+   "id": "v-clouer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "fermer avec une serrure",
+     "coller avec de la poix",
+     "fixer à coups de marteau",
+     "lier avec des cordes"
+    ],
+    "answers": [
+     "fixer à coups de marteau"
+    ]
+   },
+   "why": "a certa («avec des clous») repetia o radical de clouer"
+  },
+  {
+   "id": "v-rebord",
+   "action": "fix",
+   "set": {
+    "options": [
+     "volet de bois qui ferme une fenêtre",
+     "encadrement vitré d'une fenêtre",
+     "tenture qui garnit une fenêtre",
+     "saillie au bas d'une fenêtre"
+    ],
+    "answers": [
+     "saillie au bas d'une fenêtre"
+    ],
+    "translation": "parapeito, peitoril"
+   },
+   "why": "a certa («bord en saillie») repetia o radical; «beiral» é de telhado"
+  },
+  {
+   "id": "v-pointu",
+   "action": "fix",
+   "set": {
+    "options": [
+     "dont le bout est aigu",
+     "qui est très tranchant",
+     "qui est recourbé en crochet",
+     "qui est relevé vers le haut"
+    ],
+    "answers": [
+     "dont le bout est aigu"
+    ],
+    "synonym": "aigu"
+   },
+   "why": "a certa («en pointe») repetia o radical; distrator «long et très mince» = effilé, o próprio sinônimo dado"
+  },
+  {
+   "id": "v-rafraichir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "réchauffer doucement et peu à peu",
+     "faire rougir sous l'effet du froid",
+     "refroidir agréablement, ranimer",
+     "laver à grande eau"
+    ],
+    "answers": [
+     "refroidir agréablement, ranimer"
+    ]
+   },
+   "why": "a certa («redonner de la fraîcheur») repetia o radical"
+  },
+  {
+   "id": "v-maintien",
+   "action": "fix",
+   "set": {
+    "options": [
+     "manière de s'habiller, mise",
+     "attitude, façon de se présenter",
+     "façon de parler, ton de la voix",
+     "façon de marcher, démarche"
+    ],
+    "answers": [
+     "attitude, façon de se présenter"
+    ]
+   },
+   "why": "a certa («se tenir») repetia o radical de main-tien"
+  },
+  {
+   "id": "v-cervelle",
+   "action": "fix",
+   "set": {
+    "options": [
+     "sang qui coule d'une blessure",
+     "contenu du crâne; la tête",
+     "partie du cou sous la nuque",
+     "pensée secrète, intention cachée"
+    ],
+    "answers": [
+     "contenu du crâne; la tête"
+    ]
+   },
+   "why": "a certa («substance du cerveau») repetia o radical"
+  },
+  {
+   "id": "v-s-accouder",
+   "action": "fix",
+   "set": {
+    "options": [
+     "s'appuyer sur le bras plié",
+     "se pencher en avant au-dessus du vide",
+     "croiser les bras sur la poitrine",
+     "s'adosser contre quelque chose"
+    ],
+    "answers": [
+     "s'appuyer sur le bras plié"
+    ]
+   },
+   "why": "a certa («sur un coude») repetia o radical"
+  },
+  {
+   "id": "v-empreinte",
+   "action": "fix",
+   "set": {
+    "options": [
+     "ombre légère et passagère",
+     "ornement porté comme un bijou",
+     "rayonnement, éclat lumineux",
+     "marque, trace laissée"
+    ],
+    "answers": [
+     "marque, trace laissée"
+    ]
+   },
+   "why": "a certa dizia «trace profonde», contradiz «la vague empreinte» da frase"
+  },
+  {
+   "id": "v-flairer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "renifler, sentir de près",
+     "se rappeler avec émotion",
+     "imaginer, se figurer",
+     "essayer de faire disparaître"
+    ],
+    "answers": [
+     "renifler, sentir de près"
+    ]
+   },
+   "why": "a certa repetia «l'odeur» da frase e os distratores (toucher, regarder, embrasser) não cabiam com «l'odeur»: a frase entregava; novos distratores cabem na frase"
+  },
+  {
+   "id": "v-enceinte",
+   "action": "fix",
+   "set": {
+    "options": [
+     "porte principale d'un lieu",
+     "espace fermé par une clôture",
+     "allée bordée d'arbres",
+     "fossé creusé autour d'un lieu"
+    ],
+    "answers": [
+     "espace fermé par une clôture"
+    ]
+   },
+   "why": "«clos de murs» não serve para a enceinte do acampamento"
+  },
+  {
+   "id": "v-hote",
+   "action": "fix",
+   "set": {
+    "options": [
+     "valet d'écurie d'une auberge",
+     "serviteur attaché à une maison",
+     "propriétaire d'un grand château",
+     "celui qui tient une auberge"
+    ],
+    "answers": [
+     "celui qui tient une auberge"
+    ]
+   },
+   "why": "distrator «voyageur logé dans une auberge» é outro sentido real de hôte e confunde; equilíbrio de comprimento (a certa passa a ser a mais curta)"
+  },
+  {
+   "id": "v-compliment",
+   "action": "fix",
+   "set": {
+    "explanation": "Paroles élogieuses ou flatteuses adressées à quelqu'un; au pluriel, aussi félicitations ou civilités transmises (faites-lui mes compliments). Ne correspond pas au «cumprimento» portugais de tous les jours."
+   },
+   "why": "a explicação dizia que nunca é saudação, mas «mes compliments à...» é civilidade"
+  },
+  {
+   "id": "v-depecher",
+   "action": "drop",
+   "why": "básica demais (qualquer B2 sabe) (A2); e duplica se hâter"
+  },
+  {
+   "id": "v-commode",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: cômodo"
+  },
+  {
+   "id": "v-gemissement",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: gemido"
+  },
+  {
+   "id": "v-salir",
+   "action": "drop",
+   "why": "básica demais (qualquer B2 sabe)"
+  },
+  {
+   "id": "v-broder",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: bordar"
+  },
+  {
+   "id": "v-balbutier",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: balbuciar"
+  },
+  {
+   "id": "v-astre",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: astro"
+  },
+  {
+   "id": "v-epars",
+   "action": "drop",
+   "why": "cognato transparente com o mesmo sentido em português: esparso"
+  },
+  {
+   "id": "v-envoler",
+   "action": "fix",
+   "set": {
+    "options": [
+     "tournoyer longtemps au même endroit",
+     "partir dans les airs ou être emporté par le vent",
+     "tomber brusquement d'une hauteur",
+     "se poser sur une branche"
+    ],
+    "answers": [
+     "partir dans les airs ou être emporté par le vent"
+    ]
+   },
+   "why": "a certa («en volant») repetia o radical"
+  },
+  {
+   "id": "v-noeud",
+   "action": "fix",
+   "set": {
+    "options": [
+     "boucle d'étoffe décorative",
+     "petite bourse de soie fermée par un cordon",
+     "broche de métal ciselé",
+     "galon cousu le long d'une manche"
+    ],
+    "answers": [
+     "boucle d'étoffe décorative"
+    ]
+   },
+   "why": "a certa repetia o radical («noué») e a palavra «ruban» da frase; equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-saigner",
+   "action": "fix",
+   "set": {
+    "options": [
+     "ouvrir une veine pour soigner un malade",
+     "arracher les dents sans ménagement",
+     "soigner les plaies avec des onguents et des linges",
+     "examiner longuement en tâtant le pouls et la langue"
+    ],
+    "answers": [
+     "ouvrir une veine pour soigner un malade"
+    ]
+   },
+   "why": "a certa («tirer du sang») repetia o radical de saigner; equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-mur",
+   "action": "fix",
+   "set": {
+    "synonym": ""
+   },
+   "why": "sinônimo «d'âge mûr» repetia a palavra"
+  },
+  {
+   "id": "v-teinte",
+   "action": "fix",
+   "set": {
+    "options": [
+     "petite dose, nuance légère",
+     "accès bref et violent",
+     "souvenir lointain et vague",
+     "apparence feinte, simulée"
+    ],
+    "answers": [
+     "petite dose, nuance légère"
+    ]
+   },
+   "why": "distratores «absence totale» e «excès violent» se eliminavam com «légère teinte»/«certaine teinte»"
+  },
+  {
+   "id": "v-assombrir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "éclairer d'une joie soudaine",
+     "obscurcir de tristesse",
+     "rougir de honte et de gêne",
+     "rider prématurément le front"
+    ],
+    "answers": [
+     "obscurcir de tristesse"
+    ]
+   },
+   "why": "a certa («rendre sombre») repetia o radical"
+  },
+  {
+   "id": "v-rattacher",
+   "action": "fix",
+   "set": {
+    "options": [
+     "relier, unir à autre chose",
+     "détacher, séparer",
+     "cacher discrètement sous un pli du vêtement",
+     "orner de pierres"
+    ],
+    "answers": [
+     "relier, unir à autre chose"
+    ]
+   },
+   "why": "a certa («attacher») repetia o radical"
+  },
+  {
+   "id": "v-trouer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "effleurer à peine, sans laisser de trace",
+     "teinter de sang",
+     "percer, perforer",
+     "déchirer en longueur"
+    ],
+    "answers": [
+     "percer, perforer"
+    ]
+   },
+   "why": "a certa («faire un trou») repetia o radical"
+  },
+  {
+   "id": "v-dragon",
+   "action": "fix",
+   "set": {
+    "explanation": "Soldat d'un corps de cavalerie qui pouvait aussi combattre à pied (XVIIe-XIXe siècle) ; désigne aussi le monstre fabuleux qui crache du feu."
+   },
+   "why": "explicação começava pelo sentido que não é o da frase"
+  },
+  {
+   "id": "v-barriere",
+   "action": "fix",
+   "set": {
+    "options": [
+     "grande porte d'une grange",
+     "obstacle infranchissable dressé en travers",
+     "haie vive bordant un chemin",
+     "portail fermant l'entrée d'une cour"
+    ],
+    "answers": [
+     "portail fermant l'entrée d'une cour"
+    ]
+   },
+   "why": "distrator «mur de pierre très haut» se eliminava com «la barrière s'ouvrait»"
+  },
+  {
+   "id": "v-effleurer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "frapper d'un coup sec",
+     "toucher à peine, légèrement",
+     "presser avec force",
+     "caresser longuement"
+    ],
+    "answers": [
+     "toucher à peine, légèrement"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa nunca era a mais longa no arquivo)"
+  },
+  {
+   "id": "v-nappe",
+   "action": "fix",
+   "set": {
+    "options": [
+     "petit groupe isolé et serré",
+     "bande étroite et allongée",
+     "touffe dense et désordonnée",
+     "vaste étendue plane et continue"
+    ],
+    "answers": [
+     "vaste étendue plane et continue"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa nunca era a mais longa no arquivo)"
+  },
+  {
+   "id": "v-ebranler",
+   "action": "fix",
+   "set": {
+    "options": [
+     "irriter vivement",
+     "faire vaciller la résolution",
+     "offenser gravement",
+     "épuiser quelqu'un de fatigue"
+    ],
+    "answers": [
+     "faire vaciller la résolution"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa nunca era a mais longa no arquivo)"
+  },
+  {
+   "id": "v-frisson",
+   "action": "fix",
+   "set": {
+    "options": [
+     "douleur vive et soudaine",
+     "tremblement dû au froid, à la fièvre",
+     "bouffée de chaleur montant au visage",
+     "étourdissement qui trouble la vue"
+    ],
+    "answers": [
+     "tremblement dû au froid, à la fièvre"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa nunca era a mais longa no arquivo)"
+  },
+  {
+   "id": "v-aveu",
+   "action": "fix",
+   "set": {
+    "options": [
+     "accusation portée contre autrui",
+     "promesse solennelle faite devant témoins",
+     "fait de reconnaître une faute ou un secret",
+     "témoignage d'un tiers sur une affaire"
+    ],
+    "answers": [
+     "fait de reconnaître une faute ou un secret"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa nunca era a mais longa no arquivo)"
+  },
+  {
+   "id": "v-eblouir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "faire pleurer les yeux",
+     "fermer les yeux à demi",
+     "aveugler par un éclat trop vif",
+     "piquer les yeux par la fumée"
+    ],
+    "answers": [
+     "aveugler par un éclat trop vif"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa nunca era a mais longa no arquivo)"
+  },
+  {
+   "id": "v-rauque",
+   "action": "fix",
+   "set": {
+    "options": [
+     "aigu et perçant, strident",
+     "faible et mal assuré",
+     "rude et voilé, comme enroué",
+     "grave, plein et sonore"
+    ],
+    "answers": [
+     "rude et voilé, comme enroué"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa nunca era a mais longa no arquivo)"
+  },
+  {
+   "id": "v-rivage",
+   "action": "fix",
+   "set": {
+    "options": [
+     "rocher isolé en pleine mer",
+     "port abrité des navires",
+     "bande de terre qui borde la mer",
+     "haute mer, loin des côtes"
+    ],
+    "answers": [
+     "bande de terre qui borde la mer"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa nunca era a mais longa no arquivo)"
+  },
+  {
+   "id": "v-survenir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "arriver de façon inattendue",
+     "arriver comme prévu",
+     "disparaître peu à peu",
+     "revenir régulièrement"
+    ],
+    "answers": [
+     "arriver de façon inattendue"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa nunca era a mais longa no arquivo)"
+  },
+  {
+   "id": "v-tempe",
+   "action": "fix",
+   "set": {
+    "options": [
+     "partie du visage juste sous la pommette",
+     "haut du front, à la racine des cheveux",
+     "côté de la tête, près de l'œil",
+     "creux situé juste derrière l'oreille"
+    ],
+    "answers": [
+     "côté de la tête, près de l'œil"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa passa a ser a mais curta)"
+  },
+  {
+   "id": "v-bouleverser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "irriter légèrement, agacer un peu",
+     "rendre triste de façon très durable",
+     "émouvoir profondément, troubler",
+     "surprendre agréablement, réjouir"
+    ],
+    "answers": [
+     "émouvoir profondément, troubler"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa passa a ser a mais curta)"
+  },
+  {
+   "id": "v-soucieux",
+   "action": "fix",
+   "set": {
+    "options": [
+     "boudeur, de mauvaise humeur",
+     "fatigué, l'air las et abattu",
+     "préoccupé, l'air inquiet",
+     "rêveur, l'esprit ailleurs"
+    ],
+    "answers": [
+     "préoccupé, l'air inquiet"
+    ]
+   },
+   "why": "equilíbrio de comprimento (a certa passa a ser a mais curta)"
+  },
+  {
+   "id": "v-dalle",
+   "action": "fix",
+   "set": {
+    "options": [
+     "petit pavé arrondi",
+     "tapis épais posé à même le sol",
+     "marche de pierre d'un escalier extérieur",
+     "plaque de pierre pour paver le sol"
+    ],
+    "answers": [
+     "plaque de pierre pour paver le sol"
+    ]
+   },
+   "why": "equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-s-elancer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "reculer brusquement",
+     "se jeter en avant avec force",
+     "ralentir peu à peu",
+     "se pencher en avant avec précaution"
+    ],
+    "answers": [
+     "se jeter en avant avec force"
+    ]
+   },
+   "why": "equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-mare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "petite étendue d'eau dormante",
+     "petit cours d'eau rapide",
+     "fossé au bord d'un champ",
+     "bras de mer entrant dans les terres"
+    ],
+    "answers": [
+     "petite étendue d'eau dormante"
+    ]
+   },
+   "why": "equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-clou",
+   "action": "fix",
+   "set": {
+    "options": [
+     "anneau de fer scellé dans une muraille",
+     "tige de métal pointue qu'on enfonce",
+     "petite vis à tête plate",
+     "barre de fer qui ferme une porte de l'intérieur"
+    ],
+    "answers": [
+     "tige de métal pointue qu'on enfonce"
+    ]
+   },
+   "why": "equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-pave",
+   "action": "fix",
+   "set": {
+    "options": [
+     "carreau de faïence qui orne un mur",
+     "bloc de pierre qui revêt le sol",
+     "lame de bois étroite qui forme un plancher ciré",
+     "marche de pierre d'un escalier"
+    ],
+    "answers": [
+     "bloc de pierre qui revêt le sol"
+    ]
+   },
+   "why": "equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-dentelle",
+   "action": "fix",
+   "set": {
+    "options": [
+     "tissu ajouré aux motifs délicats",
+     "fourrure légère, soyeuse et très douce",
+     "étoffe de soie épaisse aux reflets brillants",
+     "laine tricotée très serrée"
+    ],
+    "answers": [
+     "tissu ajouré aux motifs délicats"
+    ]
+   },
+   "why": "equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-fourrer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "faire entrer sans précaution",
+     "ranger avec soin, chaque chose à sa place",
+     "retirer d'un geste vif",
+     "attacher solidement avec des cordes"
+    ],
+    "answers": [
+     "faire entrer sans précaution"
+    ]
+   },
+   "why": "equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-chene",
+   "action": "fix",
+   "set": {
+    "options": [
+     "arbre fruitier des vergers",
+     "grand arbre qui donne des glands",
+     "arbuste épineux qui borde les haies",
+     "arbre résineux aux aiguilles toujours vertes"
+    ],
+    "answers": [
+     "grand arbre qui donne des glands"
+    ]
+   },
+   "why": "equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-semelle",
+   "action": "fix",
+   "set": {
+    "options": [
+     "partie qui couvre le talon",
+     "dessus de la chaussure, au-dessus des orteils",
+     "dessous de la chaussure, qui touche le sol",
+     "bande de cuir qui ferme le soulier sur le pied"
+    ],
+    "answers": [
+     "dessous de la chaussure, qui touche le sol"
+    ]
+   },
+   "why": "equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-sagesse",
+   "action": "fix",
+   "set": {
+    "options": [
+     "vaste savoir acquis par de longues études",
+     "habileté à plaire aux gens puissants",
+     "conduite honnête et réservée, vertu",
+     "coquetterie gracieuse et discrète"
+    ],
+    "answers": [
+     "conduite honnête et réservée, vertu"
+    ]
+   },
+   "why": "equilíbrio de comprimento (posição de tamanho da certa)"
+  },
+  {
+   "id": "v-loisir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "courage ou audace nécessaire pour oser agir",
+     "temps disponible pour faire quelque chose",
+     "envie, désir passager",
+     "droit ou permission officielle d'agir ainsi"
+    ],
+    "answers": [
+     "temps disponible pour faire quelque chose"
+    ]
+   },
+   "why": "equilíbrio de comprimento (posição de tamanho da certa)"
+  }
+ ]
+}

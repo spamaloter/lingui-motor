@@ -1,0 +1,260 @@
+{
+ "changes": [
+  {
+   "id": "v-concierge",
+   "action": "drop",
+   "why": "Básica: qualquer B2 conhece concierge (porteiro)."
+  },
+  {
+   "id": "v-garage",
+   "action": "drop",
+   "why": "Transparente: garagem = lugar onde se guardam veículos; o sentido ferroviário (dépôt de trens) é extensão direta e se adivinha."
+  },
+  {
+   "id": "v-deplier",
+   "action": "drop",
+   "why": "Básica (plier/déplier une carte) e transparente pelo prefixo; certa era também a mais longa."
+  },
+  {
+   "id": "v-benir",
+   "action": "drop",
+   "why": "Básica e transparente (benzer/abençoar; pain bénit, cierge bénit)."
+  },
+  {
+   "id": "v-degouter",
+   "action": "drop",
+   "why": "Contexto único e quase transparente (desgostar-se de); dégoûter/dégoûtant são básicos."
+  },
+  {
+   "id": "v-facteur",
+   "action": "drop",
+   "why": "Básica: facteur = carteiro, vocabulário de B1."
+  },
+  {
+   "id": "v-renier",
+   "action": "drop",
+   "why": "Transparente: renier = renegar, mesmo sentido nas três frases."
+  },
+  {
+   "id": "v-editeur",
+   "action": "drop",
+   "why": "Só restou «éditeur responsable» (Goriot), sentido figurado de jornalismo (gerente responsável), que a definição «celui qui publie des livres» não cobre; e editor é cognato transparente."
+  },
+  {
+   "id": "v-amorcer",
+   "action": "drop",
+   "why": "Contexto único («afin d'amorcer le public») sem pista: distratores coerentes (sonder, rassurer, tromper) também servem, e o sentido «commencer» também cabe."
+  },
+  {
+   "id": "v-acre",
+   "action": "drop",
+   "why": "Transparente: âcre = acre (pungente), mesmo sentido em português culto."
+  },
+  {
+   "id": "v-saillant",
+   "action": "drop",
+   "why": "Transparente: saillant = saliente (pommettes saillantes = maçãs salientes)."
+  },
+  {
+   "id": "v-s-evader",
+   "action": "drop",
+   "why": "Transparente: s'évader = evadir-se (forçat évadé = forçado evadido)."
+  },
+  {
+   "id": "v-desoler",
+   "action": "drop",
+   "why": "Transparente: désoler/désolé = desolar/desolado (afligir, contrariar)."
+  },
+  {
+   "id": "v-rien",
+   "action": "fix",
+   "set": {
+    "topic": "societe"
+   },
+   "why": "Topic: substantivo abstrato de coisa (como bagatelle, compliment), não qualidade."
+  },
+  {
+   "id": "v-bribe",
+   "action": "fix",
+   "set": {
+    "options": [
+     "goût amer qui reste, arrière-goût",
+     "grande quantité, abondance",
+     "petit morceau, fragment",
+     "relent, odeur qui persiste"
+    ],
+    "answers": [
+     "petit morceau, fragment"
+    ]
+   },
+   "why": "«imitation, contrefaçon» também servia em Goriot («leur vend fort cher des contrefaçons de satisfactions»). Topic «qualites» mantido (é o usado para étincelle, surcroît)."
+  },
+  {
+   "id": "v-reglement",
+   "action": "fix",
+   "set": {
+    "options": [
+     "demande écrite adressée à une autorité",
+     "rédaction d'un acte devant notaire",
+     "contestation portée devant un tribunal",
+     "action de conclure une question, de payer un dû"
+    ],
+    "answers": [
+     "action de conclure une question, de payer un dû"
+    ]
+   },
+   "why": "A certa falava em «différend», que nenhuma das frases tem (Germinal: «le règlement de quelque affaire»; Goriot: pensão a receber)."
+  },
+  {
+   "id": "v-soi-disant",
+   "action": "fix",
+   "set": {
+    "options": [
+     "reconnu officiellement par la loi et l'usage",
+     "prétendu, qui ne l'est qu'en apparence",
+     "célèbre, dont on parle beaucoup",
+     "sincère, sans arrière-pensée"
+    ],
+    "answers": [
+     "prétendu, qui ne l'est qu'en apparence"
+    ]
+   },
+   "why": "Três distratores eram antônimos e a certa se destacava; «célèbre» é coerente com «ce soi-disant enfant trouvé» e «soi-disant châteaux». Transparência no limite, mas não é cognato: mantida."
+  },
+  {
+   "id": "v-betement",
+   "action": "fix",
+   "set": {
+    "options": [
+     "à contrecœur, par obligation",
+     "avec beaucoup d'orgueil",
+     "par hasard, sans l'avoir voulu",
+     "simplement, sans chercher plus loin"
+    ],
+    "answers": [
+     "simplement, sans chercher plus loin"
+    ]
+   },
+   "why": "A certa começava por «tout», que está na frase («tout bêtement») e a entregava; «le plus tard possible» também servia na frase. Mantida apesar do contexto único: «tout bêtement» é útil e a frase («je suis heureux») exclui os distratores."
+  },
+  {
+   "id": "v-chouette",
+   "action": "fix",
+   "set": {
+    "options": [
+     "oiseau de proie qui chasse la nuit",
+     "oiseau noir, cousin du corbeau",
+     "rapace qui chasse en plein jour",
+     "petit oiseau chanteur des champs"
+    ],
+    "answers": [
+     "oiseau de proie qui chasse la nuit"
+    ]
+   },
+   "why": "Reequilíbrio de tamanho (a certa passa a ser a mais longa); conteúdo inalterado."
+  },
+  {
+   "id": "v-location",
+   "action": "drop",
+   "why": "Transparente para brasileiro: location = locação (aluguel); o falso amigo é só para quem fala inglês."
+  },
+  {
+   "id": "v-seconder",
+   "action": "drop",
+   "why": "Transparente: seconder = secundar (ajudar, apoiar)."
+  },
+  {
+   "id": "v-condescendance",
+   "action": "drop",
+   "why": "Transparente: condescendência em português culto tem justamente o sentido antigo (complacência, transigência)."
+  },
+  {
+   "id": "v-vitreux",
+   "action": "drop",
+   "why": "Transparente: yeux vitreux = olhos vítreos."
+  },
+  {
+   "id": "v-malicieux",
+   "action": "drop",
+   "why": "Transparente para brasileiro: un malicieux coup d'œil = um olhar malicioso (maroto); o falso amigo é com o inglês."
+  },
+  {
+   "id": "v-mamelle",
+   "action": "drop",
+   "why": "Transparente: mamelle = mama (teta)."
+  },
+  {
+   "id": "v-penetration",
+   "action": "drop",
+   "why": "Transparente: pénétration (d'esprit) = penetração, perspicácia, no português culto."
+  },
+  {
+   "id": "v-ostensiblement",
+   "action": "drop",
+   "why": "Transparente: ostensiblement = ostensivamente."
+  },
+  {
+   "id": "v-bagatelle",
+   "action": "drop",
+   "why": "Transparente: bagatelle = bagatela."
+  },
+  {
+   "id": "v-crapule",
+   "action": "drop",
+   "why": "Transparente: crapule = crápula."
+  },
+  {
+   "id": "v-contestation",
+   "action": "drop",
+   "why": "Transparente: contestation (en cas de contestation) = contestação, litígio."
+  },
+  {
+   "id": "v-apprehender",
+   "action": "fix",
+   "set": {
+    "options": [
+     "saisir par l'esprit, comprendre",
+     "provoquer par maladresse, causer",
+     "craindre par avance, redouter",
+     "souhaiter en secret, appeler de ses vœux"
+    ],
+    "answers": [
+     "craindre par avance, redouter"
+    ]
+   },
+   "why": "«prévoir avec certitude, deviner» também servia («en frissonnant d'horreur et prévoyant une catastrophe»). Novo distrator é a armadilha do português (apreender = captar) e outro sentido real do verbo, excluído por «frissonnant d'horreur»."
+  },
+  {
+   "id": "v-balancier",
+   "action": "fix",
+   "set": {
+    "synonym": ""
+   },
+   "why": "«pendule» como sinônimo confunde: na própria frase «la pendule» é o relógio (n. f.); o pêndulo seria «le pendule»."
+  },
+  {
+   "id": "v-cocu",
+   "action": "fix",
+   "set": {
+    "synonym": "cornard"
+   },
+   "why": "Sinônimo era adjetivo («trompé») para um substantivo; cornard é o equivalente familiar. pos n. m. confere nas três frases."
+  },
+  {
+   "id": "v-natif",
+   "action": "fix",
+   "set": {
+    "options": [
+     "appris au contact des autres",
+     "qu'on a de naissance, inné",
+     "dissimulé sous des dehors aimables",
+     "propre aux gens de la campagne"
+    ],
+    "answers": [
+     "qu'on a de naissance, inné"
+    ]
+   },
+   "why": "Distrator «acquis par une longue pratique» copiava a própria frase («qui avait pour lui une longue pratique»)."
+  }
+ ]
+}

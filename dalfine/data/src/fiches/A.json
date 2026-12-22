@@ -1,0 +1,738 @@
+{
+ "pqp-anteriorite": {
+  "quand": "Le plus-que-parfait exprime une action terminée AVANT une autre action ou un moment déjà passés : c'est « le passé du passé ». « Déjà », « la veille », « plus tôt », « avant » l'annoncent souvent.",
+  "forme": "« avoir » ou « être » à l'imparfait + participe passé : « j'avais fini, tu avais vu, elle était partie, nous avions mangé ». On choisit l'auxiliaire comme au passé composé.",
+  "exemples": [
+   "Quand je suis arrivé au cinéma, mes amis avaient déjà acheté les billets.",
+   "Il portait la cravate que je lui avais offerte.",
+   "Elle a enfin retrouvé la bague qu'elle avait perdue l'été d'avant.",
+   "À peine avait-elle raccroché que le téléphone a sonné de nouveau."
+  ],
+  "pieges": [
+   "Le portugais parlé se contente souvent du pretérito perfeito (“o filme já começou”) ; le français marque l'antériorité : « le film avait déjà commencé ».",
+   "« À peine » en tête de phrase entraîne l'inversion du sujet : « à peine était-elle partie que… ».",
+   "Dans une habitude passée, l'action qui précède chaque fois l'autre est aussi au plus-que-parfait : « quand il avait dîné, il sortait »."
+  ],
+  "voir": "concordance-anteriorite"
+ },
+ "pqp-auxiliaire-etre": {
+  "quand": "Les verbes qui forment leurs temps composés avec « être » le gardent au plus-que-parfait : une petite liste de verbes, surtout de mouvement ou de changement d'état (aller, venir, entrer, sortir, partir, arriver, naître, mourir, tomber, rester…), et tous les verbes pronominaux (se marier, se lever…).",
+  "forme": "« être » à l'imparfait + participe passé accordé avec le sujet : « elle était partie, nous étions nés, ils s'étaient mariés ». Pour un pronominal, le pronom vient devant l'auxiliaire : « je m'étais levée ».",
+  "exemples": [
+   "Quand je l'ai appelée, elle était déjà sortie.",
+   "Mes parents étaient arrivés la veille.",
+   "Nous nous étions perdus dans la forêt avant de retrouver le chemin.",
+   "Elles s'étaient endormies devant la télévision."
+  ],
+  "pieges": [
+   "Le portugais dit toujours “tinha” (“ela tinha saído”) ; en français : « elle était sortie » (mais, avec un complément d'objet, « elle avait sorti la poubelle »).",
+   "N'oubliez pas l'accord avec le sujet : « ils s'étaient rencontrés », « nous étions nées » (sujet féminin).",
+   "Quelques pronominaux ne s'accordent pas (« ils s'étaient parlé »), mais se marier, se rencontrer, se lever s'accordent."
+  ],
+  "voir": "pqp-infinitif-passe"
+ },
+ "pqp-verbe-parole-passe": {
+  "quand": "Quand on rapporte au passé ce que quelqu'un a dit, pensé ou su (« il a dit que », « je croyais que », « je lui ai demandé si »), un fait antérieur à ce verbe se met au plus-que-parfait.",
+  "forme": "Le passé composé de la phrase d'origine devient plus-que-parfait : « Il dit : j'ai menti » → « Il a dit qu'il avait menti ». Question indirecte : « je lui ai demandé s'il avait fini ».",
+  "exemples": [
+   "Il m'a avoué qu'il avait perdu mes clés.",
+   "Je croyais que tu avais déjà réservé l'hôtel.",
+   "Elle m'a demandé si j'avais reçu son message.",
+   "On a appris plus tard qu'il était parti en Australie."
+  ],
+  "pieges": [
+   "À l'oral, on garde souvent le passé composé (« il m'a dit qu'il a fini ») ; à l'écrit soigné, et au DALF, on attend le plus-que-parfait : « qu'il avait fini ».",
+   "Les repères de temps changent : « hier » devient « la veille », « il y a dix ans » devient « dix ans plus tôt » : « il a dit qu'il était passé la veille »."
+  ],
+  "voir": "concordance-anteriorite"
+ },
+ "pqp-negation": {
+  "quand": "Le plus-que-parfait négatif dit qu'une chose n'avait pas (encore) eu lieu avant un moment passé : une expérience jamais vécue, une action pas faite.",
+  "forme": "« ne » + auxiliaire + « pas / jamais / plus / rien » + participe : « je n'avais pas fini », « il n'avait jamais menti », « nous n'étions jamais allés ».",
+  "exemples": [
+   "Avant de venir à Paris, elle n'avait jamais pris le métro.",
+   "Il n'avait rien mangé depuis le matin.",
+   "Nous n'étions pas encore partis quand l'orage a éclaté.",
+   "Je ne l'avais plus revu depuis le lycée."
+  ],
+  "pieges": [
+   "La négation entoure l'auxiliaire, pas le participe : « il n'avait jamais menti », pas « il avait ne jamais menti » ni « il n'avait menti jamais ».",
+   "Exception : « personne », « aucun » et « nulle part » se placent après le participe : « je n'avais vu personne ».",
+   "À l'oral, le « ne » tombe souvent (« j'avais pas fini ») ; à l'écrit, il est obligatoire."
+  ],
+  "voir": "pqp-anteriorite"
+ },
+ "pqp-passe-anterieur": {
+  "quand": "Dans un récit écrit au passé simple (roman, conte, histoire), une action terminée juste avant une autre se met au passé antérieur, surtout après « dès que », « aussitôt que », « lorsque », « quand », « après que ». C'est un temps littéraire, absent de l'oral.",
+  "forme": "Auxiliaire au passé simple + participe passé : « il eut fini, ils eurent mangé, elle fut partie, ils furent arrivés ». Le plus-que-parfait, lui, met l'auxiliaire à l'imparfait : « il avait fini ».",
+  "exemples": [
+   "Dès qu'elle eut refermé la porte, il éclata de rire.",
+   "Lorsqu'ils furent arrivés au sommet, ils admirèrent la vallée.",
+   "Quand le roi eut parlé, la foule se dispersa.",
+   "Aussitôt qu'il eut reçu la lettre, il partit pour Paris."
+  ],
+  "pieges": [
+   "Le passé antérieur va avec le passé simple : « dès qu'elle eut dîné, elle monta se coucher » (pas « elle est montée »). Dans un récit au passé composé, on dit plutôt « après avoir dîné, elle est montée ».",
+   "« il eut » (passé simple, sans accent) n'est pas « qu'il eût » (subjonctif imparfait, avec accent circonflexe)."
+  ],
+  "voir": "pqp-anteriorite"
+ },
+ "pqp-futur-anterieur": {
+  "quand": "Le futur antérieur présente une action qui sera terminée avant une autre action future, surtout après « quand », « lorsque », « dès que », « une fois que ». Dans un récit au passé, il devient conditionnel passé.",
+  "forme": "« avoir » ou « être » au futur + participe passé : « j'aurai fini, tu seras parti(e), nous aurons déménagé ». Vu du passé : « aurait / serait » + participe : « elle a promis qu'elle aurait fini ».",
+  "exemples": [
+   "Appelle-moi dès que tu seras arrivée.",
+   "Quand j'aurai économisé assez, je m'achèterai une voiture.",
+   "D'ici juin, ils auront terminé les travaux.",
+   "Il m'a assuré qu'à midi il aurait tout rangé."
+  ],
+  "pieges": [
+   "Le portugais dit “quando você terminar” ; en français, après « quand » ou « dès que » tourné vers l'avenir, ni présent ni passé composé : « je t'appellerai dès que j'aurai atterri ».",
+   "Après un verbe principal au passé, l'écrit met le conditionnel passé : « elle a dit qu'elle aurait fini ». Le futur antérieur (« qu'elle aura fini ») s'entend à l'oral quand le moment est encore à venir."
+  ],
+  "voir": "concordance-futur-anterieur-passe"
+ },
+ "pqp-futur-anterieur-supposition": {
+  "quand": "Le futur antérieur sert aussi à faire une supposition sur un fait déjà passé, comme « sans doute » ou le portugais “deve ter”. Rien de futur : on imagine l'explication la plus probable.",
+  "forme": "Même forme que le futur antérieur : « il se sera trompé de rue » = il s'est probablement trompé ; « elle aura oublié » = elle a sans doute oublié.",
+  "exemples": [
+   "Elle ne répond pas : elle se sera endormie.",
+   "Le colis n'est pas arrivé ; il se sera perdu en route.",
+   "Il est en retard ? Il aura encore manqué le bus.",
+   "Tu auras mal compris ce que je disais."
+  ],
+  "pieges": [
+   "Le portugais dit “deve ter perdido” ; le français, « il aura perdu » ou « il a dû perdre ».",
+   "Ne confondez pas avec le plus-que-parfait (« il avait perdu »), qui affirme un fait antérieur sans rien supposer.",
+   "Avec un pronom COD placé devant, le participe s'accorde : « ta lettre, je l'aurai égarée »."
+  ],
+  "voir": "pqp-futur-anterieur"
+ },
+ "pqp-infinitif-passe": {
+  "quand": "Après la préposition « après », on emploie l'infinitif passé, pas l'infinitif simple : l'action est terminée avant l'autre. Le sujet des deux actions est le même.",
+  "forme": "« après » + « avoir » ou « être » + participe passé : « après avoir dîné », « après être sortie », « après s'être reposés ». Avec « être », le participe s'accorde avec le sujet.",
+  "exemples": [
+   "Après avoir lu la lettre, elle a souri.",
+   "Après être sortis du cinéma, nous sommes allés dîner.",
+   "Après s'être reposée, elle a repris la route.",
+   "Il s'est excusé après avoir compris son erreur."
+  ],
+  "pieges": [
+   "Le portugais dit “depois de sair” ; en français, « après sortir » est fautif : « après être sorti(e) » (seuls « après manger », « après boire » se disent, familièrement).",
+   "Les verbes qui prennent « être » le gardent : « après être partie », jamais « après avoir parti ».",
+   "Pour un pronominal, le pronom réfléchi change avec le sujet : « après nous être levés », « après t'être trompé »."
+  ],
+  "voir": "pqp-auxiliaire-etre"
+ },
+ "yen-lieu": {
+  "quand": "« y » remplace un lieu où l'on est ou où l'on va (à Paris, en France, chez moi, dans la cuisine). « en » remplace un lieu d'où l'on vient (de Rome, du bureau).",
+  "forme": "Le pronom se place devant le verbe : « j'y vais », « nous y habitons », « il en revient », « j'en sors ».",
+  "exemples": [
+   "Tu es déjà allée au Portugal ? — Oui, j'y suis allée l'an dernier.",
+   "Elle est encore au bureau ? — Non, elle en est sortie à six heures.",
+   "Ce restaurant est bon, on y mange bien.",
+   "Tu viens du marché ? — Oui, j'en viens."
+  ],
+  "pieges": [
+   "En portugais, on omet souvent le lieu (“vou amanhã”). En français, « aller » demande un complément : « j'y vais demain », pas « je vais demain ».",
+   "Devant « irai, irais », la règle traditionnelle supprime « y » pour éviter « i-i » (« Tu vas à Lyon ? — Oui, j'irai demain ») ; « j'y irai » est pourtant très courant."
+  ],
+  "voir": "yen-y-a-chose"
+ },
+ "yen-en-quantite": {
+  "quand": "« en » reprend un nom introduit par un partitif (du, de la, des), un nombre (deux, trois) ou une expression de quantité (beaucoup de, un peu de, assez de). Il veut dire à peu près « de cela ».",
+  "forme": "« en » devant le verbe ; le nombre ou la quantité reste après : « j'en veux », « j'en ai trois », « j'en ai assez », « il y en avait ». À la négation : « je n'en veux pas ».",
+  "exemples": [
+   "Tu bois du thé ? — Oui, j'en bois tous les matins.",
+   "Combien de cousins as-tu ? — J'en ai sept.",
+   "Il reste des places ? — Non, il n'y en a plus.",
+   "Du fromage ? Prends-en un morceau."
+  ],
+  "pieges": [
+   "Le portugais dit “quero dois” ; en français, « je veux deux » est incomplet : « j'en veux deux ».",
+   "Pas de « de » après la quantité : « j'en veux un peu », pas « j'en veux un peu de ».",
+   "Pour une chose précise (le, la, les), pas de « en » : « ce livre, je l'ai lu » ; mais « des livres, j'en ai lu »."
+  ],
+  "voir": "yen-en-de-chose"
+ },
+ "yen-y-a-chose": {
+  "quand": "« y » remplace « à + chose » (ou « à + idée ») après un verbe construit avec « à » : penser à, tenir à, croire à, s'attendre à, répondre à, renoncer à, s'habituer à.",
+  "forme": "« y » devant le verbe conjugué, l'auxiliaire ou l'infinitif : « j'y réfléchis », « je m'y suis faite », « il veut y participer ». Négation : « je n'y tiens pas ». Impératif négatif : « n'y touche pas ».",
+  "exemples": [
+   "Ton cadeau ? J'y réfléchis encore.",
+   "Cette réunion, tu y as participé ?",
+   "Les nouvelles règles ? On s'y fera.",
+   "Ce concours, elle y songe depuis des mois."
+  ],
+  "pieges": [
+   "C'est la préposition française qui compte : “pensar em”, mais « penser à » → on reprend par « y », jamais par « en ». « Qu'en penses-tu ? » est autre chose : « penser de » = avoir une opinion.",
+   "Pour une personne, pas de « y » : « je pense à elle », « je lui ai répondu »."
+  ],
+  "voir": "yen-personne"
+ },
+ "yen-en-de-chose": {
+  "quand": "« en » remplace « de + chose » (ou « de + idée ») après un verbe construit avec « de » : parler de, se souvenir de, avoir besoin de, s'occuper de, se méfier de, avoir envie de.",
+  "forme": "« en » devant le verbe ou l'auxiliaire : « j'en ai peur », « elle en a rêvé ». Avec un pronominal, « en » vient après le pronom réfléchi : « nous nous en servons », « elle s'en est plainte ».",
+  "exemples": [
+   "Ton accident ? Personne ne m'en a parlé.",
+   "Des vacances ? Oh oui, j'en ai très envie.",
+   "Les critiques ? Il s'en moque complètement.",
+   "Ce projet, je m'en charge."
+  ],
+  "pieges": [
+   "C'est la préposition du verbe qui décide : « se souvenir de » → « en » ; « penser à » → « y ».",
+   "« Se rappeler » se construit sans « de » : « je me le rappelle », mais « je m'en souviens ».",
+   "Pour une personne, on préfère « de » + pronom : « je me souviens de lui »."
+  ],
+  "voir": "yen-y-a-chose"
+ },
+ "yen-personne": {
+  "quand": "« y » et « en » reprennent surtout des choses. Pour une personne, on emploie d'habitude « lui / leur » (pour « à + personne ») ou « de + pronom tonique » (pour « de + personne »).",
+  "forme": "« à + personne » → « lui, leur » devant le verbe : « je lui ai écrit » (lui = à lui ou à elle). Avec penser à, tenir à, s'habituer à : « à + pronom » (« je pense à elle »). « de + personne » → « de lui, d'elle, d'eux » : « je me souviens d'eux ».",
+  "exemples": [
+   "Tu as écrit à tes grands-parents ? — Oui, je leur ai écrit hier.",
+   "Ton ancien prof ? Je me souviens très bien de lui.",
+   "Mes enfants, je tiens énormément à eux.",
+   "Ses voisins ? Il se méfie d'eux."
+  ],
+  "pieges": [
+   "« J'en ai besoin » renvoie à une chose ; pour une personne, la forme soignée est « de + pronom » (« en » s'entend à l'oral).",
+   "« Y » est pour une chose : « ton message ? j'y ai répondu » ; « ton frère ? je lui ai écrit ».",
+   "Exception : la quantité. « en » reprend aussi des personnes : « des cousins ? j'en ai cinq »."
+  ],
+  "voir": "yen-y-a-chose"
+ },
+ "yen-imperatif": {
+  "quand": "À l'impératif affirmatif (ordre, conseil), « y » et « en » se placent après le verbe, avec un trait d'union. Les impératifs en -e (verbes en -er, ouvrir, offrir…) et « va » prennent alors un -s à la 2e personne du singulier.",
+  "forme": "« Va ! » → « vas-y ! » ; « Mange des fruits ! » → « manges-en ! ». Le -s se prononce [z] : « va-zi ». Avec un autre pronom : « donne-m'en », « parle-lui-en ».",
+  "exemples": [
+   "Tu hésites encore ? Vas-y, lance-toi !",
+   "Des cerises ? Goûtes-en une !",
+   "Ce problème ? Penses-y avant de répondre.",
+   "Nous avons du temps : profitons-en."
+  ],
+  "pieges": [
+   "Sans pronom, on écrit « va », « mange » ; avec « y » ou « en » derrière, « vas-y », « manges-en » (pas « va-y »).",
+   "À l'impératif négatif, on revient à l'ordre normal, sans -s : « n'y va pas », « n'en mange plus ».",
+   "Dans « va-t'en » (s'en aller), « t' » est le pronom « te », pas une lettre de liaison."
+  ],
+  "voir": "yen-place"
+ },
+ "yen-place": {
+  "quand": "« y » et « en » se placent devant le verbe dont ils sont le complément : devant le verbe conjugué (temps simples), devant l'auxiliaire (temps composés), devant l'infinitif (verbe + infinitif).",
+  "forme": "« j'en bois peu » ; « j'y suis allée » ; « tu peux en prendre », « elle doit y penser ». Avec un autre pronom, ils viennent en dernier : « je lui en ai parlé », « il m'y a emmenée ».",
+  "exemples": [
+   "Le musée ? Nous voulons y retourner cet été.",
+   "Du vin ? Je n'en ai jamais bu autant.",
+   "Elle s'en est rendu compte trop tard.",
+   "Ce dossier, je vais m'en occuper demain."
+  ],
+  "pieges": [
+   "Le portugais place le pronom plus librement ; en français : « je veux y retourner », pas « j'y veux retourner » ; « j'en bois peu », pas « je bois en peu ».",
+   "Avec un pronominal au passé composé, « en » se met entre le pronom et l'auxiliaire : « elle s'en est souvenue », pas « elle s'est en souvenue »."
+  ],
+  "voir": "yen-imperatif"
+ },
+ "yen-expressions-figees": {
+  "quand": "Dans certaines expressions, « en » ou « y » ne remplacent rien : ils font partie de l'expression et en changent le sens. Apprenez-les comme des mots entiers.",
+  "forme": "Avec « en » : « s'en aller » (partir), « en vouloir à qqn » (lui garder rancune), « s'en sortir » (surmonter une difficulté), « en avoir assez » (être lassé), « ne pas en revenir » (être stupéfait). Avec « y » : « s'y prendre » (procéder), « s'y connaître » (être compétent).",
+  "exemples": [
+   "Ne m'en veux pas, je ne l'ai pas fait exprès.",
+   "Avec ce budget, on ne s'en sortira jamais.",
+   "Elle s'y connaît en vins.",
+   "Il s'y est mal pris et tout a raté."
+  ],
+  "pieges": [
+   "« en » reste même quand le complément est dit : « j'en ai assez de ce bruit » est correct, ce n'est pas une répétition fautive.",
+   "Aux temps composés, « en » ou « y » va devant l'auxiliaire : « ils s'y sont bien pris », « elle s'en est allée »."
+  ],
+  "voir": "yen-place"
+ },
+ "pci-decor-description": {
+  "quand": "L'imparfait peint le décor d'une histoire passée : le temps qu'il faisait, l'heure, le lieu, l'âge, l'apparence, les sentiments, les états. Ce sont des situations qui duraient, sans début ni fin précis. Les événements qui font avancer l'histoire sont au passé composé.",
+  "forme": "Radical du « nous » au présent + « -ais, -ais, -ait, -ions, -iez, -aient » : « nous parlons » → « je parlais » ; « nous finissons » → « je finissais ». Seule exception : « être » → « j'étais ».",
+  "exemples": [
+   "Il était minuit et la rue était déserte quand j'ai entendu des pas.",
+   "Quand elle était étudiante, elle habitait à Toulouse.",
+   "Le ciel était gris et il faisait un froid terrible.",
+   "Comme j'avais faim, j'ai acheté un sandwich."
+  ],
+  "pieges": [
+   "Repère utile : en général, l'imparfait correspond à l'imperfeito (“era criança”, “fazia frio”) et le passé composé au pretérito perfeito (“saí”).",
+   "Une période de la vie est du décor : « quand j'étais jeune », pas « quand j'ai été jeune ».",
+   "L'âge et la météo d'arrière-plan sont presque toujours à l'imparfait : « il avait trente ans », « il neigeait »."
+  ],
+  "voir": "pci-action-interrompue"
+ },
+ "pci-action-interrompue": {
+  "quand": "Quand une action était en cours et qu'un événement survient, l'action en cours (l'arrière-plan) est à l'imparfait ; l'événement qui l'interrompt est au passé composé.",
+  "forme": "Schéma : imparfait + « quand » + passé composé : « je dormais quand le réveil a sonné ». Ou : « pendant que je cuisinais, quelqu'un a sonné ». « Soudain », « tout à coup » annoncent le passé composé.",
+  "exemples": [
+   "Je prenais ma douche quand on a coupé l'eau.",
+   "Nous dînions tranquillement quand les voisins ont commencé à crier.",
+   "Il traversait la rue quand une voiture l'a frôlé.",
+   "Elle travaillait à Londres quand elle a rencontré son mari."
+  ],
+  "pieges": [
+   "L'imparfait correspond ici à “estava + gerúndio” : “eu estava lendo” → « je lisais » (ou « j'étais en train de lire »).",
+   "Ne mettez pas l'événement soudain à l'imparfait : « soudain, le chien a aboyé », pas « aboyait ».",
+   "Ce n'est pas la longueur qui compte mais le rôle : une arrivée précise (« quand le train est arrivé ») est un événement, même si elle prend un peu de temps."
+  ],
+  "voir": "pci-decor-description"
+ },
+ "pci-evenement-ponctuel": {
+  "quand": "Le passé composé raconte un événement terminé, qui s'est produit à un moment précis : une action unique qui fait avancer l'histoire. « Soudain », « tout à coup », « hier soir », « ce matin » l'accompagnent souvent.",
+  "forme": "« avoir » ou « être » au présent + participe passé : « j'ai entendu », « elle est partie », « je me suis couchée ». Avec « être », accord avec le sujet.",
+  "exemples": [
+   "Ce matin, j'ai raté mon bus.",
+   "Tout à coup, la porte s'est ouverte.",
+   "Hier, nous avons reçu une lettre de la mairie.",
+   "Le téléphone a sonné à minuit."
+  ],
+  "pieges": [
+   "Une action unique et datée (« hier soir ») est au passé composé, même à côté d'un imparfait : « j'avais faim, alors j'ai commandé une pizza ».",
+   "Le passé composé correspond au pretérito perfeito simples (“ouvi um barulho”), pas au “pretérito perfeito composto” (“tenho ouvido”), qui exprime une répétition jusqu'à maintenant."
+  ],
+  "voir": "pci-action-interrompue"
+ },
+ "pci-habitude": {
+  "quand": "L'imparfait exprime une habitude passée : ce qu'on faisait régulièrement, sans compter les fois. « Avant », « d'habitude », « tous les soirs », « chaque été », « souvent » l'annoncent.",
+  "forme": "Imparfait : « je fumais », « il prenait le bus ». Une exception à l'habitude (« mais ce jour-là… ») passe au passé composé.",
+  "exemples": [
+   "Quand j'étais au lycée, je me levais à six heures.",
+   "Le dimanche, nous allions chez mes grands-parents.",
+   "Avant, elle courait tous les matins ; maintenant, elle nage.",
+   "D'habitude, il rentrait à pied, mais ce soir-là, il a appelé un taxi."
+  ],
+  "pieges": [
+   "Deux actions habituelles en même temps sont toutes les deux à l'imparfait : « pendant qu'elle cuisinait, il lisait ».",
+   "Le portugais dit souvent “costumava fazer” ; en français, l'imparfait suffit : « je faisais » (« j'avais l'habitude de faire » existe aussi).",
+   "Dès qu'on compte les fois ou qu'on borne la durée (« trois fois », « pendant cinq ans »), on passe au passé composé."
+  ],
+  "voir": "pci-duree-bornee"
+ },
+ "pci-duree-bornee": {
+  "quand": "Même si une action a duré, on met le passé composé quand sa durée est limitée et précise (« trois ans », « de 2010 à 2015 ») ou qu'on compte les fois (« cinq fois ») : l'action est vue comme un bloc terminé.",
+  "forme": "Passé composé + durée ou nombre : « il a travaillé deux ans à Rome », « j'ai attendu une heure », « je l'ai vu trois fois ». À l'écrit soutenu, le passé simple est aussi possible : « la crise dura dix ans ».",
+  "exemples": [
+   "Elle a travaillé dix ans dans cette entreprise, puis elle a démissionné.",
+   "Nous avons marché pendant quatre heures.",
+   "J'ai relu ce chapitre trois fois.",
+   "Le spectacle a duré deux heures."
+  ],
+  "pieges": [
+   "Ne vous fiez pas à la durée : « il a neigé toute la nuit » (bloc fini) est au passé composé, alors que « il neigeait » décrit le décor.",
+   "« Depuis » va en général avec l'imparfait (« j'habitais là depuis cinq ans ») ; une durée fermée, avec le passé composé (« j'y ai habité cinq ans »)."
+  ],
+  "voir": "pci-habitude"
+ },
+ "pci-changement-sens": {
+  "quand": "Avec savoir, connaître, pouvoir, devoir et vouloir, l'imparfait décrit un état (ce que je savais, ce que je voulais) ; le passé composé, un événement (le moment où j'ai appris, où j'ai réussi). Le sens change.",
+  "forme": "« je savais » = j'étais au courant / « j'ai su » = je l'ai appris. « je connaissais » = je le connaissais déjà / « j'ai connu » = j'ai fait sa connaissance. « je pouvais » = j'en étais capable / « j'ai pu » = j'ai réussi. « je devais » = c'était prévu / « j'ai dû » = j'ai été obligé. « je voulais » = j'en avais l'intention / « j'ai voulu » = j'ai essayé, décidé.",
+  "exemples": [
+   "Je savais qu'il mentait, mais je n'ai rien dit.",
+   "Je l'ai su par sa sœur.",
+   "Elle devait venir, mais elle a eu un empêchement.",
+   "Malgré la grève, nous avons pu rentrer."
+  ],
+  "pieges": [
+   "Le jeu est le plus souvent le même qu'en portugais (“sabia / soube”, “conhecia / conheci”, “podia / pude”).",
+   "« Je devais partir » ne dit pas si on est parti (souvent, non) ; « j'ai dû partir » dit qu'on est parti."
+  ],
+  "voir": "pci-valeurs-modales"
+ },
+ "pci-valeurs-modales": {
+  "quand": "L'imparfait ne parle pas toujours du passé. Il sert aussi (1) à adoucir une demande présente, par politesse ; (2) après « un peu plus, et… », à dire qu'une chose a failli arriver mais n'est pas arrivée.",
+  "forme": "Politesse : « je voulais / je venais + infinitif » au lieu de « je veux / je viens ». Événement évité : « un peu plus, et + imparfait » = « … aurait + participe » : « un peu plus, et je tombais » = j'ai failli tomber.",
+  "exemples": [
+   "Je venais vous parler de mon dossier.",
+   "Pardon, je cherchais la gare.",
+   "Une seconde de plus, et il ratait son avion.",
+   "Sans ce coup de frein, il renversait le cycliste."
+  ],
+  "pieges": [
+   "Le portugais a la même politesse (“eu queria pedir…”) : « je voulais » fonctionne pareil ; « j'ai voulu » parlerait d'une volonté passée.",
+   "Dans « un peu plus, et la voiture glissait dans le fossé », elle n'a pas glissé : « a glissé » dirait le contraire."
+  ],
+  "voir": "pci-changement-sens"
+ },
+ "pci-depuis-venir-de": {
+  "quand": "Au passé, « depuis » (action commencée avant et qui durait encore au moment passé) et « venir de » (action terminée juste avant ce moment) demandent l'imparfait.",
+  "forme": "Imparfait + « depuis » : « elle dormait depuis une heure quand j'ai appelé ». « venir » à l'imparfait + « de » + infinitif : « je venais de rentrer » (= “eu tinha acabado de chegar”).",
+  "exemples": [
+   "Elle vivait à Lisbonne depuis dix ans quand elle a décidé de rentrer.",
+   "Je venais de m'endormir quand le chien a aboyé.",
+   "On se connaissait depuis l'enfance.",
+   "Le film venait de commencer quand nous sommes entrés."
+  ],
+  "pieges": [
+   "Quand l'action dure encore, pas de plus-que-parfait : « je travaillais là depuis un an », pas « j'avais travaillé là depuis un an ».",
+   "Exceptions : à la forme négative (« je ne l'avais pas vu depuis des années ») et avec une action ponctuelle dont le résultat dure (« il était parti depuis une heure »), le plus-que-parfait est normal.",
+   "Dans ce sens, « venir de » ne se met pas au passé composé : « il venait de sortir », pas « il est venu de sortir »."
+  ],
+  "voir": "concordance-simultaneite"
+ },
+ "gerondif-emploi": {
+  "quand": "Le gérondif (« en » + participe présent) relie une action secondaire à l'action principale, faite par le même sujet. Il peut dire : en même temps (« en marchant »), la manière (« en riant »), le moyen (« en économisant »), la condition (« en cherchant bien » = si tu cherches bien).",
+  "forme": "« en » + radical du « nous » au présent + « -ant » : « nous buvons » → « en buvant » ; « nous choisissons » → « en choisissant ». Trois irréguliers : « en étant », « en ayant », « en sachant ».",
+  "exemples": [
+   "Elle chante en faisant la vaisselle.",
+   "En prenant le métro, tu gagneras du temps.",
+   "Il a appris l'anglais en regardant des séries.",
+   "Je me suis coupé en épluchant les pommes."
+  ],
+  "pieges": [
+   "Le portugais dit “estudando” sans préposition ; en français, il faut « en » : « en étudiant ».",
+   "Le gérondif est invariable : « elles sont sorties en riant »."
+  ],
+  "voir": "gerondif-participe-sans-en"
+ },
+ "gerondif-orthographe": {
+  "quand": "Le participe présent (et donc le gérondif) des verbes en -ger et -cer change un peu d'orthographe, pour garder le même son qu'à l'infinitif.",
+  "forme": "-ger → « -geant » (le e garde le son « j ») : « manger → mangeant », « nager → nageant ». -cer → « -çant » (la cédille garde le son « s ») : « commencer → commençant », « lancer → lançant ».",
+  "exemples": [
+   "En voyageant, on découvre d'autres cultures.",
+   "Il s'est fait mal en plongeant dans la piscine.",
+   "En avançant lentement, ils ont atteint le sommet.",
+   "Il a répondu en grimaçant."
+  ],
+  "pieges": [
+   "« mangant » se lirait avec un g dur, comme dans « gant » : écrivez « en mangeant ».",
+   "C'est la même règle qu'à l'imparfait : « nous mangeons, je mangeais, en mangeant » ; « nous commençons, je commençais, en commençant »."
+  ],
+  "voir": "gerondif-adjectif-ent"
+ },
+ "gerondif-pronominal": {
+  "quand": "Un verbe pronominal (se lever, s'exercer) garde son pronom au gérondif. Ce pronom change selon la personne du sujet principal.",
+  "forme": "« en » + pronom + participe présent : « en me levant, en te levant, en se levant, en nous levant, en vous levant ». Les règles -ger / -cer s'appliquent : « en s'avançant », « en se changeant ».",
+  "exemples": [
+   "Je me suis cogné la tête en me penchant.",
+   "Nous avons beaucoup ri en nous rappelant cette soirée.",
+   "Tu vas te fatiguer en te couchant si tard.",
+   "Ils ont progressé en s'entraînant tous les jours."
+  ],
+  "pieges": [
+   "Le pronom change avec le sujet : « je… en me levant », pas « je… en se levant ».",
+   "Le portugais met le pronom après (“levantando-se”) ; en français, il reste entre « en » et le participe : « en se levant »."
+  ],
+  "voir": "gerondif-emploi"
+ },
+ "gerondif-meme-sujet": {
+  "quand": "Le gérondif renvoie au sujet du verbe principal. Si l'action secondaire a un autre sujet, pas de gérondif : on utilise « quand », « comme »… ou une proposition participiale (un sujet propre + participe présent, sans « en »). Seuls quelques proverbes échappent à la règle (« l'appétit vient en mangeant »).",
+  "forme": "Même sujet : « En sortant, j'ai vu l'orage arriver » (c'est moi qui sors). Sujet différent : « Quand je suis sorti, l'orage a éclaté » ou « Le bus étant en panne, nous sommes rentrés à pied ».",
+  "exemples": [
+   "En arrivant à la gare, j'ai vu que le train était parti.",
+   "Comme j'arrivais à la gare, le train est parti.",
+   "La nuit tombant, les promeneurs sont rentrés.",
+   "Le directeur étant absent, la réunion a été reportée."
+  ],
+  "pieges": [
+   "« En ouvrant la porte, le chat s'est échappé » voudrait dire que le chat ouvrait la porte.",
+   "Formule de lettre fautive selon la norme : « En espérant une réponse rapide, veuillez agréer… » (c'est moi qui espère, mais le sujet de « veuillez » est vous). Dites : « En espérant une réponse rapide, je vous prie d'agréer… »."
+  ],
+  "voir": "gerondif-participe-sans-en"
+ },
+ "gerondif-tout-en": {
+  "quand": "« Tout en » + participe présent insiste sur le fait que deux actions se font en même temps ; souvent, il marque aussi une opposition (= bien que, même si, mais). Le sujet est celui du verbe principal.",
+  "forme": "« tout en » + participe présent : « tout en marchant », « tout en ayant peur ». N'oubliez pas « en » : « tout ayant » est impossible.",
+  "exemples": [
+   "Tout en reconnaissant ses qualités, je ne voterai pas pour lui.",
+   "Il mange tout en lisant son journal.",
+   "Tout en sachant que c'était risqué, elle a accepté.",
+   "Tout en restant poli, il a refusé fermement."
+  ],
+  "pieges": [
+   "« tout » est ici invariable : « elles riaient tout en pleurant », pas « toutes en pleurant ».",
+   "Le portugais dirait “mesmo sendo jovem” ; en français : « tout en étant jeune » (ou « bien qu'il soit jeune »)."
+  ],
+  "voir": "gerondif-emploi"
+ },
+ "gerondif-participe-sans-en": {
+  "quand": "Le participe présent sans « en » s'emploie surtout à l'écrit. Il peut (1) donner une cause, souvent en début de phrase : « Étant fatigué, il est rentré tôt » ; (2) remplacer une relative avec « qui » : « un homme tenant un parapluie » = qui tenait un parapluie.",
+  "forme": "Même forme que dans le gérondif, mais sans « en » : « tenant, voulant », et les irréguliers « étant, ayant, sachant ». Il est invariable.",
+  "exemples": [
+   "Ne connaissant personne, il est resté dans un coin.",
+   "Les candidats parlant deux langues seront favorisés.",
+   "Voulant bien faire, elle a tout compliqué.",
+   "On cherche un employé sachant conduire."
+  ],
+  "pieges": [
+   "Avec le sens de « qui », pas de « en » : « les clients ayant une réservation », pas « en ayant ».",
+   "Le participe présent ne s'accorde pas : « des femmes tenant un parapluie ». L'adjectif, lui, s'accorde : « des couleurs brillantes »."
+  ],
+  "voir": "gerondif-participe-compose"
+ },
+ "gerondif-participe-compose": {
+  "quand": "Pour une action terminée avant l'action principale (souvent avec une idée de cause), on emploie le participe composé, surtout à l'écrit, avec le même sujet que le verbe principal.",
+  "forme": "« ayant » + participe passé (verbes avec avoir) : « ayant vu, ayant oublié ». « étant » + participe accordé (verbes avec être) : « étant sortis, étant descendue ». Avec « être », on peut aussi garder le participe seul : « Descendue trop vite, elle… ».",
+  "exemples": [
+   "Ayant raté le dernier métro, nous sommes rentrés à pied.",
+   "Étant arrivée en avance, elle a pris un café.",
+   "N'ayant rien compris, il a demandé de répéter.",
+   "Arrivés trop tard, ils ont trouvé porte close."
+  ],
+  "pieges": [
+   "Pas d'infinitif passé seul en tête : « Ayant vu le film, elle… » ou « Après avoir vu le film, elle… », jamais « Avoir vu le film, elle… ».",
+   "Le portugais “tendo terminado” se construit pareil : « ayant terminé »."
+  ],
+  "voir": "pqp-infinitif-passe"
+ },
+ "gerondif-adjectif-cant-gant": {
+  "quand": "Certains mots en -ant existent en deux versions : le participe présent (forme du verbe, qui exprime une action) et l'adjectif verbal (qui décrit une qualité). Pour quelques verbes, les deux ne s'écrivent pas pareil.",
+  "forme": "Participe présent = radical du verbe, invariable : « fatiguant, convainquant, provoquant, suffoquant, intriguant, vaquant ». Adjectif en « -gant / -cant », accordé : « fatigant(e)(s), convaincant, provocant, suffocant, intrigant, vacant ».",
+  "exemples": [
+   "Ces longs trajets en car sont fatigants.",
+   "Fatiguant tout le monde avec ses histoires, il a fini seul.",
+   "Elle a présenté des preuves convaincantes.",
+   "Provoquant ses adversaires, il cherchait la bagarre."
+  ],
+  "pieges": [
+   "Le test : avec un complément d'objet (« fatiguant ses collègues ») ou si l'on peut ajouter « en » devant, c'est le participe, écrit comme le verbe. S'il décrit un nom et se met au féminin (« une tenue provocante »), c'est l'adjectif.",
+   "L'adjectif s'accorde, le participe non : « des propos provocants » / « des propos provoquant la colère »."
+  ],
+  "voir": "gerondif-adjectif-ent"
+ },
+ "gerondif-adjectif-ent": {
+  "quand": "Quelques adjectifs se terminent en « -ent », alors que le participe présent du même verbe se termine en « -ant ». L'adjectif décrit quelqu'un ou quelque chose ; le participe exprime une action, souvent suivie d'un complément.",
+  "forme": "Adjectif en -ent / participe en -ant : « négligent / négligeant », « précédent / précédant », « excellent / excellant », « différent / différant », « influent / influant ».",
+  "exemples": [
+   "C'est une élève négligente.",
+   "Négligeant ses amis, il s'est retrouvé seul.",
+   "Ils ont des avis très différents.",
+   "Les deux témoins, différant sur l'heure, ont semé le doute."
+  ],
+  "pieges": [
+   "Ne mettez pas « -ant » sur l'adjectif : « des résultats excellents », « un employé négligent ».",
+   "Le participe garde la règle des verbes en -ger : « négligeant » (avec e), alors que l'adjectif est « négligent »."
+  ],
+  "voir": "gerondif-adjectif-cant-gant"
+ },
+ "concordance-futur-dans-passe": {
+  "quand": "Quand le verbe principal est au passé (il a dit, je savais, il espérait…), une action encore à venir à ce moment-là se met au conditionnel présent. On l'appelle le « futur dans le passé » : il n'y a ici aucune idée d'hypothèse.",
+  "forme": "Futur → conditionnel présent : « Il dit qu'il viendra » → « Il a dit qu'il viendrait ». Formation : radical du futur + terminaisons de l'imparfait : « je finirais, il pleuvrait, nous viendrions ».",
+  "exemples": [
+   "Elle m'a assuré qu'elle rembourserait sa dette.",
+   "Je ne pensais pas qu'il ferait si chaud.",
+   "On m'avait dit que le magasin ouvrirait à neuf heures.",
+   "Il se demandait ce qu'il deviendrait."
+  ],
+  "pieges": [
+   "Le portugais fait pareil (“disse que viria”). On entend parfois le futur (« il a dit qu'il viendra ») quand l'action est encore future aujourd'hui ; le conditionnel reste la forme sûre.",
+   "Le conditionnel est permis après le « si » d'une question indirecte (« je me demandais s'il viendrait »), jamais après le « si » d'hypothèse."
+  ],
+  "voir": "concordance-si-hypothese"
+ },
+ "concordance-futur-anterieur-passe": {
+  "quand": "Dans un récit au passé, une action qui devait être terminée avant un moment encore à venir passe du futur antérieur au conditionnel passé.",
+  "forme": "Futur antérieur → conditionnel passé : « Il dit qu'il aura terminé lundi » → « Il a dit qu'il aurait terminé lundi ». Forme : « aurait / serait » + participe passé.",
+  "exemples": [
+   "Il m'a promis qu'il aurait réparé la voiture avant le week-end.",
+   "Je pensais qu'à notre retour, ils seraient déjà partis.",
+   "Elle espérait qu'en juin elle aurait trouvé un emploi.",
+   "On nous avait annoncé que les travaux seraient terminés à la rentrée."
+  ],
+  "pieges": [
+   "À l'écrit, ne gardez pas le futur antérieur après un verbe principal au passé : « il a dit qu'il aurait terminé ». (À l'oral, « qu'il aura terminé » s'entend si le moment est encore à venir.)",
+   "Ne confondez pas avec le plus-que-parfait (« avait fini »), qui parle d'une action déjà faite au moment passé, pas encore à venir.",
+   "Ce conditionnel passé n'est pas une hypothèse : il n'appelle aucun « si »."
+  ],
+  "voir": "pqp-futur-anterieur"
+ },
+ "concordance-simultaneite": {
+  "quand": "Quand le verbe principal est au passé, une situation qui existait au même moment se met à l'imparfait : c'est ce que devient le présent de la phrase d'origine (« je suis fatigué » → « il a dit qu'il était fatigué »).",
+  "forme": "Présent → imparfait : « Je sais qu'il est avocat » → « Je savais qu'il était avocat ». Avec « depuis », l'imparfait prolonge l'action : « elle m'a dit qu'elle travaillait là depuis un an ».",
+  "exemples": [
+   "Elle m'a dit qu'elle avait froid.",
+   "Je croyais que tu travaillais ce soir.",
+   "Il ignorait que nous étions voisins.",
+   "Ils ont expliqué qu'ils cherchaient un appartement."
+  ],
+  "pieges": [
+   "« Savoir » et « dire » demandent l'indicatif, même à la négation : « je ne savais pas qu'il était marié » (alors que « je ne crois pas que » prend souvent le subjonctif).",
+   "Si la situation est encore vraie aujourd'hui, l'oral garde parfois le présent (« il m'a dit qu'il habite à Lyon ») ; l'imparfait reste la règle sûre."
+  ],
+  "voir": "concordance-anteriorite"
+ },
+ "concordance-anteriorite": {
+  "quand": "Quand le verbe principal est au passé, un fait qui s'était produit AVANT lui se met au plus-que-parfait. C'est ce que devient le passé composé de la phrase d'origine.",
+  "forme": "Passé composé → plus-que-parfait : « Il dit : j'ai lu ce livre » → « Il a dit qu'il avait lu ce livre ». Avec « être », accord : « elle pensait que son fils était rentré ».",
+  "exemples": [
+   "Elle a découvert que son voisin avait gagné au loto.",
+   "Je ne savais pas que tu avais déménagé.",
+   "Il m'a confié qu'il était déjà venu ici enfant.",
+   "Nous avons compris qu'on nous avait menti."
+  ],
+  "pieges": [
+   "Ne laissez pas le passé composé après un verbe principal au passé : « il m'a raconté qu'il avait gagné », pas « qu'il a gagné ».",
+   "Les repères de temps changent aussi : « hier » → « la veille », « il y a deux ans » → « deux ans plus tôt »."
+  ],
+  "voir": "pqp-verbe-parole-passe"
+ },
+ "concordance-subjonctif-courant": {
+  "quand": "Quand une expression demande le subjonctif (il faut que, vouloir que, douter que, regretter que, avant que…), le subjonctif reste même si le verbe principal est au passé, et le français courant garde le subjonctif présent ou passé.",
+  "forme": "Même moment ou après : subjonctif présent (« il fallait que nous partions »). Avant : subjonctif passé, « que j'aie / que je sois » + participe (« il était content que tu sois venue »). L'imparfait du subjonctif (« partisses ») est littéraire.",
+  "exemples": [
+   "Je voulais que tu viennes avec moi.",
+   "Il est parti avant que nous ayons pu lui parler.",
+   "Elle regrettait que tu ne lui aies pas écrit.",
+   "Ils doutaient que le projet soit rentable."
+  ],
+  "pieges": [
+   "Le portugais passe à l'imparfait du subjonctif (“queria que você viesse”) ; le français courant garde le présent : « je voulais que tu viennes ».",
+   "Ne passez pas à l'indicatif : « j'avais peur qu'il soit malade », pas « qu'il était malade ».",
+   "« Il est probable que » prend l'indicatif, mais « il est peu probable que » prend le subjonctif."
+  ],
+  "voir": "concordance-subjonctif-imparfait"
+ },
+ "concordance-subjonctif-imparfait": {
+  "quand": "Dans la langue littéraire (romans du XIXe siècle, style très soutenu), après un verbe principal au passé, le subjonctif se met à l'imparfait (même moment) ou au plus-que-parfait (avant). Il faut surtout savoir le reconnaître.",
+  "forme": "Imparfait du subjonctif, à partir du passé simple : « il parla → qu'il parlât », « il vint → qu'il vînt », « il eut → qu'il eût » (accent circonflexe à la 3e personne). Plus-que-parfait : « qu'il eût / qu'il fût » + participe : « avant qu'il eût fini ».",
+  "exemples": [
+   "Il fallait qu'elle revînt avant la nuit.",
+   "Elle souhaitait que son fils devînt médecin.",
+   "Bien qu'il eût tout perdu, il gardait le sourire.",
+   "Elle attendait qu'on lui parlât."
+  ],
+  "pieges": [
+   "L'accent circonflexe distingue le subjonctif du passé simple : « qu'il fût » / « il fut » ; « qu'il eût » / « il eut ».",
+   "Après « craindre que », le « ne » ne nie rien (« ne » explétif) : « je craignais qu'il ne se perdît » = j'avais peur qu'il se perde.",
+   "Le portugais emploie couramment ce temps (“que ele partisse”) ; en français, il est littéraire : à l'oral, utilisez le subjonctif présent."
+  ],
+  "voir": "concordance-subjonctif-courant"
+ },
+ "concordance-si-hypothese": {
+  "quand": "Après le « si » qui pose une condition (une hypothèse), le français n'admet jamais le conditionnel, même dans un discours rapporté au passé. Le conditionnel va dans l'autre partie de la phrase.",
+  "forme": "« si + présent → futur » (« si j'ai le temps, je passerai ») devient, rapporté au passé, « si + imparfait → conditionnel présent » (« il a dit que s'il avait le temps, il passerait »). « Si + imparfait → conditionnel » et « si + plus-que-parfait → conditionnel passé » ne changent pas.",
+  "exemples": [
+   "Elle m'a demandé ce que je dirais si on m'offrait ce poste.",
+   "Il m'a expliqué que s'il avait plus d'argent, il voyagerait.",
+   "Ils pensaient que si le train partait à l'heure, ils arriveraient à midi.",
+   "Elle a reconnu que, si elle avait écouté, elle aurait compris."
+  ],
+  "pieges": [
+   "Le portugais met le subjonctif après “se” (“se eu tivesse”) ; le français met l'indicatif imparfait : « si j'avais », jamais « si j'aurais » ni un subjonctif.",
+   "Ne confondez pas avec le « si » de question indirecte (= « est-ce que »), qui accepte le conditionnel : « je me demandais s'il viendrait »."
+  ],
+  "voir": "concordance-futur-dans-passe"
+ },
+ "prep-noms-impersonnel-personnel": {
+  "quand": "Avec « adjectif + infinitif » (difficile, facile, impossible, agréable…), la préposition dépend du sujet. « Il » impersonnel, qui ne remplace aucun nom → « de ». Sujet réel qui est ce qu'on fait avec l'infinitif (la chose qu'on lit, qu'on porte…) → « à ».",
+  "forme": "« Il est difficile de lire cette écriture » (il = rien ; l'infinitif garde son complément). « Cette écriture est difficile à lire » (l'écriture = ce qu'on lit ; l'infinitif n'a pas de complément). Si « il » remplace un nom : « Ce meuble ? Il est lourd à porter ».",
+  "exemples": [
+   "Il est agréable de se promener au bord de l'eau.",
+   "Ce plat est facile à préparer.",
+   "Il est important de bien dormir.",
+   "Cette décision est dure à accepter."
+  ],
+  "pieges": [
+   "Le portugais dit “difícil de ler” dans les deux cas ; en français, quand le sujet est la chose, c'est « difficile à lire ».",
+   "À l'oral, « c'est » suit les deux modèles : « c'est difficile à faire » (c' = la chose) et « c'est difficile de faire ça » (= il est difficile de)."
+  ],
+  "voir": "prep-noms-adjectif-a"
+ },
+ "prep-noms-contenant-contenu": {
+  "quand": "Avec un récipient, « à » dit à quoi il sert (son usage), « de » dit ce qu'il contient.",
+  "forme": "« un pot à confiture » = un pot fait pour la confiture (vide ou plein) ; « un pot de confiture » = un pot rempli de confiture. On peut combiner les deux : « une cuillère à soupe d'huile » (type de cuillère + contenu).",
+  "exemples": [
+   "Passe-moi un verre à vin, s'il te plaît.",
+   "Il a bu deux verres de vin.",
+   "J'ai offert une boîte à bijoux à ma nièce.",
+   "Elle a acheté une boîte de chocolats."
+  ],
+  "pieges": [
+   "Le portugais dit “copo de vinho” dans les deux sens ; le français distingue « verre à vin » (l'objet) et « verre de vin » (le contenu).",
+   "Dans une recette, « une cuillère à café » est la mesure, et « une cuillère à café de sucre » ce qu'on met dedans."
+  ],
+  "voir": "prep-noms-a-fonction"
+ },
+ "prep-noms-a-fonction": {
+  "quand": "Dans un nom composé, « à » indique à quoi sert l'objet (sa fonction) ou ce qui le fait marcher (son énergie, son moteur).",
+  "forme": "Fonction : « à » + infinitif ou nom : « machine à coudre, fer à repasser, salle à manger, verre à eau ». Fonctionnement : « à » + nom : « moteur à essence, poêle à bois, avion à réaction ».",
+  "exemples": [
+   "N'oublie pas ta brosse à dents.",
+   "Il écrit encore avec une machine à écrire.",
+   "Ce vieux train à vapeur attire les touristes.",
+   "La lampe à huile s'est éteinte."
+  ],
+  "pieges": [
+   "Le portugais dit “máquina de costura” ; en français, la fonction prend « à » : « machine à coudre », pas « machine de coudre ».",
+   "Ne confondez pas usage, matière et contenu : « un sac à main » (usage), « un sac en cuir » (matière), « un sac de pommes » (contenu)."
+  ],
+  "voir": "prep-noms-matiere"
+ },
+ "prep-noms-matiere": {
+  "quand": "Pour dire de quoi un objet est fait (sa matière), on emploie « en » ou « de », jamais « à ».",
+  "forme": "« en » est le plus courant : « une bague en or, une table en bois, un pull en laine ». « de » est un peu plus soutenu ou figé : « un escalier de marbre, une robe de soie ».",
+  "exemples": [
+   "Elle porte toujours des bijoux en argent.",
+   "Ils ont acheté une table en verre.",
+   "Le vieux pont de pierre a résisté à la crue.",
+   "Ce sac en cuir coûte une fortune."
+  ],
+  "pieges": [
+   "« à » ne marque jamais la matière : « une bague à argent » est fautif ; « à » sert à l'usage ou au fonctionnement (« une lampe à huile »).",
+   "Le portugais dit “anel de ouro” : « de » existe aussi en français, mais « en or » est la forme la plus naturelle.",
+   "Au sens figuré, seul « de » convient : « une volonté de fer », « un cœur d'or »."
+  ],
+  "voir": "prep-noms-a-fonction"
+ },
+ "prep-noms-adjectif-de": {
+  "quand": "Beaucoup d'adjectifs se construisent avec « de », devant un nom comme devant un infinitif : ceux qui expriment un sentiment (fier, ravi, heureux, content, désolé, triste, surpris) et d'autres comme capable, sûr, certain, conscient, responsable.",
+  "forme": "Adjectif + « de » + nom : « fier de son travail ». Adjectif + « de » + infinitif : « heureux de partir ». Pour une action déjà faite, infinitif passé : « contente d'avoir gagné ».",
+  "exemples": [
+   "Je suis désolée de vous déranger.",
+   "Il est très content de son nouveau travail.",
+   "Elle est capable de parler pendant des heures.",
+   "Nous sommes heureux d'être venus."
+  ],
+  "pieges": [
+   "« Capable » se construit avec « de », comme “capaz de” : « capable de nager », jamais « capable à ».",
+   "Devant « que » + phrase, les adjectifs de sentiment demandent le subjonctif : « je suis ravie que tu viennes »."
+  ],
+  "voir": "prep-noms-adjectif-a"
+ },
+ "prep-noms-adjectif-a": {
+  "quand": "Quelques adjectifs introduisent l'infinitif par « à » : prêt, lent, prompt, enclin, habile, disposé, ainsi que « le seul », « le premier », « le dernier », « le deuxième »…",
+  "forme": "« prêt à signer », « lent à comprendre », « le seul à savoir », « le premier à répondre ». Ces mots expriment souvent une disposition ou un rang.",
+  "exemples": [
+   "Elle est toujours la dernière à quitter le bureau.",
+   "Es-tu prêt à m'écouter ?",
+   "Il est prompt à critiquer les autres.",
+   "Tu es le premier à me poser cette question."
+  ],
+  "pieges": [
+   "Ne confondez pas « prêt à » (disposé à, en état de) et « près de » (sur le point de) : « je suis prête à t'aider » / « j'étais près d'abandonner ».",
+   "Le portugais dit “pronto para” : « prêt pour » existe devant un nom (« prêt pour le départ ») ; devant un infinitif, dites « prêt à »."
+  ],
+  "voir": "prep-noms-adjectif-de"
+ },
+ "prep-noms-noms": {
+  "quand": "Certains noms ont leur propre préposition, qui n'est pas toujours celle du verbe de la même famille. Il faut les apprendre avec elle.",
+  "forme": "« le respect pour / envers qqn » (ou « le respect de ») ; « l'intérêt pour qqch » (mais « s'intéresser à ») ; « la confiance en qqn, en soi » (plutôt « dans » devant un article : « confiance dans l'avenir ») ; « le droit à » + nom, « le droit de » + infinitif.",
+  "exemples": [
+   "Elle a une grande passion pour le jazz.",
+   "J'ai toute confiance en toi.",
+   "Les enfants ont droit à l'éducation.",
+   "Il éprouve beaucoup d'admiration pour son professeur."
+  ],
+  "pieges": [
+   "Le portugais dit “interesse em” et “confiança em” : en français, « intérêt pour » (pas « en »), mais « confiance en ».",
+   "« Le droit de » + infinitif (« le droit de voter »), « le droit à » + nom (« le droit au logement ») ; « le droit de vote » est une expression figée."
+  ],
+  "voir": "prep-noms-adjectif-de"
+ },
+ "prep-noms-hasard": {
+  "quand": "« Par hasard » veut dire « sans l'avoir prévu, par coïncidence », comme “por acaso”. On l'emploie aussi dans les questions polies, pour dire « éventuellement ».",
+  "forme": "« par hasard » = sans l'avoir prévu ; « au hasard » = sans choisir, n'importe comment ; « de hasard », après un nom = fortuit (« une rencontre de hasard »).",
+  "exemples": [
+   "Nous nous sommes croisés par hasard à l'aéroport.",
+   "Tu n'aurais pas, par hasard, un chargeur ?",
+   "Choisis une carte au hasard.",
+   "C'est par le plus grand des hasards que j'ai trouvé ce livre."
+  ],
+  "pieges": [
+   "“Por acaso” = « par hasard », mais “ao acaso” = « au hasard » (sans choisir). Ne dites pas « je l'ai rencontré au hasard ».",
+   "« Comme par hasard » est ironique : il veut dire que ce n'est justement pas un hasard."
+  ]
+ }
+}

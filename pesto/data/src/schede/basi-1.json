@@ -1,0 +1,359 @@
+{
+ "articoli-lo": {
+  "quando": "Con le parole maschili che cominciano con s + consonante (sc, sp, st…), z, gn, ps, x e y l'articolo non è il ma lo. Al plurale lo diventa gli. Vale solo per il maschile: al femminile si usa sempre la (la scuola, la zia).",
+  "forma": "lo scontrino → gli scontrini; lo zaino → gli zaini; lo gnocco → gli gnocchi; lo psicologo → gli psicologi; lo yogurt",
+  "esempi": [
+   "Mi serve lo scontrino per cambiare la maglietta.",
+   "Domani c'è lo sciopero dei treni.",
+   "Gli studenti aspettano l'autobus davanti alla scuola.",
+   "Lo zucchero è accanto al caffè."
+  ],
+  "trappole": [
+   "In portoghese c'è solo \"o\" e \"os\": il studente, i studenti sono sbagliati. Si dice lo studente, gli studenti.",
+   "S + vocale non conta: il supermercato, il sole.",
+   "A voce si sente i gnocchi o i psicologi, ma la forma corretta è gli gnocchi, gli psicologi."
+  ],
+  "vedi": "articoli-un"
+ },
+ "articoli-vocale": {
+  "quando": "Davanti a una parola che comincia con vocale (o con h, che non si pronuncia) lo e la diventano l'. Al plurale il maschile usa gli, il femminile usa le.",
+  "forma": "l'amico → gli amici; l'hotel → gli hotel; l'amica → le amiche; l'uscita → le uscite",
+  "esempi": [
+   "Scusi, dov'è l'uscita?",
+   "Gli aerei per Palermo sono in ritardo.",
+   "Gli hotel del centro sono cari.",
+   "Le amiche di Sara arrivano stasera."
+  ],
+  "trappole": [
+   "Il plurale maschile davanti a vocale non è i: i amici è sbagliato, si dice gli amici.",
+   "Il plurale di l' femminile è le, non gli: le amiche, le isole.",
+   "La h non si pronuncia: l'hotel, gli hotel (non il hotel, i hotel)."
+  ],
+  "vedi": "articoli-lo"
+ },
+ "articoli-un": {
+  "quando": "Al maschile si usa un, e uno davanti a s + consonante, z, gn, ps (come lo). Al femminile si usa una, e un' davanti a vocale. L'apostrofo indica che manca una lettera: un'amica = una amica senza la a. Per questo un amico (maschile) non ha l'apostrofo.",
+  "forma": "un amico, un treno; uno spritz, uno zaino; una spremuta, una stazione; un'amica, un'agenzia",
+  "esempi": [
+   "C'è uno sportello bancomat qui vicino?",
+   "Ho un appuntamento con un'amica alle cinque.",
+   "Per girare l'isola abbiamo preso uno scooter.",
+   "Cerco un ostello vicino alla stazione."
+  ],
+  "trappole": [
+   "L'apostrofo c'è solo al femminile: un'amica, ma un amico (mai un'amico).",
+   "Uno è solo maschile: una spremuta, una stazione (mai uno spremuta).",
+   "In portoghese \"um\" va bene sempre, in italiano no: uno spritz, uno scooter (non un spritz)."
+  ],
+  "vedi": "articoli-vocale"
+ },
+ "genere-regolari": {
+  "quando": "Il plurale italiano non usa la -s: cambia la vocale finale. I nomi in -o fanno -i, quelli in -a fanno -e, quelli in -e fanno -i (maschili e femminili).",
+  "forma": "il treno → i treni; la camera → le camere; la chiave → le chiavi; il turista → i turisti; la turista → le turiste",
+  "esempi": [
+   "Ho perso le chiavi della camera.",
+   "Le stazioni di Milano sono piene di gente.",
+   "I turisti americani sono arrivati in pullman.",
+   "Le giornaliste sono molto brave."
+  ],
+  "trappole": [
+   "In portoghese \"as estações\", \"as chaves\": in italiano niente -s e la -e diventa -i (le stazioni, le chiavi).",
+   "I nomi in -ista sono uguali al singolare (il/la turista) ma al plurale cambiano: i turisti, le turiste."
+  ],
+  "vedi": "genere-c-g"
+ },
+ "genere-c-g": {
+  "quando": "Nei nomi in -ca e -ga il plurale prende sempre una h, per conservare il suono duro (banca → banche). Nei nomi in -go quasi sempre (lago → laghi). Nei nomi in -co dipende dall'accento: di solito -chi se l'accento è sulla penultima sillaba (PAR-co → parchi), -ci se è sulla terzultima (ME-di-co → medici).",
+  "forma": "la banca → le banche; il lago → i laghi; il parco → i parchi; il medico → i medici; il farmaco → i farmaci; eccezioni: l'amico → gli amici, lo psicologo → gli psicologi",
+  "esempi": [
+   "Le banche aprono alle otto e mezza.",
+   "In Lombardia ci sono molti laghi.",
+   "I medici consigliano di bere molta acqua.",
+   "Ho due amici a Bologna, ma tre amiche a Roma."
+  ],
+  "trappole": [
+   "Senza la h il suono cambia: bance si leggerebbe \"bantche\". Quindi banche, laghi.",
+   "Amico fa amici, ma amica fa amiche.",
+   "I nomi in -logo che indicano una persona fanno -logi: lo psicologo → gli psicologi. Per -co e -go, se non sei sicura, controlla il dizionario (tedesco → tedeschi, ma greco → greci)."
+  ],
+  "vedi": "genere-regolari"
+ },
+ "genere-invariabili": {
+  "quando": "Alcuni nomi sono uguali al singolare e al plurale. Cambia solo l'articolo.",
+  "forma": "con l'accento finale (il caffè → i caffè, la città → le città); stranieri in consonante (il film → i film, il bar → i bar); abbreviazioni (la foto → le foto, la moto → le moto, la radio → le radio)",
+  "esempi": [
+   "Al bar abbiamo preso due caffè.",
+   "Stasera ci sono due film di Sorrentino in TV.",
+   "A Venezia ho fatto tantissime foto.",
+   "Le moto di Paolo sono nuove."
+  ],
+  "trappole": [
+   "Mai la -s del portoghese: le foto, i film (non fotos, films).",
+   "Foto e moto sono femminili (vengono da fotografia e motocicletta): la foto è bella, le moto sono nuove. Anche la radio è femminile."
+  ],
+  "vedi": "genere-irregolari"
+ },
+ "genere-irregolari": {
+  "quando": "Pochi nomi hanno un plurale irregolare. Alcuni nomi maschili (molte parti del corpo, e poi l'uovo) al plurale diventano femminili e finiscono in -a.",
+  "forma": "l'uomo → gli uomini; il dito → le dita; il braccio → le braccia; l'uovo → le uova; il labbro → le labbra",
+  "esempi": [
+   "In questa foto ci sono tre uomini e una donna.",
+   "Il bambino mangia la pizza con le dita.",
+   "Per la torta servono tre uova.",
+   "Dopo il trasloco ho le braccia stanche."
+  ],
+  "trappole": [
+   "Le uova, le dita, le braccia sono femminili: le uova sono fresche (non gli uovi).",
+   "Uomo al plurale non è uomi né uomos: gli uomini."
+  ],
+  "vedi": "genere-invariabili"
+ },
+ "genere-diverso": {
+  "quando": "Alcuni nomi hanno in italiano un genere diverso dal portoghese. Bisogna impararli con l'articolo.",
+  "forma": "maschili in italiano: il fiore, il colore, il dolore, il ponte, il viaggio, il messaggio, il paesaggio; femminile in italiano: la fine",
+  "esempi": [
+   "Ti ho mandato un messaggio.",
+   "Mi piace molto il colore di questa giacca.",
+   "Il ponte di Rialto è sempre pieno di turisti.",
+   "Non ho visto la fine del film."
+  ],
+  "trappole": [
+   "In portoghese \"a mensagem\", \"a viagem\", \"a paisagem\": in italiano il messaggio, il viaggio, il paesaggio.",
+   "In portoghese \"a cor\", \"a flor\", \"a dor\", \"a ponte\": in italiano il colore, il fiore, il dolore, il ponte.",
+   "In portoghese \"o fim\": in italiano la fine. Il fine esiste, ma vuol dire \"lo scopo\"."
+  ]
+ },
+ "essere-avere-forme": {
+  "quando": "Essere e avere sono irregolari e servono sempre. Con Lei (la forma di cortesia, \"o senhor / a senhora\") si usa la 3ª persona: è, ha. Ecco serve per mostrare o dare qualcosa (\"aqui está\").",
+  "forma": "La h di ho, hai, ha, hanno non si pronuncia. ecco + pronome: eccolo, eccola, eccoli, eccole, eccomi",
+  "esempi": [
+   "Ragazzi, siete pronti?",
+   "Buonasera, ha una camera libera?",
+   "Ecco il conto, signora.",
+   "Dove sono le chiavi? – Eccole!"
+  ],
+  "trappole": [
+   "Ho, hai, ha, hanno si scrivono con la h: anno (365 giorni) e a (preposizione) sono altre parole.",
+   "Con voi (\"vocês\") il verbo è siete, non sono.",
+   "Siete (essere) e sete (voglia di bere) sono parole diverse."
+  ],
+  "vedi": "essere-avere-ce"
+ },
+ "essere-avere-ce": {
+  "quando": "C'è (singolare) e ci sono (plurale) dicono che una cosa esiste o si trova in un luogo: è il \"tem\" o \"há\" del portoghese. Per dire dove si trova una cosa precisa e conosciuta si usa è / sono.",
+  "forma": "c'è + singolare; ci sono + plurale; non c'è niente; il Colosseo è in centro",
+  "esempi": [
+   "Scusi, c'è una farmacia qui vicino?",
+   "Oggi ci sono molti turisti in piazza.",
+   "Nel frigo non ci sono più uova.",
+   "Il museo è vicino alla stazione."
+  ],
+  "trappole": [
+   "In portoghese \"tem uma farmácia?\", ma in italiano non si usa avere: c'è una farmacia?",
+   "Con il plurale serve ci sono: c'è molti turisti è sbagliato.",
+   "Per un luogo preciso e conosciuto: il Colosseo è in centro (non c'è in centro)."
+  ],
+  "vedi": "essere-avere-forme"
+ },
+ "essere-avere-fame": {
+  "quando": "Molte sensazioni che in portoghese si dicono con \"estar com\" in italiano si dicono con avere + nome, senza articolo: ho fame, ho freddo. Anche l'età si dice con avere.",
+  "forma": "avere fame, sete, freddo, caldo, sonno, fretta, paura, voglia di, ragione, bisogno di; avere trent'anni",
+  "esempi": [
+   "Ho fame: andiamo a mangiare?",
+   "Chiudi la finestra, ho freddo.",
+   "Che caldo! Ho voglia di un gelato.",
+   "Hai ragione, il museo chiude alle sei."
+  ],
+  "trappole": [
+   "\"Estou com sono\" non è sto con sonno: si dice ho sonno.",
+   "Sono caldo non si dice per il clima: ho caldo.",
+   "\"Você tem razão\" = hai ragione (non sei giusto, che vuol dire \"sei corretto, onesto\")."
+  ],
+  "vedi": "essere-avere-forme"
+ },
+ "presente-desinenze": {
+  "quando": "Il presente dei verbi regolari si forma con la radice (parl-) + la desinenza, cioè la parte finale che cambia con la persona (-o, -i, -a…). Tu finisce sempre in -i, noi sempre in -iamo, voi ha una forma propria (-ate, -ete, -ite).",
+  "forma": "parlare: parlo, parli, parla, parliamo, parlate, parlano. prendere: prendo, prendi, prende, prendiamo, prendete, prendono. dormire: dormo, dormi, dorme, dormiamo, dormite, dormono",
+  "esempi": [
+   "Tu parli molto bene l'italiano!",
+   "Io e Marta abitiamo a Torino.",
+   "Ragazzi, a che ora prendete il treno?",
+   "I miei colleghi scrivono le email in inglese."
+  ],
+  "trappole": [
+   "\"Você fala\" usa la 3ª persona, ma in italiano tu parli (con -i).",
+   "\"Vocês comem\": in italiano voi mangiate, non mangiano.",
+   "Nella 3ª plurale l'accento va indietro: PAR-la-no, SCRI-vo-no, DOR-mo-no (non parlàno)."
+  ],
+  "vedi": "presente-isc"
+ },
+ "presente-isc": {
+  "quando": "Molti verbi in -ire aggiungono -isc- tra la radice e la desinenza (capire, finire, preferire, pulire, spedire). Altri no (dormire, partire, aprire, sentire, offrire). Con noi e voi -isc- non c'è mai.",
+  "forma": "capire: capisco, capisci, capisce, capiamo, capite, capiscono. partire: parto, parti, parte, partiamo, partite, partono",
+  "esempi": [
+   "Scusi, non capisco: può ripetere?",
+   "A che ora finisce il concerto?",
+   "Il museo apre alle nove.",
+   "Noi preferiamo il treno."
+  ],
+  "trappole": [
+   "Con noi e voi niente -isc-: preferiamo, capite (non preferisciamo).",
+   "Partire, dormire, aprire non hanno -isc-: partono, dormono, apre.",
+   "Non esiste una regola per sapere quali verbi hanno -isc-: bisogna impararli."
+  ],
+  "vedi": "presente-desinenze"
+ },
+ "presente-ortografia": {
+  "quando": "Nei verbi in -care e -gare, davanti a i si aggiunge h per conservare il suono duro. Nei verbi in -ciare, -giare e -sciare la i della radice non si raddoppia.",
+  "forma": "cercare: cerchi, cerchiamo; pagare: paghi, paghiamo; mangiare: mangi, mangiamo; cominciare: cominci; lasciare: lasci",
+  "esempi": [
+   "Cosa cerchi? – Le chiavi.",
+   "Domani paghiamo con la carta.",
+   "Tu mangi troppo in fretta!",
+   "A che ora cominci a lavorare?"
+  ],
+  "trappole": [
+   "Senza h il suono cambia: cerci, pagiamo sono sbagliati.",
+   "Mangii, comincii, lascii con due i sono sbagliati: mangi, cominci, lasci."
+  ],
+  "vedi": "presente-desinenze"
+ },
+ "irregolari-movimento": {
+  "quando": "Molti verbi di movimento sono irregolari al presente. Alcuni aggiungono -g- con io e loro (vengo, salgo, rimango).",
+  "forma": "andare: vado, vai, va, andiamo, andate, vanno. venire: vengo, vieni, viene, veniamo, venite, vengono. uscire: esco, esci, esce, usciamo, uscite, escono. salire: salgo, sali, sale, saliamo, salite, salgono. rimanere: rimango, rimani, rimane, rimaniamo, rimanete, rimangono",
+  "esempi": [
+   "Ad agosto i miei genitori vanno in Puglia.",
+   "Venite anche voi alla festa?",
+   "Il sabato sera esco con gli amici.",
+   "Stasera rimango a casa."
+  ],
+  "trappole": [
+   "Uscire comincia con e- in io, tu, lui, loro: esco, esci, esce, escono.",
+   "Salgono, vengono, rimangono hanno la -g-.",
+   "Andare con loro è vanno, non andano."
+  ],
+  "vedi": "irregolari-fare"
+ },
+ "irregolari-fare": {
+  "quando": "Questi verbi, molto frequenti, sono irregolari. Bere e dire usano una radice più lunga (bev-, dic-).",
+  "forma": "fare: faccio, fai, fa, facciamo, fate, fanno. dire: dico, dici, dice, diciamo, dite, dicono. dare: do, dai, dà, diamo, date, danno. stare: sto, stai, sta, stiamo, state, stanno. bere: bevo, bevi, beve, beviamo, bevete, bevono. tenere: tengo, tieni, tiene, teniamo, tenete, tengono. scegliere: scelgo, scegli, sceglie, scegliamo, scegliete, scelgono",
+  "esempi": [
+   "Ciao Marco, cosa fai stasera?",
+   "Come si dice «saudade» in italiano?",
+   "Come stanno i tuoi genitori?",
+   "Scelgo il menù del giorno."
+  ],
+  "trappole": [
+   "Dà (verbo dare) ha l'accento; da senza accento è una preposizione.",
+   "Bere non è \"beber\": io bevo, non bebo.",
+   "Fa è per lui/lei; con tu si dice fai."
+  ],
+  "vedi": "irregolari-movimento"
+ },
+ "irregolari-modali": {
+  "quando": "Potere, volere e dovere si usano quasi sempre con un altro verbo all'infinito: posso pagare, voglio partire, devo lavorare.",
+  "forma": "potere: posso, puoi, può, possiamo, potete, possono. volere: voglio, vuoi, vuole, vogliamo, volete, vogliono. dovere: devo, devi, deve, dobbiamo, dovete, devono",
+  "esempi": [
+   "Scusi, posso pagare con la carta?",
+   "I bambini vogliono un gelato.",
+   "Domani dobbiamo partire alle sei.",
+   "Laura non può venire perché lavora."
+  ],
+  "trappole": [
+   "Può ha l'accento; pode è portoghese.",
+   "Con noi: dobbiamo, possiamo, vogliamo (non doviamo, potiamo).",
+   "Puoi (tu) e può (lui/lei) sono diversi."
+  ],
+  "vedi": "irregolari-sapere"
+ },
+ "irregolari-sapere": {
+  "quando": "Sapere si usa per un'informazione (so dov'è la stazione) o per una capacità imparata (so nuotare). Conoscere si usa con persone e luoghi (conosco Marco, conosco Roma). Potere indica possibilità o permesso.",
+  "forma": "sapere: so, sai, sa, sappiamo, sapete, sanno. conoscere: conosco, conosci, conosce, conosciamo, conoscete, conoscono",
+  "esempi": [
+   "Scusi, sa dov'è la fermata del 64?",
+   "I miei figli non sanno ancora nuotare.",
+   "Non conosciamo nessuno in questa città.",
+   "So guidare, ma non conosco la strada."
+  ],
+  "trappole": [
+   "Sapere con io è so (non sapo); con noi sappiamo, con due p.",
+   "Per una capacità si usa sapere: non so nuotare. Non posso nuotare vuol dire che oggi non è possibile (per esempio, il mare è mosso).",
+   "Conosco e conosci si pronunciano in modo diverso: conosco con il suono \"sk\", conosci come \"conóchi\" in portoghese."
+  ],
+  "vedi": "irregolari-modali"
+ },
+ "preposizioni-citta": {
+  "quando": "Con le città si usa a, sia per il luogo dove sei sia per il luogo dove vai. Con i paesi (le nazioni), le regioni e le isole grandi si usa in.",
+  "forma": "a Roma, a Milano, a Capri; in Italia, in Spagna, in Toscana, in Sicilia",
+  "esempi": [
+   "Mia sorella lavora a Milano.",
+   "L'anno prossimo vado a vivere in Spagna.",
+   "Il volo arriva a Roma alle dieci.",
+   "D'estate andiamo sempre in Sicilia, ma il weekend a Capri."
+  ],
+  "trappole": [
+   "In portoghese \"moro em Milão\", \"cheguei em Roma\": in italiano a Milano, a Roma (mai in Milano).",
+   "In portoghese \"na Espanha\", \"na Itália\": in italiano in Spagna, in Italia, senza articolo (non nella Spagna).",
+   "Le isole piccole vanno con a (a Capri, a Ischia), quelle grandi con in (in Sicilia, in Sardegna)."
+  ],
+  "vedi": "preposizioni-da"
+ },
+ "preposizioni-da": {
+  "quando": "Da + persona vuol dire \"a casa di\" o \"nello studio di\" quella persona. Da indica anche il punto di partenza: da dove arriva qualcosa o qualcuno.",
+  "forma": "da Marco, da me, da mia nonna; da + il = dal: dal medico, dal dentista, dal parrucchiere; vengo da Milano, il treno proveniente da Napoli",
+  "esempi": [
+   "Domani vado dal dentista.",
+   "Stasera ceniamo da Giulia.",
+   "Se hai bisogno, passa da me.",
+   "Il treno proveniente da Napoli è in ritardo."
+  ],
+  "trappole": [
+   "In portoghese \"vou na casa da Giulia\" o \"vou no médico\": in italiano vado da Giulia, vado dal medico (andiamo a Giulia è sbagliato).",
+   "Da (preposizione) non ha l'accento; dà con l'accento è il verbo dare."
+  ],
+  "vedi": "preposizioni-citta"
+ },
+ "preposizioni-mezzi": {
+  "quando": "Con i mezzi di trasporto si usa in, senza articolo: in treno, in macchina, in aereo, in bicicletta. Fa eccezione a piedi. Se dici quale mezzo preciso, si usa con + articolo.",
+  "forma": "in treno, in autobus, in macchina, in bici, in aereo; a piedi, a cavallo; con il (col) treno delle otto",
+  "esempi": [
+   "Vado al lavoro in bicicletta.",
+   "Siamo arrivati in macchina.",
+   "Vado a Bologna in treno.",
+   "Parto con il treno delle otto."
+  ],
+  "trappole": [
+   "In portoghese \"de carro\", \"de trem\": in italiano in macchina, in treno (mai di macchina).",
+   "In treno è generico; per un treno preciso: con il treno delle otto (non in treno delle otto)."
+  ]
+ },
+ "preposizioni-fra": {
+  "quando": "Fra e tra vogliono dire la stessa cosa. Per il tempo indicano quanto manca a qualcosa nel futuro (\"daqui a\"). Per lo spazio indicano una posizione in mezzo a due cose.",
+  "forma": "fra / tra + tempo: fra dieci minuti, tra una settimana; fra / tra + due cose: tra il bar e la banca",
+  "esempi": [
+   "Il treno parte fra dieci minuti.",
+   "Ci vediamo tra una settimana.",
+   "La farmacia è fra il bar e la banca.",
+   "Il negozio apre fra due ore."
+  ],
+  "trappole": [
+   "\"Daqui a dez minutos\" non è in dieci minuti: si dice fra dieci minuti. In dieci minuti vuol dire \"in un tempo di dieci minuti\" (faccio la doccia in dieci minuti).",
+   "Si sceglie fra o tra per il suono: tra fratelli, fra tre giorni (meglio di tra tre)."
+  ]
+ },
+ "preposizioni-reggenza": {
+  "quando": "Alcuni verbi e aggettivi vogliono una preposizione diversa da quella del portoghese. Bisogna impararli insieme alla preposizione.",
+  "forma": "telefonare a qualcuno; pensare a qualcuno o a qualcosa; innamorato di; dipendere da",
+  "esempi": [
+   "Stasera telefono a mia madre.",
+   "Quando sono in viaggio penso sempre a mia figlia.",
+   "Marco è innamorato di una ragazza di Bari.",
+   "Dipende da te."
+  ],
+  "trappole": [
+   "\"Ligar para\": telefonare a (non per).",
+   "\"Pensar em\": pensare a (non in).",
+   "\"Apaixonado por\": innamorato di (non per). \"Depende de\": dipende da (non di)."
+  ]
+ }
+}

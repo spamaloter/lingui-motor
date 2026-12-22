@@ -1,0 +1,1324 @@
+{
+  "lang": "it",
+  "topics": [
+    {
+      "id": "futuro",
+      "label": "Il futuro"
+    },
+    {
+      "id": "condizionale",
+      "label": "Il condizionale"
+    },
+    {
+      "id": "congiuntivo-presente",
+      "label": "Il congiuntivo presente"
+    },
+    {
+      "id": "congiuntivo-imperfetto",
+      "label": "Congiuntivo imperfetto e passato"
+    },
+    {
+      "id": "periodo-ipotetico",
+      "label": "Il periodo ipotetico"
+    },
+    {
+      "id": "concordanza",
+      "label": "La concordanza dei tempi"
+    }
+  ],
+  "questions": [
+    {
+      "id": "futuro-01",
+      "topic": "futuro",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Domani ___ (parlare, io – futuro) con il direttore dell'albergo per il rimborso.",
+      "answers": [
+        "parlerò"
+      ],
+      "explanation": "Nei verbi in -are, al futuro la -a- diventa -e-: parlare → parlerò. «Parlarò» viene dal portoghese «falarei», ma in italiano è sbagliato."
+    },
+    {
+      "id": "futuro-02",
+      "topic": "futuro",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Sabato ___ (cercare, io – futuro) un albergo più vicino alla stazione.",
+      "answers": [
+        "cercherò"
+      ],
+      "explanation": "Nei verbi in -care e -gare si aggiunge una h per tenere il suono duro: cercherò, pagherò (non «cercerò»)."
+    },
+    {
+      "id": "futuro-03",
+      "topic": "futuro",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Al matrimonio di Chiara non ___ (bere, io – futuro) niente: devo guidare.",
+      "answers": [
+        "berrò"
+      ],
+      "explanation": "Bere ha un futuro irregolare con due r: berrò, berrai, berrà… Non si dice «beverò»."
+    },
+    {
+      "id": "futuro-04",
+      "topic": "futuro",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "L'anno prossimo i miei genitori venirano a trovarci a Bologna.",
+      "options": [
+        "L'anno prossimo",
+        "venirano",
+        "a trovarci"
+      ],
+      "answers": [
+        "venirano"
+      ],
+      "explanation": "Il futuro di venire è irregolare: verrò, verrai, verrà… verranno. Quindi: «i miei genitori verranno»."
+    },
+    {
+      "id": "futuro-05",
+      "topic": "futuro",
+      "level": "A2",
+      "type": "transforma",
+      "instruction": "Volgi al futuro.",
+      "prompt": "Rimango a Roma fino a domenica e poi vado a Firenze.",
+      "answers": [
+        "Rimarrò a Roma fino a domenica e poi andrò a Firenze."
+      ],
+      "explanation": "Due futuri irregolari: rimanere → rimarrò, andare → andrò (non «rimanerò», «anderò»)."
+    },
+    {
+      "id": "futuro-06",
+      "topic": "futuro",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "Hai visto il cielo? Secondo me oggi va a piovere.",
+      "options": [
+        "Hai visto",
+        "Secondo me",
+        "va a piovere"
+      ],
+      "answers": [
+        "va a piovere"
+      ],
+      "explanation": "In italiano «andare a + infinito» indica solo un movimento (vado a mangiare = vado in un posto per mangiare). Per il futuro si dice «pioverà» o, nel parlato, «piove»."
+    },
+    {
+      "id": "futuro-07",
+      "topic": "futuro",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Secondo il meteo, domani ___ anche a Milano.",
+      "options": [
+        "nevicherà",
+        "va a nevicare",
+        "nevicarà"
+      ],
+      "answers": [
+        "nevicherà"
+      ],
+      "explanation": "Per una previsione si usa il futuro: nevicherà (-care → -cherà). «Va a nevicare» è un calco del portoghese «vai nevar»."
+    },
+    {
+      "id": "futuro-08",
+      "topic": "futuro",
+      "level": "B1",
+      "type": "transforma",
+      "instruction": "Correggi la frase: qui «andare a + infinito» non va bene.",
+      "prompt": "Il governo va ad aumentare il prezzo della benzina a gennaio.",
+      "answers": [
+        "Il governo aumenterà il prezzo della benzina a gennaio.",
+        "Il governo aumenta il prezzo della benzina a gennaio.",
+        "A gennaio il governo aumenterà il prezzo della benzina.",
+        "A gennaio il governo aumenta il prezzo della benzina.",
+        "Il governo a gennaio aumenterà il prezzo della benzina.",
+        "Il governo a gennaio aumenta il prezzo della benzina."
+      ],
+      "explanation": "Per un fatto futuro si usa il futuro (aumenterà) oppure il presente con un'indicazione di tempo (a gennaio aumenta). «Va ad aumentare» viene dal portoghese «vai aumentar»."
+    },
+    {
+      "id": "futuro-09",
+      "topic": "futuro",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Marco non risponde al telefono… ___ ancora in riunione.",
+      "options": [
+        "Sarà",
+        "Va a essere",
+        "Sia",
+        "Fosse"
+      ],
+      "answers": [
+        "Sarà"
+      ],
+      "explanation": "Il futuro serve anche per una supposizione sul presente: «sarà in riunione» = probabilmente è in riunione. In portoghese si direbbe «deve estar»."
+    },
+    {
+      "id": "futuro-10",
+      "topic": "futuro",
+      "level": "B1",
+      "type": "transforma",
+      "instruction": "Togli «forse» e usa il futuro per esprimere il dubbio.",
+      "prompt": "Forse Marta è già alla stazione.",
+      "answers": [
+        "Marta sarà già alla stazione."
+      ],
+      "explanation": "Senza «forse», il dubbio si esprime con il futuro: Marta sarà già alla stazione = forse è già lì."
+    },
+    {
+      "id": "futuro-11",
+      "topic": "futuro",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "— Che ore sono? — Non ho l'orologio, ma ___ le otto.",
+      "options": [
+        "saranno",
+        "sarà",
+        "vanno a essere"
+      ],
+      "answers": [
+        "saranno"
+      ],
+      "explanation": "È un'ipotesi, quindi futuro. Con le ore si usa il plurale: sono le otto → saranno le otto (non «sarà»)."
+    },
+    {
+      "id": "futuro-12",
+      "topic": "futuro",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Appena ___ in albergo, ti manderò la foto della camera.",
+      "options": [
+        "sarò arrivata",
+        "avrò arrivato",
+        "arriverei"
+      ],
+      "answers": [
+        "sarò arrivata"
+      ],
+      "explanation": "Futuro anteriore = futuro di essere o avere + participio. Arrivare vuole essere: sarò arrivata. In portoghese si usa sempre «ter», in italiano no."
+    },
+    {
+      "id": "futuro-13",
+      "topic": "futuro",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Quando avrete tornato dalle vacanze, vi racconteremo tutto.",
+      "options": [
+        "avrete tornato",
+        "dalle vacanze",
+        "racconteremo"
+      ],
+      "answers": [
+        "avrete tornato"
+      ],
+      "explanation": "Tornare vuole l'ausiliare essere: «quando sarete tornati». Il futuro anteriore indica l'azione che finisce prima dell'altra."
+    },
+    {
+      "id": "futuro-14",
+      "topic": "futuro",
+      "level": "B1",
+      "type": "transforma",
+      "instruction": "Unisci le due frasi con «quando» e metti la prima azione al futuro anteriore.",
+      "prompt": "Finirò il lavoro. Poi verrò a cena.",
+      "answers": [
+        "Quando avrò finito il lavoro, verrò a cena.",
+        "Verrò a cena quando avrò finito il lavoro."
+      ],
+      "explanation": "L'azione che viene prima va al futuro anteriore: quando avrò finito. In portoghese si direbbe «quando eu tiver terminado»."
+    },
+    {
+      "id": "condizionale-01",
+      "topic": "condizionale",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Buongiorno, ___ due biglietti per il treno delle dieci per Firenze.",
+      "options": [
+        "vorrei",
+        "volerei",
+        "vorria",
+        "voglierei"
+      ],
+      "answers": [
+        "vorrei"
+      ],
+      "explanation": "Il condizionale di volere è irregolare: vorrei (non «volerei»). È la forma gentile per chiedere qualcosa."
+    },
+    {
+      "id": "condizionale-02",
+      "topic": "condizionale",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Scusi, ___ chiudere il finestrino? Fa un po' freddo.",
+      "options": [
+        "potrebbe",
+        "poterebbe",
+        "podrebbe",
+        "potria"
+      ],
+      "answers": [
+        "potrebbe"
+      ],
+      "explanation": "Potere al condizionale perde la -e-: potrei, potresti, potrebbe. Con «Lei» si usa la terza persona: potrebbe."
+    },
+    {
+      "id": "condizionale-03",
+      "topic": "condizionale",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Mi ___ tanto visitare la Sicilia, ma quest'anno non ho ferie.",
+      "options": [
+        "piacerebbe",
+        "piacerei",
+        "piacerebbero",
+        "gusterebbe"
+      ],
+      "answers": [
+        "piacerebbe"
+      ],
+      "explanation": "«Gostaria» si dice «mi piacerebbe». Il verbo concorda con la cosa che piace (visitare), non con la persona: quindi -ebbe, non «piacerei»."
+    },
+    {
+      "id": "condizionale-04",
+      "topic": "condizionale",
+      "level": "B1",
+      "type": "transforma",
+      "instruction": "Rendi la domanda più gentile con il condizionale.",
+      "prompt": "Puoi prestarmi il caricabatterie?",
+      "answers": [
+        "Potresti prestarmi il caricabatterie?",
+        "Mi potresti prestare il caricabatterie?",
+        "Mi presteresti il caricabatterie?"
+      ],
+      "explanation": "Il condizionale rende la domanda più gentile: puoi → potresti (o anche: mi presteresti?)."
+    },
+    {
+      "id": "condizionale-05",
+      "topic": "condizionale",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Hai la febbre alta: ___ andare dal medico.",
+      "options": [
+        "dovresti",
+        "doveresti",
+        "deveresti"
+      ],
+      "answers": [
+        "dovresti"
+      ],
+      "explanation": "Per un consiglio si usa il condizionale di dovere: dovresti. Come potere, perde la -e- (non «doveresti»)."
+    },
+    {
+      "id": "condizionale-06",
+      "topic": "condizionale",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Al tuo posto io non comprerebbi quella macchina: consuma troppo.",
+      "options": [
+        "Al tuo posto",
+        "comprerebbi",
+        "consuma troppo"
+      ],
+      "answers": [
+        "comprerebbi"
+      ],
+      "explanation": "Alla prima persona il condizionale finisce in -ei: io comprerei. La forma in -ebbe è per lui e lei."
+    },
+    {
+      "id": "condizionale-07",
+      "topic": "condizionale",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Secondo me, ___ (fare, voi – condizionale) meglio a prenotare il ristorante: il sabato è sempre pieno.",
+      "answers": [
+        "fareste"
+      ],
+      "explanation": "«Fare meglio a» + condizionale è un modo tipico di dare un consiglio: fareste meglio a prenotare."
+    },
+    {
+      "id": "condizionale-08",
+      "topic": "condizionale",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Luca mi ha scritto che ___ alle otto, ma non è ancora arrivato.",
+      "options": [
+        "sarebbe venuto",
+        "verrebbe",
+        "venirebbe",
+        "venisse"
+      ],
+      "answers": [
+        "sarebbe venuto"
+      ],
+      "explanation": "Un'azione futura vista dal passato va al condizionale passato: ha scritto che sarebbe venuto. In portoghese si dice «viria», ma in italiano «verrebbe» qui è sbagliato."
+    },
+    {
+      "id": "condizionale-09",
+      "topic": "condizionale",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Il tecnico aveva promesso che ___ (riparare) la lavatrice entro venerdì.",
+      "answers": [
+        "avrebbe riparato"
+      ],
+      "explanation": "Promessa nel passato + azione dopo = condizionale passato: avrebbe riparato (il portoghese dice «consertaria»)."
+    },
+    {
+      "id": "condizionale-10",
+      "topic": "condizionale",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Mi avevi giurato che mi chiameresti appena atterrato.",
+      "options": [
+        "Mi avevi giurato",
+        "mi chiameresti",
+        "appena atterrato"
+      ],
+      "answers": [
+        "mi chiameresti"
+      ],
+      "explanation": "Il futuro nel passato vuole il condizionale passato: «mi avresti chiamato». Il condizionale semplice (chiameresti) è il calco del portoghese «ligaria»."
+    },
+    {
+      "id": "condizionale-11",
+      "topic": "condizionale",
+      "level": "B1",
+      "type": "transforma",
+      "instruction": "Volgi al discorso indiretto: comincia con «Il mese scorso Giulia ha detto che…».",
+      "prompt": "Il mese scorso Giulia ha detto: «Partirò domani.»",
+      "answers": [
+        "Il mese scorso Giulia ha detto che sarebbe partita il giorno dopo.",
+        "Il mese scorso Giulia ha detto che sarebbe partita il giorno seguente.",
+        "Il mese scorso Giulia ha detto che sarebbe partita l'indomani.",
+        "Il mese scorso Giulia ha detto che sarebbe partita il giorno successivo."
+      ],
+      "explanation": "Nel discorso indiretto al passato, il futuro (partirò) diventa condizionale passato: sarebbe partita. Partire vuole essere, quindi il participio è femminile. E «domani» diventa «il giorno dopo»."
+    },
+    {
+      "id": "condizionale-12",
+      "topic": "condizionale",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Secondo alcuni testimoni, ieri sera i rapinatori ___ su un'auto bianca.",
+      "options": [
+        "sarebbero fuggiti",
+        "avrebbero fuggito",
+        "fuggirebbero",
+        "fossero fuggiti"
+      ],
+      "answers": [
+        "sarebbero fuggiti"
+      ],
+      "explanation": "Notizia non confermata su un fatto passato → condizionale passato. Fuggire vuole essere: sarebbero fuggiti. Il portoghese «teriam fugido» porta all'errore «avrebbero fuggito»."
+    },
+    {
+      "id": "condizionale-13",
+      "topic": "condizionale",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Secondo la polizia, il ladro ___ (entrare – notizia non confermata) dalla finestra del bagno.",
+      "answers": [
+        "sarebbe entrato"
+      ],
+      "explanation": "Per una notizia non confermata si usa il condizionale passato: sarebbe entrato. Entrare vuole essere."
+    },
+    {
+      "id": "condizionale-14",
+      "topic": "condizionale",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Riscrivi come al telegiornale: togli «si dice che» e usa il condizionale.",
+      "prompt": "Si dice che il calciatore sia già partito per Torino.",
+      "answers": [
+        "Il calciatore sarebbe già partito per Torino."
+      ],
+      "explanation": "Il condizionale passato sostituisce «si dice che»: il calciatore sarebbe già partito. Partire vuole essere (in portoghese «teria partido», con «ter»)."
+    },
+    {
+      "id": "congiuntivo-presente-01",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Credo che il museo ___ chiuso il lunedì.",
+      "options": [
+        "sia",
+        "è",
+        "sea"
+      ],
+      "answers": [
+        "sia"
+      ],
+      "explanation": "Dopo credo che, penso che, mi sembra che si usa il congiuntivo: credo che sia. In portoghese si dice «acho que é» (indicativo); in italiano no."
+    },
+    {
+      "id": "congiuntivo-presente-02",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Mi sembra che Paolo ___ (avere) ragione questa volta.",
+      "answers": [
+        "abbia"
+      ],
+      "explanation": "«Mi sembra che» esprime un'opinione e vuole il congiuntivo: abbia (non «ha»)."
+    },
+    {
+      "id": "congiuntivo-presente-03",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Penso che Laura lavora in una farmacia vicino al Duomo.",
+      "options": [
+        "Penso che",
+        "lavora",
+        "vicino al Duomo"
+      ],
+      "answers": [
+        "lavora"
+      ],
+      "explanation": "Dopo «penso che» ci vuole il congiuntivo: Laura lavori. Il portoghese «acho que trabalha» porta all'indicativo."
+    },
+    {
+      "id": "congiuntivo-presente-04",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "transforma",
+      "instruction": "Comincia la frase con «Non credo che…».",
+      "prompt": "Il treno arriva in orario.",
+      "answers": [
+        "Non credo che il treno arrivi in orario."
+      ],
+      "explanation": "Dopo «non credo che» si usa il congiuntivo. Verbi in -are: arriva → arrivi."
+    },
+    {
+      "id": "congiuntivo-presente-05",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Ho l'impressione che il cameriere non ___ bene l'italiano.",
+      "options": [
+        "capisca",
+        "capisce",
+        "capischi",
+        "capiscia"
+      ],
+      "answers": [
+        "capisca"
+      ],
+      "explanation": "«Ho l'impressione che» = mi sembra che, quindi congiuntivo. Capire mantiene -isc-: che lui capisca."
+    },
+    {
+      "id": "congiuntivo-presente-06",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Spero che il nuovo direttore ___ inglese: i clienti sono quasi tutti stranieri.",
+      "options": [
+        "parli",
+        "parle",
+        "parla",
+        "parlasse"
+      ],
+      "answers": [
+        "parli"
+      ],
+      "explanation": "Dopo «spero che» si usa il congiuntivo. Nei verbi in -are finisce in -i: che io, tu, lui parli. Il portoghese «fale» inganna."
+    },
+    {
+      "id": "congiuntivo-presente-07",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "È importante che voi ___ (arrivare) in aeroporto due ore prima.",
+      "answers": [
+        "arriviate"
+      ],
+      "explanation": "Dopo «è importante che» ci vuole il congiuntivo. Con voi la desinenza è -iate: arriviate."
+    },
+    {
+      "id": "congiuntivo-presente-08",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Bisogna che tutti i passeggeri mostrano il passaporto al controllo.",
+      "options": [
+        "Bisogna che",
+        "mostrano",
+        "al controllo"
+      ],
+      "answers": [
+        "mostrano"
+      ],
+      "explanation": "Dopo «bisogna che» si usa il congiuntivo: mostrino (loro, verbo in -are → -ino)."
+    },
+    {
+      "id": "congiuntivo-presente-09",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "transforma",
+      "instruction": "Comincia la frase con «È necessario che…».",
+      "prompt": "Il cliente compila questo modulo.",
+      "answers": [
+        "È necessario che il cliente compili questo modulo."
+      ],
+      "explanation": "«È necessario che» vuole il congiuntivo: compila → compili."
+    },
+    {
+      "id": "congiuntivo-presente-10",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Preferisco che i bambini non ___ (guardare) la TV a cena.",
+      "answers": [
+        "guardino"
+      ],
+      "explanation": "Dopo «preferisco che» si usa il congiuntivo. Loro, verbo in -are: guardino."
+    },
+    {
+      "id": "congiuntivo-presente-11",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Benché Paolo ___ la febbre, vuole andare lo stesso in ufficio.",
+      "options": [
+        "abbia",
+        "ha",
+        "abbi",
+        "avesse"
+      ],
+      "answers": [
+        "abbia"
+      ],
+      "explanation": "Benché, sebbene e nonostante vogliono sempre il congiuntivo: benché abbia. «Abbi» è solo l'imperativo (abbi pazienza!)."
+    },
+    {
+      "id": "congiuntivo-presente-12",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Ti lascio le chiavi affinché tu ___ (entrare) anche se non ci sono.",
+      "answers": [
+        "entri"
+      ],
+      "explanation": "Affinché (= perché, con il senso di «per») vuole il congiuntivo. Verbi in -are: che tu entri. Il portoghese «entre» inganna."
+    },
+    {
+      "id": "congiuntivo-presente-13",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Devo finire il rapporto prima ___ il capo.",
+      "options": [
+        "che arrivi",
+        "che arriva",
+        "di arrivare",
+        "che arrivasse"
+      ],
+      "answers": [
+        "che arrivi"
+      ],
+      "explanation": "«Prima che» + congiuntivo quando i soggetti sono diversi (io finisco, il capo arriva). «Prima di arrivare il capo» è un calco del portoghese «antes de o chefe chegar»: in italiano l'infinito non ha un soggetto suo."
+    },
+    {
+      "id": "congiuntivo-presente-14",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Domani facciamo un giro in barca, a meno che il mare non ___ troppo mosso.",
+      "options": [
+        "sia",
+        "stia",
+        "è",
+        "fosse"
+      ],
+      "answers": [
+        "sia"
+      ],
+      "explanation": "«A meno che (non)» vuole il congiuntivo. Per dire com'è il mare si usa essere (il mare è mosso), non stare: il portoghese «esteja» porta a «stia». Il «non» qui non nega niente."
+    },
+    {
+      "id": "congiuntivo-presente-15",
+      "topic": "congiuntivo-presente",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Riscrivi la frase con «anche se» al posto di «sebbene».",
+      "prompt": "Sebbene il volo sia in ritardo, arriveremo in tempo per la cena.",
+      "answers": [
+        "Anche se il volo è in ritardo, arriveremo in tempo per la cena.",
+        "Arriveremo in tempo per la cena anche se il volo è in ritardo."
+      ],
+      "explanation": "«Sebbene» e «benché» vogliono il congiuntivo, ma «anche se» vuole l'indicativo: anche se il volo è in ritardo. Il portoghese «mesmo que seja» porta all'errore «anche se sia»."
+    },
+    {
+      "id": "congiuntivo-presente-16",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Spero che tu ___ (fare) buon viaggio!",
+      "answers": [
+        "faccia"
+      ],
+      "explanation": "Fare al congiuntivo presente è irregolare: che io, tu, lui faccia."
+    },
+    {
+      "id": "congiuntivo-presente-17",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Mia madre vuole che io ___ dal dentista questa settimana.",
+      "options": [
+        "vada",
+        "vadi",
+        "vado",
+        "anda"
+      ],
+      "answers": [
+        "vada"
+      ],
+      "explanation": "Andare al congiuntivo: che io, tu, lui vada. «Vadi» si sente spesso, ma è un errore."
+    },
+    {
+      "id": "congiuntivo-presente-18",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Non penso che Giorgio ___ (sapere) la verità.",
+      "answers": [
+        "sappia"
+      ],
+      "explanation": "Sapere al congiuntivo è irregolare: che io, tu, lui sappia."
+    },
+    {
+      "id": "congiuntivo-presente-19",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "È meglio che il tassista ci dichi il prezzo prima di partire.",
+      "options": [
+        "È meglio che",
+        "ci dichi",
+        "prima di partire"
+      ],
+      "answers": [
+        "ci dichi"
+      ],
+      "explanation": "Dire al congiuntivo è irregolare: che lui dica. Quindi: «ci dica il prezzo»."
+    },
+    {
+      "id": "congiuntivo-presente-20",
+      "topic": "congiuntivo-presente",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Dubito che Sara ___ stasera: ha detto che è stanchissima.",
+      "options": [
+        "esca",
+        "usca",
+        "esce",
+        "uscia"
+      ],
+      "answers": [
+        "esca"
+      ],
+      "explanation": "Uscire cambia la vocale: esco, esci, esce → che io, tu, lui esca. «Dubito che» vuole il congiuntivo."
+    },
+    {
+      "id": "congiuntivo-imperfetto-01",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Pensavo che tu ___ ancora a Torino.",
+      "options": [
+        "stessi",
+        "stassi",
+        "stasse",
+        "stesse"
+      ],
+      "answers": [
+        "stessi"
+      ],
+      "explanation": "Stare e dare hanno la -e- al congiuntivo imperfetto: stessi, dessi (non «stassi»). «Stesse» è la forma di lui e lei."
+    },
+    {
+      "id": "congiuntivo-imperfetto-02",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Volevo che il cameriere ci ___ (dare) un tavolo vicino alla finestra.",
+      "answers": [
+        "desse"
+      ],
+      "explanation": "Dare al congiuntivo imperfetto: dessi, dessi, desse (non «dasse»)."
+    },
+    {
+      "id": "congiuntivo-imperfetto-03",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Mi sembrava strano che tu non mi dicevi niente del viaggio.",
+      "options": [
+        "Mi sembrava strano",
+        "non mi dicevi",
+        "del viaggio"
+      ],
+      "answers": [
+        "non mi dicevi"
+      ],
+      "explanation": "Dopo «mi sembrava strano che» ci vuole il congiuntivo imperfetto: «non mi dicessi». Dire usa la base dic-: dicessi."
+    },
+    {
+      "id": "congiuntivo-imperfetto-04",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Il professore voleva che noi ___ (fare) gli esercizi ogni giorno.",
+      "answers": [
+        "facessimo"
+      ],
+      "explanation": "Fare usa la base fac-: facessi, facessimo. Dopo «voleva che» si usa il congiuntivo imperfetto, non l'indicativo «facevamo»."
+    },
+    {
+      "id": "congiuntivo-imperfetto-05",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Vorrei che il governo ___ di più per i giovani.",
+      "options": [
+        "facesse",
+        "faccia",
+        "farebbe",
+        "fasse"
+      ],
+      "answers": [
+        "facesse"
+      ],
+      "explanation": "Dopo un condizionale come «vorrei che» si usa il congiuntivo imperfetto: facesse (non il presente «faccia»)."
+    },
+    {
+      "id": "congiuntivo-imperfetto-06",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Pensavo che il museo ___ (essere) aperto anche il lunedì, invece era chiuso.",
+      "answers": [
+        "fosse"
+      ],
+      "explanation": "Verbo principale al passato (pensavo) + opinione → congiuntivo imperfetto: fosse. In portoghese «pensei que era», ma in italiano non si usa l'indicativo."
+    },
+    {
+      "id": "congiuntivo-imperfetto-07",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Mi sembrava che Marco era un po' stanco ieri sera.",
+      "options": [
+        "Mi sembrava che",
+        "Marco era",
+        "ieri sera"
+      ],
+      "answers": [
+        "Marco era"
+      ],
+      "explanation": "Dopo «mi sembrava che» ci vuole il congiuntivo imperfetto: «Marco fosse un po' stanco»."
+    },
+    {
+      "id": "congiuntivo-imperfetto-08",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Volgi al passato: comincia con «Speravo che…».",
+      "prompt": "Spero che tu possa venire.",
+      "answers": [
+        "Speravo che tu potessi venire."
+      ],
+      "explanation": "Quando il verbo principale va al passato, il congiuntivo presente diventa imperfetto: possa → potessi."
+    },
+    {
+      "id": "congiuntivo-imperfetto-09",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Non trovo Luca: penso che ___ già uscito.",
+      "options": [
+        "sia",
+        "abbia",
+        "è"
+      ],
+      "answers": [
+        "sia"
+      ],
+      "explanation": "Congiuntivo passato = congiuntivo di essere o avere + participio. Uscire vuole essere: che sia uscito."
+    },
+    {
+      "id": "congiuntivo-imperfetto-10",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Spero che voi ___ (divertirsi) alla festa ieri sera.",
+      "answers": [
+        "vi siate divertiti",
+        "vi siate divertite"
+      ],
+      "explanation": "Azione passata dopo «spero che» → congiuntivo passato. I verbi riflessivi usano essere: vi siate divertiti."
+    },
+    {
+      "id": "congiuntivo-imperfetto-11",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Mi dispiace che tu abbia perso il volo e che abbi dovuto dormire in aeroporto.",
+      "options": [
+        "Mi dispiace",
+        "abbia perso",
+        "abbi dovuto"
+      ],
+      "answers": [
+        "abbi dovuto"
+      ],
+      "explanation": "Il congiuntivo di avere è «abbia» per io, tu, lui: «che tu abbia dovuto». «Abbi» è solo l'imperativo."
+    },
+    {
+      "id": "congiuntivo-imperfetto-12",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Se ___, prenoterei subito: i prezzi salgono ogni giorno.",
+      "options": [
+        "fossi in te",
+        "fossi a te",
+        "sarei te",
+        "ero te"
+      ],
+      "answers": [
+        "fossi in te"
+      ],
+      "explanation": "Il portoghese «se eu fosse você» in italiano si dice «se fossi in te», con «in»."
+    },
+    {
+      "id": "congiuntivo-imperfetto-13",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Che bella vacanza… purtroppo domani devo partire. Magari ___ (potere, io) restare un'altra settimana!",
+      "answers": [
+        "potessi"
+      ],
+      "explanation": "«Magari» + congiuntivo imperfetto esprime un desiderio (in portoghese «quem dera»): magari potessi. «Magari posso» vorrebbe dire «forse posso»."
+    },
+    {
+      "id": "congiuntivo-imperfetto-14",
+      "topic": "congiuntivo-imperfetto",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Dai lo stesso consiglio con «Se fossi in te…» e il condizionale.",
+      "prompt": "Ti consiglio di prendere il treno, non la macchina.",
+      "answers": [
+        "Se fossi in te, prenderei il treno, non la macchina.",
+        "Se fossi in te, prenderei il treno e non la macchina.",
+        "Io, se fossi in te, prenderei il treno, non la macchina."
+      ],
+      "explanation": "Per un consiglio: «se fossi in te» + condizionale (prenderei)."
+    },
+    {
+      "id": "periodo-ipotetico-01",
+      "topic": "periodo-ipotetico",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Se domani ___, restiamo a casa a vedere un film.",
+      "options": [
+        "piove",
+        "piova",
+        "pioverebbe",
+        "piovesse"
+      ],
+      "answers": [
+        "piove"
+      ],
+      "explanation": "Per un'ipotesi reale si usa l'indicativo: se piove (o se pioverà). Il «futuro do subjuntivo» del portoghese («se chover») in italiano non esiste: «se piova» è sbagliato."
+    },
+    {
+      "id": "periodo-ipotetico-02",
+      "topic": "periodo-ipotetico",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Se ___ (avere, tu) bisogno di qualcosa, chiamami.",
+      "answers": [
+        "hai",
+        "avrai"
+      ],
+      "explanation": "Ipotesi reale: se + presente (o futuro). Non il congiuntivo: «se hai bisogno», non «se abbia»."
+    },
+    {
+      "id": "periodo-ipotetico-03",
+      "topic": "periodo-ipotetico",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Se arrivate prima delle otto, troviate ancora il ristorante aperto.",
+      "options": [
+        "Se arrivate",
+        "troviate",
+        "il ristorante aperto"
+      ],
+      "answers": [
+        "troviate"
+      ],
+      "explanation": "Nella realtà, tutte e due le parti vanno all'indicativo: «trovate» (o «troverete»)."
+    },
+    {
+      "id": "periodo-ipotetico-04",
+      "topic": "periodo-ipotetico",
+      "level": "B1",
+      "type": "transforma",
+      "instruction": "Unisci le due frasi con «se».",
+      "prompt": "Forse finisco presto. In quel caso passo da te.",
+      "answers": [
+        "Se finisco presto, passo da te.",
+        "Se finirò presto, passerò da te.",
+        "Se finisco presto, passerò da te.",
+        "Passo da te se finisco presto.",
+        "Passerò da te se finirò presto.",
+        "Passerò da te se finisco presto."
+      ],
+      "explanation": "Ipotesi reale: se + presente, presente (o futuro, futuro)."
+    },
+    {
+      "id": "periodo-ipotetico-05",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Se ___ più tempo, imparerei anche lo spagnolo.",
+      "options": [
+        "avessi",
+        "avrei",
+        "avevo",
+        "abbia"
+      ],
+      "answers": [
+        "avessi"
+      ],
+      "explanation": "Dopo «se» non si usa mai il condizionale: se avessi (congiuntivo imperfetto), imparerei (condizionale). In portoghese «se eu tivesse»."
+    },
+    {
+      "id": "periodo-ipotetico-06",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Se ___ (fare) meno caldo, andremmo a piedi fino al Colosseo.",
+      "answers": [
+        "facesse"
+      ],
+      "explanation": "Ipotesi possibile: se + congiuntivo imperfetto, poi condizionale (andremmo). Fare usa la base fac-: facesse (non «fizesse» come in portoghese, né «fasse»)."
+    },
+    {
+      "id": "periodo-ipotetico-07",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Se avrei i soldi, comprerei una casa in Puglia.",
+      "options": [
+        "Se avrei",
+        "comprerei",
+        "in Puglia"
+      ],
+      "answers": [
+        "Se avrei"
+      ],
+      "explanation": "Il condizionale va solo nella seconda parte. Dopo «se» ci vuole il congiuntivo imperfetto: «Se avessi i soldi»."
+    },
+    {
+      "id": "periodo-ipotetico-08",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Trasforma in un'ipotesi poco probabile: se + congiuntivo imperfetto e condizionale.",
+      "prompt": "Se vinco alla lotteria, smetto di lavorare.",
+      "answers": [
+        "Se vincessi alla lotteria, smetterei di lavorare."
+      ],
+      "explanation": "Ipotesi possibile ma poco probabile: se + congiuntivo imperfetto (vincessi), condizionale (smetterei)."
+    },
+    {
+      "id": "periodo-ipotetico-09",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Se avessi saputo che eri a Roma, ___ a trovarti.",
+      "options": [
+        "sarei venuta",
+        "avrei venuto",
+        "verrei",
+        "fossi venuta"
+      ],
+      "answers": [
+        "sarei venuta"
+      ],
+      "explanation": "Passato che non c'è stato: se + congiuntivo trapassato, condizionale passato. Venire vuole essere: sarei venuta. Il portoghese «teria vindo» porta all'errore «avrei venuto»."
+    },
+    {
+      "id": "periodo-ipotetico-10",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Se ___ (prendere, noi) il treno delle sette, saremmo arrivati in tempo.",
+      "answers": [
+        "avessimo preso"
+      ],
+      "explanation": "Dopo «se», per il passato si usa il congiuntivo trapassato: avessimo preso (in portoghese «se tivéssemos pegado»)."
+    },
+    {
+      "id": "periodo-ipotetico-11",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Se fossi partito prima, avrei arrivato in tempo per la riunione.",
+      "options": [
+        "Se fossi partito",
+        "avrei arrivato",
+        "per la riunione"
+      ],
+      "answers": [
+        "avrei arrivato"
+      ],
+      "explanation": "Arrivare vuole essere: «sarei arrivato». In portoghese si usa sempre «ter», in italiano no."
+    },
+    {
+      "id": "periodo-ipotetico-12",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Se la polizia ___ prima, il ladro non sarebbe scappato.",
+      "options": [
+        "fosse intervenuta",
+        "avesse intervenuto",
+        "interverrebbe",
+        "sarebbe intervenuta"
+      ],
+      "answers": [
+        "fosse intervenuta"
+      ],
+      "explanation": "Dopo «se», per il passato: congiuntivo trapassato. Intervenire vuole essere: fosse intervenuta."
+    },
+    {
+      "id": "periodo-ipotetico-13",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Trasforma in un'ipotesi sul passato: la telefonata non c'è stata.",
+      "prompt": "Se mi chiami, ti rispondo.",
+      "answers": [
+        "Se mi avessi chiamato, ti avrei risposto.",
+        "Se mi avessi chiamata, ti avrei risposto."
+      ],
+      "explanation": "Per un passato che non c'è stato: se + congiuntivo trapassato (avessi chiamato), condizionale passato (avrei risposto)."
+    },
+    {
+      "id": "periodo-ipotetico-14",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Al bar senti: «Se sapevo che c'era lo sciopero, prendevo la macchina.» Vuol dire: ___",
+      "options": [
+        "Se avessi saputo dello sciopero, avrei preso la macchina.",
+        "Sapevo dello sciopero, quindi ho preso la macchina.",
+        "Se so che c'è lo sciopero, prendo la macchina."
+      ],
+      "answers": [
+        "Se avessi saputo dello sciopero, avrei preso la macchina."
+      ],
+      "explanation": "Nel parlato si usa spesso l'imperfetto nelle due parti al posto di congiuntivo trapassato e condizionale passato. Il senso è lo stesso: un passato che non c'è stato."
+    },
+    {
+      "id": "periodo-ipotetico-15",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Riscrivi in italiano standard, come in un testo scritto.",
+      "prompt": "Se partivamo prima, non perdevamo il treno.",
+      "answers": [
+        "Se fossimo partiti prima, non avremmo perso il treno.",
+        "Se fossimo partite prima, non avremmo perso il treno."
+      ],
+      "explanation": "«Se partivamo… non perdevamo» è italiano parlato. Nello scritto: se fossimo partiti (congiuntivo trapassato), non avremmo perso (condizionale passato)."
+    },
+    {
+      "id": "periodo-ipotetico-16",
+      "topic": "periodo-ipotetico",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Al telefono, tra amici: «Peccato! Se c'eri anche tu, ___ (divertirsi, noi – imperfetto, come nel parlato) di più.»",
+      "answers": [
+        "ci divertivamo"
+      ],
+      "explanation": "Nel parlato l'imperfetto va in tutte e due le parti: se c'eri tu, ci divertivamo = se ci fossi stato tu, ci saremmo divertiti."
+    },
+    {
+      "id": "concordanza-01",
+      "topic": "concordanza",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Gli investigatori ritenevano che il testimone ___ la verità.",
+      "options": [
+        "dicesse",
+        "dica",
+        "diceva",
+        "direbbe"
+      ],
+      "answers": [
+        "dicesse"
+      ],
+      "explanation": "Verbo principale al passato (ritenevano) + azione nello stesso momento → congiuntivo imperfetto: dicesse."
+    },
+    {
+      "id": "concordanza-02",
+      "topic": "concordanza",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Sembra che il governo ___ (volere) cambiare la legge elettorale.",
+      "answers": [
+        "voglia"
+      ],
+      "explanation": "Verbo principale al presente (sembra) + stesso momento → congiuntivo presente: voglia (irregolare)."
+    },
+    {
+      "id": "concordanza-03",
+      "topic": "concordanza",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Il presidente della Regione vorrebbe che i cittadini partecipino di più alle decisioni.",
+      "options": [
+        "vorrebbe che",
+        "partecipino",
+        "alle decisioni"
+      ],
+      "answers": [
+        "partecipino"
+      ],
+      "explanation": "Dopo un condizionale (vorrebbe) si usa il congiuntivo imperfetto: «partecipassero»."
+    },
+    {
+      "id": "concordanza-04",
+      "topic": "concordanza",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Metti «negare» al passato prossimo: comincia con «Il ministro ha negato che…».",
+      "prompt": "Il ministro nega che ci sia un accordo segreto.",
+      "answers": [
+        "Il ministro ha negato che ci fosse un accordo segreto."
+      ],
+      "explanation": "Con il verbo principale al passato, il congiuntivo presente diventa imperfetto: ci sia → ci fosse."
+    },
+    {
+      "id": "concordanza-05",
+      "topic": "concordanza",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Il meteo aveva previsto che ___ fino a sera, e infatti è andata così.",
+      "options": [
+        "avrebbe piovuto",
+        "pioverebbe",
+        "piovesse",
+        "pioverà"
+      ],
+      "answers": [
+        "avrebbe piovuto"
+      ],
+      "explanation": "Un'azione futura vista dal passato va al condizionale passato: avrebbe piovuto. Il portoghese «choveria» porta all'errore «pioverebbe»."
+    },
+    {
+      "id": "concordanza-06",
+      "topic": "concordanza",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Nessuno immaginava che quella canzone ___ (diventare) un successo mondiale.",
+      "answers": [
+        "sarebbe diventata",
+        "diventasse"
+      ],
+      "explanation": "Futuro visto dal passato: condizionale passato (sarebbe diventata). Dopo «nessuno immaginava che» va bene anche il congiuntivo imperfetto (diventasse)."
+    },
+    {
+      "id": "concordanza-07",
+      "topic": "concordanza",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Il premier aveva assicurato che le tasse non aumenterebbero nel 2026.",
+      "options": [
+        "aveva assicurato",
+        "non aumenterebbero",
+        "nel 2026"
+      ],
+      "answers": [
+        "non aumenterebbero"
+      ],
+      "explanation": "Il futuro nel passato vuole il condizionale passato: «non sarebbero aumentate». Il condizionale semplice è il calco del portoghese «não aumentariam»."
+    },
+    {
+      "id": "concordanza-08",
+      "topic": "concordanza",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Riporta la frase: comincia con «A marzo il portavoce ha annunciato che…».",
+      "prompt": "A marzo il portavoce: «Il premier incontrerà i sindacati la settimana prossima.»",
+      "answers": [
+        "A marzo il portavoce ha annunciato che il premier avrebbe incontrato i sindacati la settimana successiva.",
+        "A marzo il portavoce ha annunciato che il premier avrebbe incontrato i sindacati la settimana dopo.",
+        "A marzo il portavoce ha annunciato che il premier avrebbe incontrato i sindacati la settimana seguente."
+      ],
+      "explanation": "Nel discorso riportato al passato il futuro (incontrerà) diventa condizionale passato (avrebbe incontrato). Visto da oggi, «la settimana prossima» di marzo è passata: diventa «la settimana successiva»."
+    },
+    {
+      "id": "concordanza-09",
+      "topic": "concordanza",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Quando sono arrivata in stazione, temevo che il treno per Bari ___.",
+      "options": [
+        "fosse partito",
+        "sia partito",
+        "avesse partito",
+        "era partito"
+      ],
+      "answers": [
+        "fosse partito"
+      ],
+      "explanation": "Verbo principale al passato + azione ancora prima → congiuntivo trapassato: fosse partito. Il portoghese «tinha partido» porta all'indicativo «era partito»."
+    },
+    {
+      "id": "concordanza-10",
+      "topic": "concordanza",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Il custode del museo credeva che i ladri ___ (entrare) dal tetto la notte prima.",
+      "answers": [
+        "fossero entrati"
+      ],
+      "explanation": "Credeva (passato) + azione precedente → congiuntivo trapassato. Entrare vuole essere: fossero entrati (il portoghese «tinham entrado» porta a «avevano entrato»)."
+    },
+    {
+      "id": "concordanza-11",
+      "topic": "concordanza",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "La procura sospettava che l'imprenditore aveva nascosto i soldi in Svizzera.",
+      "options": [
+        "sospettava che",
+        "aveva nascosto",
+        "in Svizzera"
+      ],
+      "answers": [
+        "aveva nascosto"
+      ],
+      "explanation": "Dopo «sospettava che» ci vuole il congiuntivo. L'azione è precedente, quindi trapassato: «avesse nascosto»."
+    },
+    {
+      "id": "concordanza-12",
+      "topic": "concordanza",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Volgi al passato: comincia con «Pensavo che…».",
+      "prompt": "Penso che Luca abbia già prenotato l'albergo.",
+      "answers": [
+        "Pensavo che Luca avesse già prenotato l'albergo."
+      ],
+      "explanation": "Con il verbo principale al passato, il congiuntivo passato (abbia prenotato) diventa trapassato (avesse prenotato)."
+    }
+  ]
+}

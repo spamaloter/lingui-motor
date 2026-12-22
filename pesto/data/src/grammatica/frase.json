@@ -1,0 +1,685 @@
+{
+ "lang": "it",
+ "topics": [
+  {
+   "id": "connettivi",
+   "label": "I connettivi"
+  },
+  {
+   "id": "infinito-gerundio",
+   "label": "Infinito e gerundio nella frase"
+  },
+  {
+   "id": "registro-parlato",
+   "label": "Come si parla davvero"
+  }
+ ],
+ "questions": [
+  {
+   "id": "connettivi-01",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "La camera è piccola, ___ ha una vista bellissima sul porto.",
+   "options": [
+    "però",
+    "perciò",
+    "quindi",
+    "infatti"
+   ],
+   "answers": [
+    "però"
+   ],
+   "explanation": "«Però» = «ma». «Perciò» sembra «porém», ma vuol dire «per questo»: introduce una conseguenza, non un contrasto."
+  },
+  {
+   "id": "connettivi-02",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Io ho preso la pizza, Luca ___ ha preso il risotto.",
+   "options": [
+    "invece",
+    "anzi",
+    "infatti",
+    "ancora"
+   ],
+   "answers": [
+    "invece"
+   ],
+   "explanation": "«Invece» mette a confronto due persone o due cose diverse (= «já o Luca…»). «Anzi» corregge quello che hai appena detto."
+  },
+  {
+   "id": "connettivi-03",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Ho studiato tutta la settimana, perciò non ho passato l'esame.",
+   "options": [
+    "Ho studiato",
+    "tutta la settimana",
+    "perciò",
+    "non ho passato"
+   ],
+   "answers": [
+    "perciò"
+   ],
+   "explanation": "Qui c'è un contrasto, non una conseguenza: «eppure non ho passato l'esame» (= «e mesmo assim»). «Perciò» vuol dire «per questo»."
+  },
+  {
+   "id": "connettivi-04",
+   "topic": "connettivi",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Comunque si dice «buongiorno» in tedesco?",
+   "options": [
+    "Comunque",
+    "si dice",
+    "buongiorno",
+    "in tedesco"
+   ],
+   "answers": [
+    "Comunque"
+   ],
+   "explanation": "Per la domanda si usa «come»: «Come si dice…?». «Comunque» non è «como»: vuol dire «in ogni caso» (= «de qualquer jeito»)."
+  },
+  {
+   "id": "connettivi-05",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Stasera, ___ uscire, restiamo a casa a guardare un film.",
+   "answers": [
+    "invece di",
+    "invece che",
+    "anziché",
+    "al posto di",
+    "piuttosto che"
+   ],
+   "explanation": "«Invece di» + infinito = «em vez de». Si scrive attaccato: «invece», non «in vece»."
+  },
+  {
+   "id": "connettivi-06",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "___ pioveva, siamo rimasti in albergo tutto il giorno.",
+   "options": [
+    "Siccome",
+    "Come",
+    "Quindi",
+    "Perciò"
+   ],
+   "answers": [
+    "Siccome"
+   ],
+   "explanation": "Per dire il motivo all'inizio della frase si usa «siccome» (= «como», «já que»). In portoghese «como chovia», ma in italiano «come» non indica il motivo. «Quindi» e «perciò» introducono la conseguenza, non la causa."
+  },
+  {
+   "id": "connettivi-07",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "transforma",
+   "prompt": "Abbiamo preso un taxi perché era tardi.",
+   "answers": [
+    "Siccome era tardi, abbiamo preso un taxi"
+   ],
+   "instruction": "Riscrivi la frase cominciando con «Siccome».",
+   "explanation": "Con «siccome» prima viene il motivo (era tardi), poi la conseguenza (abbiamo preso un taxi)."
+  },
+  {
+   "id": "connettivi-08",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Pensavo che il museo fosse chiuso, e infatti era aperto fino a mezzanotte.",
+   "options": [
+    "Pensavo che",
+    "fosse chiuso",
+    "infatti",
+    "fino a mezzanotte"
+   ],
+   "answers": [
+    "infatti"
+   ],
+   "explanation": "«Infatti» conferma quello che si è detto prima. Qui succede il contrario: si dice «invece» o «in realtà» (= «na verdade»)."
+  },
+  {
+   "id": "connettivi-09",
+   "topic": "connettivi",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "— Il ristorante è pieno stasera. — ___ prenotiamo per domani.",
+   "answers": [
+    "Allora",
+    "Quindi",
+    "Dunque",
+    "Perciò"
+   ],
+   "explanation": "«Allora» = «então»: tira la conseguenza. Attenzione: non vuol dire «agora», che in italiano è «adesso» o «ora»."
+  },
+  {
+   "id": "connettivi-10",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "transforma",
+   "prompt": "Siccome il negozio era chiuso, sono tornata a casa senza pane.",
+   "answers": [
+    "Il negozio era chiuso, quindi sono tornata a casa senza pane",
+    "Il negozio era chiuso e quindi sono tornata a casa senza pane"
+   ],
+   "instruction": "Riscrivi la frase con «quindi» al posto di «siccome».",
+   "explanation": "Con «quindi» l'ordine è: prima la causa, poi «quindi» e la conseguenza. «Siccome» invece di solito va all'inizio, prima della conseguenza."
+  },
+  {
+   "id": "connettivi-11",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Ti mando un messaggio ___ arrivo in albergo.",
+   "options": [
+    "appena",
+    "solo",
+    "mentre",
+    "finché"
+   ],
+   "answers": [
+    "appena"
+   ],
+   "explanation": "«Appena» = «assim que». Non è «apenas»: per «apenas» l'italiano dice «solo»."
+  },
+  {
+   "id": "connettivi-12",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Mi hanno rubato il portafoglio ___ ero sull'autobus.",
+   "options": [
+    "mentre",
+    "appena",
+    "finché",
+    "intanto"
+   ],
+   "answers": [
+    "mentre"
+   ],
+   "explanation": "«Mentre» = «enquanto»: due cose nello stesso momento. Spesso va con l'imperfetto (ero, leggevo)."
+  },
+  {
+   "id": "connettivi-13",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Restiamo in albergo ___ non smette di piovere.",
+   "answers": [
+    "finché",
+    "fino a quando",
+    "fino a che"
+   ],
+   "explanation": "«Finché non» = «até que». Il «non» qui non nega niente: in portoghese «até parar de chover», in italiano «finché non smette»."
+  },
+  {
+   "id": "connettivi-14",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "transforma",
+   "prompt": "Il treno è partito pochi minuti fa.",
+   "answers": [
+    "Il treno è appena partito"
+   ],
+   "instruction": "Usa «appena» al posto di «pochi minuti fa».",
+   "explanation": "Ausiliare + «appena» + participio = «acabar de»: «è appena partito» = «acabou de sair». «Appena» va tra l'ausiliare e il participio."
+  },
+  {
+   "id": "connettivi-15",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Il ristorante non è caro, ___: è uno dei più economici della zona.",
+   "answers": [
+    "anzi",
+    "al contrario",
+    "tutt'altro"
+   ],
+   "explanation": "«Anzi» = «pelo contrário», «aliás»: corregge o rinforza quello che hai appena detto. Non vuol dire «antes»."
+  },
+  {
+   "id": "connettivi-16",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "— Vieni al mare con noi domenica? — ___! Ma devo lavorare.",
+   "options": [
+    "Magari",
+    "Mica",
+    "Anzi",
+    "Allora"
+   ],
+   "answers": [
+    "Magari"
+   ],
+   "explanation": "«Magari!» da solo = «quem dera!». In una frase può voler dire anche «talvez»: «magari ci vediamo dopo»."
+  },
+  {
+   "id": "connettivi-17",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Ci vediamo dopodomani, ___ giovedì.",
+   "answers": [
+    "cioè",
+    "ossia",
+    "ovvero",
+    "vale a dire"
+   ],
+   "explanation": "«Cioè» = «ou seja», «isto é»: spiega meglio quello che hai appena detto. Nel parlato si usa tantissimo."
+  },
+  {
+   "id": "connettivi-18",
+   "topic": "connettivi",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Il volo cancellato, l'albergo sporco, la pioggia tutti i giorni… ___, una vacanza da dimenticare.",
+   "options": [
+    "Insomma",
+    "Infatti",
+    "Eppure",
+    "Anzi"
+   ],
+   "answers": [
+    "Insomma"
+   ],
+   "explanation": "«Insomma» = «enfim», «resumindo»: chiude il discorso. Non c'entra niente con il sonno."
+  },
+  {
+   "id": "infinito-gerundio-01",
+   "topic": "infinito-gerundio",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Lavati le mani prima ___ a tavola.",
+   "options": [
+    "di sederti",
+    "di ti sedere",
+    "di si sedere",
+    "che ti siedi"
+   ],
+   "answers": [
+    "di sederti"
+   ],
+   "explanation": "Con l'infinito il pronome si attacca alla fine: «prima di sederti». In portoghese «antes de se sentar», ma in italiano non si dice «di si sedere»."
+  },
+  {
+   "id": "infinito-gerundio-02",
+   "topic": "infinito-gerundio",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Dopo pagare il conto, siamo andati a fare una passeggiata sul lungomare.",
+   "options": [
+    "Dopo pagare",
+    "il conto",
+    "siamo andati",
+    "sul lungomare"
+   ],
+   "answers": [
+    "Dopo pagare"
+   ],
+   "explanation": "Dopo «dopo» si usa aver/essere + participio: «Dopo aver pagato il conto». In portoghese basta «depois de pagar», in italiano no."
+  },
+  {
+   "id": "infinito-gerundio-03",
+   "topic": "infinito-gerundio",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Dopo ___ (arrivare) a Napoli, Giulia ha chiamato sua madre.",
+   "answers": [
+    "essere arrivata",
+    "esser arrivata"
+   ],
+   "explanation": "«Arrivare» vuole «essere», quindi «dopo essere arrivata». Con «essere» il participio concorda con il soggetto (Giulia → arrivata)."
+  },
+  {
+   "id": "infinito-gerundio-04",
+   "topic": "infinito-gerundio",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Luca è uscito di casa senza che i genitori lo ___.",
+   "options": [
+    "sapessero",
+    "sapere",
+    "saperem",
+    "sanno"
+   ],
+   "answers": [
+    "sapessero"
+   ],
+   "explanation": "Se il soggetto cambia (Luca / i genitori), si usa «senza che» + congiuntivo. L'italiano non ha l'infinito con la persona del portoghese («sem os pais saberem»)."
+  },
+  {
+   "id": "infinito-gerundio-05",
+   "topic": "infinito-gerundio",
+   "level": "B2",
+   "type": "transforma",
+   "prompt": "Abbiamo visitato il museo e poi siamo andati a pranzo.",
+   "answers": [
+    "Dopo aver visitato il museo, siamo andati a pranzo",
+    "Dopo avere visitato il museo, siamo andati a pranzo",
+    "Siamo andati a pranzo dopo aver visitato il museo",
+    "Siamo andati a pranzo dopo avere visitato il museo"
+   ],
+   "instruction": "Riscrivi la frase con «dopo» + infinito, senza «e poi».",
+   "explanation": "Stesso soggetto, due azioni una dopo l'altra: «dopo aver» + participio. «Visitare» vuole «avere», quindi «aver visitato»."
+  },
+  {
+   "id": "infinito-gerundio-06",
+   "topic": "infinito-gerundio",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Ieri ero distrutta, ma mi sono ripresa ___ (dormire) dieci ore di fila.",
+   "answers": [
+    "dormendo"
+   ],
+   "explanation": "Il gerundio dice come è successa una cosa. I verbi in -ire fanno -endo: «dormendo», non «dormindo» come in portoghese."
+  },
+  {
+   "id": "infinito-gerundio-07",
+   "topic": "infinito-gerundio",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "___ tardi, abbiamo preso un taxi per tornare in albergo.",
+   "options": [
+    "Essendo",
+    "Sendo",
+    "Stando",
+    "Siendo"
+   ],
+   "answers": [
+    "Essendo"
+   ],
+   "explanation": "Il gerundio può dire il motivo (= «siccome era tardi»). Il gerundio di «essere» è «essendo»: «sendo» è portoghese, «siendo» spagnolo."
+  },
+  {
+   "id": "infinito-gerundio-08",
+   "topic": "infinito-gerundio",
+   "level": "C1",
+   "type": "erro",
+   "prompt": "Uscendo dal cinema, ha cominciato a piovere.",
+   "options": [
+    "Uscendo",
+    "dal cinema",
+    "ha cominciato",
+    "a piovere"
+   ],
+   "answers": [
+    "Uscendo"
+   ],
+   "explanation": "Il gerundio deve avere lo stesso soggetto della frase principale. Qui chi esce è una persona, ma il soggetto di «ha cominciato» è la pioggia: «Mentre uscivamo dal cinema, ha cominciato a piovere»."
+  },
+  {
+   "id": "infinito-gerundio-09",
+   "topic": "infinito-gerundio",
+   "level": "B2",
+   "type": "transforma",
+   "prompt": "Siccome non avevo il biglietto, ho dovuto pagare la multa.",
+   "answers": [
+    "Non avendo il biglietto, ho dovuto pagare la multa"
+   ],
+   "instruction": "Usa il gerundio al posto di «Siccome non avevo».",
+   "explanation": "Il gerundio di causa sostituisce «siccome» + verbo: «non avevo» → «non avendo». Il «non» va prima del gerundio."
+  },
+  {
+   "id": "infinito-gerundio-10",
+   "topic": "infinito-gerundio",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Stasera vado vedere la partita da Marco.",
+   "options": [
+    "Stasera",
+    "vado vedere",
+    "la partita",
+    "da Marco"
+   ],
+   "answers": [
+    "vado vedere"
+   ],
+   "explanation": "Dopo un verbo di movimento (andare, venire, uscire) l'infinito vuole «a»: «vado a vedere». In portoghese «vou ver», senza niente."
+  },
+  {
+   "id": "infinito-gerundio-11",
+   "topic": "infinito-gerundio",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Abbiamo deciso ___ restare a Roma un'altra settimana.",
+   "answers": [
+    "di"
+   ],
+   "explanation": "«Decidere di» + infinito. In portoghese «decidimos ficar», senza preposizione; in italiano la preposizione serve."
+  },
+  {
+   "id": "infinito-gerundio-12",
+   "topic": "infinito-gerundio",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Ho cercato a chiamarti tre volte, ma il telefono era spento.",
+   "options": [
+    "Ho cercato a",
+    "chiamarti",
+    "tre volte",
+    "era spento"
+   ],
+   "answers": [
+    "Ho cercato a"
+   ],
+   "explanation": "Si dice «cercare di»: «Ho cercato di chiamarti». Con «a» va «provare»: «Ho provato a chiamarti»."
+  },
+  {
+   "id": "registro-parlato-01",
+   "topic": "registro-parlato",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Il caffè ___ prendo dopo, grazie.",
+   "answers": [
+    "lo"
+   ],
+   "explanation": "«Il caffè» è all'inizio, quindi serve anche il pronome «lo» prima del verbo. In portoghese no: «o café eu tomo depois»."
+  },
+  {
+   "id": "registro-parlato-02",
+   "topic": "registro-parlato",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Di soldi non ___ ho, mi dispiace.",
+   "options": [
+    "ne",
+    "li",
+    "ci",
+    "gli"
+   ],
+   "answers": [
+    "ne"
+   ],
+   "explanation": "Quando all'inizio c'è «di» + nome (una quantità), si riprende con «ne» (= «di questa cosa»)."
+  },
+  {
+   "id": "registro-parlato-03",
+   "topic": "registro-parlato",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Le chiavi ___ (lasciare, io) sul tavolo, guarda lì.",
+   "answers": [
+    "le ho lasciate",
+    "le avevo lasciate"
+   ],
+   "explanation": "Con l'oggetto all'inizio serve il pronome «le», e con «le» prima del verbo il participio concorda: «le ho lasciate». In portoghese «as chaves deixei na mesa», senza pronome."
+  },
+  {
+   "id": "registro-parlato-04",
+   "topic": "registro-parlato",
+   "level": "B2",
+   "type": "transforma",
+   "prompt": "Ho già comprato i biglietti per il concerto.",
+   "answers": [
+    "I biglietti li ho già comprati per il concerto",
+    "I biglietti per il concerto li ho già comprati"
+   ],
+   "instruction": "Metti «i biglietti» all'inizio della frase e aggiungi il pronome.",
+   "explanation": "«Li» riprende «i biglietti». Con «li» prima del verbo il participio concorda: «comprati»."
+  },
+  {
+   "id": "registro-parlato-05",
+   "topic": "registro-parlato",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "— Grazie mille per il passaggio! — ___, è stato un piacere.",
+   "options": [
+    "Figurati",
+    "Mica",
+    "Boh",
+    "Magari"
+   ],
+   "answers": [
+    "Figurati"
+   ],
+   "explanation": "«Figurati!» = «imagina!», «de nada». «Boh» vuol dire «sei lá» e «Magari!» vuol dire «quem dera!»."
+  },
+  {
+   "id": "registro-parlato-06",
+   "topic": "registro-parlato",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "— A che ora comincia il film? — ___, guarda sul sito del cinema.",
+   "options": [
+    "Boh",
+    "Figurati",
+    "Mica",
+    "Anzi"
+   ],
+   "answers": [
+    "Boh"
+   ],
+   "explanation": "«Boh» = «sei lá», «não faço ideia». È molto informale: con chi non conosci si dice «Non lo so»."
+  },
+  {
+   "id": "registro-parlato-07",
+   "topic": "registro-parlato",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Dov'è il telecomando? Ah, ___, è sotto il cuscino!",
+   "answers": [
+    "eccolo",
+    "eccolo qui",
+    "eccolo qua",
+    "eccolo lì"
+   ],
+   "explanation": "Con «ecco» il pronome si attacca alla fine: «eccolo» (il telecomando), «eccola», «eccomi». Non «ecco lo»."
+  },
+  {
+   "id": "registro-parlato-08",
+   "topic": "registro-parlato",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Non sono ___ stupido: ho capito benissimo cosa vuoi dire.",
+   "options": [
+    "mica",
+    "nada",
+    "niente"
+   ],
+   "answers": [
+    "mica"
+   ],
+   "explanation": "«Mica» rinforza il «non», come «nada» in «não sou nada bobo». In italiano «nada» non esiste e «non sono niente stupido» non si dice: «mica», «affatto» o «per niente»."
+  },
+  {
+   "id": "registro-parlato-09",
+   "topic": "registro-parlato",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Marco, ___ passare il sale, per favore?",
+   "options": [
+    "mi puoi",
+    "mi può",
+    "puoi mi",
+    "me puoi"
+   ],
+   "answers": [
+    "mi puoi"
+   ],
+   "explanation": "Con un amico si usa «tu»: «mi puoi». Il «você» brasiliano usa la terza persona, come il «Lei» italiano: «mi può» va bene solo con chi non conosci."
+  },
+  {
+   "id": "registro-parlato-10",
+   "topic": "registro-parlato",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Scusi, signora, sai dov'è la fermata del 64?",
+   "options": [
+    "Scusi",
+    "signora",
+    "sai",
+    "la fermata"
+   ],
+   "answers": [
+    "sai"
+   ],
+   "explanation": "Con una signora che non conosci si usa il Lei: «sa». «Scusi» va già bene, è la forma del Lei."
+  },
+  {
+   "id": "registro-parlato-11",
+   "topic": "registro-parlato",
+   "level": "B1",
+   "type": "transforma",
+   "prompt": "Scusa, puoi ripetere? Non ho capito.",
+   "answers": [
+    "Scusi, può ripetere? Non ho capito",
+    "Mi scusi, può ripetere? Non ho capito",
+    "Scusi, potrebbe ripetere? Non ho capito",
+    "Mi scusi, potrebbe ripetere? Non ho capito"
+   ],
+   "instruction": "Volgi la frase al Lei (forma di cortesia).",
+   "explanation": "Con il Lei cambiano due cose: «scusa» → «scusi» e «puoi» → «può» (terza persona)."
+  },
+  {
+   "id": "registro-parlato-12",
+   "topic": "registro-parlato",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "— Sai che Marta si sposa a giugno? — Sì, ___ so, me l'ha detto lei.",
+   "answers": [
+    "lo"
+   ],
+   "explanation": "In italiano non si risponde solo «so» (= «sei»): serve il pronome, «lo so», «non lo so»."
+  },
+  {
+   "id": "registro-parlato-13",
+   "topic": "registro-parlato",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "— La farmacia è aperta anche la domenica? — Penso ___.",
+   "options": [
+    "di sì",
+    "che sì",
+    "que sì",
+    "sì"
+   ],
+   "answers": [
+    "di sì"
+   ],
+   "explanation": "«Acho que sim» in italiano è «penso di sì» (o «credo di sì»). Non si dice «penso che sì»."
+  },
+  {
+   "id": "registro-parlato-14",
+   "topic": "registro-parlato",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "— Hai il biglietto del treno? — Sì, ho, è nello zaino.",
+   "options": [
+    "Hai il biglietto",
+    "Sì, ho",
+    "nello zaino"
+   ],
+   "answers": [
+    "Sì, ho"
+   ],
+   "explanation": "Per rispondere con «avere» si dice «ce l'ho» (= «tenho»): «Sì, ce l'ho». «Ho» da solo non basta."
+  }
+ ]
+}

@@ -1,0 +1,633 @@
+{
+  "lang": "it",
+  "topics": [
+    {"id": "passivo", "label": "Il passivo con venire e andare"},
+    {"id": "congiuntivo-relative", "label": "Il congiuntivo nelle relative e dopo gli indefiniti"},
+    {"id": "connettivi-formali", "label": "Connettivi del registro formale"},
+    {"id": "forme-implicite", "label": "Participio, gerundio e infinito al posto della frase"},
+    {"id": "frase-marcata", "label": "Mettere in rilievo: frasi scisse e ordine marcato"}
+  ],
+  "questions": [
+    {
+      "id": "passivo-01",
+      "topic": "passivo",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Il nuovo ponte sul fiume è venuto inaugurato ieri mattina dal sindaco.",
+      "options": ["Il nuovo ponte", "è venuto inaugurato", "ieri mattina", "dal sindaco"],
+      "answers": ["è venuto inaugurato"],
+      "explanation": "«Venire» + participio si usa solo nei tempi semplici (viene, veniva, verrà). Nei tempi composti si usa «essere»: «è stato inaugurato»."
+    },
+    {
+      "id": "passivo-02",
+      "topic": "passivo",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Volgi al passivo con «venire».",
+      "prompt": "Il custode apre il cancello alle sette.",
+      "answers": [
+        "Il cancello viene aperto dal custode alle sette",
+        "Il cancello viene aperto alle sette dal custode",
+        "Alle sette il cancello viene aperto dal custode"
+      ],
+      "explanation": "«Viene aperto» descrive l'azione che succede ogni mattina; «è aperto» direbbe piuttosto lo stato (non è chiuso). Chi fa l'azione si introduce con «da»: «dal custode»."
+    },
+    {
+      "id": "passivo-03",
+      "topic": "passivo",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Il nuovo orario dei treni ___ (pubblicare, passivo con «venire», futuro) sul sito la settimana prossima.",
+      "answers": ["verrà pubblicato"],
+      "explanation": "Il futuro di «venire» è irregolare: «verrà», con due r, non «venirà». Con «essere» si direbbe «sarà pubblicato», ma qui si chiede «venire»."
+    },
+    {
+      "id": "passivo-04",
+      "topic": "passivo",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "«La ricevuta va conservata» vuol dire che la ricevuta ___.",
+      "options": ["deve essere conservata", "sarà conservata", "viene conservata", "è stata conservata"],
+      "answers": ["deve essere conservata"],
+      "explanation": "«Andare» + participio indica un obbligo: «va conservata» = «deve essere conservata». Non è il futuro: in portoghese «vai ser guardada» è un'altra cosa."
+    },
+    {
+      "id": "passivo-05",
+      "topic": "passivo",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Scusi, ___ (firmare, obbligo con «andare») tutte e due le copie del contratto?",
+      "answers": ["vanno firmate"],
+      "explanation": "«Andare» + participio = «dovere essere» + participio. Tutto concorda con il soggetto: le copie → «vanno firmate» (= «devono essere firmate»)."
+    },
+    {
+      "id": "passivo-06",
+      "topic": "passivo",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Riscrivi la frase con «andare» + participio, senza «bisogna».",
+      "prompt": "Bisogna dire che il governo ha ascoltato i sindacati.",
+      "answers": ["Va detto che il governo ha ascoltato i sindacati"],
+      "explanation": "«Va detto che…» = «bisogna dire che…». È un'espressione molto comune nei giornali, come «va ricordato che…» e «va sottolineato che…»."
+    },
+    {
+      "id": "passivo-07",
+      "topic": "passivo",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "La domanda di iscrizione è andata presentata entro il 30 giugno, ma molti l'hanno mandata in ritardo.",
+      "options": ["La domanda di iscrizione", "è andata presentata", "entro il 30 giugno", "l'hanno mandata"],
+      "answers": ["è andata presentata"],
+      "explanation": "Con il senso di obbligo, «andare» + participio non si usa nei tempi composti. Al passato si dice «andava presentata» o «doveva essere presentata»."
+    },
+    {
+      "id": "passivo-08",
+      "topic": "passivo",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Durante il trasloco, due scatole di libri ___.",
+      "options": ["sono andate perse", "sono venute perse", "hanno perso", "si sono perso"],
+      "answers": ["sono andate perse"],
+      "explanation": "Con «perso», «smarrito», «distrutto», «andare» non indica un obbligo: «sono andate perse» = «si sono perse», «sumiram». «Venire» non si usa nei tempi composti."
+    },
+    {
+      "id": "passivo-09",
+      "topic": "passivo",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il decreto è stato firmato ieri sera ___ presidente della Repubblica.",
+      "options": ["dal", "per il", "del", "col"],
+      "answers": ["dal"],
+      "explanation": "Nel passivo chi fa l'azione si introduce con «da» (da + il = «dal»). In portoghese «pelo presidente», ma «per il presidente» in italiano vuol dire «a favore del presidente»."
+    },
+    {
+      "id": "passivo-10",
+      "topic": "passivo",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "La mostra su Caravaggio è stata visitata per più di centomila persone.",
+      "options": ["La mostra su Caravaggio", "è stata visitata", "per più di", "centomila persone"],
+      "answers": ["per più di"],
+      "explanation": "L'agente del passivo vuole «da»: «è stata visitata da più di centomila persone». «Per» qui è un calco del portoghese «por»."
+    },
+    {
+      "id": "passivo-11",
+      "topic": "passivo",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Ieri a Bari tre persone ___ (arrestare, passivo al passato prossimo) dalla polizia per una rapina in banca.",
+      "answers": ["sono state arrestate"],
+      "explanation": "Al passato prossimo il passivo si fa con «essere» + «stato» + participio, e tutto concorda con il soggetto: le persone → «sono state arrestate». «Venire» qui non si può usare."
+    },
+    {
+      "id": "passivo-12",
+      "topic": "passivo",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Secondo il sindaco, il nuovo stadio ___ dal Comune entro il 2028.",
+      "options": ["verrà costruito", "si costruirà", "costruirà", "verrà costruita"],
+      "answers": ["verrà costruito"],
+      "explanation": "Quando c'è l'agente («dal Comune») si usa il passivo con «venire» o «essere». Il «si» passivante non vuole l'agente: «si costruirà uno stadio», senza «dal Comune»."
+    },
+
+    {
+      "id": "congiuntivo-relative-01",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Annuncio: «Agenzia di viaggi di Bologna cerca un'impiegata che ___ bene il tedesco.»",
+      "options": ["sappia", "sa", "saprà", "sapesse"],
+      "answers": ["sappia"],
+      "explanation": "L'impiegata non c'è ancora: è una persona che si cerca. Per questo nella relativa si usa il congiuntivo: «che sappia». Se la persona esiste, l'indicativo: «abbiamo un'impiegata che sa il tedesco»."
+    },
+    {
+      "id": "congiuntivo-relative-02",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Dopo due mesi di ricerche abbiamo trovato un appartamento che abbia due bagni e un terrazzo.",
+      "options": ["Dopo due mesi di ricerche", "abbiamo trovato", "che abbia", "un terrazzo"],
+      "answers": ["che abbia"],
+      "explanation": "L'appartamento esiste: l'abbiamo trovato. Quindi ci vuole l'indicativo: «che ha due bagni». Il congiuntivo va quando la cosa si cerca: «cerchiamo un appartamento che abbia…»."
+    },
+    {
+      "id": "congiuntivo-relative-03",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Dal giornale locale: «In paese non c'è più nessuno che ___ (sapere) riparare le barche di legno.»",
+      "answers": ["sappia"],
+      "explanation": "Dopo «non c'è nessuno che…» si usa il congiuntivo, perché la persona non esiste. Nel parlato si sente anche «che sa», ma nello scritto ci vuole «sappia» (congiuntivo irregolare di «sapere»)."
+    },
+    {
+      "id": "congiuntivo-relative-04",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Dalla motivazione di un premio letterario: «È il romanzo più originale che la giuria ___ mai letto.»",
+      "options": ["abbia", "ha", "avesse", "avrebbe"],
+      "answers": ["abbia"],
+      "explanation": "Dopo un superlativo, nello scritto curato la relativa vuole il congiuntivo: «che abbia mai letto». La principale è al presente («è»), quindi congiuntivo passato, non «avesse». Nel parlato si sente anche «che ha mai letto»; in portoghese «que o júri já leu», con l'indicativo."
+    },
+    {
+      "id": "congiuntivo-relative-05",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Questo è il museo più interessante che io abbia già visto.",
+      "options": ["il museo più interessante", "che io abbia", "già visto"],
+      "answers": ["già visto"],
+      "explanation": "Dopo un superlativo si dice «mai», non «già»: «il museo più interessante che io abbia mai visto». In portoghese «que eu já vi», ma qui «già» non funziona. Il congiuntivo «abbia» è giusto."
+    },
+    {
+      "id": "congiuntivo-relative-06",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Riscrivi la frase in un italiano scritto curato, cominciando con «È il tramonto più bello che…».",
+      "prompt": "Non ho mai visto un tramonto così bello.",
+      "answers": ["È il tramonto più bello che io abbia mai visto", "È il tramonto più bello che abbia mai visto"],
+      "explanation": "Superlativo + «che» + congiuntivo + «mai»: «che io abbia mai visto». «Mai» resta, ma senza «non». Nel parlato si sente anche «che ho mai visto», non nello scritto curato."
+    },
+    {
+      "id": "congiuntivo-relative-07",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Da una guida turistica: «Per molti viaggiatori, Napoli è la città più bella che ___ (esserci) al mondo.»",
+      "answers": ["ci sia"],
+      "explanation": "Dopo il superlativo, nello scritto si usa il congiuntivo: «la più bella che ci sia». Nel parlato si sente anche «che c'è». In portoghese «a mais bonita que existe», con l'indicativo."
+    },
+    {
+      "id": "congiuntivo-relative-08",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Domani c'è la finale: ___ vada, la squadra ha fatto una stagione straordinaria.",
+      "options": ["comunque", "come", "quando", "qualunque"],
+      "answers": ["comunque"],
+      "explanation": "«Comunque» + congiuntivo = «in qualsiasi modo»: «comunque vada» = «seja como for», «aconteça o que acontecer». Da solo, «comunque» vuol dire «in ogni caso»."
+    },
+    {
+      "id": "congiuntivo-relative-09",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Chiunque ___ (entrare) nel museo deve lasciare lo zaino al guardaroba.",
+      "answers": ["entri"],
+      "explanation": "Dopo «chiunque» si usa il congiuntivo: «chiunque entri». Il portoghese usa il futuro del congiuntivo («quem entrar»), che in italiano non esiste. Con «chi», invece, l'indicativo: «chi entra»."
+    },
+    {
+      "id": "congiuntivo-relative-10",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Qualunque cose tu dica, io non cambio idea.",
+      "options": ["Qualunque cose", "tu dica", "non cambio idea"],
+      "answers": ["Qualunque cose"],
+      "explanation": "«Qualunque» e «qualsiasi» non cambiano e, davanti al nome, vogliono il singolare: «qualunque cosa tu dica» (= «o que quer que você diga»)."
+    },
+    {
+      "id": "congiuntivo-relative-11",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Riscrivi la frase cominciando con «Chiunque».",
+      "prompt": "Non importa chi telefona: digli che non ci sono.",
+      "answers": ["Chiunque telefoni, digli che non ci sono"],
+      "explanation": "«Chiunque» = «qualsiasi persona che» e vuole il congiuntivo, al singolare: «chiunque telefoni»."
+    },
+    {
+      "id": "congiuntivo-relative-12",
+      "topic": "congiuntivo-relative",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "___ sia il motivo, il ritardo va comunicato via e-mail all'ufficio.",
+      "options": ["Qualunque", "Quale", "Chiunque", "Come"],
+      "answers": ["Qualunque"],
+      "explanation": "«Qualunque sia…» = «seja qual for…»: dopo viene il congiuntivo di «essere» e poi il nome. «Chiunque» si usa solo per le persone."
+    },
+
+    {
+      "id": "connettivi-formali-01",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "___ il volo venga cancellato, la compagnia deve offrire il rimborso o un volo alternativo.",
+      "options": ["Qualora", "Se", "Quando", "Purché"],
+      "answers": ["Qualora"],
+      "explanation": "«Qualora» = «caso», «se», e vuole il congiuntivo: «qualora venga cancellato». Con «se» al presente si usa l'indicativo («se il volo viene cancellato»). «Purché» = «contanto que», e qui non ha senso."
+    },
+    {
+      "id": "connettivi-formali-02",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Qualora il pagamento non ___ (arrivare) entro trenta giorni, il contratto sarà annullato.",
+      "answers": [
+        "arrivi",
+        "arrivasse",
+        "sia arrivato"
+      ],
+      "explanation": "Dopo «qualora» ci vuole il congiuntivo («arrivi» o «arrivasse»), mai il futuro. Il portoghese «se não chegar» usa il futuro del congiuntivo, che in italiano non esiste."
+    },
+    {
+      "id": "connettivi-formali-03",
+      "topic": "connettivi-formali",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Puoi usare la mia macchina, perché me la riporti entro stasera.",
+      "options": ["Puoi usare", "la mia macchina", "perché", "entro stasera"],
+      "answers": ["perché"],
+      "explanation": "Qui serve una condizione, non un motivo: «purché me la riporti» (= «contanto que»). «Purché» e «perché» si somigliano, ma «perché» indica la causa."
+    },
+    {
+      "id": "connettivi-formali-04",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Il museo fa lo sconto ai gruppi, ___ prenotino almeno una settimana prima.",
+      "options": ["a patto che", "a patto di", "anche se", "dato che"],
+      "answers": ["a patto che"],
+      "explanation": "«A patto che» + congiuntivo = «purché», «desde que». «A patto di» vuole l'infinito («a patto di prenotare»); «dato che» indica la causa, con l'indicativo."
+    },
+    {
+      "id": "connettivi-formali-05",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Riscrivi la frase cominciando con «Nel caso in cui».",
+      "prompt": "Se piove, la cerimonia si terrà nel palazzo comunale.",
+      "answers": ["Nel caso in cui piova, la cerimonia si terrà nel palazzo comunale", "Nel caso in cui piovesse, la cerimonia si terrà nel palazzo comunale"],
+      "explanation": "«Nel caso in cui» = «caso», e vuole il congiuntivo: «nel caso in cui piova». Con un nome si dice «in caso di pioggia»."
+    },
+    {
+      "id": "connettivi-formali-06",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "___ lo sciopero dei treni, il concerto in piazza è stato un successo.",
+      "options": ["Nonostante", "Malgrado di", "Anche se", "Nonostante che"],
+      "answers": ["Nonostante"],
+      "explanation": "«Nonostante» e «malgrado» possono andare direttamente con un nome, senza «di»: «nonostante lo sciopero» = «apesar da greve». «Anche se» e «nonostante che» vogliono un verbo."
+    },
+    {
+      "id": "connettivi-formali-07",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Nonostante di essere stanchissima, Giulia è uscita con gli amici.",
+      "options": ["Nonostante di essere", "stanchissima", "è uscita", "con gli amici"],
+      "answers": ["Nonostante di essere"],
+      "explanation": "Il portoghese dice «apesar de estar», ma «nonostante» non va con «di» + infinito. Si dice «nonostante fosse stanchissima» (congiuntivo) oppure «pur essendo stanchissima»."
+    },
+    {
+      "id": "connettivi-formali-08",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Malgrado ___ (fare) freddo, siamo andati a fare il bagno nel lago.",
+      "answers": ["facesse"],
+      "explanation": "«Malgrado» + verbo vuole il congiuntivo. La frase è al passato, quindi congiuntivo imperfetto: «facesse», non «faceva»."
+    },
+    {
+      "id": "connettivi-formali-09",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Riscrivi la frase con «pur» + gerundio al posto di «anche se».",
+      "prompt": "Anche se è ricchissimo, il calciatore vive in un piccolo appartamento.",
+      "answers": [
+        "Pur essendo ricchissimo, il calciatore vive in un piccolo appartamento",
+        "Il calciatore, pur essendo ricchissimo, vive in un piccolo appartamento",
+        "Il calciatore vive in un piccolo appartamento pur essendo ricchissimo"
+      ],
+      "explanation": "«Pur» + gerundio = «anche se», quando il soggetto è lo stesso: «pur essendo ricchissimo» = «mesmo sendo riquíssimo»."
+    },
+    {
+      "id": "connettivi-formali-10",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Nonostante ___ (piovere) da tre giorni, i turisti continuano ad arrivare a Venezia.",
+      "answers": ["piova", "stia piovendo"],
+      "explanation": "Dopo «nonostante» + verbo ci vuole il congiuntivo: «nonostante piova». In portoghese si può dire «apesar de chover», con l'infinito; in italiano no."
+    },
+    {
+      "id": "connettivi-formali-11",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Il premio non è andato a un romanziere, ___ a una giovane poetessa di Cagliari.",
+      "options": ["bensì", "però", "ma sì", "tuttavia"],
+      "answers": ["bensì"],
+      "explanation": "Dopo una negazione, per correggere si usa «ma» o, nello scritto formale, «bensì» (= «mas sim»). «Però» e «tuttavia» indicano un contrasto, non una correzione; «ma sì» è un calco del portoghese."
+    },
+    {
+      "id": "connettivi-formali-12",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Il nuovo museo è aperto tutti i giorni, bensì il lunedì chiude alle due.",
+      "options": ["è aperto", "tutti i giorni", "bensì", "chiude alle due"],
+      "answers": ["bensì"],
+      "explanation": "«Bensì» si usa solo dopo una negazione, per correggere («non… bensì…»). Qui c'è un semplice contrasto: «però», «ma» o «tuttavia». E «bensì» non vuol dire «bem como»."
+    },
+    {
+      "id": "connettivi-formali-13",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Secondo il rapporto, al Nord gli affitti sono aumentati del 10%, ___ al Sud sono rimasti quasi uguali.",
+      "options": ["laddove", "purché", "bensì", "qualora"],
+      "answers": ["laddove"],
+      "explanation": "Nello scritto molto formale (rapporti, saggi) «laddove» può voler dire «mentre invece»: mette a confronto due situazioni. Nella lingua di tutti i giorni si dice «mentre». «Bensì» vuole prima una negazione; «purché» e «qualora» introducono una condizione."
+    },
+    {
+      "id": "connettivi-formali-14",
+      "topic": "connettivi-formali",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Unisci le due frasi con «bensì».",
+      "prompt": "Il problema non è il traffico. Il problema è la mancanza di parcheggi.",
+      "answers": ["Il problema non è il traffico, bensì la mancanza di parcheggi"],
+      "explanation": "«Bensì» corregge quello che si è appena negato: «non è X, bensì Y». Il verbo non si ripete."
+    },
+
+    {
+      "id": "forme-implicite-01",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "___ la riunione, il sindaco ha parlato con i giornalisti.",
+      "options": ["Finita", "Finito", "Finiti", "Finite"],
+      "answers": ["Finita"],
+      "explanation": "Il participio da solo (= «dopo che la riunione è finita») concorda con il nome che lo segue: la riunione, femminile singolare → «finita»."
+    },
+    {
+      "id": "forme-implicite-02",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "___ (arrivare, participio) a Fiumicino, abbiamo preso il treno per il centro di Roma.",
+      "answers": [
+        "Arrivati",
+        "Arrivate",
+        "Una volta arrivati",
+        "Una volta arrivate",
+        "Appena arrivati",
+        "Appena arrivate"
+      ],
+      "explanation": "Con i verbi che usano «essere», il participio da solo vuol dire «quando/dopo che siamo arrivati» e concorda con il soggetto: noi → «arrivati» (o «arrivate»). Il portoghese direbbe «chegando» o «ao chegar»."
+    },
+    {
+      "id": "forme-implicite-03",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Riscrivi la frase con il participio assoluto, senza «dopo che».",
+      "prompt": "Dopo che ha firmato il contratto, il calciatore ha salutato i tifosi.",
+      "answers": [
+        "Firmato il contratto, il calciatore ha salutato i tifosi",
+        "Una volta firmato il contratto, il calciatore ha salutato i tifosi",
+        "Il calciatore, firmato il contratto, ha salutato i tifosi"
+      ],
+      "explanation": "Con un verbo che usa «avere», il participio assoluto concorda con l'oggetto: il contratto → «firmato». Il soggetto (il calciatore) va nella frase principale."
+    },
+    {
+      "id": "forme-implicite-04",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Venduti la casa, Paolo e Anna si sono trasferiti a Lecce.",
+      "options": ["Venduti la casa", "Paolo e Anna", "si sono trasferiti", "a Lecce"],
+      "answers": ["Venduti la casa"],
+      "explanation": "Il participio assoluto di un verbo con «avere» concorda con la cosa venduta, non con le persone: «Venduta la casa, Paolo e Anna…»."
+    },
+    {
+      "id": "forme-implicite-05",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Riscrivi la frase in forma esplicita, cominciando con «Dopo che».",
+      "prompt": "Usciti dal ristorante, abbiamo preso un taxi.",
+      "answers": [
+        "Dopo che siamo usciti dal ristorante, abbiamo preso un taxi",
+        "Dopo che siamo uscite dal ristorante, abbiamo preso un taxi",
+        "Dopo che eravamo usciti dal ristorante, abbiamo preso un taxi",
+        "Dopo che eravamo uscite dal ristorante, abbiamo preso un taxi"
+      ],
+      "explanation": "«Usciti» = «dopo che siamo usciti». «Uscire» vuole «essere», e il soggetto si capisce dalla frase principale (abbiamo → noi)."
+    },
+    {
+      "id": "forme-implicite-06",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "___ il treno delle otto, sono arrivata alla riunione con un'ora di ritardo.",
+      "options": ["Avendo perso", "Essendo persa", "Dopo perso", "Avuto perso"],
+      "answers": ["Avendo perso"],
+      "explanation": "Il gerundio composto (avendo/essendo + participio) indica una cosa successa prima, spesso la causa: «avendo perso» = «siccome avevo perso». «Perdere» vuole «avere»."
+    },
+    {
+      "id": "forme-implicite-07",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "___ (partire, gerundio composto) all'alba, i ciclisti sono arrivati a Siena prima di mezzogiorno.",
+      "answers": ["Essendo partiti"],
+      "explanation": "«Partire» vuole «essere», quindi «essendo partiti», e il participio concorda con il soggetto (i ciclisti). In portoghese «tendo partido», ma in italiano non si dice «avendo partito»."
+    },
+    {
+      "id": "forme-implicite-08",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Riscrivi la frase usando il gerundio composto al posto di «siccome».",
+      "prompt": "Siccome non aveva ricevuto risposte, il giornalista ha chiamato di nuovo il ministero.",
+      "answers": [
+        "Non avendo ricevuto risposte, il giornalista ha chiamato di nuovo il ministero",
+        "Il giornalista, non avendo ricevuto risposte, ha chiamato di nuovo il ministero",
+        "Il giornalista ha chiamato di nuovo il ministero non avendo ricevuto risposte"
+      ],
+      "explanation": "«Non avendo ricevuto» = «siccome non aveva ricevuto»: il gerundio composto indica una causa che viene prima. Il «non» va davanti al gerundio."
+    },
+    {
+      "id": "forme-implicite-09",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Avendo arrivati in ritardo, abbiamo perso l'inizio dello spettacolo.",
+      "options": ["Avendo arrivati", "in ritardo", "abbiamo perso", "dello spettacolo"],
+      "answers": ["Avendo arrivati"],
+      "explanation": "«Arrivare» vuole «essere» anche nel gerundio: «essendo arrivati». Il portoghese usa sempre «tendo chegado», ma in italiano l'ausiliare dipende dal verbo."
+    },
+    {
+      "id": "forme-implicite-10",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Per molte famiglie italiane, ___ stare insieme a tavola conta più del cibo.",
+      "options": ["lo", "il", "l'", "un"],
+      "answers": ["lo"],
+      "explanation": "L'infinito usato come nome è maschile e prende l'articolo come un nome: davanti a s + consonante «lo» (lo stare, lo studiare), come «lo studente». In portoghese «o estar», ma in italiano non «il stare»."
+    },
+    {
+      "id": "forme-implicite-11",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "In agosto ___ (andare, con l'articolo) e venire dei turisti in centro non si ferma mai.",
+      "answers": ["l'andare"],
+      "explanation": "L'infinito come nome prende l'articolo maschile, come un nome: davanti a vocale «l'» («l'andare e venire», come «l'amico»). In portoghese «o ir e vir», ma in italiano non «il andare»."
+    },
+    {
+      "id": "forme-implicite-12",
+      "topic": "forme-implicite",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Il continuo suonare dei clacson ci hanno svegliati alle sei.",
+      "options": ["Il continuo suonare", "dei clacson", "ci hanno svegliati", "alle sei"],
+      "answers": ["ci hanno svegliati"],
+      "explanation": "Il soggetto è «il suonare», un infinito usato come nome: è singolare. Quindi «ci ha svegliati» (o «ci ha svegliato»), anche se «clacson» è plurale."
+    },
+
+    {
+      "id": "frase-marcata-01",
+      "topic": "frase-marcata",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Non ho chiamato io la polizia: è stata la vicina ___ chiamarla.",
+      "answers": ["a"],
+      "explanation": "Per mettere in rilievo chi fa l'azione: «è stato/è stata + persona + a + infinito». In portoghese «foi a vizinha que chamou»; in italiano dopo «che» ci vuole un verbo coniugato: «è la vicina che l'ha chiamata»."
+    },
+    {
+      "id": "frase-marcata-02",
+      "topic": "frase-marcata",
+      "level": "C1",
+      "type": "transforma",
+      "instruction": "Metti in rilievo «il sindaco» con «È stato… a…».",
+      "prompt": "Il sindaco ha annunciato la chiusura del ponte.",
+      "answers": ["È stato il sindaco ad annunciare la chiusura del ponte", "È stato il sindaco a annunciare la chiusura del ponte"],
+      "explanation": "Frase scissa: «è stato» + chi agisce + «a» + infinito. Davanti a vocale, «a» di solito diventa «ad»: «ad annunciare»."
+    },
+    {
+      "id": "frase-marcata-03",
+      "topic": "frase-marcata",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "___ tre anni che abito a Bologna, e ancora mi perdo nei vicoli del centro.",
+      "answers": ["Sono", "È da"],
+      "explanation": "Per dire da quanto tempo dura una cosa: «sono tre anni che…» o «è da tre anni che…». In portoghese «faz três anos que», ma in italiano non si dice «fa tre anni che»: «tre anni fa» indica solo un momento del passato."
+    },
+    {
+      "id": "frase-marcata-04",
+      "topic": "frase-marcata",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "È stato la polizia a chiudere la strada dopo l'incidente.",
+      "options": ["È stato", "la polizia", "a chiudere", "dopo l'incidente"],
+      "answers": ["È stato"],
+      "explanation": "Nella frase scissa «essere» e il participio concordano con la parte messa in rilievo: la polizia → «è stata». In portoghese «foi» non cambia, in italiano sì."
+    },
+    {
+      "id": "frase-marcata-05",
+      "topic": "frase-marcata",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Dopo questo mese di lavoro, quello che mi serve ___ due settimane di vacanza.",
+      "options": ["sono", "è", "è di", "sia"],
+      "answers": ["sono"],
+      "explanation": "In frasi come «quello che mi serve…» o «il problema…», «essere» concorda con il nome plurale che segue: «quello che mi serve sono due settimane». In portoghese «o que eu preciso é de duas semanas»."
+    },
+    {
+      "id": "frase-marcata-06",
+      "topic": "frase-marcata",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Ciò che manca davvero in questa città è i parcheggi.",
+      "options": ["Ciò che manca", "davvero", "in questa città", "è i parcheggi"],
+      "answers": ["è i parcheggi"],
+      "explanation": "«Essere» concorda con il nome plurale che viene dopo: «ciò che manca sono i parcheggi», come «il problema sono i soldi»."
+    },
+    {
+      "id": "frase-marcata-07",
+      "topic": "frase-marcata",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Sul nuovo stadio le opinioni sono diverse: c'è chi ___ (dire, presente) che costerà il doppio.",
+      "answers": ["dice"],
+      "explanation": "«C'è chi…» = «há quem…»: parla di persone che esistono, quindi vuole l'indicativo, al singolare: «c'è chi dice». Il portoghese «há quem diga» usa il congiuntivo, l'italiano no. Con la negazione, invece: «non c'è nessuno che lo dica»."
+    },
+    {
+      "id": "frase-marcata-08",
+      "topic": "frase-marcata",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Non ___ conosco, quel ristorante. È nuovo?",
+      "options": ["lo", "ci", "ne", "la"],
+      "answers": ["lo"],
+      "explanation": "Quando l'oggetto va alla fine, dopo la virgola, nel parlato un pronome lo anticipa: «non lo conosco, quel ristorante». In portoghese si direbbe «não conheço esse restaurante», senza pronome."
+    },
+    {
+      "id": "frase-marcata-09",
+      "topic": "frase-marcata",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Sposta «il pane» alla fine della frase e anticipalo con un pronome.",
+      "prompt": "Hai già comprato il pane?",
+      "answers": ["L'hai già comprato, il pane?", "Lo hai già comprato, il pane?"],
+      "explanation": "Nella dislocazione a destra l'oggetto va alla fine e un pronome lo anticipa: «l'hai già comprato, il pane?». È tipica delle domande nel parlato."
+    },
+    {
+      "id": "frase-marcata-10",
+      "topic": "frase-marcata",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "L'hai chiamato, la nonna? Oggi compie novant'anni.",
+      "options": ["L'hai chiamato", "la nonna", "compie", "novant'anni"],
+      "answers": ["L'hai chiamato"],
+      "explanation": "Il pronome anticipa «la nonna», e con «la» il participio concorda: «l'hai chiamata, la nonna?»."
+    }
+  ]
+}

@@ -1,0 +1,2734 @@
+{
+ "questions": [
+  {
+   "id": "v-tavolo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 1229,
+   "word": "tavolo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il cameriere ci ha portati al tavolo e ci ha dato il menù.",
+     "form": "tavolo"
+    }
+   ],
+   "options": [
+    "la lista dei piatti",
+    "il posto vicino all'uscita",
+    "il conto finale",
+    "il mobile dove si mangia"
+   ],
+   "answers": [
+    "il mobile dove si mangia"
+   ],
+   "explanation": "Il tavolo è il mobile su cui si mangia o si lavora. Non ha parenti in portoghese: è la «mesa».",
+   "translation": "mesa"
+  },
+  {
+   "id": "v-incinta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1236,
+   "word": "incinta",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Mia sorella è incinta di sette mesi e aspetta una bambina.",
+     "form": "incinta"
+    }
+   ],
+   "options": [
+    "molto stanca",
+    "sposata da poco",
+    "in attesa di un figlio",
+    "in vacanza"
+   ],
+   "answers": [
+    "in attesa di un figlio"
+   ],
+   "explanation": "Incinta = che aspetta un bambino. Non c'entra con «encinta» o «incita»: in portoghese è «grávida».",
+   "translation": "grávida"
+  },
+  {
+   "id": "v-rotto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 1237,
+   "word": "rotto",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Non posso fare la doccia: il rubinetto è rotto da ieri.",
+     "form": "rotto"
+    }
+   ],
+   "options": [
+    "sporco",
+    "non funzionante",
+    "chiuso",
+    "vecchio"
+   ],
+   "answers": [
+    "non funzionante"
+   ],
+   "explanation": "Rotto = che non funziona più, spezzato (participio di rompere). Non è «roto»: in portoghese si dice «quebrado» o «estragado».",
+   "translation": "quebrado; estragado"
+  },
+  {
+   "id": "v-caldo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 1272,
+   "word": "caldo",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Attenzione, il caffè è appena fatto ed è molto caldo.",
+     "form": "caldo"
+    }
+   ],
+   "options": [
+    "con temperatura alta",
+    "amaro",
+    "senza zucchero",
+    "troppo forte"
+   ],
+   "answers": [
+    "con temperatura alta"
+   ],
+   "explanation": "Caldo = con temperatura alta; si usa anche come sostantivo («fa caldo»). Falso amico: non è «caldo» (brodo) del portoghese, ma «quente».",
+   "translation": "quente; calor"
+  },
+  {
+   "id": "v-leggere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1276,
+   "word": "leggere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Di sera mi piace leggere un libro prima di dormire.",
+     "form": "leggere"
+    }
+   ],
+   "options": [
+    "scrivere a mano",
+    "ascoltare la radio",
+    "guardare un film",
+    "capire un testo scritto"
+   ],
+   "answers": [
+    "capire un testo scritto"
+   ],
+   "explanation": "Leggere = capire un testo scritto. Non ha parenti in portoghese: è «ler».",
+   "translation": "ler"
+  },
+  {
+   "id": "v-pomeriggio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 1280,
+   "word": "pomeriggio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Sono libera solo nel pomeriggio, dopo pranzo e prima di cena.",
+     "form": "pomeriggio"
+    }
+   ],
+   "options": [
+    "la parte della notte",
+    "la prima ora del mattino",
+    "la parte del giorno dopo pranzo",
+    "la fine della settimana"
+   ],
+   "answers": [
+    "la parte del giorno dopo pranzo"
+   ],
+   "explanation": "Il pomeriggio va da dopo pranzo fino a sera. Non somiglia a nessuna parola portoghese: è la «tarde».",
+   "translation": "tarde"
+  },
+  {
+   "id": "v-destra",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 1285,
+   "word": "destra",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Per la stazione giri alla prima strada a destra, poi vada sempre dritto.",
+     "form": "destra"
+    }
+   ],
+   "options": [
+    "il lato del cuore",
+    "il lato opposto al cuore",
+    "il davanti",
+    "il dietro"
+   ],
+   "answers": [
+    "il lato opposto al cuore"
+   ],
+   "explanation": "Destra = il lato opposto a quello del cuore. «A destra» = «à direita». Non ha parenti in portoghese.",
+   "translation": "direita"
+  },
+  {
+   "id": "v-ringraziare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1287,
+   "word": "ringraziare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Voglio ringraziare tutti quelli che mi hanno aiutato con il trasloco.",
+     "form": "ringraziare"
+    }
+   ],
+   "options": [
+    "dire grazie a",
+    "salutare",
+    "chiedere scusa a",
+    "pagare"
+   ],
+   "answers": [
+    "dire grazie a"
+   ],
+   "explanation": "Ringraziare = dire «grazie» a qualcuno. In portoghese si dice «agradecer».",
+   "translation": "agradecer"
+  },
+  {
+   "id": "v-arrivederci",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1298,
+   "word": "arrivederci",
+   "pos": "inter.",
+   "contexts": [
+    {
+     "text": "Grazie di tutto e arrivederci, a presto!",
+     "form": "arrivederci"
+    }
+   ],
+   "options": [
+    "si dice a chi arriva",
+    "si dice per ringraziare",
+    "si dice per scusarsi",
+    "si dice a chi se ne va"
+   ],
+   "answers": [
+    "si dice a chi se ne va"
+   ],
+   "explanation": "Arrivederci è il saluto quando ci si lascia, un po' più formale di «ciao». In portoghese è «até logo».",
+   "translation": "até logo; tchau"
+  },
+  {
+   "id": "v-partire",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 1307,
+   "word": "partire",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Il nostro volo parte alle sei del mattino, dobbiamo svegliarci presto.",
+     "form": "parte"
+    }
+   ],
+   "options": [
+    "arriva a destinazione",
+    "viene cancellato",
+    "si mette in viaggio",
+    "fa scalo"
+   ],
+   "answers": [
+    "si mette in viaggio"
+   ],
+   "explanation": "Partire = mettersi in viaggio, andare via. Falso amico: non è «partir» (dividir) ma «sair» o «ir embora».",
+   "translation": "sair; partir; ir embora"
+  },
+  {
+   "id": "v-sposato",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 1319,
+   "word": "sposato",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Marco è sposato da dieci anni e ha due figli.",
+     "form": "sposato"
+    }
+   ],
+   "options": [
+    "fidanzato",
+    "con moglie o marito",
+    "divorziato",
+    "senza figli"
+   ],
+   "answers": [
+    "con moglie o marito"
+   ],
+   "explanation": "Sposato = che ha una moglie o un marito. In portoghese è «casado»: non c'entra con «esposo».",
+   "translation": "casado"
+  },
+  {
+   "id": "v-cattivo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 1326,
+   "word": "cattivo",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Non fare il cattivo con tuo fratello, dagli il tuo gelato!",
+     "form": "cattivo"
+    }
+   ],
+   "options": [
+    "poco gentile",
+    "poco furbo",
+    "poco timido",
+    "poco stanco"
+   ],
+   "answers": [
+    "poco gentile"
+   ],
+   "explanation": "Cattivo = che fa del male, non è buono. Falso amico: non è «cativo» (prisioneiro), ma «mau, malvado».",
+   "translation": "mau; malvado"
+  },
+  {
+   "id": "v-imparare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1327,
+   "word": "imparare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Voglio imparare l'italiano prima del viaggio a Roma.",
+     "form": "imparare"
+    }
+   ],
+   "options": [
+    "insegnare a qualcuno",
+    "dimenticare",
+    "ripetere",
+    "studiare e saper fare"
+   ],
+   "answers": [
+    "studiare e saper fare"
+   ],
+   "explanation": "Imparare = acquisire una conoscenza. Non confonderlo con «insegnare» (ensinar). In portoghese è «aprender».",
+   "translation": "aprender"
+  },
+  {
+   "id": "v-farcela",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1336,
+   "word": "farcela",
+   "pos": "v. pron.",
+   "contexts": [
+    {
+     "text": "Non preoccuparti, ce la faccio da solo, grazie.",
+     "form": "faccio"
+    }
+   ],
+   "options": [
+    "rinuncio",
+    "ho paura",
+    "riesco a riuscirci",
+    "ho bisogno"
+   ],
+   "answers": [
+    "riesco a riuscirci"
+   ],
+   "explanation": "Farcela = riuscire a fare qualcosa, anche con fatica. «Ce la faccio» = «eu consigo»; «non ce la faccio più» = «não aguento mais».",
+   "translation": "conseguir; dar conta"
+  },
+  {
+   "id": "v-segno",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1346,
+   "word": "segno",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mi ha fatto un segno con la mano per dirmi di aspettare.",
+     "form": "segno"
+    }
+   ],
+   "options": [
+    "un rumore",
+    "un gesto che comunica",
+    "un'offesa",
+    "un regalo"
+   ],
+   "answers": [
+    "un gesto che comunica"
+   ],
+   "explanation": "Segno = gesto o marca che indica qualcosa. Attenzione: non solo il «signo» dello zodiaco, ma anche «sinal, marca».",
+   "translation": "sinal; gesto; marca"
+  },
+  {
+   "id": "v-accidenti",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1351,
+   "word": "accidenti",
+   "pos": "inter.",
+   "contexts": [
+    {
+     "text": "Accidenti, ho dimenticato le chiavi a casa!",
+     "form": "Accidenti"
+    }
+   ],
+   "options": [
+    "che seccatura",
+    "che bello",
+    "che fortuna",
+    "che freddo"
+   ],
+   "answers": [
+    "che seccatura"
+   ],
+   "explanation": "Accidenti! è un'esclamazione leggera di fastidio o sorpresa. Non è «acidentes»: si usa come «caramba».",
+   "translation": "caramba; droga"
+  },
+  {
+   "id": "v-rosso",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 1359,
+   "word": "rosso",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Al semaforo rosso devi fermarti, anche se non passa nessuno.",
+     "form": "rosso"
+    }
+   ],
+   "options": [
+    "del colore del cielo",
+    "del colore dell'erba",
+    "del colore del sole",
+    "del colore del sangue"
+   ],
+   "answers": [
+    "del colore del sangue"
+   ],
+   "explanation": "Rosso è il colore del sangue o del pomodoro maturo. In portoghese è «vermelho».",
+   "translation": "vermelho"
+  },
+  {
+   "id": "v-zia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 1364,
+   "word": "zia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Domenica pranziamo dalla zia Carla, la sorella di mia madre.",
+     "form": "zia"
+    }
+   ],
+   "options": [
+    "la madre del marito",
+    "la cugina",
+    "la sorella di un genitore",
+    "la nonna"
+   ],
+   "answers": [
+    "la sorella di un genitore"
+   ],
+   "explanation": "La zia è la sorella del padre o della madre. In portoghese è «tia».",
+   "translation": "tia"
+  },
+  {
+   "id": "v-gamba",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1366,
+   "word": "gamba",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Dopo la corsa mi fa male la gamba destra.",
+     "form": "gamba"
+    }
+   ],
+   "options": [
+    "parte del corpo per afferrare",
+    "parte del corpo per camminare",
+    "parte del viso",
+    "parte del collo"
+   ],
+   "answers": [
+    "parte del corpo per camminare"
+   ],
+   "explanation": "La gamba è la parte del corpo per camminare. Falso amico: non è «gambá» (o «gamba» = camarão in spagnolo): in portoghese è «perna».",
+   "translation": "perna"
+  },
+  {
+   "id": "v-nascondere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1376,
+   "word": "nascondere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "I bambini vogliono nascondere i regali sotto il letto.",
+     "form": "nascondere"
+    }
+   ],
+   "options": [
+    "mettere dove non si vede",
+    "aprire",
+    "comprare",
+    "dimenticare"
+   ],
+   "answers": [
+    "mettere dove non si vede"
+   ],
+   "explanation": "Nascondere = mettere qualcosa dove nessuno la veda. Non ha parenti in portoghese: «esconder».",
+   "translation": "esconder"
+  },
+  {
+   "id": "v-indirizzo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 1394,
+   "word": "indirizzo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mi scrivi l'indirizzo dell'hotel? Così lo do al tassista.",
+     "form": "indirizzo"
+    }
+   ],
+   "options": [
+    "il numero di telefono",
+    "la direzione del treno",
+    "la prenotazione",
+    "la strada e il numero civico"
+   ],
+   "answers": [
+    "la strada e il numero civico"
+   ],
+   "explanation": "L'indirizzo dice dove si trova una casa: via, numero, città. Non ha parenti in portoghese: «endereço».",
+   "translation": "endereço"
+  },
+  {
+   "id": "v-piangere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 1403,
+   "word": "piangere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Il bambino ha iniziato a piangere quando ha visto il dentista.",
+     "form": "piangere"
+    }
+   ],
+   "options": [
+    "urlare di gioia",
+    "ridere forte",
+    "avere lacrime agli occhi",
+    "addormentarsi"
+   ],
+   "answers": [
+    "avere lacrime agli occhi"
+   ],
+   "explanation": "Piangere = versare lacrime per tristezza o dolore. In portoghese è «chorar».",
+   "translation": "chorar"
+  },
+  {
+   "id": "v-inoltre",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1416,
+   "word": "inoltre",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "L'hotel è comodo ed economico; inoltre ha la colazione inclusa.",
+     "form": "inoltre"
+    }
+   ],
+   "options": [
+    "però",
+    "in più",
+    "comunque",
+    "allora"
+   ],
+   "answers": [
+    "in più"
+   ],
+   "explanation": "Inoltre = in aggiunta, per aggiungere un'altra cosa. Equivale a «além disso».",
+   "translation": "além disso"
+  },
+  {
+   "id": "v-arrabbiato",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 1426,
+   "word": "arrabbiato",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Sono molto arrabbiato con lui: non ha mantenuto la promessa.",
+     "form": "arrabbiato"
+    }
+   ],
+   "options": [
+    "pieno di rabbia",
+    "stanco",
+    "contento",
+    "preoccupato"
+   ],
+   "answers": [
+    "pieno di rabbia"
+   ],
+   "explanation": "Arrabbiato = pieno di rabbia. Non c'entra con «rabo»: in portoghese «zangado, bravo».",
+   "translation": "zangado; bravo"
+  },
+  {
+   "id": "v-mossa",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1447,
+   "word": "mossa",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Con questa mossa il governo ha sorpreso tutti, anche l'opposizione.",
+     "form": "mossa"
+    }
+   ],
+   "options": [
+    "un grave errore",
+    "una battuta",
+    "un incontro",
+    "una decisione, un'azione"
+   ],
+   "answers": [
+    "una decisione, un'azione"
+   ],
+   "explanation": "Mossa = un movimento o una scelta in una partita o nella vita pubblica. In portoghese «movimento, jogada».",
+   "translation": "movimento; jogada"
+  },
+  {
+   "id": "v-finestra",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 1448,
+   "word": "finestra",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Apri la finestra, per favore: qui dentro fa troppo caldo.",
+     "form": "finestra"
+    }
+   ],
+   "options": [
+    "la porta di casa",
+    "la tenda",
+    "l'apertura nel muro",
+    "il balcone"
+   ],
+   "answers": [
+    "l'apertura nel muro"
+   ],
+   "explanation": "La finestra è l'apertura nel muro che fa entrare luce e aria. Non ha parenti in portoghese: «janela».",
+   "translation": "janela"
+  },
+  {
+   "id": "v-fregare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1454,
+   "word": "fregare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Non me ne frega niente di quello che dicono i vicini.",
+     "form": "frega"
+    }
+   ],
+   "options": [
+    "far arrabbiare",
+    "essere indifferente",
+    "far paura",
+    "far ridere"
+   ],
+   "answers": [
+    "essere indifferente"
+   ],
+   "explanation": "Nel parlato «non me ne frega» = non mi importa (registro familiare). Fregare vuol dire anche sfregare o rubare.",
+   "translation": "«não estou nem aí»; esfregar; roubar"
+  },
+  {
+   "id": "v-colazione",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 1456,
+   "word": "colazione",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Domani la colazione è alle otto: caffè, cornetto e succo.",
+     "form": "colazione"
+    }
+   ],
+   "options": [
+    "il primo pasto del giorno",
+    "il pranzo",
+    "la cena",
+    "lo spuntino di notte"
+   ],
+   "answers": [
+    "il primo pasto del giorno"
+   ],
+   "explanation": "La colazione è il primo pasto della giornata, al mattino. Non è «colação»: è il «café da manhã».",
+   "translation": "café da manhã"
+  },
+  {
+   "id": "v-collo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1457,
+   "word": "collo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "D'inverno porto sempre una sciarpa intorno al collo.",
+     "form": "collo"
+    }
+   ],
+   "options": [
+    "la parte tra spalla e gomito",
+    "la parte del piede",
+    "la parte della schiena",
+    "la parte tra testa e spalle"
+   ],
+   "answers": [
+    "la parte tra testa e spalle"
+   ],
+   "explanation": "Il collo unisce la testa al corpo. Falso amico: non è «colo» (regaço) ma «pescoço».",
+   "translation": "pescoço"
+  },
+  {
+   "id": "v-meta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 1474,
+   "word": "meta",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Il Giappone è la meta preferita dei turisti quest'anno.",
+     "form": "meta"
+    }
+   ],
+   "options": [
+    "la fine del viaggio",
+    "la strada più breve",
+    "il luogo dove si vuole andare",
+    "il prezzo del biglietto"
+   ],
+   "answers": [
+    "il luogo dove si vuole andare"
+   ],
+   "explanation": "Meta = il luogo o lo scopo a cui si vuole arrivare. La «metade» invece è «metà», con l'accento.",
+   "translation": "meta; destino"
+  },
+  {
+   "id": "v-tranne",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1487,
+   "word": "tranne",
+   "pos": "prep.",
+   "contexts": [
+    {
+     "text": "Sono venuti tutti alla festa, tranne tuo cugino.",
+     "form": "tranne"
+    }
+   ],
+   "options": [
+    "compreso",
+    "escluso",
+    "oltre a",
+    "invece di"
+   ],
+   "answers": [
+    "escluso"
+   ],
+   "explanation": "Tranne = escluso, eccetto. Non ha parenti in portoghese: «exceto, menos».",
+   "translation": "exceto; menos"
+  },
+  {
+   "id": "v-aiutare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1508,
+   "word": "aiutare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Posso aiutarti a portare le valigie fino alla stazione?",
+     "form": "aiutarti"
+    }
+   ],
+   "options": [
+    "dare una mano a",
+    "insegnare a",
+    "pagare",
+    "accompagnare a"
+   ],
+   "answers": [
+    "dare una mano a"
+   ],
+   "explanation": "Aiutare = dare una mano a qualcuno. In portoghese è «ajudar»: attenzione alla grafia.",
+   "translation": "ajudar"
+  },
+  {
+   "id": "v-rumore",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 1526,
+   "word": "rumore",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Con tutto questo rumore dei lavori non riesco a dormire.",
+     "form": "rumore"
+    }
+   ],
+   "options": [
+    "voce di qualcuno",
+    "traffico",
+    "notizia falsa",
+    "suono forte e fastidioso"
+   ],
+   "answers": [
+    "suono forte e fastidioso"
+   ],
+   "explanation": "Rumore = suono forte, spesso fastidioso. Falso amico: non è «rumor» (boato), che in italiano è «voce» o «diceria».",
+   "translation": "barulho; ruído"
+  },
+  {
+   "id": "v-torta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 1527,
+   "word": "torta",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Per il compleanno di Anna ho comprato una torta al cioccolato.",
+     "form": "torta"
+    }
+   ],
+   "options": [
+    "una pizza salata",
+    "un gelato",
+    "un dolce grande",
+    "una bevanda"
+   ],
+   "answers": [
+    "un dolce grande"
+   ],
+   "explanation": "La torta è un dolce, soprattutto da festa. Falso amico: non è la «torta» salgada: in portoghese è «bolo».",
+   "translation": "bolo; torta doce"
+  },
+  {
+   "id": "v-accanto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 1530,
+   "word": "accanto",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Il bar è qui accanto, a due passi dall'ufficio.",
+     "form": "accanto"
+    }
+   ],
+   "options": [
+    "lontano",
+    "vicino, di fianco",
+    "di fronte",
+    "dietro l'angolo"
+   ],
+   "answers": [
+    "vicino, di fianco"
+   ],
+   "explanation": "Accanto = vicino, di fianco. Non ha parenti in portoghese: «ao lado».",
+   "translation": "ao lado"
+  },
+  {
+   "id": "v-entrambi",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1534,
+   "word": "entrambi",
+   "pos": "pron.",
+   "contexts": [
+    {
+     "text": "Ho chiamato Luca e Marta, ma entrambi erano occupati.",
+     "form": "entrambi"
+    }
+   ],
+   "options": [
+    "tutti e due",
+    "nessuno dei due",
+    "uno dei due",
+    "tutti"
+   ],
+   "answers": [
+    "tutti e due"
+   ],
+   "explanation": "Entrambi = tutti e due. In portoghese è «ambos».",
+   "translation": "ambos"
+  },
+  {
+   "id": "v-persino",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1542,
+   "word": "persino",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Era così tardi che persino i bar erano chiusi.",
+     "form": "persino"
+    }
+   ],
+   "options": [
+    "quasi",
+    "solo",
+    "forse",
+    "anche, addirittura"
+   ],
+   "answers": [
+    "anche, addirittura"
+   ],
+   "explanation": "Persino = anche, addirittura (sorprende). In portoghese è «até (mesmo)».",
+   "translation": "até mesmo; inclusive"
+  },
+  {
+   "id": "v-coppia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 1546,
+   "word": "coppia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Vengono a cena una coppia di amici, Giulia e Paolo.",
+     "form": "coppia"
+    }
+   ],
+   "options": [
+    "un gruppo di dieci persone",
+    "una famiglia numerosa",
+    "due persone insieme",
+    "due colleghi"
+   ],
+   "answers": [
+    "due persone insieme"
+   ],
+   "explanation": "Coppia = due persone, spesso fidanzati o sposati, o due cose insieme. In portoghese «casal; par».",
+   "translation": "casal; par"
+  },
+  {
+   "id": "v-ridere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 1547,
+   "word": "ridere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Il film era così divertente che non smettevo di ridere.",
+     "form": "ridere"
+    }
+   ],
+   "options": [
+    "piangere forte",
+    "esprimere gioia con la voce",
+    "sbadigliare",
+    "urlare di rabbia"
+   ],
+   "answers": [
+    "esprimere gioia con la voce"
+   ],
+   "explanation": "Ridere = esprimere allegria con la voce e il viso. In portoghese è «rir».",
+   "translation": "rir"
+  },
+  {
+   "id": "v-naso",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1558,
+   "word": "naso",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ho il naso chiuso e non sento più nessun profumo.",
+     "form": "naso"
+    }
+   ],
+   "options": [
+    "l'organo dell'olfatto",
+    "l'organo dell'udito",
+    "l'organo della vista",
+    "l'organo del gusto"
+   ],
+   "answers": [
+    "l'organo dell'olfatto"
+   ],
+   "explanation": "Il naso è la parte del viso con cui si sente l'odore. In portoghese è «nariz».",
+   "translation": "nariz"
+  },
+  {
+   "id": "v-nemico",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 1560,
+   "word": "nemico",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "In politica ha molti nemici, ma pochi amici veri.",
+     "form": "nemici"
+    }
+   ],
+   "options": [
+    "parenti",
+    "colleghi di lavoro",
+    "fornitori",
+    "avversari che vogliono il male"
+   ],
+   "answers": [
+    "avversari che vogliono il male"
+   ],
+   "explanation": "Nemico = chi è contro di te. In portoghese è «inimigo».",
+   "translation": "inimigo"
+  },
+  {
+   "id": "v-palla",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1565,
+   "word": "palla",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "I bambini giocano con la palla in giardino.",
+     "form": "palla"
+    }
+   ],
+   "options": [
+    "una corda",
+    "un aquilone",
+    "un oggetto rotondo da lanciare",
+    "una bicicletta"
+   ],
+   "answers": [
+    "un oggetto rotondo da lanciare"
+   ],
+   "explanation": "Palla = oggetto rotondo per giocare. In portoghese è «bola» (non «pá»).",
+   "translation": "bola"
+  },
+  {
+   "id": "v-laggiu",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 1570,
+   "word": "laggiù",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Il museo è laggiù, vede la torre con l'orologio?",
+     "form": "laggiù"
+    }
+   ],
+   "options": [
+    "qui vicino",
+    "là in basso, lontano",
+    "a destra",
+    "in alto sopra di noi"
+   ],
+   "answers": [
+    "là in basso, lontano"
+   ],
+   "explanation": "Laggiù = là, in basso o lontano. Non ha parenti in portoghese.",
+   "translation": "lá embaixo; lá longe"
+  },
+  {
+   "id": "v-scatola",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 1572,
+   "word": "scatola",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Metti i vestiti vecchi in una scatola e portala in garage.",
+     "form": "scatola"
+    }
+   ],
+   "options": [
+    "un contenitore con coperchio",
+    "un cassetto",
+    "una valigia",
+    "un sacco"
+   ],
+   "answers": [
+    "un contenitore con coperchio"
+   ],
+   "explanation": "La scatola è un contenitore, spesso di cartone. Non ha parenti in portoghese: «caixa».",
+   "translation": "caixa"
+  },
+  {
+   "id": "v-albero",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 1574,
+   "word": "albero",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Davanti alla casa c'è un albero alto che fa molta ombra.",
+     "form": "albero"
+    }
+   ],
+   "options": [
+    "un fiore",
+    "un'erba",
+    "un cespuglio",
+    "una pianta alta con tronco"
+   ],
+   "answers": [
+    "una pianta alta con tronco"
+   ],
+   "explanation": "L'albero è una pianta alta con tronco. Non è «álbum»: in portoghese è «árvore».",
+   "translation": "árvore"
+  },
+  {
+   "id": "v-anzi",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1602,
+   "word": "anzi",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Non mi disturbi, anzi, mi fa piacere vederti.",
+     "form": "anzi"
+    }
+   ],
+   "options": [
+    "quindi",
+    "per esempio",
+    "al contrario",
+    "forse"
+   ],
+   "answers": [
+    "al contrario"
+   ],
+   "explanation": "Anzi = al contrario, e rafforza o corregge ciò che si è detto. Non è «antes».",
+   "translation": "pelo contrário; aliás"
+  },
+  {
+   "id": "v-cane",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 1610,
+   "word": "cane",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il vicino porta il cane a spasso tutte le mattine.",
+     "form": "cane"
+    }
+   ],
+   "options": [
+    "un animale che miagola",
+    "un animale domestico che abbaia",
+    "un uccello",
+    "un cavallo"
+   ],
+   "answers": [
+    "un animale domestico che abbaia"
+   ],
+   "explanation": "Il cane è l'animale domestico che abbaia. In portoghese è «cachorro» o «cão».",
+   "translation": "cachorro; cão"
+  },
+  {
+   "id": "v-fidanzato",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 1619,
+   "word": "fidanzato",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ti presento Luca, il mio fidanzato: stiamo insieme da due anni.",
+     "form": "fidanzato"
+    }
+   ],
+   "options": [
+    "compagno in una relazione",
+    "compagno di scuola",
+    "fratello",
+    "collega"
+   ],
+   "answers": [
+    "compagno in una relazione"
+   ],
+   "explanation": "Fidanzato = chi ha una relazione seria con qualcuno. In portoghese «noivo; namorado».",
+   "translation": "noivo; namorado"
+  },
+  {
+   "id": "v-compito",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 1624,
+   "word": "compito",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Stasera devo finire il compito di matematica per domani.",
+     "form": "compito"
+    }
+   ],
+   "options": [
+    "esame orale",
+    "gita scolastica",
+    "bocciatura",
+    "lavoro da fare, esercizio"
+   ],
+   "answers": [
+    "lavoro da fare, esercizio"
+   ],
+   "explanation": "Compito = lavoro assegnato, esercizio o incarico. Non è «cômputo»: è «tarefa; lição de casa».",
+   "translation": "tarefa; lição de casa"
+  },
+  {
+   "id": "v-pesce",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 1632,
+   "word": "pesce",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Stasera cucino il pesce al forno con patate.",
+     "form": "pesce"
+    }
+   ],
+   "options": [
+    "un animale con le ali",
+    "un tipo di verdura",
+    "un animale che vive in acqua",
+    "un formaggio"
+   ],
+   "answers": [
+    "un animale che vive in acqua"
+   ],
+   "explanation": "Il pesce è l'animale che vive in acqua, e anche il cibo. In portoghese è «peixe».",
+   "translation": "peixe"
+  },
+  {
+   "id": "v-isola",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 1644,
+   "word": "isola",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Per arrivare all'isola si prende il traghetto da Napoli.",
+     "form": "isola"
+    }
+   ],
+   "options": [
+    "una città di montagna",
+    "una terra circondata dal mare",
+    "un vulcano",
+    "una spiaggia"
+   ],
+   "answers": [
+    "una terra circondata dal mare"
+   ],
+   "explanation": "L'isola è una terra circondata dall'acqua. In portoghese è «ilha».",
+   "translation": "ilha"
+  },
+  {
+   "id": "v-stavolta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 1646,
+   "word": "stavolta",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "L'altra volta ho perso, ma stavolta vinco io!",
+     "form": "stavolta"
+    }
+   ],
+   "options": [
+    "questa volta",
+    "un'altra volta",
+    "a volte",
+    "mai più"
+   ],
+   "answers": [
+    "questa volta"
+   ],
+   "explanation": "Stavolta = questa volta. Non ha parenti in portoghese: «desta vez».",
+   "translation": "desta vez"
+  },
+  {
+   "id": "v-affrontare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1648,
+   "word": "affrontare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Dobbiamo affrontare il problema subito, senza aspettare.",
+     "form": "affrontare"
+    }
+   ],
+   "options": [
+    "evitare",
+    "ignorare",
+    "nascondere",
+    "guardare in faccia e gestire"
+   ],
+   "answers": [
+    "guardare in faccia e gestire"
+   ],
+   "explanation": "Affrontare = andare incontro a un problema per risolverlo. Falso amico: non è «afrontar» (insultar) ma «enfrentar».",
+   "translation": "enfrentar"
+  },
+  {
+   "id": "v-ballare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1653,
+   "word": "ballare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Ci piace ballare la salsa il sabato sera.",
+     "form": "ballare"
+    }
+   ],
+   "options": [
+    "cantare",
+    "suonare",
+    "muoversi a tempo di musica",
+    "bere"
+   ],
+   "answers": [
+    "muoversi a tempo di musica"
+   ],
+   "explanation": "Ballare = muoversi a ritmo di musica. In portoghese è «dançar».",
+   "translation": "dançar"
+  },
+  {
+   "id": "v-bacio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 1654,
+   "word": "bacio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mi ha dato un bacio sulla guancia e se n'è andato.",
+     "form": "bacio"
+    }
+   ],
+   "options": [
+    "una carezza",
+    "un tocco con le labbra",
+    "una stretta di mano",
+    "un abbraccio"
+   ],
+   "answers": [
+    "un tocco con le labbra"
+   ],
+   "explanation": "Il bacio è il tocco delle labbra sulla pelle. Non è «baço» (órgão): è «beijo».",
+   "translation": "beijo"
+  },
+  {
+   "id": "v-sbagliare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1658,
+   "word": "sbagliare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Scusa, ho sbagliato strada e siamo arrivati in ritardo.",
+     "form": "sbagliato"
+    }
+   ],
+   "options": [
+    "fare un errore",
+    "evitare un problema",
+    "chiedere la strada",
+    "perdere tempo"
+   ],
+   "answers": [
+    "fare un errore"
+   ],
+   "explanation": "Sbagliare = fare un errore. «Ho sbagliato strada» = «errei o caminho». In portoghese è «errar».",
+   "translation": "errar; enganar-se"
+  },
+  {
+   "id": "v-alzare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1666,
+   "word": "alzare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Alza la mano chi vuole rispondere alla domanda.",
+     "form": "Alza"
+    }
+   ],
+   "options": [
+    "porta in basso",
+    "muovi di lato",
+    "tieni fermo",
+    "porta in alto"
+   ],
+   "answers": [
+    "porta in alto"
+   ],
+   "explanation": "Alzare = portare più in alto, sollevare. «Alzarsi» = «levantar-se». In portoghese «levantar».",
+   "translation": "levantar"
+  },
+  {
+   "id": "v-guidare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 1683,
+   "word": "guidare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Mio padre non vuole guidare di notte: ha paura.",
+     "form": "guidare"
+    }
+   ],
+   "options": [
+    "camminare",
+    "viaggiare da passeggero",
+    "condurre un veicolo",
+    "parcheggiare"
+   ],
+   "answers": [
+    "condurre un veicolo"
+   ],
+   "explanation": "Guidare = condurre un veicolo, o anche accompagnare qualcuno. In Brasile si dice «dirigir».",
+   "translation": "dirigir; guiar"
+  },
+  {
+   "id": "v-fidarsi",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 1686,
+   "word": "fidarsi",
+   "pos": "v. pron.",
+   "contexts": [
+    {
+     "text": "Non mi fido di lui: mi ha già mentito due volte.",
+     "form": "fido"
+    }
+   ],
+   "options": [
+    "avere paura",
+    "avere fiducia",
+    "avere pietà",
+    "avere invidia"
+   ],
+   "answers": [
+    "avere fiducia"
+   ],
+   "explanation": "Fidarsi = avere fiducia in qualcuno. «Non mi fido» = «não confio». Non ha parenti in portoghese.",
+   "translation": "confiar"
+  },
+  {
+   "id": "v-sveglio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1687,
+   "word": "sveglio",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Sono ancora sveglio: non riesco a dormire con questo caldo.",
+     "form": "sveglio"
+    }
+   ],
+   "options": [
+    "non addormentato",
+    "addormentato",
+    "stanco",
+    "malato"
+   ],
+   "answers": [
+    "non addormentato"
+   ],
+   "explanation": "Sveglio = che non dorme; si dice anche di chi è furbo. «La sveglia» = «despertador».",
+   "translation": "acordado; esperto"
+  },
+  {
+   "id": "v-scopo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1695,
+   "word": "scopo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Qual è lo scopo della tua visita in ufficio?",
+     "form": "scopo"
+    }
+   ],
+   "options": [
+    "la data",
+    "il costo",
+    "il luogo",
+    "il motivo, l'obiettivo"
+   ],
+   "answers": [
+    "il motivo, l'obiettivo"
+   ],
+   "explanation": "Scopo = la ragione o il fine di qualcosa. Falso amico: non è «escopo» di progetto, ma «objetivo, finalidade».",
+   "translation": "objetivo; finalidade"
+  },
+  {
+   "id": "v-coltello",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 1696,
+   "word": "coltello",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mi serve un coltello per tagliare il pane.",
+     "form": "coltello"
+    }
+   ],
+   "options": [
+    "uno strumento per mescolare",
+    "un piatto",
+    "uno strumento per tagliare",
+    "un bicchiere"
+   ],
+   "answers": [
+    "uno strumento per tagliare"
+   ],
+   "explanation": "Il coltello serve per tagliare. Non ha parenti in portoghese: «faca».",
+   "translation": "faca"
+  },
+  {
+   "id": "v-pantaloni",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1706,
+   "word": "pantaloni",
+   "pos": "s. m. pl.",
+   "contexts": [
+    {
+     "text": "In inverno metto sempre i pantaloni di lana, non le gonne.",
+     "form": "pantaloni"
+    }
+   ],
+   "options": [
+    "un capo per le braccia",
+    "un capo per le gambe",
+    "un capo per i piedi",
+    "un capo per la testa"
+   ],
+   "answers": [
+    "un capo per le gambe"
+   ],
+   "explanation": "I pantaloni sono il vestito per le gambe (sempre al plurale). In portoghese è «calça».",
+   "translation": "calça"
+  },
+  {
+   "id": "v-nipote",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 1714,
+   "word": "nipote",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Mia nipote ha cinque anni e adora giocare con noi.",
+     "form": "nipote"
+    }
+   ],
+   "options": [
+    "figlia di un fratello o di un figlio",
+    "sorella di un genitore",
+    "moglie del fratello",
+    "amica di famiglia"
+   ],
+   "answers": [
+    "figlia di un fratello o di un figlio"
+   ],
+   "explanation": "Nipote = figlio/a del fratello o del figlio: significa sia «sobrinha» sia «neta», secondo il contesto.",
+   "translation": "sobrinho(a); neto(a)"
+  },
+  {
+   "id": "v-stampa",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 1722,
+   "word": "stampa",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La stampa ha criticato duramente la decisione del ministro.",
+     "form": "stampa"
+    }
+   ],
+   "options": [
+    "la polizia",
+    "i giornali e i giornalisti",
+    "i politici dell'opposizione",
+    "il pubblico in sala"
+   ],
+   "answers": [
+    "i giornali e i giornalisti"
+   ],
+   "explanation": "La stampa sono i giornali e i giornalisti; vuol dire anche l'atto di stampare. Non è solo la «estampa» di un tessuto: in portoghese è «imprensa; impressão».",
+   "translation": "imprensa; impressão"
+  },
+  {
+   "id": "v-ognuno",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1725,
+   "word": "ognuno",
+   "pos": "pron.",
+   "contexts": [
+    {
+     "text": "Ognuno ha il suo modo di fare le cose, non giudicare.",
+     "form": "Ognuno"
+    }
+   ],
+   "options": [
+    "tutti insieme",
+    "nessuno",
+    "qualcuno",
+    "ciascuno"
+   ],
+   "answers": [
+    "ciascuno"
+   ],
+   "explanation": "Ognuno = ciascuna persona. In portoghese «cada um».",
+   "translation": "cada um"
+  },
+  {
+   "id": "v-sottotitoli",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1742,
+   "word": "sottotitoli",
+   "pos": "s. m. pl.",
+   "contexts": [
+    {
+     "text": "Vedo i film con i sottotitoli per capire meglio.",
+     "form": "sottotitoli"
+    }
+   ],
+   "options": [
+    "la colonna sonora",
+    "gli attori",
+    "le scritte con il testo parlato",
+    "il doppiaggio"
+   ],
+   "answers": [
+    "le scritte con il testo parlato"
+   ],
+   "explanation": "I sottotitoli sono le scritte in basso con le battute. In portoghese «legendas».",
+   "translation": "legendas"
+  },
+  {
+   "id": "v-peggiore",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1744,
+   "word": "peggiore",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "È stata la peggiore cena della mia vita.",
+     "form": "peggiore"
+    }
+   ],
+   "options": [
+    "la più lunga",
+    "la più brutta",
+    "la più bella",
+    "la più cara"
+   ],
+   "answers": [
+    "la più brutta"
+   ],
+   "explanation": "Peggiore = comparativo di cattivo, il contrario di «migliore». In portoghese è «pior».",
+   "translation": "pior"
+  },
+  {
+   "id": "v-angolo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 1747,
+   "word": "angolo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ci vediamo all'angolo tra via Roma e via Verdi.",
+     "form": "angolo"
+    }
+   ],
+   "options": [
+    "il punto dove due strade si incontrano",
+    "il centro della piazza",
+    "la fine della città",
+    "l'entrata del bar"
+   ],
+   "answers": [
+    "il punto dove due strade si incontrano"
+   ],
+   "explanation": "Angolo = punto dove due linee o due strade si incontrano. Non è solo «ângulo» di geometria: è anche «canto, esquina».",
+   "translation": "canto; esquina"
+  },
+  {
+   "id": "v-buio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 1749,
+   "word": "buio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Non uscire al buio: la strada non ha lampioni.",
+     "form": "buio"
+    }
+   ],
+   "options": [
+    "quando c'è molto sole",
+    "quando piove",
+    "quando c'è nebbia",
+    "quando c'è poca luce"
+   ],
+   "answers": [
+    "quando c'è poca luce"
+   ],
+   "explanation": "Il buio = assenza di luce, oscurità. Non ha parenti in portoghese: «escuro; escuridão».",
+   "translation": "escuro; escuridão"
+  },
+  {
+   "id": "v-malattia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1751,
+   "word": "malattia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "È stato assente dal lavoro per una lunga malattia.",
+     "form": "malattia"
+    }
+   ],
+   "options": [
+    "una vacanza",
+    "un incidente",
+    "una condizione di salute non buona",
+    "una promozione"
+   ],
+   "answers": [
+    "una condizione di salute non buona"
+   ],
+   "explanation": "Malattia = stato di cattiva salute. In portoghese «doença».",
+   "translation": "doença"
+  },
+  {
+   "id": "v-estate",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 1756,
+   "word": "estate",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "L'estate scorsa siamo stati in Sicilia per tre settimane.",
+     "form": "estate"
+    }
+   ],
+   "options": [
+    "la stagione più fredda",
+    "la stagione più calda",
+    "la stagione dei fiori",
+    "il mese di dicembre"
+   ],
+   "answers": [
+    "la stagione più calda"
+   ],
+   "explanation": "Estate = la stagione calda dell'anno. Non confonderla con «è stato». In portoghese è «verão».",
+   "translation": "verão"
+  },
+  {
+   "id": "v-fiume",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 1764,
+   "word": "fiume",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il fiume Po attraversa tutta la pianura padana.",
+     "form": "fiume"
+    }
+   ],
+   "options": [
+    "un corso d'acqua che va al mare",
+    "un lago",
+    "una cascata",
+    "un canale chiuso"
+   ],
+   "answers": [
+    "un corso d'acqua che va al mare"
+   ],
+   "explanation": "Il fiume è un corso d'acqua che arriva al mare. In portoghese è «rio».",
+   "translation": "rio"
+  },
+  {
+   "id": "v-schiena",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1765,
+   "word": "schiena",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Dopo ore al computer mi fa male la schiena.",
+     "form": "schiena"
+    }
+   ],
+   "options": [
+    "la parte davanti del tronco",
+    "il braccio",
+    "la gamba",
+    "la parte posteriore del tronco"
+   ],
+   "answers": [
+    "la parte posteriore del tronco"
+   ],
+   "explanation": "La schiena è la parte posteriore del tronco. In portoghese «costas».",
+   "translation": "costas"
+  },
+  {
+   "id": "v-sindaco",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 1766,
+   "word": "sindaco",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il sindaco ha annunciato nuovi lavori in centro.",
+     "form": "sindaco"
+    }
+   ],
+   "options": [
+    "il parroco",
+    "il responsabile del condominio",
+    "il capo del comune",
+    "il giudice"
+   ],
+   "answers": [
+    "il capo del comune"
+   ],
+   "explanation": "Il sindaco è l'amministratore del comune. Falso amico: non è «síndico» di condominio, ma «prefeito».",
+   "translation": "prefeito"
+  },
+  {
+   "id": "v-nonostante",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1767,
+   "word": "nonostante",
+   "pos": "prep.",
+   "contexts": [
+    {
+     "text": "Nonostante la pioggia siamo usciti lo stesso.",
+     "form": "Nonostante"
+    }
+   ],
+   "options": [
+    "a causa di",
+    "a dispetto di",
+    "grazie a",
+    "oltre a"
+   ],
+   "answers": [
+    "a dispetto di"
+   ],
+   "explanation": "Nonostante = a dispetto di, anche se ci sono ostacoli. In portoghese «apesar de».",
+   "translation": "apesar de"
+  },
+  {
+   "id": "v-campagna",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 1769,
+   "word": "campagna",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Nel weekend andiamo in campagna dai nonni.",
+     "form": "campagna"
+    }
+   ],
+   "options": [
+    "fuori dalla città, tra i campi",
+    "in riva al mare",
+    "in centro",
+    "in montagna alta"
+   ],
+   "answers": [
+    "fuori dalla città, tra i campi"
+   ],
+   "explanation": "Campagna = zona rurale; ma anche campagna elettorale. In portoghese «campo; interior; campanha».",
+   "translation": "campo; interior; campanha"
+  },
+  {
+   "id": "v-stanco",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1789,
+   "word": "stanco",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Sono stanco morto: ho camminato tutto il giorno.",
+     "form": "stanco"
+    }
+   ],
+   "options": [
+    "pieno di energia",
+    "affamato",
+    "annoiato",
+    "senza forze"
+   ],
+   "answers": [
+    "senza forze"
+   ],
+   "explanation": "Stanco = senza energia dopo uno sforzo. In portoghese è «cansado».",
+   "translation": "cansado"
+  },
+  {
+   "id": "v-richiesta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 1793,
+   "word": "richiesta",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Abbiamo ricevuto la tua richiesta e ti risponderemo presto.",
+     "form": "richiesta"
+    }
+   ],
+   "options": [
+    "una risposta",
+    "un pagamento",
+    "una domanda formale",
+    "un invito"
+   ],
+   "answers": [
+    "una domanda formale"
+   ],
+   "explanation": "Richiesta = quello che si chiede, domanda formale. In portoghese «pedido; solicitação».",
+   "translation": "pedido; solicitação"
+  },
+  {
+   "id": "v-parecchio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 1794,
+   "word": "parecchio",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Ho aspettato parecchio, quasi un'ora, ma non è arrivato.",
+     "form": "parecchio"
+    }
+   ],
+   "options": [
+    "poco",
+    "molto",
+    "un po'",
+    "per sempre"
+   ],
+   "answers": [
+    "molto"
+   ],
+   "explanation": "Parecchio = molto, una buona quantità. Non è «parecer»: in portoghese è «bastante; muito».",
+   "translation": "bastante; muito"
+  },
+  {
+   "id": "v-insegnare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 1798,
+   "word": "insegnare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Mia madre insegna matematica al liceo da trent'anni.",
+     "form": "insegna"
+    }
+   ],
+   "options": [
+    "fa lezione a",
+    "studia con",
+    "impara da",
+    "corregge a casa"
+   ],
+   "answers": [
+    "fa lezione a"
+   ],
+   "explanation": "Insegnare = spiegare a chi vuole imparare. In portoghese «ensinar».",
+   "translation": "ensinar"
+  },
+  {
+   "id": "v-faccenda",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 1799,
+   "word": "faccenda",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Devo sbrigare una faccenda in banca prima di pranzo.",
+     "form": "faccenda"
+    }
+   ],
+   "options": [
+    "una festa",
+    "una cena",
+    "una malattia",
+    "una cosa da risolvere"
+   ],
+   "answers": [
+    "una cosa da risolvere"
+   ],
+   "explanation": "Faccenda = una questione o un incarico da risolvere; «faccende di casa» = lavori domestici.",
+   "translation": "assunto; coisa a resolver"
+  },
+  {
+   "id": "v-matto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 1803,
+   "word": "matto",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Sei matto a guidare con questa nebbia!",
+     "form": "matto"
+    }
+   ],
+   "options": [
+    "stanco",
+    "bravo",
+    "pazzo",
+    "coraggioso"
+   ],
+   "answers": [
+    "pazzo"
+   ],
+   "explanation": "Matto = pazzo, che fa cose senza senso. Non è «mato» (selva): in portoghese «louco».",
+   "translation": "louco"
+  },
+  {
+   "id": "v-sbrigarsi",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1820,
+   "word": "sbrigarsi",
+   "pos": "v. pron.",
+   "contexts": [
+    {
+     "text": "Sbrigati, il treno parte fra due minuti!",
+     "form": "Sbrigati"
+    }
+   ],
+   "options": [
+    "calmarsi",
+    "fare in fretta",
+    "sedersi",
+    "stare zitto"
+   ],
+   "answers": [
+    "fare in fretta"
+   ],
+   "explanation": "Sbrigarsi = fare una cosa in fretta. Non ha parenti in portoghese: «Sbrigati!» = «Anda logo!».",
+   "translation": "apressar-se; andar logo"
+  },
+  {
+   "id": "v-salire",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 1821,
+   "word": "salire",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Per arrivare in camera dovete salire al terzo piano.",
+     "form": "salire"
+    }
+   ],
+   "options": [
+    "andare su, in alto",
+    "scendere",
+    "uscire",
+    "entrare"
+   ],
+   "answers": [
+    "andare su, in alto"
+   ],
+   "explanation": "Salire = andare più in alto. Falso amico: non è «sair» (in italiano «uscire») ma «subir».",
+   "translation": "subir"
+  },
+  {
+   "id": "v-buco",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 1837,
+   "word": "buco",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "C'è un buco nel muro dove passava il tubo.",
+     "form": "buco"
+    }
+   ],
+   "options": [
+    "una macchia",
+    "una crepa chiusa",
+    "un colore",
+    "un'apertura che attraversa"
+   ],
+   "answers": [
+    "un'apertura che attraversa"
+   ],
+   "explanation": "Il buco è un'apertura o un vuoto in una superficie. In portoghese è «buraco».",
+   "translation": "buraco"
+  },
+  {
+   "id": "v-attesa",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 1841,
+   "word": "attesa",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Dopo una lunga attesa il medico ci ha chiamati.",
+     "form": "attesa"
+    }
+   ],
+   "options": [
+    "una visita",
+    "un ritardo del medico",
+    "il tempo in cui si aspetta",
+    "un appuntamento saltato"
+   ],
+   "answers": [
+    "il tempo in cui si aspetta"
+   ],
+   "explanation": "Attesa = il tempo in cui si aspetta qualcuno o qualcosa. In portoghese è «espera».",
+   "translation": "espera"
+  },
+  {
+   "id": "v-malato",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1847,
+   "word": "malato",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Mia figlia è malata e oggi non va a scuola.",
+     "form": "malata"
+    }
+   ],
+   "options": [
+    "in vacanza",
+    "in cattiva salute",
+    "nervosa",
+    "stanca"
+   ],
+   "answers": [
+    "in cattiva salute"
+   ],
+   "explanation": "Malato = che non sta bene, ha una malattia. In portoghese è «doente».",
+   "translation": "doente"
+  },
+  {
+   "id": "v-sedia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 1849,
+   "word": "sedia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Prendi una sedia e siediti con noi!",
+     "form": "sedia"
+    }
+   ],
+   "options": [
+    "un mobile per sedersi",
+    "un tavolo",
+    "un letto",
+    "un tappeto"
+   ],
+   "answers": [
+    "un mobile per sedersi"
+   ],
+   "explanation": "La sedia è il mobile su cui ci si siede. In portoghese è «cadeira».",
+   "translation": "cadeira"
+  },
+  {
+   "id": "v-impronta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 1854,
+   "word": "impronta",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La polizia ha trovato un'impronta sulla porta della villa.",
+     "form": "impronta"
+    }
+   ],
+   "options": [
+    "una lettera",
+    "una firma",
+    "una fotografia",
+    "un segno lasciato"
+   ],
+   "answers": [
+    "un segno lasciato"
+   ],
+   "explanation": "Impronta = segno lasciato da un corpo, anche «impronta digitale». Non ha a che fare con «imprensa»: è «impressão digital; pegada».",
+   "translation": "impressão digital; pegada"
+  },
+  {
+   "id": "v-sistemare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1855,
+   "word": "sistemare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Devo sistemare la camera prima che arrivino gli ospiti.",
+     "form": "sistemare"
+    }
+   ],
+   "options": [
+    "rompere",
+    "comprare",
+    "mettere in ordine",
+    "dipingere"
+   ],
+   "answers": [
+    "mettere in ordine"
+   ],
+   "explanation": "Sistemare = mettere a posto, risolvere. In portoghese «arrumar; ajeitar».",
+   "translation": "arrumar; ajeitar; resolver"
+  },
+  {
+   "id": "v-ghiaccio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 1861,
+   "word": "ghiaccio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Un bicchiere d'acqua con ghiaccio, per favore.",
+     "form": "ghiaccio"
+    }
+   ],
+   "options": [
+    "limone",
+    "acqua congelata",
+    "zucchero",
+    "menta"
+   ],
+   "answers": [
+    "acqua congelata"
+   ],
+   "explanation": "Il ghiaccio è acqua congelata. In portoghese è «gelo».",
+   "translation": "gelo"
+  },
+  {
+   "id": "v-traccia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 1862,
+   "word": "traccia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La polizia non ha trovato nessuna traccia del ladro.",
+     "form": "traccia"
+    }
+   ],
+   "options": [
+    "un segno lasciato da qualcuno",
+    "una fotografia",
+    "una lettera",
+    "un testimone"
+   ],
+   "answers": [
+    "un segno lasciato da qualcuno"
+   ],
+   "explanation": "Traccia = segno o indizio lasciato da qualcuno. Non è «traça» (inseto): «rastro; pista; vestígio».",
+   "translation": "rastro; pista; vestígio"
+  },
+  {
+   "id": "v-bottiglia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 1863,
+   "word": "bottiglia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Abbiamo portato una bottiglia di vino rosso a cena.",
+     "form": "bottiglia"
+    }
+   ],
+   "options": [
+    "un bicchiere",
+    "un piatto",
+    "un cestino",
+    "un contenitore per liquidi"
+   ],
+   "answers": [
+    "un contenitore per liquidi"
+   ],
+   "explanation": "La bottiglia contiene liquidi, come il vino. In portoghese è «garrafa».",
+   "translation": "garrafa"
+  },
+  {
+   "id": "v-indagine",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 1865,
+   "word": "indagine",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La procura ha aperto un'indagine sul caso dei fondi pubblici.",
+     "form": "indagine"
+    }
+   ],
+   "options": [
+    "una sentenza",
+    "un arresto",
+    "un'inchiesta",
+    "una legge"
+   ],
+   "answers": [
+    "un'inchiesta"
+   ],
+   "explanation": "Indagine = ricerca per scoprire la verità, soprattutto della polizia. In portoghese «investigação».",
+   "translation": "investigação"
+  },
+  {
+   "id": "v-eppure",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1869,
+   "word": "eppure",
+   "pos": "cong.",
+   "contexts": [
+    {
+     "text": "Ho studiato tanto, eppure non ho passato l'esame.",
+     "form": "eppure"
+    }
+   ],
+   "options": [
+    "perciò",
+    "e tuttavia",
+    "e infatti",
+    "e in più"
+   ],
+   "answers": [
+    "e tuttavia"
+   ],
+   "explanation": "Eppure = e nonostante ciò. Serve a opporre due cose.",
+   "translation": "e no entanto; mesmo assim"
+  },
+  {
+   "id": "v-tirare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1872,
+   "word": "tirare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Non tirare la porta, devi spingerla!",
+     "form": "tirare"
+    }
+   ],
+   "options": [
+    "portare verso di sé",
+    "lanciare lontano",
+    "spingere forte",
+    "chiudere a chiave"
+   ],
+   "answers": [
+    "portare verso di sé"
+   ],
+   "explanation": "Tirare = portare verso di sé; anche lanciare («tirare un sasso»). Falso amico: non è «tirar» (remover), ma «puxar; jogar».",
+   "translation": "puxar; jogar; atirar"
+  },
+  {
+   "id": "v-cadere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1873,
+   "word": "cadere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Attenzione al ghiaccio: potresti cadere e farti male.",
+     "form": "cadere"
+    }
+   ],
+   "options": [
+    "correre",
+    "dormire",
+    "ballare",
+    "finire per terra"
+   ],
+   "answers": [
+    "finire per terra"
+   ],
+   "explanation": "Cadere = andare giù, perdere l'equilibrio. In portoghese è «cair».",
+   "translation": "cair"
+  },
+  {
+   "id": "v-sguardo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1876,
+   "word": "sguardo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mi ha lanciato uno sguardo che diceva tutto.",
+     "form": "sguardo"
+    }
+   ],
+   "options": [
+    "una parola",
+    "un gesto della mano",
+    "il modo di guardare",
+    "un sorriso"
+   ],
+   "answers": [
+    "il modo di guardare"
+   ],
+   "explanation": "Sguardo = il modo in cui si guarda, l'occhiata. In portoghese «olhar».",
+   "translation": "olhar; olhada"
+  },
+  {
+   "id": "v-palazzo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 1898,
+   "word": "palazzo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Abito in un palazzo di otto piani vicino alla stazione.",
+     "form": "palazzo"
+    }
+   ],
+   "options": [
+    "una villa con giardino",
+    "un edificio con molti piani",
+    "una chiesa",
+    "un castello medievale"
+   ],
+   "answers": [
+    "un edificio con molti piani"
+   ],
+   "explanation": "Palazzo = edificio grande, anche un normale condominio. Falso amico parziale: non è solo «palácio», ma anche «prédio».",
+   "translation": "prédio; palácio"
+  },
+  {
+   "id": "v-purtroppo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 1904,
+   "word": "purtroppo",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Purtroppo il museo è chiuso il lunedì.",
+     "form": "Purtroppo"
+    }
+   ],
+   "options": [
+    "sfortunatamente",
+    "finalmente",
+    "per fortuna",
+    "certamente"
+   ],
+   "answers": [
+    "sfortunatamente"
+   ],
+   "explanation": "Purtroppo = per sfortuna, con dispiacere. In portoghese «infelizmente».",
+   "translation": "infelizmente"
+  },
+  {
+   "id": "v-ubriaco",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 1928,
+   "word": "ubriaco",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Era così ubriaco che non ricordava nemmeno il suo nome.",
+     "form": "ubriaco"
+    }
+   ],
+   "options": [
+    "che ha mangiato troppo",
+    "molto stanco",
+    "molto triste",
+    "che ha bevuto troppo"
+   ],
+   "answers": [
+    "che ha bevuto troppo"
+   ],
+   "explanation": "Ubriaco = che ha bevuto troppo alcol. In portoghese è «bêbado».",
+   "translation": "bêbado"
+  },
+  {
+   "id": "v-dito",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 1935,
+   "word": "dito",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mi sono tagliato un dito mentre cucinavo.",
+     "form": "dito"
+    }
+   ],
+   "options": [
+    "parte della mano",
+    "parte del braccio",
+    "parte della testa",
+    "parte del naso"
+   ],
+   "answers": [
+    "parte della mano"
+   ],
+   "explanation": "Il dito è ciascuna delle parti terminali della mano o del piede (plurale: le dita). Falso amico: non è «dito» (disse): è «dedo».",
+   "translation": "dedo"
+  },
+  {
+   "id": "v-minaccia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 1940,
+   "word": "minaccia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Il capo ha ricevuto una minaccia di morte per telefono.",
+     "form": "minaccia"
+    }
+   ],
+   "options": [
+    "un aiuto",
+    "un regalo",
+    "un pericolo annunciato",
+    "un invito"
+   ],
+   "answers": [
+    "un pericolo annunciato"
+   ],
+   "explanation": "Minaccia = promessa di un male, pericolo. In portoghese «ameaça».",
+   "translation": "ameaça"
+  },
+  {
+   "id": "v-eta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 1941,
+   "word": "età",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Che età hai? Sembri più giovane di me.",
+     "form": "età"
+    }
+   ],
+   "options": [
+    "il segno zodiacale",
+    "il numero degli anni di vita",
+    "il giorno di nascita",
+    "la città di nascita"
+   ],
+   "answers": [
+    "il numero degli anni di vita"
+   ],
+   "explanation": "Età = gli anni di una persona. In portoghese «idade». Non confonderla con «è».",
+   "translation": "idade"
+  }
+ ]
+}

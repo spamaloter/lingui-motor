@@ -1,0 +1,236 @@
+{
+  "passivo-venire": {
+    "quando": "Il passivo con «venire» descrive un'azione che succede, non uno stato. È molto comune nelle notizie e negli avvisi: «la porta è chiusa» è uno stato, «la porta viene chiusa alle otto» è l'azione.",
+    "forma": "venire (viene, veniva, verrà, verrebbe…) + participio, che concorda con il soggetto. Solo nei tempi semplici: al passato prossimo si usa «è stato/a» + participio.",
+    "esempi": [
+      "La legge viene discussa in Parlamento questa settimana.",
+      "Ogni sera il museo viene chiuso alle 19 dal custode.",
+      "Il nuovo orario verrà pubblicato lunedì.",
+      "Il ponte è stato inaugurato ieri."
+    ],
+    "trappole": [
+      "«Venire» non va nei tempi composti: «è stato approvato», mai «è venuto approvato».",
+      "Il futuro è «verrà», non «venirà» (in portoghese «virá»).",
+      "«È chiuso» di solito è uno stato; per l'azione è più chiaro «viene chiuso»."
+    ],
+    "vedi": "passivo-agente"
+  },
+  "passivo-andare": {
+    "quando": "«Andare» + participio vuol dire che una cosa deve essere fatta: «il biglietto va convalidato» = «deve essere convalidato». Si trova su avvisi, istruzioni, moduli e nei giornali («va detto che…», «va ricordato che…»).",
+    "forma": "andare (va, vanno, andava, andrà…) + participio, che concorda con il soggetto. Con il senso di obbligo solo nei tempi semplici: al passato «andava fatto».",
+    "esempi": [
+      "Il biglietto va convalidato prima di salire.",
+      "Queste medicine vanno prese dopo i pasti.",
+      "Va ricordato che il museo è chiuso il lunedì.",
+      "La domanda andava presentata entro giugno."
+    ],
+    "trappole": [
+      "Non è un futuro: «va convalidato» non è «vai ser validado», ma «deve ser validado».",
+      "Con «perso», «smarrito», «distrutto» non c'è obbligo: «i bagagli sono andati persi» = «as malas sumiram».",
+      "Niente tempi composti con il senso di obbligo: «andava presentata», non «è andata presentata»."
+    ],
+    "vedi": "passivo-venire"
+  },
+  "passivo-agente": {
+    "quando": "Nel passivo chi fa l'azione (l'agente) si introduce con «da», non con «per». Nei tempi composti il passivo si fa con «essere»: «è stato firmato», «sono state arrestate».",
+    "forma": "essere/venire + participio + da (dal, dalla, dai…) + agente. Tempi composti: essere + stato/a/i/e + participio, e tutto concorda con il soggetto. Il «si» passivante («si vendono case») non vuole l'agente.",
+    "esempi": [
+      "Il decreto è stato firmato dal presidente della Repubblica.",
+      "Tre persone sono state arrestate dalla polizia.",
+      "Il nuovo stadio verrà costruito dal Comune.",
+      "In questo negozio si riparano biciclette."
+    ],
+    "trappole": [
+      "Portoghese «pelo», «pela» → italiano «dal», «dalla». «Per il presidente» vuol dire «a favore del presidente».",
+      "Il «si» passivante non vuole «da»: «si costruirà uno stadio», ma «lo stadio verrà costruito dal Comune»."
+    ],
+    "vedi": "passivo-venire"
+  },
+  "congiuntivo-relative-ricerca": {
+    "quando": "Nella frase relativa (che…) si usa il congiuntivo quando la persona o la cosa si cerca, si desidera o non esiste. Se esiste davvero, si usa l'indicativo.",
+    "forma": "cerco / vorrei / non c'è nessuno + che + congiuntivo. ho trovato / conosco / abbiamo + che + indicativo.",
+    "esempi": [
+      "Cerco un albergo che abbia il parcheggio.",
+      "Abbiamo trovato un albergo che ha il parcheggio.",
+      "Non c'è nessuno che sappia riparare questa bici.",
+      "Conosci qualcuno che possa aiutarmi?"
+    ],
+    "trappole": [
+      "Dopo una cosa che esiste, niente congiuntivo: «ho trovato una casa che ha il giardino», non «che abbia».",
+      "Nel parlato si sente anche l'indicativo («cerco una casa che ha il giardino»); negli annunci e nello scritto si usa il congiuntivo."
+    ],
+    "vedi": "congiuntivo-relative-superlativo"
+  },
+  "congiuntivo-relative-superlativo": {
+    "quando": "Dopo un superlativo (il più bello, il migliore, il peggiore) la relativa vuole il congiuntivo, spesso con «mai». Succede spesso anche dopo «l'unico», «il solo», «il primo».",
+    "forma": "il/la più + aggettivo + che + congiuntivo (+ mai): «il più bello che io abbia mai visto», «la più bella che ci sia».",
+    "esempi": [
+      "È il film più bello che io abbia mai visto.",
+      "È la pizza più buona che abbia mai mangiato.",
+      "Napoli è la città più bella che ci sia.",
+      "È l'unica persona che possa convincerlo."
+    ],
+    "trappole": [
+      "In portoghese c'è l'indicativo: «o melhor que já comi». In italiano «il migliore che abbia mai mangiato».",
+      "Qui «já» si traduce con «mai», non con «già»: «che io abbia mai visto».",
+      "Nel parlato si sente anche «che ho mai visto» o «che c'è»; nello scritto curato si usa il congiuntivo."
+    ],
+    "vedi": "congiuntivo-relative-ricerca"
+  },
+  "congiuntivo-relative-indefiniti": {
+    "quando": "«Chiunque» (qualsiasi persona che), «qualunque/qualsiasi» (qualsiasi cosa che), «dovunque/ovunque» (in qualsiasi posto) e «comunque» (in qualsiasi modo) vogliono il congiuntivo. Il portoghese qui usa spesso il futuro del congiuntivo («quem vier», «onde for»), che in italiano non esiste.",
+    "forma": "chiunque + congiuntivo singolare; qualunque + nome singolare + congiuntivo; qualunque sia + nome; dovunque/ovunque + congiuntivo; comunque + congiuntivo.",
+    "esempi": [
+      "Chiunque entri deve lasciare lo zaino.",
+      "Qualunque cosa tu dica, non cambio idea.",
+      "Qualunque sia il motivo, avvisaci.",
+      "Comunque vada, è stata una bella stagione."
+    ],
+    "trappole": [
+      "«Qualunque» e «qualsiasi» non cambiano e vanno con il singolare: «qualunque cosa», non «qualunque cose».",
+      "«Comunque» da solo = «in ogni caso»; con il congiuntivo = «seja como for»: «comunque vada».",
+      "Con «chi» si usa l'indicativo: «chi entra», ma «chiunque entri»."
+    ],
+    "vedi": "congiuntivo-relative-ricerca"
+  },
+  "connettivi-formali-condizione": {
+    "quando": "Per mettere una condizione nel registro formale (contratti, avvisi, notizie). «Qualora» e «nel caso in cui» = «se», «caso»; «purché» e «a patto che» = «contanto que», «desde que». Tutti vogliono il congiuntivo.",
+    "forma": "qualora / nel caso in cui / purché / a patto che + congiuntivo (presente o imperfetto). a patto di + infinito. in caso di + nome.",
+    "esempi": [
+      "Qualora il volo venga cancellato, avete diritto al rimborso.",
+      "Nel caso in cui piova, la festa si farà al chiuso.",
+      "Ti presto la macchina, purché me la riporti stasera.",
+      "Lo sconto vale a patto che prenotiate una settimana prima."
+    ],
+    "trappole": [
+      "«Purché» non è «perché»: «purché» mette una condizione, «perché» dà la causa.",
+      "Mai il futuro dopo «qualora»: «qualora arrivi», non «qualora arriverà» (il portoghese «se chegar» in italiano non ha una forma uguale).",
+      "«In caso di» va con un nome («in caso di pioggia»); con un verbo si dice «nel caso in cui piova»."
+    ],
+    "vedi": "connettivi-formali-concessive"
+  },
+  "connettivi-formali-concessive": {
+    "quando": "Per dire che una cosa succede anche se c'è un ostacolo: «nonostante», «malgrado», «sebbene» (= «apesar de», «embora»). Con un verbo vogliono il congiuntivo; «nonostante» e «malgrado» possono andare anche direttamente con un nome.",
+    "forma": "nonostante / malgrado + nome (senza «di»). nonostante / malgrado / sebbene + congiuntivo. pur + gerundio, quando il soggetto è lo stesso.",
+    "esempi": [
+      "Nonostante lo sciopero, il concerto è stato un successo.",
+      "Malgrado facesse freddo, siamo andati al lago.",
+      "Nonostante piova da tre giorni, i turisti arrivano.",
+      "Pur essendo ricchissimo, vive in un piccolo appartamento."
+    ],
+    "trappole": [
+      "Il portoghese «apesar de» + infinito non diventa «nonostante di»: si dice «nonostante sia…» o «pur essendo…».",
+      "Niente «di» davanti al nome: «nonostante la pioggia», non «malgrado della pioggia».",
+      "Al passato ci vuole il congiuntivo imperfetto: «malgrado facesse freddo», non «faceva»."
+    ],
+    "vedi": "connettivi-formali-condizione"
+  },
+  "connettivi-formali-contrasto": {
+    "quando": "«Bensì» corregge dopo una negazione (= «ma», «mas sim»): «non… bensì…». «Laddove», solo nello scritto molto formale, mette a confronto due fatti (= «mentre invece»); nella lingua di tutti i giorni si dice «mentre». Per un semplice contrasto si usano «ma», «però», «tuttavia».",
+    "forma": "non + X, bensì + Y (senza ripetere il verbo). Frase A, laddove frase B. Frase A; tuttavia, frase B.",
+    "esempi": [
+      "Il premio non è andato a un romanziere, bensì a una poetessa.",
+      "Il problema non è il traffico, bensì la mancanza di parcheggi.",
+      "Al Nord gli affitti sono saliti, laddove al Sud sono rimasti uguali.",
+      "Il museo è aperto tutti i giorni; il lunedì, tuttavia, chiude alle due."
+    ],
+    "trappole": [
+      "«Bensì» non è «bem como» e non va senza una negazione prima.",
+      "Non si dice «ma sì» per «mas sim»: si dice «ma» o «bensì».",
+      "Nei testi burocratici «laddove» può voler dire anche «nel caso in cui»: guarda il contesto."
+    ],
+    "vedi": "connettivi-formali-concessive"
+  },
+  "forme-implicite-participio": {
+    "quando": "Il participio da solo all'inizio della frase (participio assoluto) sostituisce «dopo che» o «quando»: «finita la cena» = «dopo che la cena è finita». È tipico dello scritto e delle notizie, ma si sente anche nel parlato.",
+    "forma": "Verbi con «essere»: il participio concorda con il soggetto («arrivati a Roma, …»). Verbi con «avere»: concorda con l'oggetto, che viene subito dopo («firmato il contratto», «venduta la casa»). Si può aggiungere «una volta» o «appena».",
+    "esempi": [
+      "Finita la cena, siamo usciti.",
+      "Arrivati a Roma, abbiamo preso un taxi.",
+      "Venduta la casa, si sono trasferiti a Lecce.",
+      "Una volta firmato il contratto, il calciatore ha salutato i tifosi."
+    ],
+    "trappole": [
+      "Con i verbi che usano «avere» il participio concorda con la cosa, non con le persone: «venduta la casa», non «venduti la casa».",
+      "Il portoghese preferisce «depois de» + infinito o il gerundio («chegando a Roma»); in italiano è molto naturale il participio: «arrivati a Roma»."
+    ],
+    "vedi": "forme-implicite-gerundio"
+  },
+  "forme-implicite-gerundio": {
+    "quando": "Il gerundio composto (avendo/essendo + participio) indica una cosa successa prima dell'azione principale, spesso la causa: «avendo perso il treno» = «siccome avevo perso il treno». Di solito il soggetto è lo stesso della frase principale.",
+    "forma": "avendo + participio (verbi con «avere»): avendo perso, avendo ricevuto. essendo + participio (verbi con «essere»), che concorda: essendo partiti, essendo arrivata. Il «non» va prima: non avendo ricevuto.",
+    "esempi": [
+      "Avendo perso il treno, sono arrivata tardi.",
+      "Essendo partiti all'alba, i ciclisti sono arrivati presto.",
+      "Non avendo ricevuto risposte, il giornalista ha richiamato.",
+      "Essendo stata operata da poco, Laura non può guidare."
+    ],
+    "trappole": [
+      "L'ausiliare dipende dal verbo, come nel passato prossimo: «essendo arrivati», non «avendo arrivati» (il portoghese usa sempre «tendo»).",
+      "Con «essendo» il participio concorda con il soggetto: «essendo partite», se sono donne."
+    ],
+    "vedi": "forme-implicite-participio"
+  },
+  "forme-implicite-infinito": {
+    "quando": "L'infinito si può usare come un nome, con l'articolo: «il mangiare», «lo stare insieme», «il continuo suonare dei clacson». È maschile e singolare.",
+    "forma": "Articolo maschile secondo la prima lettera, come per i nomi: il (il mangiare), lo (lo stare, lo scrivere), l' (l'andare, l'essere). Il verbo della frase va al singolare.",
+    "esempi": [
+      "Lo stare insieme a tavola conta più del cibo.",
+      "Lo scrivere a mano aiuta a ricordare.",
+      "Il viaggiare in treno mi rilassa.",
+      "Il continuo suonare dei clacson ci ha svegliati."
+    ],
+    "trappole": [
+      "Davanti a s + consonante l'articolo è «lo», come per i nomi: «lo studiare», non «il studiare».",
+      "Il soggetto è l'infinito, quindi il verbo è singolare anche se dopo c'è un plurale: «il suonare dei clacson ci ha svegliati»."
+    ],
+    "vedi": "forme-implicite-participio"
+  },
+  "frase-marcata-scissa": {
+    "quando": "Per mettere in rilievo una parte della frase (chi, dove, perché) si usa la frase scissa: «è lui che ha chiamato», «è stato lui a chiamare», «è qui che…». È comune nel parlato e nei giornali.",
+    "forma": "è + parte in rilievo + che + verbo coniugato, oppure è stato + persona + a + infinito. «Essere» e il participio concordano con la parte in rilievo: è stata la polizia, sono stati i vicini. Per la durata: sono tre anni che… / è da tre anni che…",
+    "esempi": [
+      "È stato il sindaco ad annunciare la chiusura del ponte.",
+      "È la vicina che ha chiamato la polizia.",
+      "È qui che abbiamo cenato l'anno scorso.",
+      "Sono tre anni che abito a Bologna."
+    ],
+    "trappole": [
+      "Dopo «che» va un verbo coniugato, dopo «a» l'infinito: «è stata lei a chiamare» o «è lei che ha chiamato».",
+      "«È stato» concorda: «è stata la polizia», «sono stati i ragazzi». In portoghese «foi» non cambia.",
+      "Il portoghese «faz três anos que» diventa «sono tre anni che», non «fa tre anni che»."
+    ],
+    "vedi": "frase-marcata-pseudo"
+  },
+  "frase-marcata-pseudo": {
+    "quando": "Un altro modo di mettere in rilievo: si comincia con «quello che / ciò che…» e si lascia per la fine l'informazione importante. «C'è chi…» presenta l'opinione di alcune persone, senza dire chi sono.",
+    "forma": "quello che / ciò che + verbo + essere + parte importante; «essere» concorda con il nome che segue: «quello che mi serve sono due giorni». c'è chi + indicativo al singolare (… e chi …).",
+    "esempi": [
+      "Quello che mi serve è un caffè.",
+      "Quello che mi serve sono due settimane di vacanza.",
+      "Il problema sono i soldi.",
+      "C'è chi dice che costerà il doppio e chi pensa che sia un affare."
+    ],
+    "trappole": [
+      "In portoghese «o que eu preciso é de duas semanas»; in italiano «quello che mi serve sono due settimane», senza «di» e con «sono».",
+      "«C'è chi» vuole il singolare: «c'è chi dice», non «c'è chi dicono».",
+      "Il portoghese «há quem diga» usa il congiuntivo; in italiano «c'è chi dice», con l'indicativo."
+    ],
+    "vedi": "frase-marcata-scissa"
+  },
+  "frase-marcata-dislocazione": {
+    "quando": "Nel parlato l'oggetto si può spostare alla fine della frase, dopo una pausa; prima, un pronome lo anticipa: «l'hai visto, il film?». Serve a mettere in rilievo l'argomento, soprattutto nelle domande.",
+    "forma": "pronome (lo, la, li, le, l') + verbo, + oggetto alla fine. Il pronome e il participio concordano con l'oggetto: «l'hai chiamata, la nonna?».",
+    "esempi": [
+      "Non lo conosco, quel ristorante.",
+      "L'hai già comprato, il pane?",
+      "Le hai viste, le foto di Marta?",
+      "L'hai chiamata, la nonna?"
+    ],
+    "trappole": [
+      "In portoghese di solito non c'è il pronome («não conheço esse restaurante»); in italiano, se l'oggetto va alla fine, il pronome serve.",
+      "Il participio concorda con l'oggetto femminile o plurale: «l'hai chiamata», «le hai viste»."
+    ],
+    "vedi": "frase-marcata-scissa"
+  }
+}

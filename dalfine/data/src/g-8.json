@@ -1,0 +1,915 @@
+{
+  "lang": "fr",
+  "topics": [
+    {
+      "id": "prep-noms",
+      "label": "Prépositions après les noms et adjectifs",
+      "fr": true
+    },
+    {
+      "id": "adjectifs",
+      "label": "Place et sens de l’adjectif",
+      "fr": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "g8-prep-noms-01",
+      "topic": "prep-noms",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Elle est très fière ___ son fils.",
+      "options": [
+        "de",
+        "à",
+        "pour"
+      ],
+      "answers": [
+        "de"
+      ],
+      "explanation": "Fier se construit avec de, devant un nom comme devant un infinitif : fier de son fils, fier d'avoir réussi."
+    },
+    {
+      "id": "g8-prep-noms-02",
+      "topic": "prep-noms",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Nous sommes prêts ___ partir dès demain.",
+      "options": [
+        "à",
+        "de"
+      ],
+      "answers": [
+        "à"
+      ],
+      "explanation": "Prêt à + infinitif (disposé à, en état de). Ne pas confondre avec « près de » (sur le point de)."
+    },
+    {
+      "id": "g8-prep-noms-03",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Ce texte est difficile ___ traduire.",
+      "options": [
+        "à",
+        "de"
+      ],
+      "answers": [
+        "à"
+      ],
+      "explanation": "Quand le sujet de la phrase est l'objet logique de l'infinitif (on traduit ce texte), l'adjectif se construit avec à : difficile à traduire."
+    },
+    {
+      "id": "g8-prep-noms-04",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il est difficile ___ traduire ce texte.",
+      "options": [
+        "de",
+        "à"
+      ],
+      "answers": [
+        "de"
+      ],
+      "explanation": "Avec le « il » impersonnel, l'adjectif introduit l'infinitif par de : il est difficile de traduire ce texte."
+    },
+    {
+      "id": "g8-prep-noms-05",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il est facile ___ critiquer, mais difficile de faire mieux.",
+      "options": [
+        "de",
+        "à"
+      ],
+      "answers": [
+        "de"
+      ],
+      "explanation": "« Il » est ici impersonnel (il ne remplace aucun nom) : on emploie de, même si l'infinitif n'a pas de complément."
+    },
+    {
+      "id": "g8-prep-noms-06",
+      "topic": "prep-noms",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Cet appareil est mal conçu : il est très compliqué ___ démonter.",
+      "options": [
+        "à",
+        "de"
+      ],
+      "answers": [
+        "à"
+      ],
+      "explanation": "Ici « il » reprend « cet appareil », objet de démonter : c'est la construction personnelle, avec à. Le il impersonnel exigerait de et un complément : il est compliqué de le démonter."
+    },
+    {
+      "id": "g8-prep-noms-07",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il a rangé les tasses ___ café dans le placard.",
+      "options": [
+        "à",
+        "de"
+      ],
+      "answers": [
+        "à"
+      ],
+      "explanation": "À indique la destination ou l'usage de l'objet : une tasse à café est une tasse faite pour le café, vide ou pleine."
+    },
+    {
+      "id": "g8-prep-noms-08",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Chaque matin, il boit une tasse ___ café bien serré.",
+      "options": [
+        "de",
+        "à"
+      ],
+      "answers": [
+        "de"
+      ],
+      "explanation": "De indique le contenu : une tasse de café est une tasse remplie de café."
+    },
+    {
+      "id": "g8-prep-noms-09",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Don Quichotte se bat contre des moulins ___ vent.",
+      "options": [
+        "à",
+        "de"
+      ],
+      "answers": [
+        "à"
+      ],
+      "explanation": "À introduit ce qui fait fonctionner l'objet : un moulin à vent, un bateau à voile, une machine à vapeur."
+    },
+    {
+      "id": "g8-prep-noms-10",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il a toujours eu un profond respect ___ ses aînés.",
+      "options": [
+        "pour",
+        "à",
+        "sur"
+      ],
+      "answers": [
+        "pour"
+      ],
+      "explanation": "Devant la personne respectée, respect se construit avec pour ou envers (on dit aussi « le respect des aînés », avec de) ; à et sur sont exclus."
+    },
+    {
+      "id": "g8-prep-noms-11",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Depuis l'enfance, elle manifeste un vif intérêt ___ la peinture.",
+      "options": [
+        "pour",
+        "sur",
+        "de"
+      ],
+      "answers": [
+        "pour"
+      ],
+      "explanation": "Le nom intérêt (curiosité, goût) se construit avec pour : un intérêt pour la peinture, alors que le verbe dit « s'intéresser à »."
+    },
+    {
+      "id": "g8-prep-noms-12",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Je l'ai rencontré tout à fait ___ hasard, dans le métro.",
+      "options": [
+        "par",
+        "de",
+        "au"
+      ],
+      "answers": [
+        "par"
+      ],
+      "explanation": "Par hasard = de façon fortuite. « Au hasard » signifie sans choisir (tirer un nom au hasard) ; « de hasard » ne s'emploie qu'après un nom (une rencontre de hasard)."
+    },
+    {
+      "id": "g8-prep-noms-13",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Il est le seul ___ connaître le code du coffre.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Après le seul, le premier, le dernier, l'infinitif est introduit par à : le seul à connaître, le premier à arriver."
+    },
+    {
+      "id": "g8-prep-noms-14",
+      "topic": "prep-noms",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Elle est toujours lente ___ se décider.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Lent se construit avec à + infinitif, comme prompt à, enclin à, habile à."
+    },
+    {
+      "id": "g8-prep-noms-15",
+      "topic": "prep-noms",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Je suis ravie ___ faire votre connaissance.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "Les adjectifs de sentiment (ravi, heureux, content, désolé) introduisent l'infinitif par de."
+    },
+    {
+      "id": "g8-prep-noms-16",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Ils habitent une vieille maison ___ pierre.",
+      "answers": [
+        "en",
+        "de"
+      ],
+      "explanation": "La matière s'exprime avec en ou de : une maison en pierre, une maison de pierre (plus soutenu). À est exclu."
+    },
+    {
+      "id": "g8-prep-noms-17",
+      "topic": "prep-noms",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Ajoutez une cuillère ___ soupe de farine.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Une cuillère à soupe est un type de cuillère (destination) ; le contenu vient ensuite avec de : une cuillère à soupe de farine."
+    },
+    {
+      "id": "g8-prep-noms-18",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Ce stage lui a redonné confiance ___ elle.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "Avoir confiance en quelqu'un, la confiance en soi : le nom confiance se construit avec en devant un pronom ou un nom sans article."
+    },
+    {
+      "id": "g8-prep-noms-19",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Ils ont traversé l'Atlantique en bateau ___ voile.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "À indique le moyen de fonctionnement : un bateau à voile, un avion à réaction, un poêle à bois."
+    },
+    {
+      "id": "g8-prep-noms-20",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Est-ce que, ___ hasard, tu aurais vu mes clés ?",
+      "answers": [
+        "par"
+      ],
+      "explanation": "Par hasard s'emploie aussi dans les questions polies pour dire « éventuellement » : tu n'aurais pas, par hasard, un stylo ?"
+    },
+    {
+      "id": "g8-prep-noms-21",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Chacun a droit ___ l'erreur.",
+      "answers": [
+        "à"
+      ],
+      "explanation": "Droit à + nom (le droit à l'erreur, au respect) ; mais le droit de + infinitif (le droit de voter, le droit de se taire)."
+    },
+    {
+      "id": "g8-prep-noms-23",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Cette lettre est difficile de lire.",
+      "options": [
+        "Cette lettre",
+        "est difficile",
+        "de lire"
+      ],
+      "answers": [
+        "de lire"
+      ],
+      "explanation": "Le sujet (cette lettre) est l'objet de lire : « Cette lettre est difficile à lire ». On dirait « Il est difficile de lire cette lettre »."
+    },
+    {
+      "id": "g8-prep-noms-24",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Il est dangereux à se baigner dans cette rivière.",
+      "options": [
+        "Il est dangereux",
+        "à se baigner",
+        "dans cette rivière"
+      ],
+      "answers": [
+        "à se baigner"
+      ],
+      "explanation": "Construction impersonnelle (il ne désigne rien) : « Il est dangereux de se baigner dans cette rivière »."
+    },
+    {
+      "id": "g8-prep-noms-25",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Il est capable à tout pour réussir.",
+      "options": [
+        "Il est capable",
+        "à tout",
+        "pour réussir"
+      ],
+      "answers": [
+        "à tout"
+      ],
+      "explanation": "Capable se construit avec de : « Il est capable de tout », « capable de mentir »."
+    },
+    {
+      "id": "g8-prep-noms-26",
+      "topic": "prep-noms",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "J'ai acheté une nouvelle machine de laver.",
+      "options": [
+        "J'ai acheté",
+        "une nouvelle machine",
+        "de laver"
+      ],
+      "answers": [
+        "de laver"
+      ],
+      "explanation": "À + infinitif indique la fonction de l'objet : une machine à laver, un fer à repasser, une salle à manger."
+    },
+    {
+      "id": "g8-prep-noms-27",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Il m'a offert une montre à or pour mes trente ans.",
+      "options": [
+        "Il m'a offert",
+        "une montre",
+        "à or",
+        "pour mes trente ans"
+      ],
+      "answers": [
+        "à or"
+      ],
+      "explanation": "La matière s'exprime avec en (ou de) : « une montre en or ». À indique l'usage ou le fonctionnement, jamais la matière."
+    },
+    {
+      "id": "g8-prep-noms-29",
+      "topic": "prep-noms",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Après cet échec, je suis prête de tout recommencer.",
+      "options": [
+        "Après cet échec",
+        "je suis prête",
+        "de tout recommencer"
+      ],
+      "answers": [
+        "de tout recommencer"
+      ],
+      "explanation": "Prêt se construit avec à : « prête à tout recommencer ». La confusion vient de « près de » (sur le point de), qui a un autre sens."
+    },
+    {
+      "id": "g8-prep-noms-30",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Réécrivez la phrase en faisant de « ce problème » le sujet.",
+      "prompt": "Il est impossible de résoudre ce problème.",
+      "answers": [
+        "Ce problème est impossible à résoudre."
+      ],
+      "explanation": "Quand l'objet de l'infinitif devient sujet, de cède la place à à : impossible à résoudre."
+    },
+    {
+      "id": "g8-prep-noms-31",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Réécrivez la phrase en faisant de « ce roman » le sujet.",
+      "prompt": "Il est agréable de lire ce roman.",
+      "answers": [
+        "Ce roman est agréable à lire."
+      ],
+      "explanation": "Sujet personnel, objet logique de l'infinitif : adjectif + à + infinitif sans complément."
+    },
+    {
+      "id": "g8-prep-noms-32",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Réécrivez la phrase en commençant par « Il est ».",
+      "prompt": "Cette question est délicate à aborder.",
+      "answers": [
+        "Il est délicat d'aborder cette question."
+      ],
+      "explanation": "Avec le il impersonnel, l'infinitif est introduit par de et reprend son complément : il est délicat d'aborder cette question."
+    },
+    {
+      "id": "g8-prep-noms-33",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Remplacez « remplie de » par une seule préposition.",
+      "prompt": "Elle m'a tendu une tasse remplie de thé.",
+      "answers": [
+        "Elle m'a tendu une tasse de thé."
+      ],
+      "explanation": "Pour le contenu, de suffit : une tasse de thé (alors qu'une tasse à thé désigne le récipient)."
+    },
+    {
+      "id": "g8-prep-noms-34",
+      "topic": "prep-noms",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Remplacez la subordonnée par adjectif + préposition + infinitif passé.",
+      "prompt": "Je suis fière parce que j'ai réussi.",
+      "answers": [
+        "Je suis fière d'avoir réussi."
+      ],
+      "explanation": "Fier de + infinitif ; l'infinitif passé (avoir réussi) marque l'antériorité."
+    },
+    {
+      "id": "g8-adjectifs-01",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Victor Hugo était un ___ : son œuvre a marqué tout le XIXe siècle.",
+      "options": [
+        "grand homme",
+        "homme grand"
+      ],
+      "answers": [
+        "grand homme"
+      ],
+      "explanation": "Placé avant, grand prend un sens figuré (illustre) : un grand homme. Après le nom, il garde le sens physique : un homme grand."
+    },
+    {
+      "id": "g8-adjectifs-02",
+      "topic": "adjectifs",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Nous avons visité une ___ du XIIe siècle, où l'on célèbre encore la messe.",
+      "options": [
+        "église ancienne",
+        "ancienne église"
+      ],
+      "answers": [
+        "église ancienne"
+      ],
+      "explanation": "Après le nom, ancien veut dire vieux, qui date d'autrefois. Avant le nom, il veut dire « qui ne l'est plus » : une ancienne église est devenue autre chose."
+    },
+    {
+      "id": "g8-adjectifs-03",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il roule dans une ___ : elle lui a coûté une fortune.",
+      "options": [
+        "voiture chère",
+        "chère voiture"
+      ],
+      "answers": [
+        "voiture chère"
+      ],
+      "explanation": "Après le nom, cher signifie coûteux ; avant le nom, il exprime l'affection (mon cher ami, ma chère maison)."
+    },
+    {
+      "id": "g8-adjectifs-04",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Pas question d'emprunter la voiture de mon père : je veux acheter ma ___.",
+      "options": [
+        "propre voiture",
+        "voiture propre"
+      ],
+      "answers": [
+        "propre voiture"
+      ],
+      "explanation": "Avant le nom, propre renforce la possession (à moi, à personne d'autre) ; après le nom, il signifie « net, pas sale »."
+    },
+    {
+      "id": "g8-adjectifs-05",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Depuis la mort de sa femme, c'est un ___ : il ne voit plus personne.",
+      "options": [
+        "homme seul",
+        "seul homme"
+      ],
+      "answers": [
+        "homme seul"
+      ],
+      "explanation": "Après le nom, seul signifie solitaire ; avant le nom, il signifie unique (le seul homme qui sache)."
+    },
+    {
+      "id": "g8-adjectifs-06",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "___, nous sommes allés deux fois au théâtre ; cette semaine, nous restons à la maison.",
+      "options": [
+        "La semaine dernière",
+        "La dernière semaine"
+      ],
+      "answers": [
+        "La semaine dernière"
+      ],
+      "explanation": "Après le nom, dernier désigne la période qui précède celle où l'on parle (la semaine dernière) ; avant le nom, le dernier élément d'une série (la dernière semaine des vacances)."
+    },
+    {
+      "id": "g8-adjectifs-07",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Que la réunion ait eu lieu, c'est ___ : tous les documents le confirment.",
+      "options": [
+        "un fait certain",
+        "un certain fait"
+      ],
+      "answers": [
+        "un fait certain"
+      ],
+      "explanation": "Après le nom, certain signifie sûr, indiscutable ; avant le nom, il est indéfini (un certain fait = un fait quelconque, non précisé)."
+    },
+    {
+      "id": "g8-adjectifs-08",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "___ ! Il a perdu toute sa famille dans l'incendie.",
+      "options": [
+        "Le pauvre homme",
+        "L'homme pauvre"
+      ],
+      "answers": [
+        "Le pauvre homme"
+      ],
+      "explanation": "Avant le nom, pauvre exprime la pitié (malheureux) ; après le nom, il signifie « sans argent »."
+    },
+    {
+      "id": "g8-adjectifs-09",
+      "topic": "adjectifs",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Le facteur du village est un ___ : toujours serviable, il rend mille petits services.",
+      "options": [
+        "brave homme",
+        "homme brave"
+      ],
+      "answers": [
+        "brave homme"
+      ],
+      "explanation": "Avant le nom, brave veut dire bon, honnête ; après le nom, courageux (un soldat brave)."
+    },
+    {
+      "id": "g8-adjectifs-10",
+      "topic": "adjectifs",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Ma tante était une ___ : elle parlait à ses plantes en latin.",
+      "options": [
+        "curieuse personne",
+        "personne curieuse"
+      ],
+      "answers": [
+        "curieuse personne"
+      ],
+      "explanation": "Avant le nom, curieux signifie étrange, bizarre ; après le nom (pour une personne), il signifie « qui veut tout savoir »."
+    },
+    {
+      "id": "g8-adjectifs-11",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il n'a jamais été gradé : il a fait toute la guerre comme ___.",
+      "options": [
+        "simple soldat",
+        "soldat simple"
+      ],
+      "answers": [
+        "simple soldat"
+      ],
+      "explanation": "Avant le nom, simple veut dire « rien de plus que » ; après le nom, il qualifie une personne modeste, sans prétention."
+    },
+    {
+      "id": "g8-adjectifs-12",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Ma sœur et moi sommes nées ___, à deux ans d'intervalle : le 3 mai.",
+      "options": [
+        "le même jour",
+        "le jour même"
+      ],
+      "answers": [
+        "le même jour"
+      ],
+      "explanation": "Avant le nom, même marque l'identité (le même jour = la même date) ; après le nom, il insiste (le jour même = ce jour-là précisément, sans délai)."
+    },
+    {
+      "id": "g8-adjectifs-13",
+      "topic": "adjectifs",
+      "level": "C1",
+      "type": "escolha",
+      "prompt": "Au bal, il a remarqué une ___ aux cheveux roux.",
+      "options": [
+        "belle jeune fille",
+        "jeune belle fille"
+      ],
+      "answers": [
+        "belle jeune fille"
+      ],
+      "explanation": "« Jeune fille » forme un bloc : l'autre adjectif se place devant tout le groupe. « Une jeune belle-fille » désignerait une jeune bru."
+    },
+    {
+      "id": "g8-adjectifs-14",
+      "topic": "adjectifs",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Ils viennent d'acheter un ___ (beau) appartement en plein centre.",
+      "answers": [
+        "bel"
+      ],
+      "explanation": "Devant un nom masculin singulier commençant par une voyelle ou un h muet, beau devient bel (un bel appartement, un bel homme)."
+    },
+    {
+      "id": "g8-adjectifs-16",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Un ___ (vieux) homme attendait seul sur le quai.",
+      "answers": [
+        "vieil"
+      ],
+      "explanation": "Vieux devient vieil devant un nom masculin singulier commençant par une voyelle ou un h muet : un vieil homme, un vieil ami."
+    },
+    {
+      "id": "g8-adjectifs-17",
+      "topic": "adjectifs",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Elle est complètement ___ (fou) de jazz.",
+      "answers": [
+        "folle"
+      ],
+      "explanation": "Féminin irrégulier : fou → folle (comme mou → molle)."
+    },
+    {
+      "id": "g8-adjectifs-18",
+      "topic": "adjectifs",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Elle a les yeux ___ (bleu) de sa mère.",
+      "answers": [
+        "bleus"
+      ],
+      "explanation": "Un adjectif de couleur simple s'accorde avec le nom : des yeux bleus, des robes vertes."
+    },
+    {
+      "id": "g8-adjectifs-19",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Il porte toujours des chaussures ___ (marron).",
+      "answers": [
+        "marron"
+      ],
+      "explanation": "Les noms employés comme adjectifs de couleur (marron, orange, cerise, turquoise) restent invariables."
+    },
+    {
+      "id": "g8-adjectifs-20",
+      "topic": "adjectifs",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Elle a noué des rubans ___ (rose) dans ses cheveux.",
+      "answers": [
+        "roses"
+      ],
+      "explanation": "Exception à l'invariabilité des noms de couleur : rose, mauve, pourpre, fauve et écarlate s'accordent (des rubans roses)."
+    },
+    {
+      "id": "g8-adjectifs-21",
+      "topic": "adjectifs",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Rassurez-vous, la tumeur est ___ (bénin).",
+      "answers": [
+        "bénigne"
+      ],
+      "explanation": "Féminins irréguliers : bénin → bénigne, malin → maligne."
+    },
+    {
+      "id": "g8-adjectifs-22",
+      "topic": "adjectifs",
+      "level": "C1",
+      "type": "lacuna",
+      "prompt": "Les chantiers ___ (naval) de Saint-Nazaire ont construit ce paquebot.",
+      "answers": [
+        "navals"
+      ],
+      "explanation": "La plupart des adjectifs en -al font -aux au pluriel (nationaux), mais quelques-uns font -als : naval, banal, fatal, natal, bancal."
+    },
+    {
+      "id": "g8-adjectifs-23",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Le jour dernier de l'année, nous dînons toujours chez mes parents.",
+      "options": [
+        "Le jour dernier",
+        "de l'année",
+        "nous dînons toujours chez mes parents"
+      ],
+      "answers": [
+        "Le jour dernier"
+      ],
+      "explanation": "Pour le dernier élément d'une série, dernier se place avant le nom : « le dernier jour de l'année »."
+    },
+    {
+      "id": "g8-adjectifs-24",
+      "topic": "adjectifs",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "J'ai lu les premiers deux chapitres hier soir.",
+      "options": [
+        "J'ai lu",
+        "les premiers deux chapitres",
+        "hier soir"
+      ],
+      "answers": [
+        "les premiers deux chapitres"
+      ],
+      "explanation": "Le nombre cardinal précède premier et dernier : « les deux premiers chapitres », « les trois derniers jours »."
+    },
+    {
+      "id": "g8-adjectifs-25",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Son mari est un beau homme d'une cinquantaine d'années.",
+      "options": [
+        "Son mari",
+        "un beau homme",
+        "d'une cinquantaine d'années"
+      ],
+      "answers": [
+        "un beau homme"
+      ],
+      "explanation": "Devant un h muet, beau devient bel : « un bel homme »."
+    },
+    {
+      "id": "g8-adjectifs-26",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Il y a de bels arbres dans ce parc.",
+      "options": [
+        "Il y a",
+        "de bels arbres",
+        "dans ce parc"
+      ],
+      "answers": [
+        "de bels arbres"
+      ],
+      "explanation": "Bel n'existe qu'au singulier ; au pluriel, on revient à beaux : « de beaux arbres » (de même nouveaux, vieux)."
+    },
+    {
+      "id": "g8-adjectifs-27",
+      "topic": "adjectifs",
+      "level": "C1",
+      "type": "erro",
+      "prompt": "Il porte une chemise bleue claire.",
+      "options": [
+        "Il porte",
+        "une chemise",
+        "bleue claire"
+      ],
+      "answers": [
+        "bleue claire"
+      ],
+      "explanation": "Un adjectif de couleur composé reste invariable : « une chemise bleu clair », des yeux bleu-vert."
+    },
+    {
+      "id": "g8-adjectifs-28",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Le président ancien a publié ses mémoires : il a quitté le pouvoir en 2017.",
+      "options": [
+        "Le président ancien",
+        "a publié ses mémoires",
+        "il a quitté le pouvoir en 2017"
+      ],
+      "answers": [
+        "Le président ancien"
+      ],
+      "explanation": "Au sens de « qui ne l'est plus », ancien se place avant le nom : « l'ancien président »."
+    },
+    {
+      "id": "g8-adjectifs-29",
+      "topic": "adjectifs",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Ma voisine est un peu folle, mais très gentile.",
+      "options": [
+        "Ma voisine",
+        "un peu folle",
+        "très gentile"
+      ],
+      "answers": [
+        "très gentile"
+      ],
+      "explanation": "Gentil double le l au féminin : gentille (comme pareil → pareille, cruel → cruelle)."
+    },
+    {
+      "id": "g8-adjectifs-30",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Mettez la phrase au féminin.",
+      "prompt": "C'est un vieux voisin très bavard.",
+      "answers": [
+        "C'est une vieille voisine très bavarde."
+      ],
+      "explanation": "Vieux fait vieille au féminin ; bavard suit la règle générale (+ e)."
+    },
+    {
+      "id": "g8-adjectifs-31",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Mettez le complément au pluriel, en registre écrit.",
+      "prompt": "J'ai vu un bel arbre centenaire.",
+      "answers": [
+        "J'ai vu de beaux arbres centenaires."
+      ],
+      "explanation": "Bel redevient beaux au pluriel, et à l'écrit des devient de devant un adjectif antéposé : de beaux arbres."
+    },
+    {
+      "id": "g8-adjectifs-32",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Ajoutez « ancien » pour indiquer que le bâtiment n'est plus une gare.",
+      "prompt": "Ce musée occupe une gare.",
+      "answers": [
+        "Ce musée occupe une ancienne gare."
+      ],
+      "explanation": "Au sens de « qui ne l'est plus », ancien se place avant le nom : une ancienne gare."
+    },
+    {
+      "id": "g8-adjectifs-33",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Ajoutez « seul » pour indiquer qu'il n'y avait qu'un témoin.",
+      "prompt": "Un témoin a assisté à la scène.",
+      "answers": [
+        "Un seul témoin a assisté à la scène.",
+        "Seul un témoin a assisté à la scène."
+      ],
+      "explanation": "Au sens d'unique, seul se place avant le nom (ou devant le déterminant : seul un témoin) ; « un témoin seul » voudrait dire un témoin sans compagnie."
+    },
+    {
+      "id": "g8-adjectifs-34",
+      "topic": "adjectifs",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Ajoutez les adjectifs « grand » et « lumineux » à leur place habituelle.",
+      "prompt": "Ils cherchent un appartement.",
+      "answers": [
+        "Ils cherchent un grand appartement lumineux.",
+        "Ils cherchent un appartement grand et lumineux."
+      ],
+      "explanation": "Les adjectifs courts et fréquents (grand, petit, beau) se placent avant le nom, les autres après : un grand appartement lumineux. Coordonnés par et, ils se placent ensemble après le nom : un appartement grand et lumineux."
+    }
+  ]
+}

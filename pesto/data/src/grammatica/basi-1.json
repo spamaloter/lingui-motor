@@ -1,0 +1,1662 @@
+{
+ "lang": "it",
+ "topics": [
+  {
+   "id": "articoli",
+   "label": "Gli articoli"
+  },
+  {
+   "id": "genere-plurale",
+   "label": "Genere e plurale"
+  },
+  {
+   "id": "essere-avere",
+   "label": "Essere, avere, c'è e ci sono"
+  },
+  {
+   "id": "presente-regolari",
+   "label": "Il presente: verbi regolari"
+  },
+  {
+   "id": "presente-irregolari",
+   "label": "Il presente: verbi irregolari"
+  },
+  {
+   "id": "preposizioni-semplici",
+   "label": "Le preposizioni semplici"
+  }
+ ],
+ "questions": [
+  {
+   "id": "articoli-01",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Per cambiare la maglietta mi serve ___ scontrino.",
+   "options": [
+    "il",
+    "lo",
+    "l'",
+    "la"
+   ],
+   "answers": [
+    "lo"
+   ],
+   "explanation": "Scontrino comincia con s + consonante: l'articolo è lo, non il. In portoghese c'è solo \"o\", in italiano no."
+  },
+  {
+   "id": "articoli-02",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Domani c'è ___ sciopero dei treni: meglio partire oggi.",
+   "answers": [
+    "lo",
+    "uno"
+   ],
+   "explanation": "Sciopero comincia con s + consonante: lo sciopero (o uno sciopero). Il sciopero è sbagliato."
+  },
+  {
+   "id": "articoli-03",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "___ zucchero è sul tavolo, accanto al caffè.",
+   "answers": [
+    "lo"
+   ],
+   "explanation": "Davanti a z si usa lo: lo zucchero, lo zaino, lo zio."
+  },
+  {
+   "id": "articoli-04",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Ho dimenticato il zaino e gli occhiali in albergo.",
+   "options": [
+    "il zaino",
+    "gli occhiali",
+    "in albergo"
+   ],
+   "answers": [
+    "il zaino"
+   ],
+   "explanation": "Zaino comincia con z: si dice lo zaino. Gli occhiali è giusto."
+  },
+  {
+   "id": "articoli-05",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Stasera mangiamo ___ gnocchi al pesto.",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "answers": [
+    "gli"
+   ],
+   "explanation": "Gnocchi comincia con gn: si usa lo al singolare (lo gnocco) e gli al plurale (gli gnocchi), come lo zaino → gli zaini. I gnocchi si sente spesso a voce, ma nella lingua corretta si dice gli gnocchi."
+  },
+  {
+   "id": "articoli-06",
+   "topic": "articoli",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "___ psicologi consigliano di dormire almeno sette ore.",
+   "answers": [
+    "gli"
+   ],
+   "explanation": "Davanti a ps si usa lo al singolare e gli al plurale: lo psicologo, gli psicologi."
+  },
+  {
+   "id": "articoli-07",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "Lo spettacolo è finito.",
+   "answers": [
+    "Gli spettacoli sono finiti."
+   ],
+   "instruction": "Volgi al plurale.",
+   "explanation": "Lo al plurale diventa gli: gli spettacoli. Anche il verbo cambia: è finito → sono finiti."
+  },
+  {
+   "id": "articoli-08",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Scusi, dov'è ___ uscita?",
+   "options": [
+    "la",
+    "l'",
+    "lo",
+    "il"
+   ],
+   "answers": [
+    "l'"
+   ],
+   "explanation": "Davanti a vocale, la diventa l': l'uscita. La uscita non si dice."
+  },
+  {
+   "id": "articoli-09",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "___ hotel del centro costano molto più di quelli vicino all'aeroporto.",
+   "options": [
+    "i",
+    "gli",
+    "le",
+    "l'"
+   ],
+   "answers": [
+    "gli"
+   ],
+   "explanation": "Hotel è maschile e la h non si pronuncia: è come una vocale. Quindi l'hotel, al plurale gli hotel (non i hotel)."
+  },
+  {
+   "id": "articoli-10",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Non trovo ___ orario dei treni sul sito.",
+   "answers": [
+    "l'",
+    "l'orario"
+   ],
+   "explanation": "Orario è maschile e comincia con vocale: l'orario. Lo orario e il orario sono sbagliati."
+  },
+  {
+   "id": "articoli-11",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "I amici di Luca arrivano con l'aereo delle otto.",
+   "options": [
+    "I amici",
+    "l'aereo",
+    "delle otto"
+   ],
+   "answers": [
+    "I amici"
+   ],
+   "explanation": "Al plurale maschile, davanti a vocale, si usa gli: gli amici. I va davanti a consonante: i treni."
+  },
+  {
+   "id": "articoli-12",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "L'amica di Sara è simpatica.",
+   "answers": [
+    "Le amiche di Sara sono simpatiche."
+   ],
+   "instruction": "Volgi al plurale.",
+   "explanation": "Il plurale di l' femminile è le: le amiche (non gli amiche). E attenzione: amica → amiche, simpatica → simpatiche."
+  },
+  {
+   "id": "articoli-13",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "___ aerei per Palermo sono tutti in ritardo.",
+   "options": [
+    "I",
+    "Gli",
+    "Le",
+    "L'"
+   ],
+   "answers": [
+    "Gli"
+   ],
+   "explanation": "Aereo è maschile e comincia con vocale: al singolare l'aereo, al plurale gli aerei."
+  },
+  {
+   "id": "articoli-14",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Per girare l'isola abbiamo preso ___ scooter a noleggio.",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "answers": [
+    "uno"
+   ],
+   "explanation": "Scooter è maschile e comincia con s + consonante: uno scooter (come lo scooter). In portoghese \"um\", ma un scooter in italiano è sbagliato."
+  },
+  {
+   "id": "articoli-15",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "C'è ___ sportello bancomat qui vicino?",
+   "answers": [
+    "uno"
+   ],
+   "explanation": "Sportello comincia con s + consonante: uno sportello. Con s + vocale invece resta un: un supermercato."
+  },
+  {
+   "id": "articoli-16",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Marco è ___ amico di mio fratello.",
+   "options": [
+    "un",
+    "un'",
+    "uno",
+    "una"
+   ],
+   "answers": [
+    "un"
+   ],
+   "explanation": "Amico è maschile: un amico, senza apostrofo. Un' con l'apostrofo è solo femminile: un'amica."
+  },
+  {
+   "id": "articoli-17",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Ho un'appuntamento con un'amica alle cinque.",
+   "options": [
+    "un'appuntamento",
+    "un'amica",
+    "alle cinque"
+   ],
+   "answers": [
+    "un'appuntamento"
+   ],
+   "explanation": "Appuntamento è maschile: un appuntamento, senza apostrofo. L'apostrofo c'è solo al femminile: un'amica."
+  },
+  {
+   "id": "articoli-18",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Al bar ho ordinato un spritz e una pizzetta.",
+   "options": [
+    "Al bar",
+    "un spritz",
+    "una pizzetta"
+   ],
+   "answers": [
+    "un spritz"
+   ],
+   "explanation": "Spritz comincia con s + consonante: uno spritz, come uno scontrino."
+  },
+  {
+   "id": "articoli-19",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Mia sorella lavora in ___ agenzia di viaggi.",
+   "options": [
+    "un",
+    "un'",
+    "uno"
+   ],
+   "answers": [
+    "un'"
+   ],
+   "explanation": "Agenzia è femminile e comincia con vocale: un'agenzia, con l'apostrofo."
+  },
+  {
+   "id": "articoli-20",
+   "topic": "articoli",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "Cerco l'ostello vicino alla stazione.",
+   "answers": [
+    "Cerco un ostello vicino alla stazione."
+   ],
+   "instruction": "Al posto di l' metti un articolo indeterminativo (un, uno, una o un').",
+   "explanation": "Ostello è maschile: l'ostello → un ostello, senza apostrofo. Un' con l'apostrofo è solo femminile: un'amica."
+  },
+  {
+   "id": "genere-plurale-01",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Ho perso le ___ (chiave) della camera.",
+   "answers": [
+    "chiavi"
+   ],
+   "explanation": "I nomi in -e fanno il plurale in -i: la chiave → le chiavi. Il plurale italiano non usa mai la -s."
+  },
+  {
+   "id": "genere-plurale-02",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "I ___ americani sono arrivati in pullman.",
+   "options": [
+    "turisti",
+    "turiste",
+    "turista",
+    "turistas"
+   ],
+   "answers": [
+    "turisti"
+   ],
+   "explanation": "Turista è uguale al maschile e al femminile singolare. Al plurale cambia: i turisti (maschile), le turiste (femminile)."
+  },
+  {
+   "id": "genere-plurale-03",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Le stazione di Milano sono sempre piene di gente.",
+   "options": [
+    "Le stazione",
+    "sono sempre",
+    "piene di gente"
+   ],
+   "answers": [
+    "Le stazione"
+   ],
+   "explanation": "Stazione finisce in -e: il plurale è le stazioni. In portoghese \"as estações\", in italiano niente -s e la -e diventa -i."
+  },
+  {
+   "id": "genere-plurale-04",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "La giornalista è molto brava.",
+   "answers": [
+    "Le giornaliste sono molto brave."
+   ],
+   "instruction": "Volgi al plurale.",
+   "explanation": "Femminile plurale: la giornalista → le giornaliste, brava → brave. Il maschile sarebbe i giornalisti."
+  },
+  {
+   "id": "genere-plurale-05",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Ho due ___ che vivono a Bologna.",
+   "options": [
+    "amici",
+    "amichi",
+    "amicos"
+   ],
+   "answers": [
+    "amici"
+   ],
+   "explanation": "Amico fa amici: è un'eccezione da imparare, perché parco, per esempio, fa parchi. Al femminile invece amica fa amiche."
+  },
+  {
+   "id": "genere-plurale-06",
+   "topic": "genere-plurale",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Queste ___ (banca) aprono alle otto e mezza.",
+   "answers": [
+    "banche"
+   ],
+   "explanation": "I nomi in -ca fanno il plurale in -che: la h conserva il suono duro. Banca → banche."
+  },
+  {
+   "id": "genere-plurale-07",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "In Lombardia ci sono molti ___, per esempio quello di Como.",
+   "options": [
+    "laghi",
+    "lagi",
+    "lagos"
+   ],
+   "answers": [
+    "laghi"
+   ],
+   "explanation": "I nomi in -go fanno quasi sempre -ghi: lago → laghi. Senza la h il suono cambierebbe."
+  },
+  {
+   "id": "genere-plurale-08",
+   "topic": "genere-plurale",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "In farmacia ho chiesto due farmachi per il mal di testa.",
+   "options": [
+    "In farmacia",
+    "due farmachi",
+    "per il mal di testa"
+   ],
+   "answers": [
+    "due farmachi"
+   ],
+   "explanation": "Farmaco fa farmaci, come medico → medici: molte parole con l'accento sulla terzultima sillaba (FAR-ma-co) fanno -ci. Altre fanno -chi: parco → parchi."
+  },
+  {
+   "id": "genere-plurale-09",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Al bar abbiamo preso due ___ e un cornetto.",
+   "options": [
+    "caffè",
+    "caffès",
+    "caffi"
+   ],
+   "answers": [
+    "caffè"
+   ],
+   "explanation": "I nomi che finiscono con una vocale accentata non cambiano al plurale: un caffè, due caffè. Così anche la città → le città."
+  },
+  {
+   "id": "genere-plurale-10",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "A Venezia ho fatto tantissime fotos.",
+   "options": [
+    "A Venezia",
+    "ho fatto",
+    "tantissime fotos"
+   ],
+   "answers": [
+    "tantissime fotos"
+   ],
+   "explanation": "Foto viene da fotografia: è femminile e non cambia al plurale. Si dice le foto, mai fotos."
+  },
+  {
+   "id": "genere-plurale-11",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Stasera ci sono due ___ (film) di Sorrentino in TV.",
+   "answers": [
+    "film"
+   ],
+   "explanation": "I nomi stranieri che finiscono in consonante non cambiano: il film → i film, il bar → i bar."
+  },
+  {
+   "id": "genere-plurale-12",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "La moto di Paolo è nuova.",
+   "answers": [
+    "Le moto di Paolo sono nuove."
+   ],
+   "instruction": "Volgi al plurale.",
+   "explanation": "Moto viene da motocicletta: è femminile e non cambia al plurale (le moto). L'aggettivo però va al femminile plurale: nuove."
+  },
+  {
+   "id": "genere-plurale-13",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "In questa foto ci sono tre ___ e una donna.",
+   "options": [
+    "uomini",
+    "uomi",
+    "uomoni"
+   ],
+   "answers": [
+    "uomini"
+   ],
+   "explanation": "Uomo ha un plurale irregolare: l'uomo → gli uomini."
+  },
+  {
+   "id": "genere-plurale-14",
+   "topic": "genere-plurale",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Il bambino mangia la pizza con le ___ (dito).",
+   "answers": [
+    "dita"
+   ],
+   "explanation": "Il dito al plurale diventa femminile: le dita. Così anche il braccio → le braccia, l'uovo → le uova."
+  },
+  {
+   "id": "genere-plurale-15",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Per la torta servono tre uovi e un po' di zucchero.",
+   "options": [
+    "Per la torta",
+    "tre uovi",
+    "un po' di zucchero"
+   ],
+   "answers": [
+    "tre uovi"
+   ],
+   "explanation": "L'uovo ha il plurale irregolare, femminile in -a: le uova. Quindi tre uova."
+  },
+  {
+   "id": "genere-plurale-16",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Ti ho mandato ___ messaggio: l'hai letto?",
+   "options": [
+    "un",
+    "una",
+    "un'"
+   ],
+   "answers": [
+    "un"
+   ],
+   "explanation": "Messaggio è maschile: un messaggio. In portoghese \"uma mensagem\" è femminile. Così anche il viaggio, il paesaggio."
+  },
+  {
+   "id": "genere-plurale-17",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Mi piace molto la colore di questa giacca.",
+   "options": [
+    "Mi piace",
+    "la colore",
+    "di questa giacca"
+   ],
+   "answers": [
+    "la colore"
+   ],
+   "explanation": "Colore è maschile: il colore. In portoghese \"a cor\" è femminile."
+  },
+  {
+   "id": "genere-plurale-18",
+   "topic": "genere-plurale",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Non ho visto ___ fine del film: com'è?",
+   "options": [
+    "il",
+    "la",
+    "lo"
+   ],
+   "answers": [
+    "la"
+   ],
+   "explanation": "Fine (\"fim\") è femminile: la fine del film. In portoghese \"o fim\" è maschile. Il fine esiste, ma vuol dire \"lo scopo\"."
+  },
+  {
+   "id": "essere-avere-01",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "I miei genitori anno una casa al mare.",
+   "options": [
+    "I miei genitori",
+    "anno",
+    "una casa al mare"
+   ],
+   "answers": [
+    "anno"
+   ],
+   "explanation": "Il verbo avere alla 3ª plurale è hanno, con la h. Anno senza h è il periodo di 365 giorni."
+  },
+  {
+   "id": "essere-avere-02",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Ragazzi, ___ pronti? Il taxi è arrivato.",
+   "options": [
+    "siete",
+    "sete",
+    "sono"
+   ],
+   "answers": [
+    "siete"
+   ],
+   "explanation": "Con voi (in portoghese \"vocês\") il verbo essere è siete. Sono è per io e per loro; sete vuol dire voglia di bere."
+  },
+  {
+   "id": "essere-avere-03",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Buonasera, ___ (avere, Lei) una camera libera per stanotte?",
+   "answers": [
+    "ha"
+   ],
+   "explanation": "Con Lei (la forma di cortesia, come \"o senhor / a senhora\") si usa la 3ª persona singolare: ha. Si scrive con la h: a senza h è una preposizione."
+  },
+  {
+   "id": "essere-avere-04",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Il cameriere arriva al tavolo: «___ il conto, signora.»",
+   "options": [
+    "Ecco",
+    "C'è",
+    "È",
+    "Ha"
+   ],
+   "answers": [
+    "Ecco"
+   ],
+   "explanation": "Per dare o mostrare qualcosa si usa ecco: ecco il conto. È come \"aqui está\" in portoghese."
+  },
+  {
+   "id": "essere-avere-05",
+   "topic": "essere-avere",
+   "level": "A2",
+   "type": "transforma",
+   "prompt": "Ecco le chiavi della camera.",
+   "answers": [
+    "Eccole!"
+   ],
+   "instruction": "Riscrivi con ecco + pronome (eccolo, eccola, eccoli o eccole).",
+   "explanation": "Con ecco il pronome si attacca alla fine: eccole. Le perché chiavi è femminile plurale."
+  },
+  {
+   "id": "essere-avere-06",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Scusi, ___ una farmacia qui vicino?",
+   "options": [
+    "c'è",
+    "è",
+    "ha",
+    "ci sono"
+   ],
+   "answers": [
+    "c'è"
+   ],
+   "explanation": "Per dire che una cosa esiste in un luogo si usa c'è (singolare). In portoghese \"tem uma farmácia?\", ma in italiano non si usa avere."
+  },
+  {
+   "id": "essere-avere-07",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Nel frigo non ___ (esserci) più uova.",
+   "answers": [
+    "ci sono"
+   ],
+   "explanation": "Uova è plurale: ci sono. C'è va solo con il singolare."
+  },
+  {
+   "id": "essere-avere-08",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Il Colosseo ___ in centro, vicino alla metro.",
+   "options": [
+    "è",
+    "c'è",
+    "ha"
+   ],
+   "answers": [
+    "è"
+   ],
+   "explanation": "Per dire dove si trova una cosa precisa e conosciuta si usa è: il Colosseo è in centro. C'è serve per dire che una cosa esiste: c'è un museo qui vicino?"
+  },
+  {
+   "id": "essere-avere-09",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Oggi c'è molti turisti in piazza San Marco.",
+   "options": [
+    "Oggi",
+    "c'è molti turisti",
+    "in piazza San Marco"
+   ],
+   "answers": [
+    "c'è molti turisti"
+   ],
+   "explanation": "Turisti è plurale: ci sono molti turisti. C'è va solo con il singolare."
+  },
+  {
+   "id": "essere-avere-10",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "In questo paese la sera non ___ (esserci) niente da fare.",
+   "answers": [
+    "c'è"
+   ],
+   "explanation": "Niente è singolare: non c'è niente. In portoghese \"não tem nada\", ma in italiano non si usa avere."
+  },
+  {
+   "id": "essere-avere-11",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Scusi, ___ bisogno di un medico: mio figlio sta male.",
+   "options": [
+    "ho",
+    "sono",
+    "sto",
+    "faccio"
+   ],
+   "answers": [
+    "ho"
+   ],
+   "explanation": "\"Preciso de\" si dice ho bisogno di: si usa avere."
+  },
+  {
+   "id": "essere-avere-12",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Chiudi la finestra, per favore: ___ freddo.",
+   "answers": [
+    "ho"
+   ],
+   "explanation": "In portoghese \"estou com frio\", in italiano ho freddo: si usa avere, non essere o stare.",
+   "options": [
+    "ho",
+    "sono",
+    "sto",
+    "sto con"
+   ]
+  },
+  {
+   "id": "essere-avere-13",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Vado a letto presto perché sto con sonno.",
+   "options": [
+    "Vado a letto",
+    "presto",
+    "sto con sonno"
+   ],
+   "answers": [
+    "sto con sonno"
+   ],
+   "explanation": "In portoghese \"estou com sono\", in italiano ho sonno. Stare con qualcuno vuol dire essere in sua compagnia."
+  },
+  {
+   "id": "essere-avere-14",
+   "topic": "essere-avere",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Ok, ___: il museo chiude alle sei, non alle sette.",
+   "options": [
+    "hai ragione",
+    "sei giusto",
+    "hai razione"
+   ],
+   "answers": [
+    "hai ragione"
+   ],
+   "explanation": "Per dire che una persona dice una cosa vera: avere ragione. Sei giusto vuol dire \"sei una persona corretta\"; la razione è una porzione di cibo."
+  },
+  {
+   "id": "essere-avere-15",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Che caldo! ___ voglia di un gelato.",
+   "answers": [
+    "Ho"
+   ],
+   "explanation": "\"Estou com vontade de\" in italiano si dice ho voglia di: si usa avere, come in ho fame e ho sete.",
+   "options": [
+    "Ho",
+    "Sto con",
+    "Sono",
+    "Faccio"
+   ]
+  },
+  {
+   "id": "essere-avere-16",
+   "topic": "essere-avere",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "Sono molto caldo: apro la finestra.",
+   "answers": [
+    "Ho molto caldo: apro la finestra."
+   ],
+   "instruction": "Correggi la frase con il verbo avere.",
+   "explanation": "Per la sensazione di calore si usa avere: ho caldo. Sono caldo vuol dire che il tuo corpo è caldo quando lo tocchi, e suona strano."
+  },
+  {
+   "id": "presente-regolari-01",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Ragazzi, a che ora ___ il treno domani?",
+   "options": [
+    "prendete",
+    "prendono",
+    "prendi",
+    "prendate"
+   ],
+   "answers": [
+    "prendete"
+   ],
+   "explanation": "Con voi, nei verbi in -ere, la desinenza è -ete: prendete. In portoghese \"vocês pegam\" usa la 3ª persona, ma in italiano voi ha la sua forma."
+  },
+  {
+   "id": "presente-regolari-02",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Io e Marta ___ (abitare) a Torino da tre anni.",
+   "answers": [
+    "abitiamo"
+   ],
+   "explanation": "Io e Marta = noi. Con noi tutti i verbi finiscono in -iamo: abitiamo (non abitamo)."
+  },
+  {
+   "id": "presente-regolari-03",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "I miei colleghi ___ (scrivere) sempre le email in inglese.",
+   "answers": [
+    "scrivono"
+   ],
+   "explanation": "I verbi in -ere alla 3ª plurale finiscono in -ono: scrivono. L'accento cade sulla prima sillaba: SCRI-vo-no."
+  },
+  {
+   "id": "presente-regolari-04",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "I bambini dormino in macchina durante il viaggio.",
+   "options": [
+    "I bambini",
+    "dormino",
+    "durante il viaggio"
+   ],
+   "answers": [
+    "dormino"
+   ],
+   "explanation": "Anche i verbi in -ire fanno la 3ª plurale in -ono: dormono. La forma dormino non esiste."
+  },
+  {
+   "id": "presente-regolari-05",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Tu ___ molto bene l'italiano!",
+   "options": [
+    "parla",
+    "parli",
+    "parle",
+    "parlas"
+   ],
+   "answers": [
+    "parli"
+   ],
+   "explanation": "Con tu il verbo finisce sempre in -i: tu parli. In portoghese \"você fala\" usa la 3ª persona; in italiano no."
+  },
+  {
+   "id": "presente-regolari-06",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "Lavoro in un ufficio in centro.",
+   "answers": [
+    "Lavoriamo in un ufficio in centro.",
+    "Noi lavoriamo in un ufficio in centro."
+   ],
+   "instruction": "Volgi alla prima persona plurale (noi).",
+   "explanation": "Con noi la desinenza è -iamo: lavoriamo. Il pronome noi di solito non si dice."
+  },
+  {
+   "id": "presente-regolari-07",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Scusi, non ___: può ripetere più piano?",
+   "options": [
+    "capisco",
+    "capo",
+    "capiso"
+   ],
+   "answers": [
+    "capisco"
+   ],
+   "explanation": "Capire prende -isc-: capisco, capisci, capisce, capiscono. Come finire e preferire."
+  },
+  {
+   "id": "presente-regolari-08",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Il museo ___ (aprire) alle nove e chiude alle sette.",
+   "answers": [
+    "apre"
+   ],
+   "explanation": "Aprire non prende -isc-: apre, come dormire → dorme e partire → parte."
+  },
+  {
+   "id": "presente-regolari-09",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "A che ora ___ (finire) il concerto?",
+   "answers": [
+    "finisce"
+   ],
+   "explanation": "Finire prende -isc-: finisce (si legge \"finìsce\")."
+  },
+  {
+   "id": "presente-regolari-10",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Io parto domani, ma i miei amici partiscono venerdì.",
+   "options": [
+    "Io parto",
+    "partiscono",
+    "venerdì"
+   ],
+   "answers": [
+    "partiscono"
+   ],
+   "explanation": "Partire non prende -isc-: partono, come dormono."
+  },
+  {
+   "id": "presente-regolari-11",
+   "topic": "presente-regolari",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Noi ___ il treno: è più comodo dell'aereo.",
+   "options": [
+    "preferiamo",
+    "preferisciamo",
+    "preferimo"
+   ],
+   "answers": [
+    "preferiamo"
+   ],
+   "explanation": "-isc- non c'è mai con noi e voi: preferiamo, preferite. C'è solo con io, tu, lui/lei e loro: preferisco, preferiscono."
+  },
+  {
+   "id": "presente-regolari-12",
+   "topic": "presente-regolari",
+   "level": "A2",
+   "type": "transforma",
+   "prompt": "Preferisco il mare alla montagna.",
+   "answers": [
+    "Preferiscono il mare alla montagna.",
+    "Loro preferiscono il mare alla montagna."
+   ],
+   "instruction": "Volgi alla terza persona plurale (loro).",
+   "explanation": "Preferire prende -isc- anche con loro: preferiscono. L'accento cade su ri: prefe-RI-scono."
+  },
+  {
+   "id": "presente-regolari-13",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Domani ___ (pagare, noi) con la carta.",
+   "answers": [
+    "paghiamo"
+   ],
+   "explanation": "I verbi in -gare aggiungono la h davanti a i, per conservare il suono duro: paghiamo, paghi."
+  },
+  {
+   "id": "presente-regolari-14",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Cosa ___ sotto il letto? – Le chiavi della macchina.",
+   "options": [
+    "cerchi",
+    "cerci",
+    "cerche"
+   ],
+   "answers": [
+    "cerchi"
+   ],
+   "explanation": "Cercare con tu: cerchi. Davanti a i serve la h; senza h (cerci) il suono diventa \"tchi\"."
+  },
+  {
+   "id": "presente-regolari-15",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Tu mangii troppo in fretta, Paolo!",
+   "options": [
+    "Tu",
+    "mangii",
+    "troppo in fretta"
+   ],
+   "answers": [
+    "mangii"
+   ],
+   "explanation": "Nei verbi in -giare e -ciare la i della radice non si raddoppia: tu mangi, non mangii."
+  },
+  {
+   "id": "presente-regolari-16",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "A che ora ___ (cominciare, tu) a lavorare domani?",
+   "answers": [
+    "cominci"
+   ],
+   "explanation": "Cominciare con tu: cominci, con una sola i."
+  },
+  {
+   "id": "presente-regolari-17",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Stasera noi ___ a carte con i nonni.",
+   "options": [
+    "giochiamo",
+    "giociamo",
+    "gioghiamo"
+   ],
+   "answers": [
+    "giochiamo"
+   ],
+   "explanation": "Giocare conserva il suono duro anche davanti a i: giochiamo, con la h."
+  },
+  {
+   "id": "presente-regolari-18",
+   "topic": "presente-regolari",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "Lascio la valigia in albergo.",
+   "answers": [
+    "Lasci la valigia in albergo.",
+    "Tu lasci la valigia in albergo."
+   ],
+   "instruction": "Volgi alla seconda persona singolare (tu).",
+   "explanation": "Lasciare con tu: lasci, con una sola i, come mangi e cominci."
+  },
+  {
+   "id": "presente-irregolari-01",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Ad agosto i miei genitori ___ (andare) in vacanza in Puglia.",
+   "answers": [
+    "vanno"
+   ],
+   "explanation": "Andare è irregolare: vado, vai, va, andiamo, andate, vanno."
+  },
+  {
+   "id": "presente-irregolari-02",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Ragazzi, ___ anche voi alla festa di Chiara?",
+   "options": [
+    "venite",
+    "venete",
+    "vengono",
+    "vieni"
+   ],
+   "answers": [
+    "venite"
+   ],
+   "explanation": "Venire con voi: venite. Le altre forme: vengo, vieni, viene, veniamo, vengono."
+  },
+  {
+   "id": "presente-irregolari-03",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "A che ora ___ (uscire, tu) dall'ufficio?",
+   "answers": [
+    "esci"
+   ],
+   "explanation": "Uscire: esco, esci, esce, usciamo, uscite, escono. Con io, tu, lui/lei e loro comincia con e-."
+  },
+  {
+   "id": "presente-irregolari-04",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Il sabato sera usco sempre con i miei amici.",
+   "options": [
+    "Il sabato sera",
+    "usco",
+    "con i miei amici"
+   ],
+   "answers": [
+    "usco"
+   ],
+   "explanation": "Uscire con io è esco. Forme: esco, esci, esce, usciamo, uscite, escono."
+  },
+  {
+   "id": "presente-irregolari-05",
+   "topic": "presente-irregolari",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "I turisti ___ sulla torre a piedi: l'ascensore è rotto.",
+   "options": [
+    "salgono",
+    "salono",
+    "saliscono"
+   ],
+   "answers": [
+    "salgono"
+   ],
+   "explanation": "Salire aggiunge -g- con io e loro: salgo, salgono. Come venire → vengono, rimanere → rimangono."
+  },
+  {
+   "id": "presente-irregolari-06",
+   "topic": "presente-irregolari",
+   "level": "A2",
+   "type": "transforma",
+   "prompt": "Rimaniamo a casa stasera.",
+   "answers": [
+    "Rimango a casa stasera.",
+    "Io rimango a casa stasera."
+   ],
+   "instruction": "Volgi alla prima persona singolare (io).",
+   "explanation": "Rimanere aggiunge -g- con io: rimango (e con loro: rimangono)."
+  },
+  {
+   "id": "presente-irregolari-07",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Ciao Marco, cosa ___ stasera? – Niente, resto a casa.",
+   "options": [
+    "fai",
+    "fa",
+    "faci",
+    "fasi"
+   ],
+   "answers": [
+    "fai"
+   ],
+   "explanation": "Fare con tu: fai. Fa è per lui/lei. Forme: faccio, fai, fa, facciamo, fate, fanno."
+  },
+  {
+   "id": "presente-irregolari-08",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Scusi, come si ___ (dire) «saudade» in italiano?",
+   "answers": [
+    "dice"
+   ],
+   "explanation": "Dire: dico, dici, dice, diciamo, dite, dicono. «Come si dice…?» serve sempre in viaggio."
+  },
+  {
+   "id": "presente-irregolari-09",
+   "topic": "presente-irregolari",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Scusi, mi ___ (dare, Lei) un bicchiere d'acqua?",
+   "answers": [
+    "dà"
+   ],
+   "explanation": "Dare con Lei (3ª persona): dà, con l'accento, per non confonderlo con la preposizione da."
+  },
+  {
+   "id": "presente-irregolari-10",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "La sera io non bebo mai caffè.",
+   "options": [
+    "La sera",
+    "bebo",
+    "mai caffè"
+   ],
+   "answers": [
+    "bebo"
+   ],
+   "explanation": "Bere usa la radice bev-: bevo, bevi, beve, beviamo, bevete, bevono."
+  },
+  {
+   "id": "presente-irregolari-11",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Come ___ i tuoi genitori? – Bene, grazie!",
+   "options": [
+    "stanno",
+    "stano",
+    "stiano"
+   ],
+   "answers": [
+    "stanno"
+   ],
+   "explanation": "Stare: sto, stai, sta, stiamo, state, stanno (con due n). Per la salute si usa stare: come stai?"
+  },
+  {
+   "id": "presente-irregolari-12",
+   "topic": "presente-irregolari",
+   "level": "A2",
+   "type": "transforma",
+   "prompt": "Scegliamo il menù del giorno.",
+   "answers": [
+    "Scelgo il menù del giorno.",
+    "Io scelgo il menù del giorno."
+   ],
+   "instruction": "Volgi alla prima persona singolare (io).",
+   "explanation": "Scegliere con io: scelgo (e con loro: scelgono). Le altre forme: scegli, sceglie, scegliamo, scegliete."
+  },
+  {
+   "id": "presente-irregolari-13",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Scusi, ___ pagare con la carta? Non ho contanti.",
+   "options": [
+    "posso",
+    "poto",
+    "può",
+    "pode"
+   ],
+   "answers": [
+    "posso"
+   ],
+   "explanation": "Potere con io: posso. Forme: posso, puoi, può, possiamo, potete, possono."
+  },
+  {
+   "id": "presente-irregolari-14",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "I bambini ___ (volere) un gelato al cioccolato.",
+   "answers": [
+    "vogliono"
+   ],
+   "explanation": "Volere con loro: vogliono. Forme: voglio, vuoi, vuole, vogliamo, volete, vogliono."
+  },
+  {
+   "id": "presente-irregolari-15",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Domani ___ (dovere, noi) partire alle sei.",
+   "answers": [
+    "dobbiamo"
+   ],
+   "explanation": "Dovere con noi: dobbiamo. Forme: devo, devi, deve, dobbiamo, dovete, devono."
+  },
+  {
+   "id": "presente-irregolari-16",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Laura vuole venire, ma non pode perché lavora.",
+   "options": [
+    "vuole venire",
+    "non pode",
+    "perché lavora"
+   ],
+   "answers": [
+    "non pode"
+   ],
+   "explanation": "Potere con lui/lei: può, con l'accento. Pode è portoghese."
+  },
+  {
+   "id": "presente-irregolari-17",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "Deve prendere il treno delle sette.",
+   "answers": [
+    "Devono prendere il treno delle sette.",
+    "Loro devono prendere il treno delle sette."
+   ],
+   "instruction": "Volgi alla terza persona plurale (loro).",
+   "explanation": "Dovere con loro: devono."
+  },
+  {
+   "id": "presente-irregolari-18",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Scusi, ___ (sapere, Lei) dov'è la fermata del 64?",
+   "answers": [
+    "sa"
+   ],
+   "explanation": "Sapere con Lei (3ª persona): sa. Forme: so, sai, sa, sappiamo, sapete, sanno."
+  },
+  {
+   "id": "presente-irregolari-19",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "I miei figli hanno sei anni e non ___ ancora nuotare.",
+   "options": [
+    "sanno",
+    "sapono",
+    "conoscono"
+   ],
+   "answers": [
+    "sanno"
+   ],
+   "explanation": "Per una capacità imparata (nuotare, guidare, cucinare) si usa sapere: non sanno nuotare. Potere indica possibilità o permesso."
+  },
+  {
+   "id": "presente-irregolari-20",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Siamo qui da una settimana, ma non ___ (conoscere) ancora nessuno.",
+   "answers": [
+    "conosciamo"
+   ],
+   "explanation": "Conoscere con noi: conosciamo. Si usa conoscere con persone e luoghi: conosco Marco, conosco Roma."
+  },
+  {
+   "id": "presente-irregolari-21",
+   "topic": "presente-irregolari",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Mi dispiace, non sapo la risposta.",
+   "options": [
+    "Mi dispiace",
+    "non sapo",
+    "la risposta"
+   ],
+   "answers": [
+    "non sapo"
+   ],
+   "explanation": "Sapere con io: so. La forma sapo non esiste."
+  },
+  {
+   "id": "presente-irregolari-22",
+   "topic": "presente-irregolari",
+   "level": "A2",
+   "type": "transforma",
+   "prompt": "So guidare, ma non conosco la strada.",
+   "answers": [
+    "Sappiamo guidare, ma non conosciamo la strada.",
+    "Noi sappiamo guidare, ma non conosciamo la strada."
+   ],
+   "instruction": "Volgi alla prima persona plurale (noi).",
+   "explanation": "So → sappiamo (con due p); conosco → conosciamo. Sapere + verbo (guidare), conoscere + persona o luogo (la strada)."
+  },
+  {
+   "id": "preposizioni-semplici-01",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "L'anno prossimo vado a vivere ___ Spagna.",
+   "options": [
+    "in",
+    "a",
+    "nella",
+    "per"
+   ],
+   "answers": [
+    "in"
+   ],
+   "explanation": "Con i paesi (le nazioni) si usa in: in Spagna, in Italia. Con le città invece si usa a: a Madrid."
+  },
+  {
+   "id": "preposizioni-semplici-02",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Mia sorella lavora ___ Milano.",
+   "answers": [
+    "a"
+   ],
+   "explanation": "Con le città si usa a: lavora a Milano. In portoghese \"em Milão\", ma in italiano non si dice in Milano."
+  },
+  {
+   "id": "preposizioni-semplici-03",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Questo weekend andiamo in Firenze a vedere gli Uffizi.",
+   "options": [
+    "andiamo in Firenze",
+    "a vedere",
+    "gli Uffizi"
+   ],
+   "answers": [
+    "andiamo in Firenze"
+   ],
+   "explanation": "Firenze è una città: andiamo a Firenze. In si usa con paesi e regioni: in Toscana."
+  },
+  {
+   "id": "preposizioni-semplici-04",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "Abito in Lombardia.",
+   "answers": [
+    "Abito a Bergamo."
+   ],
+   "instruction": "Sostituisci Lombardia con Bergamo.",
+   "explanation": "Con le regioni si usa in (in Lombardia), con le città a (a Bergamo)."
+  },
+  {
+   "id": "preposizioni-semplici-05",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Siamo appena arrivati ___ Roma: dov'è il nostro albergo?",
+   "answers": [
+    "a"
+   ],
+   "explanation": "Arrivare + città: arrivare a Roma. In portoghese \"chegar em\", ma in italiano non si dice arrivare in Roma."
+  },
+  {
+   "id": "preposizioni-semplici-06",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Domani alle tre vado ___ dottor Bianchi.",
+   "options": [
+    "dal",
+    "al",
+    "nel"
+   ],
+   "answers": [
+    "dal"
+   ],
+   "explanation": "Per andare da una persona (a casa sua o nel suo studio) si usa da: vado da Marco, vado dal dottor Bianchi (da + il = dal)."
+  },
+  {
+   "id": "preposizioni-semplici-07",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Se hai bisogno di aiuto, passa ___ me in ufficio.",
+   "answers": [
+    "da"
+   ],
+   "explanation": "Da + persona = dove si trova quella persona (casa, ufficio): passa da me. A me qui non si dice."
+  },
+  {
+   "id": "preposizioni-semplici-08",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Questa sera andiamo a Giulia per il suo compleanno.",
+   "options": [
+    "Questa sera",
+    "andiamo a Giulia",
+    "per il suo compleanno"
+   ],
+   "answers": [
+    "andiamo a Giulia"
+   ],
+   "explanation": "Andare a casa di una persona si dice andare da: andiamo da Giulia. In portoghese \"vamos na casa da Giulia\"."
+  },
+  {
+   "id": "preposizioni-semplici-09",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Il treno proveniente ___ Napoli è in ritardo di venti minuti.",
+   "options": [
+    "da",
+    "di",
+    "per"
+   ],
+   "answers": [
+    "da"
+   ],
+   "explanation": "Per dire da dove arriva qualcosa o qualcuno si usa da: proveniente da Napoli, vengo da Milano."
+  },
+  {
+   "id": "preposizioni-semplici-10",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "Stasera studio a casa di Luca.",
+   "answers": [
+    "Stasera studio da Luca."
+   ],
+   "instruction": "Sostituisci «a casa di» con una sola preposizione.",
+   "explanation": "A casa di Luca = da Luca. È il modo più naturale di dirlo."
+  },
+  {
+   "id": "preposizioni-semplici-11",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Vado al lavoro ___ bicicletta.",
+   "options": [
+    "in",
+    "di",
+    "a"
+   ],
+   "answers": [
+    "in"
+   ],
+   "explanation": "Con i mezzi di trasporto si usa in: in bicicletta, in treno, in macchina. In portoghese \"de bicicleta\", ma di bicicletta non si dice."
+  },
+  {
+   "id": "preposizioni-semplici-12",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "transforma",
+   "prompt": "Vado a Bologna con il treno delle nove.",
+   "answers": [
+    "Vado a Bologna in treno.",
+    "Vado in treno a Bologna."
+   ],
+   "instruction": "Riscrivi in modo generico, senza dire quale treno.",
+   "explanation": "In treno è generico, senza articolo. Con il treno delle nove indica un treno preciso."
+  },
+  {
+   "id": "preposizioni-semplici-13",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "erro",
+   "prompt": "Siamo arrivati di macchina, ma torniamo in aereo.",
+   "options": [
+    "Siamo arrivati",
+    "di macchina",
+    "in aereo"
+   ],
+   "answers": [
+    "di macchina"
+   ],
+   "explanation": "Di macchina viene dal portoghese \"de carro\": si dice in macchina. In aereo è giusto."
+  },
+  {
+   "id": "preposizioni-semplici-14",
+   "topic": "preposizioni-semplici",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Parto ___ treno delle otto, arrivo a Napoli alle undici.",
+   "options": [
+    "con il",
+    "in",
+    "di"
+   ],
+   "answers": [
+    "con il"
+   ],
+   "explanation": "Quando dici quale treno, si usa con + articolo: con il treno delle otto (o col treno). In treno, senza articolo, è solo generico."
+  },
+  {
+   "id": "preposizioni-semplici-15",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Il treno parte ___ dieci minuti: corri!",
+   "options": [
+    "fra",
+    "in",
+    "a",
+    "per"
+   ],
+   "answers": [
+    "fra"
+   ],
+   "explanation": "Per dire quanto tempo manca si usa fra (o tra): fra dieci minuti = \"daqui a dez minutos\". In dieci minuti vuol dire \"in un tempo di dieci minuti\"."
+  },
+  {
+   "id": "preposizioni-semplici-16",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Ci vediamo ___ una settimana, quando torno da Parigi.",
+   "answers": [
+    "fra",
+    "tra"
+   ],
+   "explanation": "Fra (o tra) una settimana = \"daqui a uma semana\". Fra e tra sono uguali."
+  },
+  {
+   "id": "preposizioni-semplici-17",
+   "topic": "preposizioni-semplici",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "La farmacia è fra il bar e la banca, e apre in due ore.",
+   "options": [
+    "La farmacia è",
+    "fra il bar e la banca",
+    "apre in due ore"
+   ],
+   "answers": [
+    "apre in due ore"
+   ],
+   "explanation": "Per il tempo che manca si usa fra o tra: apre fra due ore. Fra il bar e la banca (la posizione) è giusto."
+  },
+  {
+   "id": "preposizioni-semplici-18",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Stasera telefono ___ mia madre.",
+   "options": [
+    "a",
+    "per",
+    "con"
+   ],
+   "answers": [
+    "a"
+   ],
+   "explanation": "Si dice telefonare a qualcuno. In portoghese \"ligar para\", ma in italiano non si usa per."
+  },
+  {
+   "id": "preposizioni-semplici-19",
+   "topic": "preposizioni-semplici",
+   "level": "A1",
+   "type": "lacuna",
+   "prompt": "Quando sono in viaggio penso sempre ___ mia figlia.",
+   "answers": [
+    "a"
+   ],
+   "explanation": "Si dice pensare a qualcuno o a qualcosa: penso a mia figlia, penso al lavoro. In portoghese \"penso em\", ma in italiano non si usa in."
+  },
+  {
+   "id": "preposizioni-semplici-20",
+   "topic": "preposizioni-semplici",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Marco è innamorato per una ragazza di Bari.",
+   "options": [
+    "innamorato per",
+    "una ragazza",
+    "di Bari"
+   ],
+   "answers": [
+    "innamorato per"
+   ],
+   "explanation": "Si dice innamorato di qualcuno. In portoghese \"apaixonado por\", in italiano di."
+  }
+ ]
+}

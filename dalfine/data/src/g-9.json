@@ -1,0 +1,381 @@
+{
+ "lang": "fr",
+ "topics": [],
+ "questions": [
+  {
+   "id": "g9-subjonctif-01",
+   "topic": "subjonctif",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Je ne connais aucun restaurant qui ___ (être) ouvert le lundi soir dans ce quartier.",
+   "answers": [
+    "soit"
+   ],
+   "explanation": "Quand l'antécédent est nié (« aucun restaurant qui »), son existence est niée : la relative se met au subjonctif."
+  },
+  {
+   "id": "g9-subjonctif-02",
+   "topic": "subjonctif",
+   "level": "C1",
+   "type": "erro",
+   "prompt": "Depuis le départ de sa femme, il n'y a rien qui le fait sourire.",
+   "options": [
+    "Depuis le départ",
+    "il n'y a rien",
+    "qui le fait",
+    "sourire"
+   ],
+   "answers": [
+    "qui le fait"
+   ],
+   "explanation": "Après un antécédent négatif (« il n'y a rien qui », « personne qui »), la relative porte sur une chose dont on nie l'existence : elle se met au subjonctif, « rien qui le fasse sourire »."
+  },
+  {
+   "id": "g9-subjonctif-03",
+   "topic": "subjonctif",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Le fait que ce médicament ___ des effets secondaires graves n'a jamais été démontré.",
+   "options": [
+    "ait",
+    "a"
+   ],
+   "answers": [
+    "ait"
+   ],
+   "explanation": "En tête de phrase, « le fait que » se construit d'ordinaire avec le subjonctif ; il s'impose ici, puisque la réalité du fait n'est pas établie (« n'a jamais été démontré »)."
+  },
+  {
+   "id": "g9-subjonctif-04",
+   "topic": "subjonctif",
+   "level": "C1",
+   "type": "transforma",
+   "instruction": "Réécrivez en une seule phrase commençant par « Le fait que », avec le subjonctif.",
+   "prompt": "Il pleut depuis une semaine, mais cela n'empêche pas les touristes de venir.",
+   "answers": [
+    "Le fait qu'il pleuve depuis une semaine n'empêche pas les touristes de venir"
+   ],
+   "explanation": "« Le fait que » placé en tête de phrase appelle le plus souvent le subjonctif : le fait qu'il pleuve ; l'indicatif (« qu'il pleut »), possible, insisterait sur la réalité du fait."
+  },
+  {
+   "id": "g9-articles-01",
+   "topic": "articles",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Le musée est fermé ___ mardi, toute l'année sauf en août.",
+   "options": [
+    "le",
+    "(sans article)",
+    "au"
+   ],
+   "answers": [
+    "le"
+   ],
+   "explanation": "L'article défini devant un jour de la semaine marque la répétition (le mardi = tous les mardis) ; sans article, « mardi » désignerait un seul jour, le plus proche."
+  },
+  {
+   "id": "g9-articles-02",
+   "topic": "articles",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Depuis sa retraite, il joue aux cartes avec ses voisins jeudi après-midi.",
+   "options": [
+    "Depuis sa retraite",
+    "joue aux cartes",
+    "avec ses voisins",
+    "jeudi après-midi"
+   ],
+   "answers": [
+    "jeudi après-midi"
+   ],
+   "explanation": "Pour une habitude, le jour de la semaine prend l'article défini : « le jeudi après-midi » (= tous les jeudis) ; « jeudi » seul renvoie à un jeudi précis."
+  },
+  {
+   "id": "g9-articles-03",
+   "topic": "articles",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Elle s'est tordu sa cheville en descendant l'escalier.",
+   "options": [
+    "Elle s'est tordu",
+    "sa cheville",
+    "en descendant",
+    "l'escalier"
+   ],
+   "answers": [
+    "sa cheville"
+   ],
+   "explanation": "Le pronom réfléchi « se » indique déjà le possesseur : la partie du corps prend l'article défini, « elle s'est tordu la cheville » (participe invariable, le COD étant placé après)."
+  },
+  {
+   "id": "g9-articles-04",
+   "topic": "articles",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Le coiffeur lui a coupé ___ cheveux beaucoup trop court.",
+   "answers": [
+    "les"
+   ],
+   "explanation": "Le possesseur est déjà indiqué par le pronom « lui » : la partie du corps prend l'article défini (il lui a coupé les cheveux, et non « ses cheveux »)."
+  },
+  {
+   "id": "g9-mise-en-relief-01",
+   "topic": "mise-en-relief",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Ce que je crains, c'est qu'il ne ___ trop tard.",
+   "options": [
+    "soit",
+    "est",
+    "sera"
+   ],
+   "answers": [
+    "soit"
+   ],
+   "explanation": "Dans « ce que je crains, c'est que... », la complétive reste sous la dépendance de « craindre » : elle se met au subjonctif, avec le ne explétif facultatif."
+  },
+  {
+   "id": "g9-mise-en-relief-02",
+   "topic": "mise-en-relief",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Ce que nous demandons, c'est que la direction ___ (prendre) enfin ses responsabilités.",
+   "answers": [
+    "prenne"
+   ],
+   "explanation": "Après « ce que nous demandons, c'est que », le mode est celui qu'exigerait le verbe « demander » : une demande se construit avec le subjonctif (qu'elle prenne)."
+  },
+  {
+   "id": "g9-pt-pieges-01",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Je dois passer ___ mon avocat pour signer les papiers du divorce.",
+   "options": [
+    "chez",
+    "à",
+    "en"
+   ],
+   "answers": [
+    "chez"
+   ],
+   "explanation": "Pour se rendre auprès d'une personne (« passar no meu advogado »), on emploie « chez » : chez mon avocat, chez le médecin ; « à » s'emploie devant un lieu, non devant une personne."
+  },
+  {
+   "id": "g9-pt-pieges-02",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Cet après-midi, je dois emmener ma fille à son orthodontiste, elle a rendez-vous à 15 heures.",
+   "options": [
+    "Cet après-midi",
+    "je dois emmener ma fille",
+    "à son orthodontiste",
+    "elle a rendez-vous"
+   ],
+   "answers": [
+    "à son orthodontiste"
+   ],
+   "explanation": "« Levar ao ortodontista » se dit « emmener chez son orthodontiste » : devant un nom de personne, profession comprise, le lieu où elle vit ou reçoit se désigne avec « chez », jamais avec « à »."
+  },
+  {
+   "id": "g9-pt-pieges-03",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Quand tu m'as appelé, je ___ (venir de) rentrer : j'avais encore mon manteau sur le dos.",
+   "answers": [
+    "venais de",
+    "venais juste de",
+    "venais tout juste de",
+    "venais à peine de"
+   ],
+   "explanation": "« Acabava de chegar » se rend par « venir de » à l'imparfait (je venais de rentrer) : dans un récit au passé, le passé récent se transpose à l'imparfait, jamais au passé composé."
+  },
+  {
+   "id": "g9-pt-pieges-04",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Nous finissons de recevoir votre message et nous vous répondrons dès demain.",
+   "options": [
+    "Nous finissons de recevoir",
+    "votre message",
+    "nous vous répondrons",
+    "dès demain"
+   ],
+   "answers": [
+    "Nous finissons de recevoir"
+   ],
+   "explanation": "« Acabamos de receber » exprime le passé récent : « nous venons de recevoir » ; « finir de » suppose une action en cours qu'on achève."
+  },
+  {
+   "id": "g9-pt-pieges-05",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Dis-moi qu'est-ce que tu veux pour ton anniversaire.",
+   "options": [
+    "Dis-moi",
+    "qu'est-ce que",
+    "tu veux",
+    "pour ton anniversaire"
+   ],
+   "answers": [
+    "qu'est-ce que"
+   ],
+   "explanation": "Dans une interrogation indirecte (« diz o que você quer »), « o que » se traduit par « ce que » : dis-moi ce que tu veux ; « qu'est-ce que » est réservé à la question directe."
+  },
+  {
+   "id": "g9-pt-pieges-06",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "transforma",
+   "instruction": "Transformez en interrogation indirecte commençant par « Elle veut savoir ».",
+   "prompt": "« Qu'est-ce que Paul fait ce soir ? »",
+   "answers": [
+    "Elle veut savoir ce que Paul fait ce soir",
+    "Elle veut savoir ce que fait Paul ce soir"
+   ],
+   "explanation": "Au discours indirect, « qu'est-ce que » devient « ce que » et « est-ce que » disparaît : elle veut savoir ce que Paul fait (ou ce que fait Paul) ce soir."
+  },
+  {
+   "id": "g9-pt-pieges-07",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Ma sœur ne m'a ni appelée pour mon anniversaire, alors qu'elle n'oublie jamais personne.",
+   "options": [
+    "Ma sœur",
+    "ne m'a ni appelée",
+    "pour mon anniversaire",
+    "alors qu'elle n'oublie jamais personne"
+   ],
+   "answers": [
+    "ne m'a ni appelée"
+   ],
+   "explanation": "Le « nem » portugais employé seul (= nem sequer) se rend par « ne... même pas » : elle ne m'a même pas appelée ; « ni » ne s'emploie qu'en coordination (ni... ni...)."
+  },
+  {
+   "id": "g9-pt-pieges-08",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "transforma",
+   "instruction": "Renforcez la négation avec « même » (« nem sequer »).",
+   "prompt": "Il n'a pas lu le contrat avant de le signer.",
+   "answers": [
+    "Il n'a même pas lu le contrat avant de le signer",
+    "Il n'a pas même lu le contrat avant de le signer"
+   ],
+   "explanation": "« Nem sequer » se traduit par « ne... même pas » ; aux temps composés, « même pas » se place entre l'auxiliaire et le participe : il n'a même pas lu."
+  },
+  {
+   "id": "g9-pt-pieges-09",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Ta valise ? Je ___ ai laissée dans l'entrée, à côté de la porte.",
+   "answers": [
+    "l'"
+   ],
+   "explanation": "Contrairement au portugais familier (« deixei ela na entrada »), le pronom COD est atone et se place devant l'auxiliaire : je l'ai laissée (participe accordé avec le COD antéposé)."
+  },
+  {
+   "id": "g9-pt-pieges-10",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "transforma",
+   "instruction": "Remplacez « mes voisins » par un pronom complément.",
+   "prompt": "J'ai invité mes voisins à dîner samedi.",
+   "answers": [
+    "Je les ai invités à dîner samedi"
+   ],
+   "explanation": "Le pronom COD atone (le, la, les) se place devant le verbe ou l'auxiliaire, jamais après comme « convidei eles » : je les ai invités, avec accord du participe."
+  },
+  {
+   "id": "g9-pt-pieges-11",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "À la fin du repas, ___ a payé sa part.",
+   "options": [
+    "chacun",
+    "chaque",
+    "chaque un"
+   ],
+   "answers": [
+    "chacun"
+   ],
+   "explanation": "Employé seul, sans nom (« cada um »), on utilise le pronom « chacun » ; « chaque » est un déterminant qui doit précéder un nom."
+  },
+  {
+   "id": "g9-pt-pieges-12",
+   "topic": "pt-pieges",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Le professeur a rendu à ___ élève sa copie corrigée.",
+   "answers": [
+    "chaque"
+   ],
+   "explanation": "Devant un nom (« cada aluno »), on emploie le déterminant « chaque » ; le pronom « chacun » s'emploie seul ou suivi de « de » (chacun des élèves).",
+   "options": [
+    "chaque",
+    "chacun"
+   ]
+  },
+  {
+   "id": "g9-accords-01",
+   "topic": "accords",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "Nous avons cherché les billets les moins chers ___ (possible ; règle traditionnelle).",
+   "answers": [
+    "possible"
+   ],
+   "explanation": "Après un superlatif (le plus, le moins, les moins chers...), « possible » se rapporte à un « qu'il est possible » sous-entendu et reste invariable selon la règle traditionnelle ; il ne s'accorde que s'il qualifie directement le nom (toutes les solutions possibles)."
+  },
+  {
+   "id": "g9-accords-02",
+   "topic": "accords",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Cet été, lisez le plus de romans ___ (règle traditionnelle).",
+   "options": [
+    "possible",
+    "possibles"
+   ],
+   "answers": [
+    "possible"
+   ],
+   "explanation": "Après « le plus de », « le moins de » + nom, « possible » se rapporte à un « qu'il est possible » sous-entendu et reste invariable selon la règle traditionnelle : le plus de romans possible."
+  },
+  {
+   "id": "g9-prep-lieux-01",
+   "topic": "prep-lieux",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Après l'école, les enfants vont ___ leur grand-mère jusqu'à six heures.",
+   "answers": [
+    "chez"
+   ],
+   "explanation": "Pour désigner le domicile d'une personne, on emploie « chez » devant le nom ou le pronom : chez leur grand-mère, chez nous."
+  },
+  {
+   "id": "g9-prep-lieux-02",
+   "topic": "prep-lieux",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Viens dîner à nous dimanche, on fera un barbecue.",
+   "options": [
+    "Viens dîner",
+    "à nous",
+    "dimanche",
+    "on fera un barbecue"
+   ],
+   "answers": [
+    "à nous"
+   ],
+   "explanation": "Devant un pronom ou un nom de personne, le domicile se dit avec « chez » : viens dîner chez nous ; « à » s'emploie devant un nom de lieu (à la maison)."
+  }
+ ]
+}

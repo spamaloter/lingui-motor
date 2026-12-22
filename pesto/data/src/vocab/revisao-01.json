@@ -1,0 +1,245 @@
+{"changes": [
+  {"id": "v-ma", "action": "drop", "why": "transparente (mas): na frase qualquer brasileiro entende"},
+  {"id": "v-ora", "action": "fix", "set": {
+    "options": ["adesso", "di solito", "domani", "stamattina"], "answers": ["adesso"],
+    "explanation": "Ora = adesso («agora»): «ora non posso». Come sostantivo è l'«hora»: «che ora è?», «un'ora di treno»."}},
+  {"id": "v-andare", "action": "fix", "set": {
+    "options": ["recarsi", "camminare", "restare", "tornare"], "answers": ["recarsi"],
+    "explanation": "Andare = recarsi in un posto, a piedi o con qualsiasi mezzo («ir»). Non è il portoghese «andar», che in italiano è «camminare»."}},
+  {"id": "v-mai", "action": "fix", "set": {
+    "options": ["nessuna volta", "molte volte", "di recente", "per lavoro"], "answers": ["nessuna volta"],
+    "explanation": "Mai = nessuna volta («nunca»), di solito con «non» davanti al verbo. Nelle domande vuol dire «alguma vez»: «sei mai stato a Roma?». Non è il portoghese «mais», che in italiano è «più».",
+    "translation": "nunca; alguma vez"}},
+  {"id": "v-anche", "action": "fix", "set": {
+    "options": ["pure", "soltanto", "invece", "allora"], "answers": ["pure"],
+    "explanation": "Anche = pure, in aggiunta («também»). Si mette prima della parola a cui si riferisce: «anche io», «anche oggi»."}},
+  {"id": "v-piu", "action": "fix", "set": {
+    "options": ["una quantità maggiore", "una quantità minore", "la stessa quantità", "una quantità precisa"], "answers": ["una quantità maggiore"],
+    "explanation": "Più = in quantità maggiore («mais»); il contrario è «meno». Non confondere con «mai», che vuol dire «nunca»."}},
+  {"id": "v-volere", "action": "fix", "set": {
+    "options": ["desiderare", "dovere", "potere", "riuscire a"], "answers": ["desiderare"],
+    "explanation": "Volere = desiderare («querer»). È irregolare: voglio, vuoi, vuole. «Vorrei» è la forma gentile: «vorrei un caffè» = queria um café."}},
+  {"id": "v-prima", "action": "fix", "set": {
+    "options": ["in anticipo", "in seguito", "nel frattempo", "alla fine"], "answers": ["in anticipo"],
+    "explanation": "Prima (di) = in anticipo rispetto a qualcosa («antes de»); da sola anche «primeiro»: «prima mangiamo, poi usciamo». Non è la «prima» del portoghese, che in italiano è «cugina»."}},
+  {"id": "v-cosi", "action": "drop", "why": "transparente (assim) na frase; citada no BRIEF como exemplo"},
+  {"id": "v-davvero", "action": "fix", "set": {
+    "options": ["sul serio", "come mai", "e allora", "che peccato"], "answers": ["sul serio"],
+    "translation": "de verdade; é mesmo?; sério?"}},
+  {"id": "v-ancora", "action": "fix", "set": {
+    "options": ["tuttora", "già", "per caso", "davvero"], "answers": ["tuttora"],
+    "explanation": "Ancora = tuttora, «ainda»: «sei ancora qui?». Vuol dire anche «di nuovo» («ancora una volta») e «di più» («ancora un po'»). L'«âncora» della nave è «àncora»."}},
+  {"id": "v-dove", "action": "fix", "set": {
+    "options": ["in quale luogo", "a che ora", "in che modo", "per quale motivo"], "answers": ["in quale luogo"],
+    "explanation": "Dove = in quale luogo («onde»). «Di dove sei?» = de onde você é?; davanti a «è» diventa «dov'è»."}},
+  {"id": "v-quindi", "action": "fix", "set": {
+    "options": ["perciò", "però", "anche se", "invece"], "answers": ["perciò"],
+    "explanation": "Quindi = perciò, di conseguenza («então, portanto»). Nel parlato serve anche a riprendere il discorso: «quindi, dicevo…»."}},
+  {"id": "v-po", "action": "fix", "set": {
+    "options": ["poco tempo", "molto tempo", "qui fuori", "in macchina"], "answers": ["poco tempo"],
+    "translation": "um pouco"}},
+  {"id": "v-forse", "action": "fix", "set": {
+    "options": ["può darsi", "sicuramente", "comunque", "allora"], "answers": ["può darsi"],
+    "explanation": "Forse = può darsi, non è sicuro («talvez»). Va bene all'inizio o alla fine: «forse vengo», «vengo, forse»."}},
+  {"id": "v-proprio", "action": "fix", "set": {
+    "options": ["esattamente", "quasi", "forse", "anche"], "answers": ["esattamente"],
+    "explanation": "Proprio, come rafforzativo, = esattamente, davvero («mesmo, justamente»): «proprio lui!». Molto usato nel parlato. Come aggettivo è il «próprio» del portoghese: «la propria casa»."}},
+  {"id": "v-poi", "action": "fix", "set": {
+    "options": ["dopo", "forse", "stasera", "così"], "answers": ["dopo"],
+    "explanation": "Poi = dopo, in seguito («depois, então»): «e poi?» = e aí? Somiglia a «pois», ma non vuol dire «porque» né «pois é»."}},
+  {"id": "v-vedere", "action": "drop", "why": "transparente (ver); a explicação dizia que não tem parente"},
+  {"id": "v-qualcuno", "action": "fix", "set": {
+    "options": ["una persona", "il vicino", "il postino", "una lettera"], "answers": ["una persona"],
+    "explanation": "Qualcuno = una persona non precisata («alguém»); il contrario è «nessuno». Non è «qualquer um», che in italiano è «chiunque»."}},
+  {"id": "v-lavoro", "action": "fix", "set": {
+    "options": ["impegni professionali", "tempo libero", "voglia di uscire", "sonno arretrato"], "answers": ["impegni professionali"],
+    "explanation": "Lavoro = attività che si fa per guadagnare («trabalho»); «lavorare» = trabalhar. Non c'entra con «lavar», che in italiano è «lavare»."}},
+  {"id": "v-volta", "action": "fix", "set": {
+    "options": ["occasione", "settimana", "domenica", "giornata"], "answers": ["occasione"],
+    "explanation": "Volta = «vez»: «una volta» = uma vez, «due volte» = duas vezes. Non è la «volta» del portoghese (ritorno), che in italiano è «ritorno»."}},
+  {"id": "v-dopo", "action": "fix", "set": {
+    "pos": "prep.",
+    "options": ["al termine del", "all'inizio del", "durante il", "invece del"], "answers": ["al termine del"],
+    "explanation": "Dopo = in un momento successivo («depois»). Davanti al nome va senza «di»: «dopo il film» = depois do filme. Il contrario è «prima»."}},
+  {"id": "v-adesso", "action": "fix", "set": {
+    "options": ["ora", "domani", "stasera", "ogni tanto"], "answers": ["ora"],
+    "explanation": "Adesso = ora, in questo momento («agora»). «Per adesso» = por enquanto."}},
+  {"id": "v-gia", "action": "drop", "why": "transparente na frase (já: «Hai già mangiato…?»); além disso a resposta marcada estava errada («ancora»)"},
+  {"id": "v-posto", "action": "fix", "set": {
+    "options": ["sedile", "tavolo", "taxi", "divano"], "answers": ["sedile"],
+    "explanation": "Posto = luogo; sul treno, al cinema o al bar è il «lugar» per sedersi, e «posto auto» è la vaga. Il «posto de gasolina» in italiano è il «distributore»."}},
+  {"id": "v-nessuno", "action": "fix", "set": {
+    "options": ["alcuna persona", "molta gente", "la nonna", "il cane"], "answers": ["alcuna persona"],
+    "explanation": "Nessuno = neanche una persona («ninguém»); davanti a un nome è «nenhum»: «nessun problema». Dopo il verbo vuole «non»: «non c'è nessuno»."}},
+  {"id": "v-via", "action": "drop", "why": "transparente nesta frase (via = rua num endereço); o sentido difícil, «andare via», não é testado"},
+  {"id": "v-dai", "action": "fix", "set": {
+    "options": ["su, coraggio", "basta", "stai zitto", "non importa"], "answers": ["su, coraggio"]}},
+  {"id": "v-sembrare", "action": "fix", "set": {
+    "options": ["apparire", "diventare", "restare", "tornare"], "answers": ["apparire"],
+    "explanation": "Sembrare = dare l'impressione («parecer»): «sembra facile», «mi sembra che…». Sinonimo: «parere»."}},
+  {"id": "v-giorno", "action": "fix", "set": {
+    "options": ["giornata", "settimana", "serata", "stagione"], "answers": ["giornata"],
+    "explanation": "Giorno = «dia»: «buongiorno», «ogni giorno». Per parlare di come va o del tempo che fa si dice spesso «giornata»: «che bella giornata!»."}},
+  {"id": "v-ogni", "action": "fix", "set": {
+    "options": ["ciascuna", "qualche", "una", "questa"], "answers": ["ciascuna"],
+    "explanation": "Ogni = ciascuno, tutti i («cada, todo»). Non cambia mai e vuole il singolare: «ogni giorno», «ogni volta»."}},
+  {"id": "v-senza", "action": "fix", "set": {
+    "options": ["priva di", "con", "munita di", "in cerca di"], "answers": ["priva di"],
+    "explanation": "Senza = privo di («sem»): «senza ombrello», «un caffè senza zucchero». Davanti a un verbo: «senza dire niente»."}},
+  {"id": "v-qualche", "action": "fix", "set": {
+    "options": ["alcuni", "molti", "nuovi", "vecchi"], "answers": ["alcuni"]}},
+  {"id": "v-dispiacere", "action": "fix", "set": {
+    "options": ["rincrescere", "importare", "piacere", "interessare"], "answers": ["rincrescere"],
+    "explanation": "«Mi dispiace» = «sinto muito»: si dice per scusarsi o davanti a una brutta notizia. Non vuol dire «non mi piace»."}},
+  {"id": "v-ecco", "action": "fix", "set": {
+    "options": ["qui c'è", "manca", "serve", "non trovo"], "answers": ["qui c'è"],
+    "translation": "aqui está; eis; pronto"}},
+  {"id": "v-tra", "action": "fix", "set": {
+    "options": ["da qui a", "ogni", "da", "dopo"], "answers": ["da qui a"]}},
+  {"id": "v-troppo", "action": "fix", "set": {
+    "options": ["eccessivamente", "abbastanza", "leggermente", "ancora"], "answers": ["eccessivamente"],
+    "explanation": "Troppo = più del giusto («demais»): «troppo caldo» è un problema. Per dire solo «muito» si usa «molto».",
+    "translation": "demais; excessivamente"}},
+  {"id": "v-aspettare", "action": "fix", "set": {
+    "options": ["attendere", "accompagnare", "cercare", "lasciare"], "answers": ["attendere"],
+    "explanation": "Aspettare = attendere («esperar» nel senso di aguardar). Per «esperar» nel senso di «ter esperança» si dice «sperare»."}},
+  {"id": "v-ragazzo", "action": "fix", "set": {
+    "options": ["giovane", "signore anziano", "cameriere", "poliziotto"], "answers": ["giovane"]}},
+  {"id": "v-prego", "action": "fix", "set": {
+    "options": ["di nulla", "per favore", "arrivederci", "scusi"], "answers": ["di nulla"],
+    "explanation": "Prego = risposta a «grazie» («de nada»). Si dice anche per invitare: «prego, si accomodi»; al bar o in negozio «Prego?» = «pois não?». Il «prego» portoghese è il «chiodo».",
+    "translation": "de nada; por favor; pois não?"}},
+  {"id": "v-sentire", "action": "fix", "set": {
+    "options": ["udire", "vedere", "riconoscere", "ricordare"], "answers": ["udire"],
+    "explanation": "Sentire = percepire con le orecchie («ouvir»): «non ti sento». Vale anche per odori, sapori ed emozioni («sentir»). Per «escutar» con attenzione si dice «ascoltare»."}},
+  {"id": "v-appena", "action": "fix", "set": {
+    "options": ["subito dopo che", "solo se", "mentre", "anche se"], "answers": ["subito dopo che"]}},
+  {"id": "v-soldi", "action": "fix", "set": {
+    "options": ["denaro", "buoni sconto", "punti fedeltà", "gettoni"], "answers": ["denaro"],
+    "explanation": "Soldi = denaro («dinheiro»), quasi sempre al plurale: «non ho soldi». Nel parlato è molto più comune di «denaro»."}},
+  {"id": "v-oggi", "action": "fix", "set": {
+    "options": ["in questo giorno", "questa settimana", "quest'estate", "di solito"], "answers": ["in questo giorno"],
+    "explanation": "Oggi = nel giorno presente («hoje»): «oggi pomeriggio», «da oggi in poi». La doppia g si pronuncia come «dj»: «ódji»."}},
+  {"id": "v-guardare", "action": "fix", "set": {
+    "options": ["osservare", "immaginare", "custodire", "ricordare"], "answers": ["osservare"]}},
+  {"id": "v-trovare", "action": "fix", "set": {
+    "options": ["individuare", "ricordare", "prendere", "usare"], "answers": ["individuare"],
+    "explanation": "Trovare = individuare ciò che si cercava («achar, encontrar»). «Andare a trovare qualcuno» = visitar."}},
+  {"id": "v-prendere", "action": "fix", "set": {
+    "options": ["servirsi di", "aspettare", "cercare", "pagare"], "answers": ["servirsi di"],
+    "explanation": "Prendere = afferrare; con i mezzi e al bar vuol dire «pegar, tomar»: «prendiamo il treno», «prendo un caffè». Non è «prender» (arrestare)."}},
+  {"id": "v-donna", "action": "drop", "why": "transparente (no Brasil «aquela dona» = mulher); a armadilha da explicação («dona» = senhora da casa) não se sustenta"},
+  {"id": "v-insieme", "action": "fix", "set": {
+    "explanation": "Insieme = l'uno con l'altro («juntos»): «viviamo insieme». Non cambia: vale per maschile, femminile, singolare e plurale."}},
+  {"id": "v-stesso", "action": "fix", "set": {
+    "explanation": "Stesso = uguale, identico («mesmo»): «lo stesso giorno». «Lo stesso», da solo, vuol dire «mesmo assim»: «vengo lo stesso»."}},
+  {"id": "v-testa", "action": "fix", "set": {
+    "options": ["il capo", "la fronte", "lo stomaco", "la gola"], "answers": ["il capo"]}},
+  {"id": "v-servire", "action": "fix", "set": {
+    "options": ["occorrere", "piacere", "bastare", "interessare"], "answers": ["occorrere"],
+    "translation": "ser necessário; servir"}},
+  {"id": "v-sotto", "action": "fix", "set": {
+    "pos": "prep.",
+    "options": ["più in basso di", "più in alto di", "accanto a", "davanti a"], "answers": ["più in basso di"]}},
+  {"id": "v-moglie", "action": "drop", "why": "a frase entrega a resposta («vent'anni di matrimonio»): só a esposa cabe; contexto travado"},
+  {"id": "v-cercare", "action": "fix", "set": {
+    "options": ["provare a trovare", "prenotare", "costruire", "gestire"], "answers": ["provare a trovare"],
+    "explanation": "Cercare = provare a trovare («procurar»); «cercare di» = tentar. Non è il portoghese «cercar» (circondare)."}},
+  {"id": "v-mentre", "action": "fix", "set": {
+    "options": ["intanto che", "dopo che", "anche se", "perché"], "answers": ["intanto che"],
+    "explanation": "Mentre = nel tempo in cui («enquanto»). Serve anche per un contrasto: «a me piace il mare, mentre lui preferisce la montagna»."}},
+  {"id": "v-letto", "action": "fix", "set": {
+    "options": ["dove si dorme", "dove ci si siede", "dove si cucina", "dove ci si lava"], "answers": ["dove si dorme"]}},
+  {"id": "v-fino", "action": "fix", "set": {
+    "options": ["sino a", "da", "per", "dopo"], "answers": ["sino a"],
+    "explanation": "Fino a = «até»: «fino a domani», «dalle nove fino alle cinque». Si usa quasi sempre con «a»; «sino a» vuol dire lo stesso ma è più raro."}},
+  {"id": "v-paura", "action": "fix", "set": {
+    "options": ["timore", "bisogno", "voglia", "nostalgia"], "answers": ["timore"],
+    "explanation": "Paura = timore («medo»): «ho paura del buio». È parente del portoghese «pavor», ma è la parola di tutti i giorni, non così forte."}},
+  {"id": "v-domani", "action": "fix", "set": {
+    "options": ["il giorno dopo oggi", "fra due giorni", "fra una settimana", "sabato prossimo"], "answers": ["il giorno dopo oggi"],
+    "explanation": "Domani = il giorno dopo oggi («amanhã»); «dopodomani» = depois de amanhã. La «manhã» invece è la «mattina»: «domani mattina»."}},
+  {"id": "v-capo", "action": "fix", "set": {
+    "options": ["responsabile", "collega", "stagista", "cliente"], "answers": ["responsabile"],
+    "explanation": "Capo = chi comanda («chefe»): «il mio capo». Vuol dire anche «testa» e «inizio»: «da capo» = do começo. Il «capô» della macchina in italiano è il «cofano»."}},
+  {"id": "v-uccidere", "action": "fix", "set": {
+    "topic": "notizie",
+    "options": ["ammazzare", "salvare", "ferire", "accusare"], "answers": ["ammazzare"],
+    "explanation": "Uccidere = togliere la vita («matar»); nel parlato si dice anche «ammazzare». Il participio è irregolare: «ucciso»."}},
+  {"id": "v-piano", "action": "fix", "set": {
+    "options": ["a bassa voce", "ad alta voce", "in fretta", "chiaramente"], "answers": ["a bassa voce"],
+    "explanation": "Piano = a bassa voce o adagio («baixo, devagar»): «parla piano», «vai piano». Come sostantivo è il «piano» dell'edificio («andar») e il progetto («plano»).",
+    "translation": "baixo; devagar; andar (de prédio)"}},
+  {"id": "v-macchina", "action": "fix", "set": {
+    "options": ["l'automobile", "la bicicletta", "la moto", "il camper"], "answers": ["l'automobile"]}},
+  {"id": "v-comunque", "action": "fix", "set": {
+    "options": ["in ogni caso", "di nuovo", "perciò", "ancora"], "answers": ["in ogni caso"],
+    "explanation": "Comunque = in ogni caso («de qualquer jeito, enfim»); serve anche per chiudere un discorso. Davanti a un verbo vuol dire «in qualunque modo»: «comunque vada»."}},
+  {"id": "v-bambino", "action": "fix", "set": {
+    "options": ["bimbo", "ragazzo", "signore", "cagnolino"], "answers": ["bimbo"],
+    "explanation": "Bambino = persona piccola, fino a circa dieci anni («criança, menino»). «I bambini» sono le crianças in generale, maschi e femmine."}},
+  {"id": "v-tornare", "action": "fix", "set": {
+    "options": ["rientrare", "passare", "fermarsi", "cenare"], "answers": ["rientrare"],
+    "explanation": "Tornare = ritornare, rientrare («voltar»): «torno a casa». Non è il portoghese «tornar» (diventare), che in italiano è «diventare»."}},
+  {"id": "v-cio", "action": "fix", "set": {
+    "options": ["quello", "qualcosa", "nulla", "l'unica cosa"], "answers": ["quello"]}},
+  {"id": "v-sera", "action": "fix", "set": {
+    "options": ["fine del giorno", "primo pomeriggio", "notte fonda", "prima mattina"], "answers": ["fine del giorno"],
+    "explanation": "Sera = la parte del giorno dal tramonto a quando si va a dormire («noite, fim de tarde»). «Buonasera» si dice già dal tardo pomeriggio."}},
+  {"id": "v-qua", "action": "drop", "why": "transparente (cá: «Vieni qua» = vem cá)"},
+  {"id": "v-chiedere", "action": "fix", "set": {
+    "options": ["domandare", "fare", "offrire", "negare"], "answers": ["domandare"],
+    "explanation": "Chiedere = domandare: vale sia «pedir» («chiedere un favore») sia «perguntar» («chiedere la strada»)."}},
+  {"id": "v-magari", "action": "fix", "set": {
+    "options": ["quanto vorrei", "non mi va", "certo", "dipende"], "answers": ["quanto vorrei"]}},
+  {"id": "v-strada", "action": "drop", "why": "transparente (estrada): «Questa strada è chiusa per lavori» se entende sem italiano"},
+  {"id": "v-salve", "action": "drop", "why": "transparente («salve» é cumprimento corrente no Brasil)"},
+  {"id": "v-uscire", "action": "fix", "set": {
+    "options": ["andare fuori", "restare a casa", "giocare", "studiare"], "answers": ["andare fuori"],
+    "explanation": "Uscire = andare fuori («sair»); «uscire con qualcuno» è anche sair no sentido di namorar. È irregolare: esco, esci, esce."}},
+  {"id": "v-stasera", "action": "fix", "set": {
+    "options": ["oggi dopo il tramonto", "domani dopo il tramonto", "ogni domenica", "quest'estate"], "answers": ["oggi dopo il tramonto"],
+    "explanation": "Stasera = questa sera («hoje à noite»). Allo stesso modo: «stamattina» (hoje de manhã) e «stanotte» (esta noite)."}},
+  {"id": "v-occhio", "action": "drop", "why": "transparente na frase (olho/óculos: «un occhio rosso… vado dal medico»); o uso difícil, «Occhio!», não é testado"},
+  {"id": "v-indietro", "action": "fix", "set": {
+    "topic": "citta",
+    "options": ["sui nostri passi", "in albergo", "a casa", "in centro"], "answers": ["sui nostri passi"]}},
+  {"id": "v-riuscire", "action": "fix", "set": {
+    "options": ["farcela", "provare", "volere", "dovere"], "answers": ["farcela"],
+    "explanation": "Riuscire (a) = farcela, «conseguir»: «non riesco a dormire». Somiglia a «uscire» (sair), ma non vuol dire «sair de novo»."}},
+  {"id": "v-mettere", "action": "drop", "why": "transparente (meter: «Metti le valigie nel bagagliaio» = mete as malas no porta-malas); a 'armadilha' da explicação é falsa"},
+  {"id": "v-piccolo", "action": "drop", "why": "transparente (pequeno); citada no BRIEF como exemplo"},
+  {"id": "v-ieri", "action": "fix", "set": {
+    "options": ["il giorno prima", "due giorni prima", "una settimana prima", "un anno prima"], "answers": ["il giorno prima"],
+    "explanation": "Ieri = il giorno prima di oggi («ontem»); «ieri sera» = ontem à noite, «l'altro ieri» = anteontem."}},
+  {"id": "v-sperare", "action": "fix", "set": {
+    "options": ["augurarsi", "aspettare", "temere", "dubitare"], "answers": ["augurarsi"],
+    "explanation": "Sperare = avere speranza, augurarsi («esperar» nel senso di torcer). Per «esperar» nel senso di aguardar si dice «aspettare»."}},
+  {"id": "v-lasciare", "action": "fix", "set": {
+    "options": ["consegnare", "chiedere", "ritirare", "cercare"], "answers": ["consegnare"],
+    "explanation": "Lasciare = non portare con sé, affidare a qualcuno («deixar»): «lascio le chiavi». Vuol dire anche permettere («lasciami parlare») e chiudere una relazione («mi ha lasciato»)."}},
+  {"id": "v-ascoltare", "action": "drop", "why": "transparente (escutar: «Ascolta bene» = escuta bem); a explicação dizia que não tem parente"},
+  {"id": "v-portare", "action": "fix", "set": {
+    "options": ["condurre con sé", "presentare", "salutare", "conoscere"], "answers": ["condurre con sé"],
+    "explanation": "Portare = condurre qualcosa o qualcuno con sé: vale sia «levar» sia «trazer». Anche «portare gli occhiali» = usar óculos."}},
+  {"id": "v-stanza", "action": "fix", "set": {
+    "options": ["camera", "casa", "villa", "palazzina"], "answers": ["camera"],
+    "explanation": "Stanza = ogni locale di una casa o di un albergo («quarto, cômodo»). Attenzione: in italiano anche «camera» è il quarto, non la «câmera»."}},
+  {"id": "v-roba", "action": "fix", "set": {
+    "options": ["cose", "vestiti puliti", "carte", "regali"], "answers": ["cose"]}},
+  {"id": "v-parere", "action": "drop", "why": "transparente («Mi pare che…» = me parece que)"},
+  {"id": "v-vicino", "action": "drop", "why": "transparente («è vicino alla stazione» = é vizinho à estação, perto)"},
+  {"id": "v-sacco", "action": "fix", "set": {
+    "word": "un sacco di", "pos": "loc.",
+    "options": ["moltissima", "pochissima", "un po' di", "della"], "answers": ["moltissima"],
+    "explanation": "Un sacco di = tantissimo («um monte de»): «un sacco di gente». Anche da solo: «mi piace un sacco». Il sacco vero e proprio è il «saco».",
+    "translation": "um monte de; saco"}},
+  {"id": "v-attimo", "action": "fix", "set": {
+    "options": ["istante", "quarto d'ora", "giorno", "mese"], "answers": ["istante"]}},
+  {"id": "v-sorella", "action": "fix", "set": {
+    "options": ["la figlia dei miei genitori", "la figlia dei miei zii", "la moglie di mio zio", "la madre di mia madre"], "answers": ["la figlia dei miei genitori"],
+    "explanation": "Sorella = figlia degli stessi genitori («irmã»). Il maschile è «fratello»; «fratelli» = irmãos."}},
+  {"id": "v-ufficio", "action": "fix", "set": {
+    "options": ["locale con scrivanie", "locale con vetrine", "locale con tavoli", "locale con quadri"], "answers": ["locale con scrivanie"],
+    "translation": "escritório; repartição"}}
+]}

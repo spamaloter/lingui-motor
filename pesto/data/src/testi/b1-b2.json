@@ -1,0 +1,878 @@
+{
+ "texts": [
+  {
+   "id": "t-sciopero-treni-venerdi",
+   "level": "B1",
+   "kind": "notizia",
+   "title": "Venerdì nero sui binari",
+   "own": true,
+   "body": "Venerdì sarà una giornata difficile per chi viaggia in treno. I sindacati dei trasporti hanno confermato lo sciopero nazionale di 24 ore: si comincia alle 21 di giovedì e si finisce alle 21 di venerdì.\nSecondo le prime stime, potrebbe saltare un treno su due, soprattutto tra i regionali. Saranno garantiti, come sempre, i treni che partono nelle fasce protette, dalle 6 alle 9 e dalle 18 alle 21. Per le Frecce e gli Intercity si consiglia di controllare l'app o il sito prima di uscire di casa.\nI sindacati chiedono stipendi più alti e più personale. «Non lo facciamo per divertimento», ha dichiarato un portavoce. «I turni sono sempre più lunghi e mancano almeno duemila macchinisti.» L'azienda, da parte sua, avrebbe già proposto un aumento, ma secondo i sindacati non basta.\nChi ha un biglietto per venerdì può chiedere il rimborso o cambiare il viaggio senza pagare niente in più. Alla stazione Termini, ieri sera, l'umore era quello di sempre. «Ormai ci siamo abituati», racconta Giulia, pendolare tra Roma e Viterbo. «Venerdì lavorerò da casa. Sennò ci metto tre ore, se va bene.»",
+   "questions": [
+    {
+     "id": "t-sciopero-treni-venerdi-1",
+     "prompt": "Che cosa sappiamo della proposta dell'azienda?",
+     "options": [
+      "Se ne parla, ma non è confermata",
+      "È stata accettata dai sindacati",
+      "Arriverà dopo lo sciopero",
+      "Riguarda solo le Frecce"
+     ],
+     "answers": [
+      "Se ne parla, ma non è confermata"
+     ],
+     "explanation": "«L'azienda avrebbe già proposto»: il condizionale indica una notizia non confermata, e per i sindacati «non basta»."
+    },
+    {
+     "id": "t-sciopero-treni-venerdi-2",
+     "prompt": "Perché Giulia lavorerà da casa venerdì?",
+     "options": [
+      "Perché il viaggio sarebbe lunghissimo",
+      "Perché il suo ufficio sciopera",
+      "Perché ha chiesto il rimborso",
+      "Perché il suo treno è garantito"
+     ],
+     "answers": [
+      "Perché il viaggio sarebbe lunghissimo"
+     ],
+     "explanation": "«Sennò ci metto tre ore, se va bene»: se andasse in ufficio, con lo sciopero il viaggio durerebbe tantissimo."
+    },
+    {
+     "id": "t-sciopero-treni-venerdi-3",
+     "prompt": "Nel testo, «Ormai ci siamo abituati» vuol dire…",
+     "options": [
+      "Non è più una novità",
+      "Fra poco ci abitueremo",
+      "Non ci abitueremo mai",
+      "Oggi siamo molto arrabbiati"
+     ],
+     "answers": [
+      "Non è più una novità"
+     ],
+     "explanation": "«Ormai» vuol dire «a questo punto, dopo tanto tempo»: lo sciopero è diventato una cosa normale per i pendolari."
+    }
+   ]
+  },
+  {
+   "id": "t-vocale-aeroporto-chiavi",
+   "level": "B1",
+   "kind": "messaggio",
+   "title": "Vocale per Chiara (2:47)",
+   "own": true,
+   "body": "Chiara, ciao, sono io. Allora, ascoltami bene, perché è un casino. Stamattina la macchina non è partita. Niente, morta. Mio fratello dice che è la batteria, il meccanico dice che per il pezzo ci vogliono almeno due giorni, quindi… insomma, stasera all'aeroporto non ce la faccio a venirti a prendere. Scusami, scusami davvero.\nPerò non ti preoccupare, ho già pensato a tutto. Quando esci dagli arrivi, giri a destra e trovi il bus per la stazione centrale. Ci mette una mezz'oretta, il biglietto lo fai a bordo e costa sei euro. Mica devi prendere il taxi, eh, che ti chiedono sessanta euro, figurati. Dalla stazione poi prendi la metro, linea gialla, e scendi alla terza fermata. Io ti aspetto lì sotto, giuro.\nAh, un'altra cosa: le chiavi di casa ce le ha la vicina, la signora Pina, perché io stasera lavoro fino alle nove. Lei ne ha una copia, gliel'ho già detto, sa che arrivi tu. È un po' sorda, quindi suona forte.\nNo, aspetta… se lavoro fino alle nove, alla fermata non ci sono. Va be', ne parliamo dopo. Ti richiamo. Ciao, bella!",
+   "questions": [
+    {
+     "id": "t-vocale-aeroporto-chiavi-1",
+     "prompt": "Di che cosa si accorge chi parla alla fine del messaggio?",
+     "options": [
+      "Che non potrà essere alla fermata",
+      "Che la vicina non ha le chiavi",
+      "Che il bus non va in stazione",
+      "Che la macchina è già riparata"
+     ],
+     "answers": [
+      "Che non potrà essere alla fermata"
+     ],
+     "explanation": "«Se lavoro fino alle nove, alla fermata non ci sono»: aveva promesso di aspettarla, ma non è possibile."
+    },
+    {
+     "id": "t-vocale-aeroporto-chiavi-2",
+     "prompt": "Perché chi parla sconsiglia il taxi?",
+     "options": [
+      "Perché costa dieci volte il bus",
+      "Perché non arriva all'aeroporto",
+      "Perché è più lento del bus",
+      "Perché si paga solo in contanti"
+     ],
+     "answers": [
+      "Perché costa dieci volte il bus"
+     ],
+     "explanation": "Il bus «costa sei euro», per il taxi «ti chiedono sessanta euro»."
+    },
+    {
+     "id": "t-vocale-aeroporto-chiavi-3",
+     "prompt": "«Non ce la faccio a venirti a prendere» vuol dire…",
+     "options": [
+      "Non riesco a venirti a prendere",
+      "Non ho voglia di venirti a prendere",
+      "Non so dove venirti a prendere",
+      "Non devo venirti a prendere"
+     ],
+     "answers": [
+      "Non riesco a venirti a prendere"
+     ],
+     "explanation": "«Farcela» vuol dire «riuscire»: senza macchina, non è possibile andare all'aeroporto."
+    }
+   ]
+  },
+  {
+   "id": "t-caffe-al-banco-rincari",
+   "level": "B1",
+   "kind": "notizia",
+   "title": "Il caffè al banco costa sempre di più",
+   "own": true,
+   "body": "Il caffè al bar costa sempre di più. Secondo un'indagine di un'associazione di consumatori, a Milano un espresso al banco costa in media 1,45 euro, e in molti locali del centro si arriva già a 1,60. Solo cinque anni fa ci voleva un euro, o poco più.\nLa colpa, dicono i baristi, è del prezzo del caffè crudo, che sul mercato internazionale è quasi raddoppiato a causa della siccità in Brasile e in Vietnam. Ma non è solo questo. «Aumentano la luce, l'affitto, il latte, tutto», spiega Marco, che ha un bar vicino al Duomo. «Io resisto a 1,40, ma non so per quanto ancora.»\nE i clienti? Per ora sembrano accettare. «Il caffè la mattina è sacro, mica ci rinuncio», dice una signora davanti al bancone. Qualcuno, però, ha cambiato abitudini: «Prima ne prendevo tre al giorno, adesso uno solo. Gli altri li faccio in ufficio con la macchinetta.»\nSecondo gli esperti, entro un anno l'espresso potrebbe arrivare a due euro anche nelle città più piccole. A Napoli, dove il prezzo medio è ancora di 1,20, molti baristi hanno già detto che non lo aumenteranno: per loro il caffè è una questione di principio.",
+   "questions": [
+    {
+     "id": "t-caffe-al-banco-rincari-1",
+     "prompt": "Che cosa pensa Marco del prezzo del suo caffè?",
+     "options": [
+      "Che presto dovrà aumentarlo",
+      "Che è già troppo alto",
+      "Che non lo cambierà mai",
+      "Che è più basso che a Napoli"
+     ],
+     "answers": [
+      "Che presto dovrà aumentarlo"
+     ],
+     "explanation": "«Io resisto a 1,40, ma non so per quanto ancora»: con le spese che crescono, prima o poi dovrà aumentare."
+    },
+    {
+     "id": "t-caffe-al-banco-rincari-2",
+     "prompt": "Perché un cliente prende un solo caffè al bar invece di tre?",
+     "options": [
+      "Per spendere meno",
+      "Perché il caffè gli fa male",
+      "Perché il bar apre tardi",
+      "Perché in ufficio è più buono"
+     ],
+     "answers": [
+      "Per spendere meno"
+     ],
+     "explanation": "«Gli altri li faccio in ufficio con la macchinetta»: con i prezzi alti, preferisce risparmiare."
+    },
+    {
+     "id": "t-caffe-al-banco-rincari-3",
+     "prompt": "«Mica ci rinuncio» vuol dire…",
+     "options": [
+      "Non ci rinuncio per niente",
+      "Forse ci rinuncio",
+      "Ci rinuncio un po'",
+      "Ci ho già rinunciato"
+     ],
+     "answers": [
+      "Non ci rinuncio per niente"
+     ],
+     "explanation": "«Mica» rinforza la negazione, e «ci» è il caffè: la signora non rinuncia assolutamente al caffè del mattino."
+    }
+   ]
+  },
+  {
+   "id": "t-lite-vacanze-agosto",
+   "level": "B1",
+   "kind": "dialogo",
+   "title": "Dove si va ad agosto?",
+   "own": true,
+   "body": "— Allora, quest'anno dove si va ad agosto? Io direi la solita casa al mare, a Senigallia.\n— Mamma, no, ti prego. Sono dieci anni che andiamo a Senigallia. Ormai conosco a memoria pure il bagnino.\n— E allora? Il bagnino è simpatico.\n— Io vorrei andare in montagna, magari in Trentino. Si cammina, si respira, fa fresco…\n— Figurati se tuo padre cammina. L'anno scorso ci ha messo mezz'ora per arrivare dall'ombrellone al bar.\n— Guarda che vi sento, eh. Io in montagna ci vengo volentieri. Basta che ci sia un rifugio con la polenta.\n— Ecco, appunto. E la nonna? La nonna mica può fare i sentieri.\n— La nonna ha già deciso, l'ho sentita ieri. Va in crociera con le amiche del circolo. Dieci giorni in Grecia.\n— In crociera? Mia madre? E a me non ha detto niente?\n— Ha detto che se te lo diceva, poi volevi andare anche tu.\n— Va be'. Se la nonna va in Grecia, noi andiamo in Trentino. Deciso.\n— E chi lo dice al bagnino?",
+   "questions": [
+    {
+     "id": "t-lite-vacanze-agosto-1",
+     "prompt": "Perché la nonna non ha detto niente della crociera a sua figlia?",
+     "options": [
+      "Perché voleva partire senza di lei",
+      "Perché non aveva ancora deciso",
+      "Perché la crociera costava troppo",
+      "Perché voleva farle una sorpresa"
+     ],
+     "answers": [
+      "Perché voleva partire senza di lei"
+     ],
+     "explanation": "«Se te lo diceva, poi volevi andare anche tu»: la nonna vuole andare in vacanza solo con le amiche."
+    },
+    {
+     "id": "t-lite-vacanze-agosto-2",
+     "prompt": "Perché l'ultima battuta («E chi lo dice al bagnino?») fa ridere?",
+     "options": [
+      "Perché il bagnino è quasi uno di famiglia",
+      "Perché il bagnino deve prenotare la casa",
+      "Perché il bagnino è un parente della nonna",
+      "Perché il bagnino va anche lui in Grecia"
+     ],
+     "answers": [
+      "Perché il bagnino è quasi uno di famiglia"
+     ],
+     "explanation": "Dopo dieci anni a Senigallia, conoscono «a memoria pure il bagnino»: dirgli che non tornano è come lasciare un vecchio amico."
+    },
+    {
+     "id": "t-lite-vacanze-agosto-3",
+     "prompt": "«Figurati se tuo padre cammina» vuol dire che…",
+     "options": [
+      "è impossibile che il padre cammini",
+      "il padre cammina molto volentieri",
+      "bisogna immaginare il padre in montagna",
+      "il padre deve fare una passeggiata"
+     ],
+     "answers": [
+      "è impossibile che il padre cammini"
+     ],
+     "explanation": "«Figurati se…» vuol dire «è impossibile che…»: il padre «ci ha messo mezz'ora» dall'ombrellone al bar."
+    }
+   ]
+  },
+  {
+   "id": "t-festival-zuppa-grandine",
+   "level": "B1",
+   "kind": "intervista",
+   "title": "Alla radio: il festival che non si arrende",
+   "own": true,
+   "body": "— Siamo in collegamento con Elena Ruggeri, che organizza il Festival della Zuppa di Vallechiara. Elena, ci senti?\n— Sì, sì, vi sento benissimo! Buongiorno a tutti.\n— Quest'anno il festival ha rischiato di saltare. Che cosa è successo?\n— È successo che giovedì è venuta giù una grandinata mai vista. Ci è volata via mezza tensostruttura e la cucina si è allagata. Venerdì mattina pensavamo davvero di annullare tutto.\n— E invece?\n— E invece il paese si è presentato in piazza alle sette, con le scope, i secchi, perfino un trattore. Ci abbiamo messo tutto il giorno, ma sabato eravamo pronti.\n— Quante persone aspettate?\n— L'anno scorso ne sono venute quattromila. Vallechiara ha seicento abitanti, quindi per noi è tantissimo.\n— E le zuppe? Quante ce ne sono?\n— Ventidue, una per ogni famiglia che partecipa. La mia preferita? Mica posso dirlo, sennò le altre ventuno famiglie non mi parlano più.\n— Ultima domanda: e se piove anche domenica?\n— Ormai non ci spaventa più niente. Al massimo mangiamo la zuppa sotto l'ombrello. Calda, però.",
+   "questions": [
+    {
+     "id": "t-festival-zuppa-grandine-1",
+     "prompt": "Che cosa racconta soprattutto Elena?",
+     "options": [
+      "Che il paese ha salvato il festival",
+      "Che il festival è stato annullato",
+      "Che le zuppe sono meno di prima",
+      "Che domenica farà bel tempo"
+     ],
+     "answers": [
+      "Che il paese ha salvato il festival"
+     ],
+     "explanation": "«Il paese si è presentato in piazza alle sette… sabato eravamo pronti»."
+    },
+    {
+     "id": "t-festival-zuppa-grandine-2",
+     "prompt": "Perché Elena non dice qual è la sua zuppa preferita?",
+     "options": [
+      "Per non offendere le altre famiglie",
+      "Perché non le piacciono le zuppe",
+      "Perché non le ha ancora assaggiate",
+      "Perché la sua famiglia non partecipa"
+     ],
+     "answers": [
+      "Per non offendere le altre famiglie"
+     ],
+     "explanation": "«Sennò le altre ventuno famiglie non mi parlano più»: scegliere una zuppa vorrebbe dire scontentare le altre."
+    },
+    {
+     "id": "t-festival-zuppa-grandine-3",
+     "prompt": "«Ci abbiamo messo tutto il giorno» vuol dire…",
+     "options": [
+      "Abbiamo impiegato tutto il giorno",
+      "Abbiamo messo tutto in piazza",
+      "Abbiamo lavorato solo di giorno",
+      "Abbiamo finito il giorno dopo"
+     ],
+     "answers": [
+      "Abbiamo impiegato tutto il giorno"
+     ],
+     "explanation": "«Metterci» con un'indicazione di tempo vuol dire «impiegare»: per sistemare la piazza è servita tutta la giornata."
+    }
+   ]
+  },
+  {
+   "id": "t-manovra-bozza-notte",
+   "level": "B2",
+   "kind": "notizia",
+   "title": "Manovra, la bozza della notte",
+   "own": true,
+   "body": "Dopo un consiglio dei ministri durato fino alle due di notte, la manovra di bilancio sarebbe finalmente pronta. Il testo ufficiale non è ancora stato pubblicato, ma secondo una bozza circolata stamattina nelle redazioni, il governo avrebbe trovato le risorse per tre misure attese da mesi.\nLa prima riguarda le buste paga: per i redditi sotto i 35 mila euro si conferma il taglio del cuneo fiscale, che vale in media una cinquantina di euro al mese. La seconda è un bonus per i nuovi nati, che però, rispetto alle promesse dell'estate, si sarebbe ridotto a mille euro una tantum. La terza, la più discussa, è una tassa più alta sugli affitti brevi, che passerebbe dal 21 al 26 per cento.\nProprio quest'ultima ha già fatto litigare la maggioranza. Uno dei partiti della coalizione avrebbe minacciato di non votarla, e c'è chi parla di un vertice d'urgenza entro venerdì. «Non si può dire ai piccoli proprietari che il problema sono loro», ha dichiarato in serata un deputato. Le opposizioni, dal canto loro, parlano di «una manovra fatta di briciole», che non affronta né la sanità né le pensioni.\nE i soldi, dove si trovano? Qui la bozza è più vaga. Si parla di una nuova stretta sull'evasione e di tagli ai ministeri, ma i numeri, per ora, non tornano. Insomma, il testo che arriverà in Parlamento potrebbe essere molto diverso da quello che si legge oggi. E, come ogni anno, la partita vera si giocherà sugli emendamenti.",
+   "questions": [
+    {
+     "id": "t-manovra-bozza-notte-1",
+     "prompt": "Che cosa vuole far capire soprattutto l'articolo?",
+     "options": [
+      "Che le misure non sono ancora definitive",
+      "Che la manovra è già stata approvata",
+      "Che le opposizioni la voteranno",
+      "Che i fondi sono già stati trovati"
+     ],
+     "answers": [
+      "Che le misure non sono ancora definitive"
+     ],
+     "explanation": "«Sarebbe pronta», «secondo una bozza», «potrebbe essere molto diverso»: tutto è ancora provvisorio."
+    },
+    {
+     "id": "t-manovra-bozza-notte-2",
+     "prompt": "Perché la tassa sugli affitti brevi è «la più discussa»?",
+     "options": [
+      "Perché divide anche chi governa insieme",
+      "Perché l'hanno proposta le opposizioni",
+      "Perché riguarda solo le grandi città",
+      "Perché è già stata cancellata"
+     ],
+     "answers": [
+      "Perché divide anche chi governa insieme"
+     ],
+     "explanation": "«Ha già fatto litigare la maggioranza»: un partito della coalizione «avrebbe minacciato di non votarla»."
+    },
+    {
+     "id": "t-manovra-bozza-notte-3",
+     "prompt": "Nel testo, «i numeri non tornano» vuol dire che…",
+     "options": [
+      "i conti non sono coerenti",
+      "i dati non sono ancora arrivati",
+      "le cifre sono quelle dell'anno scorso",
+      "i numeri non verranno pubblicati"
+     ],
+     "answers": [
+      "i conti non sono coerenti"
+     ],
+     "explanation": "Qui «tornare» non vuol dire «voltar»: «i conti non tornano» significa che i calcoli non quadrano, i soldi non bastano."
+    }
+   ]
+  },
+  {
+   "id": "t-alluvione-valfosca",
+   "level": "B2",
+   "kind": "notizia",
+   "title": "Valfosca, la notte dell'alluvione",
+   "own": true,
+   "body": "Notte di paura a Valfosca, nell'Appennino, dove il torrente Lerna è uscito dagli argini poco dopo l'una, travolgendo auto e allagando il centro storico. In dodici ore sono caduti oltre 300 millimetri di pioggia, quanto ne cade di solito in quattro mesi.\nNon ci sono vittime, ma circa duecento persone sono state evacuate e passeranno almeno un'altra notte nella palestra comunale. Secondo i vigili del fuoco, che hanno effettuato più di ottanta interventi, alcune famiglie sarebbero rimaste bloccate ai piani alti per ore prima di essere raggiunte con i gommoni.\n«L'allerta era arancione, non rossa», ha dichiarato il sindaco, Paolo Ferretti. «Ci avevano detto di stare attenti, non di andarcene. Se lo avessimo saputo, avremmo chiuso le scuole e le strade già ieri pomeriggio.» Dalla Regione, però, fanno sapere che il bollettino parlava chiaramente di «possibili esondazioni» e che i comuni erano stati avvisati.\nIntanto in paese si spala il fango. Davanti al suo negozio di alimentari, Rita, 68 anni, ha l'acqua fino alle caviglie. «Ne ho viste tante, ma così mai. Nel '94 l'acqua era arrivata al gradino, stavolta è entrata fin sopra il bancone.» I danni, secondo una prima stima, supererebbero i dieci milioni di euro. Il Comune ha chiesto lo stato di emergenza.\nPer domani è prevista una tregua, ma da giovedì potrebbe tornare a piovere. E il terreno, avvertono i geologi, ormai non assorbe più niente.",
+   "questions": [
+    {
+     "id": "t-alluvione-valfosca-1",
+     "prompt": "Su che cosa non sono d'accordo il sindaco e la Regione?",
+     "options": [
+      "Su quanto era chiaro il rischio",
+      "Sul numero degli evacuati",
+      "Sulla pioggia caduta in dodici ore",
+      "Sullo stato di emergenza"
+     ],
+     "answers": [
+      "Su quanto era chiaro il rischio"
+     ],
+     "explanation": "Il sindaco dice che l'allerta era «arancione, non rossa»; la Regione risponde che il bollettino parlava «chiaramente di possibili esondazioni»."
+    },
+    {
+     "id": "t-alluvione-valfosca-2",
+     "prompt": "Che cosa fa capire Rita quando parla del '94?",
+     "options": [
+      "Che stavolta è andata molto peggio",
+      "Che nel '94 il negozio era chiuso",
+      "Che l'acqua è arrivata solo al gradino",
+      "Che non c'erano mai state alluvioni"
+     ],
+     "answers": [
+      "Che stavolta è andata molto peggio"
+     ],
+     "explanation": "«Nel '94 l'acqua era arrivata al gradino, stavolta è entrata fin sopra il bancone»."
+    },
+    {
+     "id": "t-alluvione-valfosca-3",
+     "prompt": "«Ne ho viste tante» vuol dire…",
+     "options": [
+      "Nella vita ho visto di tutto",
+      "Oggi ho visto tanta acqua",
+      "Ho visto tanti clienti in negozio",
+      "Ho guardato spesso il torrente"
+     ],
+     "answers": [
+      "Nella vita ho visto di tutto"
+     ],
+     "explanation": "«Vederne tante» vuol dire aver vissuto molte cose, anche brutte: Rita ne ha viste tante, «ma così mai»."
+    }
+   ]
+  },
+  {
+   "id": "t-podcast-venezia-residenti",
+   "level": "B2",
+   "kind": "intervista",
+   "title": "Podcast «Fuori rotta»: Venezia vista da chi ci abita",
+   "own": true,
+   "body": "— Bentornati a Fuori rotta. Oggi siamo a Venezia, anzi, siamo proprio a casa di Marta, che qui ci è nata e ci vive ancora. Cosa che, a quanto pare, è diventata quasi rara.\n— Eh sì. Quando ero piccola in centro storico eravamo più di settantamila, adesso siamo meno di cinquantamila. Ogni anno se ne va qualcuno. Il mio vicino se n'è andato a marzo: il palazzo l'hanno trasformato in un albergo.\n— Però il turismo porta lavoro, no?\n— Certo, mica dico di no. Mio fratello fa il gondoliere, figurati se ce l'ho con i turisti. Il problema è che la città è fatta per tutti tranne che per chi ci abita. Prova tu a comprare un cacciavite vicino a San Marco: trovi venti negozi di maschere e nessuna ferramenta.\n— E il ticket d'ingresso? Ha funzionato?\n— Insomma. Da quello che vedo io, nei giorni di punta la folla è quella di prima. Cioè, la gente paga cinque euro e viene lo stesso. Secondo me serve più a far sentire i turisti ospiti che a ridurli.\n— Cosa cambieresti, allora?\n— Le case. Se un appartamento rende di più con gli affitti brevi che con una famiglia, le famiglie spariscono. Non ci vuole un economista per capirlo.\n— Ultima domanda, la solita: un consiglio a chi viene a Venezia?\n— Dormite qui almeno una notte. La Venezia vera la vedete dopo le nove di sera, quando i gruppi sono ripartiti. E per favore, non sedetevi sui ponti a mangiare: ci passiamo anche noi, con la spesa.",
+   "questions": [
+    {
+     "id": "t-podcast-venezia-residenti-1",
+     "prompt": "Qual è, per Marta, il problema principale di Venezia?",
+     "options": [
+      "Che chi ci abita non conta più",
+      "Che i turisti sono maleducati sui ponti",
+      "Che i gondolieri guadagnano poco",
+      "Che il ticket d'ingresso costa troppo"
+     ],
+     "answers": [
+      "Che chi ci abita non conta più"
+     ],
+     "explanation": "«La città è fatta per tutti tranne che per chi ci abita»."
+    },
+    {
+     "id": "t-podcast-venezia-residenti-2",
+     "prompt": "Perché Marta parla del cacciavite?",
+     "options": [
+      "Per dire che mancano negozi per chi ci vive",
+      "Perché suo fratello gondoliere ne ha bisogno",
+      "Perché vuole aprire una ferramenta a San Marco",
+      "Perché i turisti comprano attrezzi"
+     ],
+     "answers": [
+      "Per dire che mancano negozi per chi ci vive"
+     ],
+     "explanation": "«Trovi venti negozi di maschere e nessuna ferramenta»: i negozi lavorano per i turisti, non per chi abita lì."
+    },
+    {
+     "id": "t-podcast-venezia-residenti-3",
+     "prompt": "«Figurati se ce l'ho con i turisti» vuol dire…",
+     "options": [
+      "Non sono certo contro i turisti",
+      "Immagina di parlare con i turisti",
+      "Ho qualcosa da dare ai turisti",
+      "Sono un po' arrabbiata con i turisti"
+     ],
+     "answers": [
+      "Non sono certo contro i turisti"
+     ],
+     "explanation": "«Avercela con qualcuno» vuol dire essere arrabbiati con lui, essere contro di lui; «figurati se…» lo esclude: suo fratello vive di turismo."
+    }
+   ]
+  },
+  {
+   "id": "t-scavi-parcheggio-mosaico",
+   "level": "B2",
+   "kind": "notizia",
+   "title": "Montebrino: sotto il parcheggio, un Nettuno",
+   "own": true,
+   "body": "Doveva essere un parcheggio da 120 posti, è diventato un caso nazionale. A Montebrino, in provincia di Viterbo, le ruspe che lavoravano dietro il municipio si sono fermate lunedì mattina, quando un operaio ha notato qualcosa di strano nella terra: un frammento di mosaico. Nel giro di tre giorni, gli archeologi della Soprintendenza hanno riportato alla luce il pavimento quasi intatto di una villa romana del II secolo d.C., con scene di caccia e un grande Nettuno al centro.\n«È un ritrovamento di enorme valore», ha dichiarato la responsabile degli scavi, Anna Celli. «Il mosaico si è conservato così bene perché, a quanto pare, nel Medioevo ci hanno fatto sopra un orto. La terra l'ha protetto per secoli.» Secondo le prime ipotesi, la villa sarebbe appartenuta a una famiglia di ricchi produttori di vino.\nNon tutti, però, hanno accolto la notizia con entusiasmo. I lavori sono sospesi a tempo indeterminato, e i commercianti del centro, che il parcheggio lo aspettavano da quindici anni, non nascondono la delusione. «Per carità, il Nettuno è bellissimo», dice il titolare di una pasticceria in piazza. «Ma i clienti non sanno dove lasciare la macchina, e un mosaico non mi paga l'affitto.»\nIl sindaco ha provato a vedere il bicchiere mezzo pieno: se il sito verrà aperto al pubblico, Montebrino potrebbe attirare migliaia di visitatori. Il problema è che ci vorranno anni e parecchi soldi. E, ironia della sorte, i turisti dove parcheggeranno?",
+   "questions": [
+    {
+     "id": "t-scavi-parcheggio-mosaico-1",
+     "prompt": "Con quale tono si chiude l'articolo?",
+     "options": [
+      "Ironico",
+      "Commosso",
+      "Entusiasta",
+      "Arrabbiato"
+     ],
+     "answers": [
+      "Ironico"
+     ],
+     "explanation": "«Ironia della sorte, i turisti dove parcheggeranno?»: per il nuovo sito servirebbe proprio il parcheggio che non si può più fare."
+    },
+    {
+     "id": "t-scavi-parcheggio-mosaico-2",
+     "prompt": "Perché il mosaico è arrivato fino a noi quasi intatto?",
+     "options": [
+      "Perché per secoli è rimasto sotto la terra",
+      "Perché è stato restaurato nel Medioevo",
+      "Perché la villa è stata abitata fino a oggi",
+      "Perché era protetto dal municipio"
+     ],
+     "answers": [
+      "Perché per secoli è rimasto sotto la terra"
+     ],
+     "explanation": "«Nel Medioevo ci hanno fatto sopra un orto. La terra l'ha protetto per secoli»."
+    },
+    {
+     "id": "t-scavi-parcheggio-mosaico-3",
+     "prompt": "Con «Per carità, il Nettuno è bellissimo», il pasticcere…",
+     "options": [
+      "ammette una cosa prima di obiettare",
+      "chiede aiuto al giornalista",
+      "parla di beneficenza",
+      "prega che riprendano i lavori"
+     ],
+     "answers": [
+      "ammette una cosa prima di obiettare"
+     ],
+     "explanation": "Qui «per carità» vuol dire «certo, non lo nego»: subito dopo arriva il «Ma» con la sua critica."
+    }
+   ]
+  },
+  {
+   "id": "t-lettera-vocali-lunghi",
+   "level": "B2",
+   "kind": "messaggio",
+   "title": "Lettera al giornale: basta con i vocali di sei minuti",
+   "own": true,
+   "body": "Gentile direttore,\nle scrivo perché ormai non ne posso più, e immagino di non essere l'unico. Parlo dei messaggi vocali. Non di quelli da dieci secondi, che vanno benissimo («Sono sotto, scendi»), ma di quelli da sei, sette, a volte dieci minuti, che mi arrivano ogni giorno da parenti, colleghi e perfino dal mio idraulico.\nIl vocale lungo ha una caratteristica: è comodo solo per chi lo manda. Chi parla cammina, guida, fa la spesa e intanto racconta. Chi ascolta, invece, deve fermarsi, mettersi le cuffie, tornare indietro perché a metà è passato un camion. E poi, cosa più grave, non si può cercare niente. Se mia cognata mi ha detto l'indirizzo del ristorante al minuto quattro, buona fortuna a ritrovarlo.\nMi si dirà che sono all'antica, che a settant'anni dovrei essere contento che i giovani usino ancora la voce. Magari. Il fatto è che i vocali più lunghi me li manda mia sorella, che di anni ne ha settantatré.\nNon chiedo di vietarli, figuriamoci. Chiedo solo un po' di educazione: se il messaggio supera il minuto, forse conviene telefonare. Almeno così si può rispondere. Oppure, rivoluzione, scrivere due righe.\nDistinti saluti,\nRenato B., Treviso",
+   "questions": [
+    {
+     "id": "t-lettera-vocali-lunghi-1",
+     "prompt": "Che cosa chiede, in sostanza, il lettore?",
+     "options": [
+      "Più rispetto per chi ascolta",
+      "Una legge contro i vocali",
+      "Più vocali da parte dei giovani",
+      "Meno messaggi dall'idraulico"
+     ],
+     "answers": [
+      "Più rispetto per chi ascolta"
+     ],
+     "explanation": "«Non chiedo di vietarli… Chiedo solo un po' di educazione»: il vocale lungo «è comodo solo per chi lo manda»."
+    },
+    {
+     "id": "t-lettera-vocali-lunghi-2",
+     "prompt": "Che cosa c'è di ironico nella storia della sorella?",
+     "options": [
+      "Lei è ancora più anziana di lui",
+      "Lei non sa usare il telefono",
+      "Lei è molto più giovane di lui",
+      "Lei scrive solo messaggi brevissimi"
+     ],
+     "answers": [
+      "Lei è ancora più anziana di lui"
+     ],
+     "explanation": "Gli dicono che è all'antica, ma i vocali più lunghi glieli manda la sorella, «che di anni ne ha settantatré»: tre più di lui."
+    },
+    {
+     "id": "t-lettera-vocali-lunghi-3",
+     "prompt": "Nel testo, «Magari.» vuol dire…",
+     "options": [
+      "Sarebbe bello",
+      "Forse è vero",
+      "Per caso",
+      "Nemmeno per sogno"
+     ],
+     "answers": [
+      "Sarebbe bello"
+     ],
+     "explanation": "Qui «Magari» non è «forse»: da solo esprime un desiderio («quem dera»); sarebbe bello se la colpa fosse dei giovani, ma è di sua sorella."
+    }
+   ]
+  },
+  {
+   "id": "t-wn-confine-francia-belgio",
+   "level": "B2",
+   "kind": "notizia",
+   "title": "Un contadino sposta il confine tra Francia e Belgio",
+   "own": false,
+   "body": "Un contadino belga ha erroneamente spostato una pietra che segnava il confine storico tra Francia e Belgio; lo spostamento della pietra è stato scoperto solo oggi da un escursionista appassionato di storia, che ha notato uno sfasamento tra i confini effettivi e la pietra di circa 2,29 m.\nIl fattore si sarebbe giustificato sostenendo di aver spostato la pietra per poter far passare il proprio trattore sul terreno. Il confine tra le due nazioni, che misura circa 620 km, è stato concordato e ufficializzato con il trattato di Courtrai, firmato nel 1820, cinque anni dopo la sconfitta di Napoleone a Waterloo.\nIl sindaco della città belga di Erquelinnes ha accolto la notizia con simpatia: «Ha allargato il Belgio e ridotto la Francia. […] Ero contento, la mia città era più grande, ma il sindaco di Bousignies-sur-Roc non era contento.» Le autorità locali hanno chiesto al contadino di riposizionare la pietra nel punto corretto; se ciò non accadesse, il ministro degli affari esteri del Belgio, Sophie Wilmès, dovrebbe convocare una commissione per il confine Franco-Belga, mai attivata dal 1930. Inoltre, se non ottemperasse alle richieste, il contadino potrebbe dover affrontare un processo.",
+   "source": {
+    "author": "Wikinotizie",
+    "work": "Un contadino ha spostato per sbaglio il confine nazionale tra Francia e Belgio",
+    "year": "2021",
+    "license": "CC BY 4.0",
+    "url": "https://it.wikinews.org/wiki/Un_contadino_ha_spostato_per_sbaglio_il_confine_nazionale_tra_Francia_e_Belgio"
+   },
+   "questions": [
+    {
+     "id": "t-wn-confine-francia-belgio-1",
+     "prompt": "Come ha reagito il sindaco di Erquelinnes?",
+     "options": [
+      "Con ironia e buonumore",
+      "Con rabbia",
+      "Con preoccupazione",
+      "Con indifferenza"
+     ],
+     "answers": [
+      "Con ironia e buonumore"
+     ],
+     "explanation": "«Ha accolto la notizia con simpatia» e scherza: «Ha allargato il Belgio e ridotto la Francia»."
+    },
+    {
+     "id": "t-wn-confine-francia-belgio-2",
+     "prompt": "Che cosa rischia il contadino se non rimette la pietra al suo posto?",
+     "options": [
+      "Perfino un processo",
+      "Di perdere la cittadinanza",
+      "Una multa del comune francese",
+      "Di dover vendere il trattore"
+     ],
+     "answers": [
+      "Perfino un processo"
+     ],
+     "explanation": "«Se non ottemperasse alle richieste, il contadino potrebbe dover affrontare un processo»."
+    },
+    {
+     "id": "t-wn-confine-francia-belgio-3",
+     "prompt": "Nel testo, «il fattore» è…",
+     "options": [
+      "il contadino stesso",
+      "la causa del problema",
+      "il sindaco di Erquelinnes",
+      "l'escursionista"
+     ],
+     "answers": [
+      "il contadino stesso"
+     ],
+     "explanation": "Qui «fattore» non vuol dire «fator»: è chi lavora la terra in una fattoria, cioè il contadino della pietra."
+    }
+   ]
+  },
+  {
+   "id": "t-wn-braathen-oro-brasile",
+   "level": "B2",
+   "kind": "notizia",
+   "title": "Milano-Cortina 2026: la prima medaglia invernale del Brasile",
+   "own": false,
+   "body": "BORMIO – Storica impresa per il Brasile ai XXV giochi olimpici invernali di Milano-Cortina. Lucas Pinheiro Braathen ha conquistato la medaglia d'oro nello slalom gigante maschile, regalando al suo Paese la prima medaglia olimpica invernale di sempre.\nIl 25enne sciatore, nato in Norvegia da madre brasiliana e padre norvegese, ha chiuso le due manche con il tempo complessivo di 2’25″00, precedendo lo svizzero Odermatt, argento, e il connazionale Meillard, bronzo. Una gara condotta con grande solidità fin dalla prima manche, nella quale Braathen ha costruito il vantaggio poi difeso nella seconda discesa sul tracciato della pista Stelvio di Bormio.\nSi tratta anche di un risultato senza precedenti per il Sud America nello sci alpino olimpico.\nBraathen aveva gareggiato fino al 2024 sotto la bandiera norvegese, prima di scegliere di rappresentare il Brasile. La decisione, inizialmente accolta con curiosità nell'ambiente dello sci internazionale, trova oggi la sua consacrazione sportiva con un successo destinato a entrare nella storia dello sport brasiliano.",
+   "source": {
+    "author": "Wikinotizie",
+    "work": "Prima medaglia olimpica invernale nella storia del Brasile",
+    "year": "2026",
+    "license": "CC BY 4.0",
+    "url": "https://it.wikinews.org/wiki/Prima_medaglia_olimpica_invernale_nella_storia_del_Brasile"
+   },
+   "questions": [
+    {
+     "id": "t-wn-braathen-oro-brasile-1",
+     "prompt": "Qual è l'idea centrale dell'ultimo paragrafo?",
+     "options": [
+      "Una scelta che sorprendeva si è rivelata giusta",
+      "Braathen tornerà a gareggiare per la Norvegia",
+      "Lo sci è sempre più popolare in Brasile",
+      "La Norvegia ha protestato contro la scelta di Braathen"
+     ],
+     "answers": [
+      "Una scelta che sorprendeva si è rivelata giusta"
+     ],
+     "explanation": "La decisione, «inizialmente accolta con curiosità», «trova oggi la sua consacrazione» con l'oro."
+    },
+    {
+     "id": "t-wn-braathen-oro-brasile-2",
+     "prompt": "Perché la scelta di Braathen aveva destato curiosità?",
+     "options": [
+      "Lasciava la Norvegia per il Brasile",
+      "Era troppo giovane per le Olimpiadi",
+      "Era nato e cresciuto in Brasile",
+      "Voleva gareggiare per due Paesi"
+     ],
+     "answers": [
+      "Lasciava la Norvegia per il Brasile"
+     ],
+     "explanation": "Era nato in Norvegia e gareggiava «sotto la bandiera norvegese»: passare al Brasile, che non aveva mai vinto una medaglia invernale, era una scelta insolita."
+    },
+    {
+     "id": "t-wn-braathen-oro-brasile-3",
+     "prompt": "Nel testo, le «due manche» sono…",
+     "options": [
+      "le due discese della gara",
+      "le due maniche della tuta",
+      "le due pause tra le discese",
+      "le due piste di Bormio"
+     ],
+     "answers": [
+      "le due discese della gara"
+     ],
+     "explanation": "«Manche» è una parola francese usata nello sport: la «prima manche» e la «seconda discesa» sono le due prove dello slalom."
+    }
+   ]
+  },
+  {
+   "id": "t-wn-bronzi-san-casciano",
+   "level": "B2",
+   "kind": "notizia",
+   "title": "I 24 bronzi di San Casciano dei Bagni",
+   "own": false,
+   "body": "Nella mattinata odierna sono state rinvenute 24 statue di bronzo, risalenti a 2300 anni fa, a San Casciano dei Bagni, in Toscana. Le statue, di cui alcune alte quasi un metro, sono integre e in buone condizioni, poggiate su dei rami di un unico tronco, raffiguranti divinità, matrone, fanciulle ed imperatori; sono state trovate anche migliaia di monete, ex voto, ed offerte di natura vegetale.\nL'archeologo Jacopo Tabolli, docente dell'Università per Stranieri di Siena, che dal 2019 guida il progetto con la concessione del ministero della Cultura e il sostegno anche economico del piccolo comune, ha commentato così il ritrovamento: «Una scoperta che riscriverà la storia e sulla quale sono già al lavoro oltre 60 esperti di tutto il mondo». Anche il ministro della cultura, Gennaro Sangiuliano, ha reagito alla scoperta dicendo che è stato «un ritrovamento eccezionale che ci conferma una volta di più che l'Italia è un paese fatto di tesori immensi e unici. La stratificazione di diverse civiltà è un unicum della cultura italiana».",
+   "source": {
+    "author": "Wikinotizie",
+    "work": "Sono stati trovati 24 bronzi a San Casciano dei Bagni",
+    "year": "2022",
+    "license": "CC BY 4.0",
+    "url": "https://it.wikinews.org/wiki/Sono_stati_trovati_24_bronzi_a_San_Casciano_dei_Bagni"
+   },
+   "questions": [
+    {
+     "id": "t-wn-bronzi-san-casciano-1",
+     "prompt": "Qual è il tono delle reazioni riportate nell'articolo?",
+     "options": [
+      "Entusiasta",
+      "Prudente",
+      "Critico",
+      "Indifferente"
+     ],
+     "answers": [
+      "Entusiasta"
+     ],
+     "explanation": "«Una scoperta che riscriverà la storia», «un ritrovamento eccezionale»: tutti sono entusiasti."
+    },
+    {
+     "id": "t-wn-bronzi-san-casciano-2",
+     "prompt": "Chi ha aiutato a pagare il progetto di scavo?",
+     "options": [
+      "Anche il piccolo comune",
+      "Solo l'università di Siena",
+      "I sessanta esperti stranieri",
+      "Una fondazione privata"
+     ],
+     "answers": [
+      "Anche il piccolo comune"
+     ],
+     "explanation": "Il progetto ha avuto «il sostegno anche economico del piccolo comune»."
+    },
+    {
+     "id": "t-wn-bronzi-san-casciano-3",
+     "prompt": "Nel testo, «rinvenute» vuol dire…",
+     "options": [
+      "trovate",
+      "rivendute",
+      "restituite",
+      "rovinate"
+     ],
+     "answers": [
+      "trovate"
+     ],
+     "explanation": "«Rinvenire» vuol dire trovare, scoprire: infatti poi si parla di «ritrovamento»."
+    }
+   ]
+  },
+  {
+   "id": "t-wn-voyager-1-dati-errati",
+   "level": "B2",
+   "kind": "notizia",
+   "title": "Voyager 1: risolto il guasto, resta il mistero",
+   "own": false,
+   "body": "[…] La navicella, inviata nello spazio nell'ormai lontano 1977, dopo avere sorvolato i pianeti esterni del Sistema Solare, vaga nello spazio interplanetario ormai da più di trent'anni, continuando inoltre ad inviare a terra preziosi dati e rilevazioni.\nTuttavia, all'inizio di quest'anno, il sistema AACS, che mantiene la direzione di invio dei dati puntata verso la Terra, ha cominciato ad inviare informazioni inconsistenti. I tecnici hanno infine scoperto la causa: un dispositivo di bordo compie una elaborazione errata dei dati che riceve dalla strumentazione della sonda prima di inviarli: la soluzione trovata dai tecnici è stata pertanto di evitare il passaggio di dati da tale dispositivo. Permangono ancora dei dubbi sulla causa del guasto, se cioè sia originata da un comando errato inviato al sistema, oppure ci sia una causa esterna: quello che è ormai certo è che questo problema non comprometterà seriamente la missione. Il team è riuscito anche a recuperare i dati corrotti ricevuti negli ultimi mesi dalla sonda.",
+   "source": {
+    "author": "Wikinotizie",
+    "work": "Risolto il problema di Voyager 1: da tempo la sonda inviava dati errati",
+    "year": "2022",
+    "license": "CC BY 4.0",
+    "url": "https://it.wikinews.org/wiki/Risolto_il_problema_di_Voyager_1%3A_da_tempo_la_sonda_inviava_dati_errati"
+   },
+   "questions": [
+    {
+     "id": "t-wn-voyager-1-dati-errati-1",
+     "prompt": "Come si può riassumere la notizia?",
+     "options": [
+      "Il problema è risolto, ma non spiegato",
+      "La sonda ha smesso di inviare dati",
+      "La NASA ha sostituito un pezzo della sonda",
+      "La missione finirà entro l'anno"
+     ],
+     "answers": [
+      "Il problema è risolto, ma non spiegato"
+     ],
+     "explanation": "I tecnici hanno evitato il dispositivo difettoso, ma «permangono ancora dei dubbi sulla causa del guasto»."
+    },
+    {
+     "id": "t-wn-voyager-1-dati-errati-2",
+     "prompt": "Che cosa hanno fatto, in pratica, i tecnici?",
+     "options": [
+      "Hanno escluso il dispositivo difettoso",
+      "Hanno riparato il dispositivo a distanza",
+      "Hanno spento il sistema AACS",
+      "Hanno cambiato la rotta della sonda"
+     ],
+     "answers": [
+      "Hanno escluso il dispositivo difettoso"
+     ],
+     "explanation": "La soluzione «è stata pertanto di evitare il passaggio di dati da tale dispositivo»."
+    },
+    {
+     "id": "t-wn-voyager-1-dati-errati-3",
+     "prompt": "In «nell'ormai lontano 1977», la parola «ormai» sottolinea che…",
+     "options": [
+      "è passato davvero molto tempo",
+      "la data non è sicura",
+      "la sonda è partita con molto ritardo",
+      "il 1977 sta per tornare"
+     ],
+     "answers": [
+      "è passato davvero molto tempo"
+     ],
+     "explanation": "«Ormai» indica che, a questo punto, il 1977 è lontano: la sonda viaggia da decenni."
+    }
+   ]
+  },
+  {
+   "id": "t-wn-codice-grolier",
+   "level": "B2",
+   "kind": "notizia",
+   "title": "Il Codice Grolier, il libro più antico d'America",
+   "own": false,
+   "body": "Uno studio della statunitense Università Brown pone fine ad una controversia decennale: il Codice Grolier è stato confermato come il più antico libro ritrovato del Nuovo Mondo.\nIl manoscritto Maya era stato scoperto negli anni sessanta da alcuni saccheggiatori, e la sua autenticità storica era stata più volte messa in dubbio.\nQuesto libro di undici pagine fu trovato nel 1960 da alcuni saccheggiatori messicani che stavano operando nello stato messicano di Chiapas, i quali lo rivendettero nel 1965 ad un collezionista messicano; il punto esatto del ritrovamento è ignoto. L'opera fu esposta al pubblico nel 1971 al Grolier Club di New York e da allora verrà riconosciuta come Grolier Codex.\nA partire dal fatto che non si conosce la posizione esatta del ritrovamento, sono state formulate nei decenni varie teorie con lo scopo di dimostrare la falsità del manoscritto. A titolo d'esempio, si supponeva che l'opera fosse stata creata da un falsario su una carta precolombiana, ma non sono mai state trovate tracce di tale carta nel mondo e l'inchiostro usato contiene un pigmento (denominato \"Blu Maya\") che è stato replicato in un laboratorio messicano solo più di vent'anni dopo. […]\nIl nuovo studio sul Codice Grolier è stato condotto da Stephen Houston insieme ad un gruppo di ricercatori specializzati in antropologia ed archeologia Maya. L'intero libro è stato analizzato nuovamente, dalle illustrazioni al tipo di carta usata, e vari campioni di più pagine sono stati datati usando il metodo del carbonio-14; i risultati della datazione sono coerenti con quella dedotta e con l'attività della civiltà Maya, ossia il libro sarebbe del XIII secolo d.C.",
+   "source": {
+    "author": "Wikinotizie",
+    "work": "Il Codice Grolier è confermato come più antico libro d'America",
+    "year": "2016",
+    "license": "CC BY 4.0",
+    "url": "https://it.wikinews.org/wiki/Il_Codice_Grolier_%C3%A8_confermato_come_pi%C3%B9_antico_libro_d%27America"
+   },
+   "questions": [
+    {
+     "id": "t-wn-codice-grolier-1",
+     "prompt": "Che cosa ha stabilito lo studio dell'Università Brown?",
+     "options": [
+      "Che il codice è autentico",
+      "Che il codice è un falso moderno",
+      "Dove è stato trovato il codice",
+      "Chi ha scritto il codice"
+     ],
+     "answers": [
+      "Che il codice è autentico"
+     ],
+     "explanation": "Lo studio «pone fine ad una controversia»: la datazione è «coerente» con la civiltà Maya del XIII secolo."
+    },
+    {
+     "id": "t-wn-codice-grolier-2",
+     "prompt": "Perché il «Blu Maya» è un argomento contro l'ipotesi del falso?",
+     "options": [
+      "Allora nessuno sapeva rifarlo",
+      "Si trova solo nello stato del Chiapas",
+      "Copre i disegni originali",
+      "Era il colore preferito dai falsari"
+     ],
+     "answers": [
+      "Allora nessuno sapeva rifarlo"
+     ],
+     "explanation": "Il pigmento «è stato replicato in un laboratorio messicano solo più di vent'anni dopo»: negli anni sessanta un falsario non poteva usarlo."
+    },
+    {
+     "id": "t-wn-codice-grolier-3",
+     "prompt": "«Lo rivendettero nel 1965» vuol dire che i saccheggiatori…",
+     "options": [
+      "lo vendettero a un'altra persona",
+      "lo reclamarono come loro",
+      "lo restituirono al Messico",
+      "lo rividero per l'ultima volta"
+     ],
+     "answers": [
+      "lo vendettero a un'altra persona"
+     ],
+     "explanation": "«Rivendere» vuol dire vendere una cosa trovata o comprata; non è «rivendicare»: lo cedettero a un collezionista."
+    }
+   ]
+  },
+  {
+   "id": "t-wn-savoldi-due-miliardi",
+   "level": "B2",
+   "kind": "notizia",
+   "title": "Addio a Beppe Savoldi, «Mister due miliardi»",
+   "own": false,
+   "body": "È morto Giuseppe Savoldi, ex attaccante della Serie A e tra i bomber più prolifici del calcio italiano degli anni Settanta. Aveva 79 anni ed era malato da tempo.\nNato a Gorlago (Bergamo) il 21 gennaio 1947, Savoldi si era distinto come centravanti dotato di grande senso del gol e abilità nel gioco aereo. Nel corso della sua carriera in Serie A ha totalizzato oltre 400 presenze e 168 reti, affermandosi tra i marcatori più continui della sua epoca.\nDopo gli esordi con l'Atalanta BC, si mise in evidenza con il Bologna FC, con cui vinse due Coppe Italia e conquistò il titolo di capocannoniere della Serie A nella stagione 1972-1973. Nel 1975 il suo trasferimento al SSC Napoli segnò un record per il calcio italiano dell'epoca: l'operazione, valutata circa due miliardi di lire, gli valse il soprannome di «Mister due miliardi».\nCon il Napoli vinse una Coppa Italia nella stagione 1975-1976 e continuò a mantenere un alto rendimento realizzativo. In carriera si distinse anche per i successi in Coppa Italia, competizione di cui fu capocannoniere per tre volte.\nDopo il ritiro dal calcio giocato nei primi anni Ottanta, intraprese la carriera di allenatore nelle serie minori. Nel corso degli anni successivi rimase una figura legata al mondo del calcio, ricordato in particolare per il suo fiuto del gol e per il ruolo da protagonista nel calcio italiano degli anni Settanta.\nLa notizia della sua scomparsa ha suscitato numerose reazioni nel mondo sportivo, con messaggi di cordoglio da parte di società e appassionati.",
+   "source": {
+    "author": "Wikinotizie",
+    "work": "È morto Beppe Savoldi, \"mister due miliardi\"",
+    "year": "2026",
+    "license": "CC BY 4.0",
+    "url": "https://it.wikinews.org/wiki/%C3%88_morto_Beppe_Savoldi%2C_%22mister_due_miliardi%22"
+   },
+   "questions": [
+    {
+     "id": "t-wn-savoldi-due-miliardi-1",
+     "prompt": "Da dove viene il soprannome «Mister due miliardi»?",
+     "options": [
+      "Dal prezzo record del suo trasferimento",
+      "Dal suo stipendio da allenatore",
+      "Dai premi vinti in Coppa Italia",
+      "Dal numero dei suoi tifosi"
+     ],
+     "answers": [
+      "Dal prezzo record del suo trasferimento"
+     ],
+     "explanation": "Il trasferimento al Napoli fu un record: «l'operazione, valutata circa due miliardi di lire, gli valse il soprannome»."
+    },
+    {
+     "id": "t-wn-savoldi-due-miliardi-2",
+     "prompt": "Che tipo di giocatore era Savoldi?",
+     "options": [
+      "Un centravanti forte di testa",
+      "Un difensore molto solido",
+      "Un regista di centrocampo elegante",
+      "Un portiere para-rigori"
+     ],
+     "answers": [
+      "Un centravanti forte di testa"
+     ],
+     "explanation": "Era un «centravanti dotato di grande senso del gol e abilità nel gioco aereo», cioè nei colpi di testa."
+    },
+    {
+     "id": "t-wn-savoldi-due-miliardi-3",
+     "prompt": "Nel testo, il «capocannoniere» è…",
+     "options": [
+      "chi segna più gol in un torneo",
+      "il capitano della squadra",
+      "l'allenatore della prima squadra",
+      "il giocatore più pagato"
+     ],
+     "answers": [
+      "chi segna più gol in un torneo"
+     ],
+     "explanation": "Il «capocannoniere» è il miglior marcatore: Savoldi lo fu in Serie A nel 1972-1973 e tre volte in Coppa Italia."
+    }
+   ]
+  }
+ ]
+}

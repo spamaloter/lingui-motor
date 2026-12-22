@@ -1,0 +1,544 @@
+{
+ "changes": [
+  {
+   "id": "v-caserne",
+   "action": "drop",
+   "why": "cognato transparente (caserna) com o mesmo sentido"
+  },
+  {
+   "id": "v-vivres",
+   "action": "drop",
+   "why": "cognato transparente (víveres) com o mesmo sentido"
+  },
+  {
+   "id": "v-se-poster",
+   "action": "drop",
+   "why": "cognato transparente: 'postar-se' tem o mesmo sentido em português"
+  },
+  {
+   "id": "v-revetir",
+   "action": "drop",
+   "why": "único contexto e cognato transparente nesse sentido ('revestido de poderes'); a certa ainda usava o sinônimo 'investir'"
+  },
+  {
+   "id": "v-grossir",
+   "action": "drop",
+   "why": "básica (B1) e transparente no sentido do contexto ('engrossar' as fileiras); redundante com accroître"
+  },
+  {
+   "id": "v-locataire",
+   "action": "drop",
+   "why": "básica e cognato transparente (locatário)"
+  },
+  {
+   "id": "v-fierte",
+   "action": "drop",
+   "why": "básica: qualquer B2 conhece fierté/fier"
+  },
+  {
+   "id": "v-office",
+   "action": "fix",
+   "set": {
+    "options": [
+     "petit bureau où le maître fait tous ses comptes",
+     "cave voûtée où l'on conserve le vin et le cidre",
+     "pièce où l'on range provisions et vaisselle",
+     "petite chambre où couche la cuisinière"
+    ],
+    "answers": [
+     "pièce où l'on range provisions et vaisselle"
+    ]
+   },
+   "why": "distrator 'chapelle privée' se eliminava sozinho (biscoitos); trocado por cômodo plausível"
+  },
+  {
+   "id": "v-seau",
+   "action": "fix",
+   "set": {
+    "options": [
+     "grande cuve où l'on fait la lessive",
+     "cruche de terre à col étroit",
+     "bassin de pierre d'une fontaine",
+     "récipient à anse qu'on porte à la main"
+    ],
+    "answers": [
+     "récipient à anse qu'on porte à la main"
+    ]
+   },
+   "why": "a certa repetia 'eau', palavra das duas frases e ausente dos distratores"
+  },
+  {
+   "id": "v-tasser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "se serrer, se ramasser dans peu de place",
+     "s'étendre largement, tout à son aise",
+     "se lever d'un bond en sursautant",
+     "se disputer bruyamment avec tous ses voisins"
+    ],
+    "answers": [
+     "se serrer, se ramasser dans peu de place"
+    ],
+    "translation": "espremer-se, apertar-se"
+   },
+   "why": "contextos são todos pronominais/particípio; a certa era a única não pronominal entre distratores pronominais e se denunciava"
+  },
+  {
+   "id": "v-deverser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "retirer, effacer peu à peu",
+     "cacher, garder pour soi",
+     "répandre à flots sur autrui ou une chose",
+     "mesurer avec parcimonie"
+    ],
+    "answers": [
+     "répandre à flots sur autrui ou une chose"
+    ]
+   },
+   "why": "contexto 1 é 'sur ce qu'il y a de plus vénérable' (coisa, não pessoa); certa ampliada"
+  },
+  {
+   "id": "v-aboyer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "gronder sourdement sans ouvrir la gueule",
+     "lancer des cris brefs et sonores",
+     "gémir doucement et plaintivement",
+     "flairer le sol en courant"
+    ],
+    "answers": [
+     "lancer des cris brefs et sonores"
+    ]
+   },
+   "why": "a certa repetia 'chien', palavra das duas frases"
+  },
+  {
+   "id": "v-accourir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "s'enfuir à toutes jambes",
+     "s'approcher à pas lents et prudents",
+     "venir en hâte, se précipiter vers",
+     "appeler à grands cris"
+    ],
+    "answers": [
+     "venir en hâte, se précipiter vers"
+    ]
+   },
+   "why": "a certa repetia o radical ('en courant')"
+  },
+  {
+   "id": "v-protestation",
+   "action": "fix",
+   "set": {
+    "options": [
+     "plainte indignée contre un tort subi",
+     "déclaration ardente de dévouement",
+     "menace à peine voilée, sous-entendue",
+     "reproche lancé sur un ton amer"
+    ],
+    "answers": [
+     "déclaration ardente de dévouement"
+    ]
+   },
+   "why": "distrator 'reproche lancé' curto demais e mal formado; contexto único é suficiente (as 'protestations' se fazem 'avec les plus mauvaises intentions', logo parecem boas)"
+  },
+  {
+   "id": "v-moeurs",
+   "action": "fix",
+   "set": {
+    "translation": "moral, bons costumes"
+   },
+   "why": "nas duas frases é a moral ('bonnes moeurs' = bons costumes; 'sans moeurs' = sem moral), não 'costumes' no sentido de hábitos"
+  },
+  {
+   "id": "v-crochet",
+   "action": "fix",
+   "set": {
+    "synonym": "croc"
+   },
+   "why": "'agrafe' é colchete de roupa, não gancho"
+  },
+  {
+   "id": "v-embeter",
+   "action": "fix",
+   "set": {
+    "translation": "chatear, aborrecer"
+   },
+   "why": "'encher' sozinho não é natural"
+  },
+  {
+   "id": "v-assistant",
+   "action": "fix",
+   "set": {
+    "synonym": "spectateur"
+   },
+   "why": "sinônimo deve ser da mesma classe (pessoa), não o coletivo 'l'assistance'"
+  },
+  {
+   "id": "v-abriter",
+   "action": "drop",
+   "why": "cognato transparente (abrigar) com o mesmo sentido"
+  },
+  {
+   "id": "v-s-agenouiller",
+   "action": "drop",
+   "why": "transparente para quem sabe 'genou' (básico); a definição para fugir do radical ficou artificial"
+  },
+  {
+   "id": "v-mou",
+   "action": "drop",
+   "why": "básica (A2/B1)"
+  },
+  {
+   "id": "v-pourrir",
+   "action": "drop",
+   "why": "básica: qualquer B2 conhece pourri/pourrir"
+  },
+  {
+   "id": "v-arroser",
+   "action": "drop",
+   "why": "básica (arroser les plantes), nível de matelas"
+  },
+  {
+   "id": "v-convoi",
+   "action": "drop",
+   "why": "contexto único não permite saber que é cortejo fúnebre (só quem leu o fim do livro); distratores 'procession'/'défilé' também cabem em 'étrange cérémonie'; o sentido geral é o cognato 'comboio'"
+  },
+  {
+   "id": "v-robinet",
+   "action": "drop",
+   "why": "básica (vocabulário doméstico, nível de matelas)"
+  },
+  {
+   "id": "v-gifle",
+   "action": "drop",
+   "why": "básica e redundante com v-gifler (freq7-1), definição quase idêntica"
+  },
+  {
+   "id": "v-dessecher",
+   "action": "drop",
+   "why": "transparente: sec/sécher (secar) + des-; pt 'dessecar'"
+  },
+  {
+   "id": "v-detailler",
+   "action": "drop",
+   "why": "cognato transparente (detalhar) com o mesmo sentido"
+  },
+  {
+   "id": "v-retrait",
+   "action": "drop",
+   "why": "sentido arcaico (cabinet) que só aparece num capítulo de Notre-Dame; termo de uma página só"
+  },
+  {
+   "id": "v-allegresse",
+   "action": "drop",
+   "why": "cognato transparente (alegria); os distratores não testam a nuance"
+  },
+  {
+   "id": "v-croitre",
+   "action": "drop",
+   "why": "quase cognato (crescer) e redundante com accroître (freq7-1), mesma definição 'augmenter'"
+  },
+  {
+   "id": "v-s-eclipser",
+   "action": "drop",
+   "why": "contexto único e cognato transparente: 'eclipsar-se' = sumir discretamente em português"
+  },
+  {
+   "id": "v-combler",
+   "action": "fix",
+   "set": {
+    "options": [
+     "priver quelqu'un brusquement de",
+     "donner à profusion à quelqu'un",
+     "punir durement quelqu'un de",
+     "menacer quelqu'un ouvertement de"
+    ],
+    "answers": [
+     "donner à profusion à quelqu'un"
+    ]
+   },
+   "why": "'punir quelqu'un par' não casa com a construção 'combler de' e se eliminava"
+  },
+  {
+   "id": "v-se-flatter",
+   "action": "fix",
+   "set": {
+    "options": [
+     "se bercer d'une douce illusion",
+     "se plaindre avec aigreur de son sort",
+     "se reprocher amèrement sa conduite",
+     "se moquer des autres"
+    ],
+    "answers": [
+     "se bercer d'une douce illusion"
+    ],
+    "translation": "iludir-se, convencer-se"
+   },
+   "why": "a certa era muito mais longa que os distratores; nas duas frases é iludir-se, não gabar-se"
+  },
+  {
+   "id": "v-se-garer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "s'arrêter pour reprendre son souffle",
+     "se ranger de côté, hors du passage",
+     "reculer pour prendre de l'élan",
+     "s'élancer pour frapper le premier"
+    ],
+    "answers": [
+     "se ranger de côté, hors du passage"
+    ],
+    "translation": "desviar-se, sair do caminho"
+   },
+   "why": "no contexto do trem é ceder passagem, não 'éviter'; 'abrigar-se' na tradução estava errado"
+  },
+  {
+   "id": "v-caler",
+   "action": "fix",
+   "set": {
+    "options": [
+     "fixer pour empêcher de bouger",
+     "scier exactement à la longueur voulue",
+     "mesurer l'aplomb avec un fil à plomb",
+     "enduire de goudron pour protéger"
+    ],
+    "answers": [
+     "fixer pour empêcher de bouger"
+    ]
+   },
+   "why": "'envelopper de toile' se eliminava; contexto único é suficiente (o pau escora a rocha)"
+  },
+  {
+   "id": "v-froisser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "inquiéter, rendre anxieux",
+     "intimider, faire perdre contenance",
+     "blesser dans son amour-propre",
+     "lasser, ennuyer profondément"
+    ],
+    "answers": [
+     "blesser dans son amour-propre"
+    ]
+   },
+   "why": "distratores se eliminavam ('réjouir', 'rassurer' diante de 'mots durs'; 'surprendre d'avance' é contraditório); trocados por sentidos próximos que cabem na frase"
+  },
+  {
+   "id": "v-frele",
+   "action": "fix",
+   "set": {
+    "options": [
+     "souple et gracieux dans ses gestes",
+     "petit et trapu, ramassé",
+     "raide et anguleux",
+     "mince et peu résistant, fragile"
+    ],
+    "answers": [
+     "mince et peu résistant, fragile"
+    ]
+   },
+   "why": "a certa era quase o dobro dos distratores"
+  },
+  {
+   "id": "v-frayer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "ouvrir en écartant ce qui gêne",
+     "barrer, rendre impraticable",
+     "chercher à tâtons dans l'obscurité",
+     "réserver à l'usage d'un seul"
+    ],
+    "answers": [
+     "ouvrir en écartant ce qui gêne"
+    ]
+   },
+   "why": "a certa era a mais longa com folga e era a única com 'chemin' vs. 'passage' dos contextos"
+  },
+  {
+   "id": "v-s-affaisser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "se redresser brusquement",
+     "s'écrouler mollement",
+     "se jeter en avant",
+     "s'agiter convulsivement"
+    ],
+    "answers": [
+     "s'écrouler mollement"
+    ]
+   },
+   "why": "a certa tinha o dobro do tamanho dos distratores"
+  },
+  {
+   "id": "v-boueux",
+   "action": "fix",
+   "set": {
+    "options": [
+     "sec et poussiéreux",
+     "glacé et couvert de givre",
+     "pierreux et accidenté",
+     "plein de vase, détrempé"
+    ],
+    "answers": [
+     "plein de vase, détrempé"
+    ]
+   },
+   "why": "a certa era a mais longa com folga"
+  },
+  {
+   "id": "v-peloton",
+   "action": "fix",
+   "set": {
+    "options": [
+     "boule de fil enroulé sur lui-même",
+     "coussinet à épingles",
+     "étui de cuir où l'on range les ciseaux",
+     "étoffe tendue sur un métier à broder"
+    ],
+    "answers": [
+     "boule de fil enroulé sur lui-même"
+    ]
+   },
+   "why": "a certa (20) era muito mais curta que os distratores (38-50)"
+  },
+  {
+   "id": "v-ricanement",
+   "action": "fix",
+   "set": {
+    "options": [
+     "rire franc, sonore et communicatif",
+     "rire bref, moqueur et méprisant",
+     "sourire bienveillant",
+     "sanglot étouffé, presque silencieux"
+    ],
+    "answers": [
+     "rire bref, moqueur et méprisant"
+    ]
+   },
+   "why": "a certa era o dobro dos distratores e a única com 'rire'; agora um distrator próximo (rire franc), excluído por 'ricanements de colère'"
+  },
+  {
+   "id": "v-pan",
+   "action": "fix",
+   "set": {
+    "translation": "pedaço de parede, trecho de muro"
+   },
+   "why": "'pano/lanço' não é natural no Brasil"
+  },
+  {
+   "id": "v-accommoder",
+   "action": "fix",
+   "set": {
+    "translation": "preparar, cozinhar"
+   },
+   "why": "'temperar' não é o sentido (é preparar o coelho com batatas)"
+  },
+  {
+   "id": "v-se-ficher",
+   "action": "fix",
+   "set": {
+    "options": [
+     "avoir peur de, l'éviter",
+     "se plaindre sans cesse de",
+     "se moquer de, n'en faire aucun cas",
+     "dépendre tout à fait de"
+    ],
+    "answers": [
+     "se moquer de, n'en faire aucun cas"
+    ]
+   },
+   "why": "equilíbrio de comprimento: a certa ficava sempre na 2ª/última posição de tamanho"
+  },
+  {
+   "id": "v-aboutir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "partir de, en provenir",
+     "s'opposer, faire obstacle à",
+     "finir par mener à, avoir pour terme",
+     "ressembler fortement à"
+    ],
+    "answers": [
+     "finir par mener à, avoir pour terme"
+    ]
+   },
+   "why": "equilíbrio de comprimento: a certa ficava sempre na 2ª/última posição de tamanho"
+  },
+  {
+   "id": "v-carrement",
+   "action": "fix",
+   "set": {
+    "options": [
+     "avec prudence, en hésitant",
+     "à voix basse, en confidence",
+     "d'une façon franche et directe",
+     "d'un ton moqueur et léger"
+    ],
+    "answers": [
+     "d'une façon franche et directe"
+    ]
+   },
+   "why": "equilíbrio de comprimento: a certa ficava sempre na 2ª/última posição de tamanho"
+  },
+  {
+   "id": "v-pate",
+   "action": "fix",
+   "set": {
+    "options": [
+     "ruelle étroite et sans issue",
+     "bloc d'habitations entre plusieurs voies",
+     "place bordée d'arcades",
+     "terrain vague au bord du fleuve"
+    ],
+    "answers": [
+     "bloc d'habitations entre plusieurs voies"
+    ]
+   },
+   "why": "equilíbrio de comprimento: a certa ficava sempre na 2ª/última posição de tamanho"
+  },
+  {
+   "id": "v-clairiere",
+   "action": "fix",
+   "set": {
+    "options": [
+     "chemin étroit en forêt",
+     "bord extérieur d'une forêt profonde",
+     "espace sans arbres dans une forêt",
+     "colline couverte de hêtres et de chênes"
+    ],
+    "answers": [
+     "espace sans arbres dans une forêt"
+    ]
+   },
+   "why": "equilíbrio de comprimento: a certa ficava sempre na 2ª/última posição de tamanho"
+  },
+  {
+   "id": "v-rappel",
+   "action": "fix",
+   "set": {
+    "options": [
+     "souvenir d'un fait passé",
+     "signal frappé à coups répétés",
+     "cri de douleur poussé par un blessé",
+     "ordre de retraite donné aux troupes"
+    ],
+    "answers": [
+     "signal frappé à coups répétés"
+    ]
+   },
+   "why": "equilíbrio de comprimento: a certa ficava sempre na 2ª/última posição de tamanho"
+  }
+ ]
+}

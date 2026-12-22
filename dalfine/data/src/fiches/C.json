@@ -1,0 +1,902 @@
+{
+ "si-present-futur": {
+  "quand": "Pour une condition possible ou probable (maintenant ou dans l'avenir), on emploie «si + présent». La conséquence se met au futur, au présent ou à l'impératif. Après ce si-là, jamais de futur.",
+  "forme": "«si + présent» → futur, présent ou impératif. Pour une action terminée avant l'autre : «si + passé composé» (jamais le futur antérieur). «Sauf si» suit la même règle.",
+  "exemples": [
+   "Si le train a du retard, je t'appellerai.",
+   "S'il pleut, on reste à la maison.",
+   "Si vous avez terminé avant midi, venez déjeuner.",
+   "Je ne sais pas s'il acceptera."
+  ],
+  "pieges": [
+   "Le portugais dit «se você vier» (futur du subjonctif) : le français n'a pas cette forme, c'est le présent : «si tu viens».",
+   "Dans une question indirecte (après se demander, savoir, ignorer), si veut dire «est-ce que» et accepte le futur : «je ne sais pas s'il viendra».",
+   "«Sauf si» + indicatif, mais «à moins que» + subjonctif."
+  ],
+  "voir": "si-imparfait-conditionnel"
+ },
+ "si-imparfait-conditionnel": {
+  "quand": "Pour une hypothèse peu probable ou contraire à la réalité présente (rêve, supposition), on emploie «si + imparfait», et la conséquence au conditionnel présent. Ici, l'imparfait n'a rien de passé. «Et si + imparfait», tout seul, sert à proposer quelque chose.",
+  "forme": "«si + imparfait» → conditionnel présent. Conditionnel = radical du futur + terminaisons de l'imparfait : je ferais, tu pourrais, il viendrait, nous serions.",
+  "exemples": [
+   "Si j'habitais plus près, je viendrais à pied.",
+   "Que dirais-tu si on déménageait ?",
+   "Et si on partait demain matin ?"
+  ],
+  "pieges": [
+   "Jamais de conditionnel après si : «si j'étais», pas «si je serais». Le portugais met le subjonctif («se eu tivesse») ; le français met l'imparfait de l'indicatif.",
+   "Ne confondez pas «-ais» (imparfait, après si) et «-rais» (conditionnel, dans la conséquence) : «si je pouvais, je viendrais»."
+  ],
+  "voir": "si-pqp-conditionnel-passe"
+ },
+ "si-pqp-conditionnel-passe": {
+  "quand": "Pour imaginer un passé qui ne s'est pas produit (regret, reproche), on emploie «si + plus-que-parfait», et la conséquence au conditionnel passé.",
+  "forme": "Plus-que-parfait = avoir ou être à l'imparfait + participe : «si j'avais su», «si elle était venue». Conditionnel passé = avoir ou être au conditionnel + participe : «j'aurais compris», «nous serions restés».",
+  "exemples": [
+   "Si nous avions réservé, nous aurions eu une table.",
+   "Si tu avais écouté, tu aurais compris.",
+   "Elle serait restée si on le lui avait demandé."
+  ],
+  "pieges": [
+   "«Si j'aurais su» est une faute très répandue (même chez les Français) : après si, «avais», jamais «aurais».",
+   "À l'écrit, distinguez «j'aurai» (futur antérieur) et «j'aurais» (conditionnel) : après une condition au plus-que-parfait, c'est toujours «-rais».",
+   "Avec être, le participe s'accorde avec le sujet : «elles seraient arrivées»."
+  ],
+  "voir": "si-pqp-auxiliaire-etre"
+ },
+ "si-pqp-auxiliaire-etre": {
+  "quand": "Au plus-que-parfait après si, les verbes qui prennent être au passé composé gardent être : verbes de mouvement ou de changement d'état (aller, partir, tomber, naître, rester…) et tous les verbes pronominaux (se lever, se tromper…).",
+  "forme": "«si + étais, était, étions… + participe accordé avec le sujet» : «si elle était partie», «si nous étions restés». Le pronom réfléchi se place devant être : «si tu t'étais trompé».",
+  "exemples": [
+   "Si elle était née dix ans plus tôt, elle aurait connu la guerre.",
+   "Si vous vous étiez dépêchés, vous seriez arrivés à temps.",
+   "S'il n'était pas monté dans ce bus, il ne l'aurait jamais rencontrée."
+  ],
+  "pieges": [
+   "Le portugais dit «se eu tivesse caído», avec «ter» : en français, c'est «si j'étais tombé(e)», avec être.",
+   "N'oubliez pas l'accord : «si elle s'était levée», «si nous étions partis»."
+  ],
+  "voir": "si-pqp-conditionnel-passe"
+ },
+ "si-hypothese-mixte": {
+  "quand": "La condition et la conséquence ne se situent pas toujours au même moment. Un fait passé peut avoir une conséquence aujourd'hui ; un trait permanent peut expliquer ce qui s'est déjà passé. Ce sont les indices de temps (aujourd'hui, maintenant, hier, depuis longtemps) qui décident.",
+  "forme": "Passé → présent : «si + plus-que-parfait», conséquence au conditionnel présent. Permanent → passé : «si + imparfait», conséquence au conditionnel passé.",
+  "exemples": [
+   "Si tu avais dormi, tu serais moins fatigué maintenant.",
+   "S'il était plus attentif, il n'aurait pas fait cette erreur hier.",
+   "Si nous avions acheté cet appartement, nous vivrions au centre aujourd'hui."
+  ],
+  "pieges": [
+   "Ne collez pas automatiquement plus-que-parfait + conditionnel passé : regardez quand se situe chaque partie de la phrase.",
+   "Même dans l'hypothèse mixte, jamais de conditionnel après si."
+  ],
+  "voir": "si-imparfait-conditionnel"
+ },
+ "si-meme-si": {
+  "quand": "«Même si» ajoute une idée de concession à la condition (= «mesmo que», «ainda que») : la conséquence a lieu (ou non) malgré la condition. Il suit exactement les temps de si.",
+  "forme": "«même si + présent» → futur ou présent ; «même si + imparfait» → conditionnel présent ; «même si + plus-que-parfait» → conditionnel passé. Jamais de futur, de conditionnel ni de subjonctif après «même si».",
+  "exemples": [
+   "Même si tu pars maintenant, tu n'arriveras pas avant minuit.",
+   "Même s'il me le demandait gentiment, je refuserais.",
+   "Même si elle avait su, elle n'aurait rien dit."
+  ],
+  "pieges": [
+   "Le portugais «mesmo que ele seja» pousse au subjonctif : en français, «même s'il est» (indicatif). C'est «bien que» qui prend le subjonctif.",
+   "Pas de «même s'il serait» : «même s'il était»."
+  ],
+  "voir": "connecteurs-meme-si"
+ },
+ "si-au-cas-ou": {
+  "quand": "«Au cas où» présente une éventualité (= «caso», «para o caso de») : on se prépare à quelque chose qui pourrait arriver. «Quand bien même» veut dire «même si», en registre soutenu. «En cas de» joue le même rôle devant un nom.",
+  "forme": "«au cas où + conditionnel» : «au cas où il pleuvrait». «Quand bien même + conditionnel», avec le conditionnel aussi dans la principale. «En cas de + nom sans article» : «en cas d'urgence».",
+  "exemples": [
+   "Garde ce numéro au cas où tu aurais besoin d'aide.",
+   "Quand bien même tu aurais raison, il ne t'écouterait pas.",
+   "En cas d'absence, prévenez le secrétariat."
+  ],
+  "pieges": [
+   "Le portugais «caso» prend le subjonctif («caso chova») : «au cas où» prend le conditionnel, jamais le subjonctif.",
+   "«Au cas où» + verbe, mais «en cas de» + nom : pas de «en cas où»."
+  ],
+  "voir": "si-locutions-subjonctif"
+ },
+ "si-locutions-subjonctif": {
+  "quand": "Certaines locutions de condition demandent le subjonctif : «à condition que» (condition indispensable), «pour peu que» (il suffit que), «à supposer que» ou «en supposant que» (hypothèse qu'on admet pour raisonner). Si prend l'indicatif, mais elles, non.",
+  "forme": "Locution + subjonctif : «à condition que tu viennes», «pour peu qu'on insiste», «à supposer qu'il ait menti» (subjonctif passé pour un fait accompli). Si le sujet est le même : «à condition de + infinitif».",
+  "exemples": [
+   "On partira à huit heures, à condition que tout le monde soit prêt.",
+   "Pour peu qu'on lui pose une question, il parle pendant une heure.",
+   "À supposer qu'elle ait raté son train, elle arrivera demain.",
+   "Tu peux sortir à condition de rentrer avant minuit."
+  ],
+  "pieges": [
+   "Pas d'indicatif par analogie avec si : «pour peu qu'on puisse», pas «qu'on peut».",
+   "Dans un récit au passé, le subjonctif reste : le subjonctif présent est normal ; l'imparfait du subjonctif («qu'on allât») est littéraire."
+  ],
+  "voir": "si-au-cas-ou"
+ },
+ "negation-article-de": {
+  "quand": "Après une négation (ne… pas, plus, jamais), les articles indéfinis (un, une, des) et partitifs (du, de la, des) deviennent «de» (ou «d'») : on nie l'existence ou la quantité.",
+  "forme": "«J'ai du temps, des amis, une voiture» → «je n'ai pas de temps, pas d'amis, pas de voiture». Les articles définis (le, la, les) ne changent pas : «je n'aime pas le café».",
+  "exemples": [
+   "Il n'y a plus de lait dans le frigo.",
+   "Elle n'a jamais eu d'animal.",
+   "Ce ne sont pas des touristes, ce sont des voisins.",
+   "Je ne regarde ni la télé ni les séries."
+  ],
+  "pieges": [
+   "Avec «ce n'est pas / ce ne sont pas», l'article reste, car on identifie au lieu de nier une quantité : «ce n'est pas du sucre, c'est du sel».",
+   "Avec «ni… ni», l'indéfini et le partitif disparaissent («il n'a ni frère ni sœur»), le défini reste.",
+   "Le portugais dit «não tenho tempo» : en français, «je n'ai pas de temps»."
+  ],
+  "voir": "negation-ne-que"
+ },
+ "negation-ne-que": {
+  "quand": "«Ne… que» veut dire «seulement» (= «só», «apenas»). Ce n'est pas une vraie négation : on limite, on ne nie pas. «Ne faire que + infinitif» = ne rien faire d'autre, sans arrêt.",
+  "forme": "«ne» devant le verbe, «que» juste devant l'élément limité : «je n'ai que dix euros», «il ne parle qu'à sa sœur». L'article ne change pas : «il ne mange que des fruits».",
+  "exemples": [
+   "Elle ne lit que des romans policiers.",
+   "Je ne l'ai vu qu'une fois.",
+   "Il ne fait que dormir depuis lundi."
+  ],
+  "pieges": [
+   "Pas de «de» après «ne… que» : «que des légumes», pas «que de légumes».",
+   "Ne confondez pas avec «ne… pas que» (pas seulement) : «il n'y a pas que l'argent dans la vie»."
+  ],
+  "voir": "negation-article-de"
+ },
+ "negation-place-personne": {
+  "quand": "Aux temps composés et devant un infinitif, les mots négatifs n'ont pas tous la même place. «Pas, rien, plus, jamais» se placent avant le participe ou l'infinitif ; «personne», «nulle part» et «aucun + nom» se placent après.",
+  "forme": "«Je n'ai rien vu» mais «je n'ai vu personne». «Ne rien dire» mais «ne voir personne». «Il n'est allé nulle part». «Je n'ai lu aucun livre».",
+  "exemples": [
+   "Nous n'avons rencontré personne sur le chemin.",
+   "Elle préfère ne parler à personne aujourd'hui.",
+   "Je n'ai trouvé mes clés nulle part."
+  ],
+  "pieges": [
+   "«Je n'ai personne vu» copie l'ordre de «rien» : c'est faux. Personne vient toujours après le participe.",
+   "«Nulle part» est la négation de «quelque part» : jamais de «pas» avec lui."
+  ],
+  "voir": "negation-infinitif"
+ },
+ "negation-infinitif": {
+  "quand": "Pour nier un infinitif, les deux parties de la négation se placent ensemble devant le verbe (et devant ses pronoms) : «ne pas faire», «ne rien dire», «ne plus y aller», «ne jamais mentir».",
+  "forme": "«(de) ne pas + infinitif» : «il m'a dit de ne pas attendre», «je préfère ne rien savoir», «elle a promis de ne plus le faire». Exception : «personne» et «nulle part» se mettent après l'infinitif.",
+  "exemples": [
+   "Essaie de ne pas oublier ton passeport.",
+   "Il vaut mieux ne rien promettre.",
+   "J'ai décidé de ne plus lui répondre."
+  ],
+  "pieges": [
+   "Pas d'ordre «ne fumer pas» : devant l'infinitif, «ne pas fumer».",
+   "À l'oral, on supprime souvent le «ne» («de pas parler») ; à l'écrit et à l'examen, il est obligatoire."
+  ],
+  "voir": "negation-place-personne"
+ },
+ "negation-sujet-sans-pas": {
+  "quand": "Quand «personne», «rien» ou «aucun» est le sujet (en tête de phrase), il porte déjà le sens négatif : on ajoute seulement «ne» devant le verbe, jamais «pas».",
+  "forme": "«Personne ne + verbe» : «personne n'a répondu». «Rien ne + verbe» : «rien ne bouge». «Aucun(e) + nom + ne + verbe au singulier» : «aucune solution n'est parfaite».",
+  "exemples": [
+   "Personne n'a vu le voleur.",
+   "Rien ne l'arrête.",
+   "Aucun élève n'a posé de question."
+  ],
+  "pieges": [
+   "«Personne ne m'a pas appelé» est une double négation fautive : «personne ne m'a appelé».",
+   "«Aucun» sujet se met au singulier, même quand on pense à plusieurs : «aucun des invités n'est venu».",
+   "Ne pas oublier le «ne» à l'écrit : «rien n'a changé», pas «rien a changé»."
+  ],
+  "voir": "negation-aucun-sans-pas"
+ },
+ "negation-aucun-sans-pas": {
+  "quand": "«Aucun», «rien», «personne», «jamais», «plus» remplacent «pas» : on ne les ajoute pas à «pas». En revanche, ils peuvent se combiner entre eux, toujours sans «pas».",
+  "forme": "«Je n'ai aucun doute» (pas «pas aucun»). Combinaisons : «je n'ai rien dit à personne», «il ne dit jamais rien», «on ne voit plus personne». «Nul» = «aucun», en registre soutenu.",
+  "exemples": [
+   "Il n'a aucun souvenir de cette soirée.",
+   "Elle ne prête plus rien à personne.",
+   "Je n'ai encore rien décidé."
+  ],
+  "pieges": [
+   "Le portugais dit «não tenho nenhuma ideia», «não vi ninguém» : en français, «ne… aucun», «ne… personne», sans «pas».",
+   "«Aucun» est en général au singulier : «aucune raison», «sans aucun doute»."
+  ],
+  "voir": "negation-sujet-sans-pas"
+ },
+ "negation-ni": {
+  "quand": "«Ni» sert à nier deux éléments (ou plus) à la fois (= «nem… nem»). Il remplace «pas» : on dit «ne… ni… ni», sans «pas».",
+  "forme": "Deux noms : «je n'ai ni faim ni soif». Deux verbes : «il ne mange ni ne dort». Deux sujets : «ni Paul ni Léa ne sont venus» (pluriel en général). Après «sans» : «sans sucre ni lait», «sans parler ni bouger».",
+  "exemples": [
+   "Elle ne boit ni café ni thé.",
+   "Ni mon frère ni ma sœur ne savent nager.",
+   "Il est parti sans dire un mot ni se retourner."
+  ],
+  "pieges": [
+   "Pas de «pas» avec ni : «je n'ai ni temps ni argent», jamais «je n'ai pas ni…».",
+   "Avec ni, l'indéfini et le partitif disparaissent («ni pain ni vin») ; l'article défini reste («ni le thé ni le café»)."
+  ],
+  "voir": "negation-sans"
+ },
+ "negation-sans": {
+  "quand": "«Sans» est déjà négatif (= «sem»). Devant un infinitif, il suffit : pas besoin de «ne» ni de «pas».",
+  "forme": "«sans + infinitif» : «partir sans payer». Avec rien, personne, aucun, jamais : «sans rien dire», «sans voir personne», «sans jamais se plaindre», toujours sans «ne».",
+  "exemples": [
+   "Il a traversé la rue sans regarder.",
+   "Elle a écouté sans rien répondre.",
+   "Ils ont vécu là dix ans sans jamais parler aux voisins."
+  ],
+  "pieges": [
+   "«Sans ne rien dire» est fautif : «sans rien dire».",
+   "«Sans pas dire» aussi : «sans dire».",
+   "Pour ajouter un deuxième élément après sans, on utilise ni : «sans boire ni manger»."
+  ],
+  "voir": "negation-ni"
+ },
+ "negation-sens": {
+  "quand": "Chaque mot de la négation a son sens. «Ne… plus» : ça a cessé (= «não… mais»). «Ne… jamais» : à aucun moment. «Ne… guère» : pas beaucoup, à peine. «Ne… point» : = ne… pas, littéraire ou vieilli. «Ne… nullement» ou «aucunement» : pas du tout, soutenu.",
+  "forme": "",
+  "exemples": [
+   "Elle ne fume plus depuis cinq ans.",
+   "Il n'a guère d'amis dans cette ville.",
+   "Je ne suis nullement surpris.",
+   "Il ne le reverra point."
+  ],
+  "pieges": [
+   "«Guère» n'est pas une négation totale : «je n'ai guère mangé» = j'ai mangé un peu, pas beaucoup.",
+   "«Point» n'ajoute ni quantité ni temps : c'est simplement un «pas» littéraire.",
+   "«Ne… plus» marque la fin d'une action ; ne le confondez pas avec «plus» de comparaison."
+  ],
+  "voir": "negation-aucun-sans-pas"
+ },
+ "negation-si-non-plus": {
+  "quand": "Pour contredire une question ou une phrase négative, on répond «si», et non «oui». Pour reprendre une négation (= «também não»), on dit «non plus» ; «aussi» ne reprend qu'une phrase affirmative.",
+  "forme": "«Tu ne viens pas ? — Si, j'arrive.» «Je ne fume pas. — Moi non plus.» «J'adore ce film. — Moi aussi.»",
+  "exemples": [
+   "Vous n'avez pas faim ? — Si, un peu.",
+   "Elle n'a pas aimé le livre, et son mari non plus.",
+   "Je n'y suis jamais allé. — Moi non plus."
+  ],
+  "pieges": [
+   "«Também não» se dit «non plus», jamais «aussi pas» ni «aussi non».",
+   "Répondre «oui» à une question négative pour la contredire sonne faux : «Tu ne l'as pas vu ? — Si, hier.»"
+  ]
+ },
+ "relatifs-dont-verbe": {
+  "quand": "«Dont» remplace un complément introduit par «de». On l'emploie quand le verbe ou l'expression de la relative se construit avec «de» : parler de, avoir besoin de, se souvenir de, se servir de, avoir peur de, être fier de, se lasser de…",
+  "forme": "«On parle de ce film» → «le film dont on parle». «J'ai besoin de cet outil» → «l'outil dont j'ai besoin». Pour une chose, «duquel / de laquelle» est possible, mais plus lourd.",
+  "exemples": [
+   "C'est la chanson dont je me souviens le mieux.",
+   "Voici le stylo dont je me sers pour signer.",
+   "C'est une victoire dont il est très fier."
+  ],
+  "pieges": [
+   "Le portugais dit «o livro de que preciso», et à l'oral «o livro que eu preciso» : en français, «dont» est obligatoire : «le livre dont j'ai besoin».",
+   "Pas de «de lequel» : de + lequel donne «duquel», et avec un verbe en de on préfère «dont»."
+  ],
+  "voir": "relatifs-dont-complement-nom"
+ },
+ "relatifs-dont-complement-nom": {
+  "quand": "«Dont» remplace aussi «de + nom» quand ce nom complète un autre nom (possession, relation) : c'est l'équivalent de «cujo». Il sert aussi à désigner une partie d'un ensemble : «trois frères, dont deux…».",
+  "forme": "«L'auteur de ce roman est belge» → «un roman dont l'auteur est belge». L'article reste devant le nom : «dont le père», jamais «dont son père». Partie : «dont deux», «dont la plupart», «dont un ami».",
+  "exemples": [
+   "C'est un pays dont la capitale est au bord de la mer.",
+   "J'ai un voisin dont le chien aboie toute la nuit.",
+   "Vingt personnes sont venues, dont trois enfants."
+  ],
+  "pieges": [
+   "«Cujo» se traduit par «dont + article» : «a mulher cujo filho» → «la femme dont le fils», pas «dont son fils» ni «que son fils».",
+   "Si le nom complété suit une préposition («au bord de», «avec le fils de»), «dont» est impossible : il faut «duquel» ou «de qui»."
+  ],
+  "voir": "relatifs-duquel-de-qui"
+ },
+ "relatifs-duquel-de-qui": {
+  "quand": "«Dont» est impossible quand le nom qu'il complète suit lui-même une préposition (au milieu de, à côté de, avec les parents de…). On emploie alors «duquel, de laquelle, desquels, desquelles» (choses ou personnes) ou «de qui» (personnes seulement).",
+  "forme": "«Il y a une fontaine au milieu de cette place» → «la place au milieu de laquelle il y a une fontaine». «Je suis partie avec les parents de cette amie» → «l'amie avec les parents de qui (de laquelle) je suis partie». Duquel s'accorde avec le mot repris.",
+  "exemples": [
+   "C'est la maison à côté de laquelle on a garé la voiture.",
+   "Les arbres à l'ombre desquels nous déjeunions ont été coupés.",
+   "C'est un collègue sur les conseils de qui j'ai changé de poste."
+  ],
+  "pieges": [
+   "Test : dans la phrase de départ, une préposition précède-t-elle le nom suivi de «de» («au milieu de la place») ? Si oui, pas de «dont».",
+   "«De qui» seulement pour les personnes ; pour une chose, «duquel» ou «de laquelle»."
+  ],
+  "voir": "relatifs-dont-complement-nom"
+ },
+ "relatifs-ou": {
+  "quand": "«Où» reprend un lieu (= «onde»), mais aussi un moment (= «em que») : après «le jour, l'année, le moment, l'époque, l'hiver…», le français dit «où», jamais «quand».",
+  "forme": "Lieu : «la ville où je suis née» (ou «dans laquelle»). Temps : «le jour où», «l'année où», «au moment où». Autres possibilités pour le temps : «pendant lequel», «au cours duquel», «lors duquel».",
+  "exemples": [
+   "C'est le café où nous nous sommes rencontrés.",
+   "L'été où il a fait si chaud, nous étions en Grèce.",
+   "Je pense à l'époque où tout était plus simple."
+  ],
+  "pieges": [
+   "Le portugais dit «o dia em que», et parfois «o dia quando» : en français, seulement «le jour où». «Quand» n'est pas un pronom relatif.",
+   "Ne confondez pas «où» (accent : lieu, temps) et «ou» (sans accent : «ou bien»)."
+  ],
+  "voir": "relatifs-preposition-lequel"
+ },
+ "relatifs-preposition-lequel": {
+  "quand": "Après une préposition (sur, pour, avec, dans, autour de, parmi…), le relatif dépend de ce qu'il reprend : pour une chose, «lequel» accordé ; pour une personne, «qui» (ou «lequel»).",
+  "forme": "Chose : «la chaise sur laquelle», «le stylo avec lequel», «les raisons pour lesquelles», «les pays parmi lesquels». Personne : «l'ami sur qui je compte» (ou «sur lequel»). Avec à et de, il y a contraction : auquel, duquel.",
+  "exemples": [
+   "Le carnet dans lequel j'écris est presque plein.",
+   "C'est la collègue avec qui je déjeune.",
+   "Les conditions dans lesquelles ils travaillent sont difficiles."
+  ],
+  "pieges": [
+   "Après une préposition, «qui» ne renvoie qu'à des personnes : «la table autour de laquelle», jamais «autour de qui».",
+   "Accordez avec le mot repris (genre et nombre) : «les raisons pour lesquelles», «le motif pour lequel».",
+   "Quand un nom est repris, pas de «quoi» : «la chaise sur laquelle», pas «sur quoi»."
+  ],
+  "voir": "relatifs-auquel"
+ },
+ "relatifs-auquel": {
+  "quand": "Quand le verbe se construit avec «à» (penser à, s'attendre à, participer à, renoncer à, faire attention à, s'inscrire à), «à + lequel» se contracte. On l'emploie pour une chose ; pour une personne, on dit plutôt «à qui».",
+  "forme": "«à + lequel» = «auquel» ; «à + laquelle» reste «à laquelle» ; «à + lesquels» = «auxquels» ; «à + lesquelles» = «auxquelles». Accord avec le mot repris.",
+  "exemples": [
+   "Le spectacle auquel nous avons assisté était superbe.",
+   "C'est une question à laquelle je n'ai pas de réponse.",
+   "Les règles auxquelles il faut obéir sont affichées.",
+   "L'ami à qui j'ai écrit ne m'a pas répondu."
+  ],
+  "pieges": [
+   "«À qui» seulement pour les personnes : pour une chose, «auquel», «à laquelle».",
+   "Ne mettez pas «dont» avec un verbe en à : «le projet auquel je pense», pas «dont je pense».",
+   "Pas de contraction au féminin singulier : «à laquelle»."
+  ],
+  "voir": "relatifs-ce-a-quoi"
+ },
+ "relatifs-ce-qui-ce-que": {
+  "quand": "Quand le relatif ne reprend aucun nom (on veut dire «la chose qui / la chose que», = «o que»), on ajoute «ce» : «ce qui» s'il est le sujet du verbe qui suit, «ce que» s'il en est le complément d'objet direct.",
+  "forme": "Sujet : «ce qui m'inquiète», «ce qui se passe». Complément : «ce que tu dis», «ce qu'il veut». Test : si le verbe qui suit a déjà un sujet (je, tu, on, un nom…), c'est «ce que» ; sinon, c'est «ce qui».",
+  "exemples": [
+   "Ce qui me plaît ici, c'est le calme.",
+   "Fais ce que tu veux.",
+   "Je ne sais pas ce qui s'est passé."
+  ],
+  "pieges": [
+   "Le portugais «o que» a deux équivalents : «ce qui» ou «ce que», selon la fonction.",
+   "Pas de «que» seul sans nom repris : «je ne comprends pas ce que tu dis», pas «que tu dis»."
+  ],
+  "voir": "relatifs-ce-dont"
+ },
+ "relatifs-ce-dont": {
+  "quand": "«Ce dont» = «la chose de laquelle». On l'emploie quand le relatif ne reprend aucun nom et que le verbe se construit avec «de» : avoir besoin de, se souvenir de, parler de, avoir envie de, rêver de.",
+  "forme": "«J'ai besoin de calme» → «ce dont j'ai besoin, c'est de calme». «Dis-moi ce dont tu as envie.» Dans la mise en relief, on peut reprendre «de» après «c'est» (le plus soigné) ou mettre un simple article.",
+  "exemples": [
+   "Ce dont elle rêve, c'est d'un long voyage.",
+   "Je ne sais pas ce dont il parle.",
+   "Raconte-moi ce dont tu te souviens."
+  ],
+  "pieges": [
+   "Pas de «ce que» avec un verbe en de : «ce dont j'ai besoin», pas «ce que j'ai besoin» (calque de «o que eu preciso»).",
+   "Vérifiez la préposition du verbe : de → «ce dont» ; à → «ce à quoi»."
+  ],
+  "voir": "relatifs-ce-a-quoi"
+ },
+ "relatifs-ce-a-quoi": {
+  "quand": "Quand le relatif ne reprend aucun nom et suit une préposition, on emploie «quoi» : «ce à quoi» pour un verbe en à (penser à, s'attendre à, s'intéresser à, faire allusion à, aspirer à). Même principe avec d'autres prépositions : «ce sur quoi», «ce contre quoi».",
+  "forme": "«Je pense à cela» → «ce à quoi je pense». «Il s'oppose à cela» → «ce à quoi il s'oppose». «Ce sur quoi nous sommes d'accord».",
+  "exemples": [
+   "Ce à quoi je tiens le plus, c'est ma liberté.",
+   "Ce n'est pas ce à quoi je m'attendais.",
+   "Voilà ce sur quoi il faut travailler."
+  ],
+  "pieges": [
+   "«Ce que j'ai renoncé» est faux : renoncer à → «ce à quoi j'ai renoncé».",
+   "Avec un nom repris, pas de «quoi» : «le projet auquel je pense», mais «ce à quoi je pense»."
+  ],
+  "voir": "relatifs-auquel"
+ },
+ "passe-simple-venir-tenir": {
+  "quand": "Venir, tenir et leurs dérivés (devenir, revenir, se souvenir, obtenir, retenir, appartenir…) ont un passé simple à part, en «-in-». Comme tout passé simple, il appartient au récit écrit ; à l'oral, on dirait «il est venu», «il a tenu».",
+  "forme": "venir : je vins, tu vins, «il vint», nous vînmes, vous vîntes, «ils vinrent». tenir : «il tint, ils tinrent». Même modèle : il devint, il se souvint, il obtint, ils revinrent.",
+  "exemples": [
+   "Le médecin vint aussitôt.",
+   "Elle se souvint soudain de son nom.",
+   "Ils obtinrent enfin l'autorisation.",
+   "Il devint célèbre du jour au lendemain."
+  ],
+  "pieges": [
+   "Pas de forme en -a : «il vena» n'existe pas.",
+   "Ne confondez pas «il tint» (tenir) avec teindre («il teignit») ou tendre («il tendit»).",
+   "«Il vint», sans accent, est le passé simple ; «qu'il vînt», avec accent, est le subjonctif imparfait."
+  ],
+  "voir": "passe-simple-ou-subjonctif-imparfait"
+ },
+ "passe-simple-en-u": {
+  "quand": "Beaucoup de verbes irréguliers ont un passé simple en «-u», souvent proche du participe passé (lu → il lut, reçu → il reçut). Il faut surtout savoir le reconnaître.",
+  "forme": "Terminaisons «-us, -us, -ut, -ûmes, -ûtes, -urent». être → il fut ; avoir → il eut ; pouvoir → il put ; vouloir → il voulut ; savoir → il sut ; croire → il crut ; recevoir → il reçut ; vivre → «il vécut» ; mourir → «il mourut» ; valoir → «il valut».",
+  "exemples": [
+   "Elle lut la lettre deux fois.",
+   "Ils vécurent heureux et eurent beaucoup d'enfants.",
+   "Il ne put retenir ses larmes.",
+   "Nous sûmes la vérité trop tard."
+  ],
+  "pieges": [
+   "«Il vit» = voir au passé simple (ou vivre au présent) ; vivre fait «il vécut».",
+   "Mourir ne suit pas son participe (mort) : «il mourut».",
+   "Recevoir garde la cédille : «il reçut, nous reçûmes»."
+  ],
+  "voir": "passe-simple-en-i"
+ },
+ "passe-simple-en-i": {
+  "quand": "Les verbes comme finir et beaucoup d'irréguliers ont un passé simple en «-i». Certains changent de radical : à mémoriser.",
+  "forme": "Terminaisons «-is, -is, -it, -îmes, -îtes, -irent». finir → il finit ; partir → il partit. Radical changé : faire → «il fit, ils firent» ; prendre → «il prit, ils prirent» ; mettre → il mit ; dire → il dit ; voir → il vit ; écrire → il écrivit ; naître → «il naquit».",
+  "exemples": [
+   "Elle prit son manteau et sortit.",
+   "Ils firent le tour du lac à pied.",
+   "Son fils naquit un matin de printemps.",
+   "Il mit ses lunettes et écrivit quelques lignes."
+  ],
+  "pieges": [
+   "Prendre (apprendre, comprendre) : «ils prirent», jamais «ils prenèrent».",
+   "Naître : «elle naquit», pas «elle naissa».",
+   "«Il fit» vient de faire ; finir fait «il finit» et fuir «il fuit»."
+  ],
+  "voir": "passe-simple-en-u"
+ },
+ "passe-simple-accent-nous-vous": {
+  "quand": "Aux personnes «nous» et «vous», le passé simple prend toujours un accent circonflexe sur la voyelle de la terminaison. Ces formes sont rares (récit à la 1re personne, style très soutenu), mais l'accent est obligatoire.",
+  "forme": "«-âmes, -âtes» : nous parlâmes, vous parlâtes. «-îmes, -îtes» : nous finîmes, vous prîtes. «-ûmes, -ûtes» : nous fûmes, vous eûtes. «-înmes, -întes» : nous vînmes, vous tîntes.",
+  "exemples": [
+   "Nous arrivâmes à Lyon avant la nuit.",
+   "Vous fûtes les premiers à le savoir.",
+   "Nous prîmes le dernier bateau."
+  ],
+  "pieges": [
+   "L'accent distingue le passé simple du présent : «vous dîtes» (passé simple) / «vous dites» (présent).",
+   "Aux autres personnes, pas d'accent : «il fit», «ils firent», «il fut». Seule exception : croître, accentué partout («il crût», «ils crûrent») pour ne pas être confondu avec croire."
+  ],
+  "voir": "passe-simple-ou-subjonctif-imparfait"
+ },
+ "passe-simple-crut-crut": {
+  "quand": "Trois formes se ressemblent : «il crut» (croire, passé simple), «il crût» (croître = grandir, augmenter, passé simple) et «qu'il crût» (croire au subjonctif imparfait, après bien que, il fallait que…). L'accent, le sens et le «que» permettent de les distinguer.",
+  "forme": "croire : il crut, ils crurent (sans accent) ; subjonctif imparfait : qu'il crût. croître : il crût, ils crûrent (accent partout, pour le distinguer de croire).",
+  "exemples": [
+   "Elle crut entendre un bruit.",
+   "La population crût rapidement au XIXe siècle.",
+   "Il fallait qu'on le crût sur parole."
+  ],
+  "pieges": [
+   "Sans accent, c'est toujours croire au passé simple.",
+   "Avec accent, regardez le sens (augmenter → croître) et ce qui précède (bien que, il fallait que → subjonctif de croire)."
+  ],
+  "voir": "passe-simple-ou-subjonctif-imparfait"
+ },
+ "passe-simple-ou-subjonctif-imparfait": {
+  "quand": "En langue littéraire, après un verbe au passé, le subjonctif imparfait remplace souvent le subjonctif présent (bien que, il fallait que, craindre que, attendre que…). À la 3e personne du singulier, seul l'accent circonflexe le distingue du passé simple.",
+  "forme": "Passé simple / subjonctif imparfait : il eut / qu'il eût ; il fut / qu'il fût ; il vint / qu'il vînt ; il fit / qu'il fît ; il parla / qu'il parlât. Aux autres personnes, on ajoute «-ss-» : que je fusse, qu'ils eussent. «Eût + participe» = subjonctif plus-que-parfait.",
+  "exemples": [
+   "Il eut peur et recula.",
+   "Bien qu'il fût malade, il vint travailler.",
+   "Je doutais qu'il eût compris."
+  ],
+  "pieges": [
+   "Après «dès que, quand, après que», c'est l'indicatif : «dès qu'il eut fini», sans accent.",
+   "Au pluriel, aucune confusion : «ils furent» / «qu'ils fussent».",
+   "Jamais obligatoire : «il fallait qu'il vienne» est correct."
+  ],
+  "voir": "passe-simple-crut-crut"
+ },
+ "passe-simple-transposer": {
+  "quand": "Temps du récit écrit (romans, contes, histoire) : il raconte les actions qui se suivent ; l'imparfait garde le décor. À l'oral, on dit le passé composé («il reçut» = «il a reçu»).",
+  "forme": "Verbes en -er (et aller) : «il -a, ils -èrent» → il entra, ils entrèrent, il alla. Finir, partir, dire, rendre… : «-it, -irent». Série en -u : il fut, il eut, il put. À part : il vint, il tint.",
+  "exemples": [
+   "Elle ferma la fenêtre, éteignit la lampe et s'endormit.",
+   "Le roi abdiqua en 1830 ; son cousin monta sur le trône.",
+   "Ils arrivèrent à la gare au moment où le train partait."
+  ],
+  "pieges": [
+   "Ouvrir, offrir, couvrir se conjuguent au présent comme des verbes en -er (il ouvre), mais font «-it» au passé simple : «il offrit», pas «il offra».",
+   "«Il finit», «il dit» : même forme au présent et au passé simple.",
+   "Vers le passé composé, «rien» va avant le participe : «il ne vit rien» → «il n'a rien vu»."
+  ],
+  "voir": "passe-simple-en-i"
+ },
+ "passe-simple-passe-anterieur": {
+  "quand": "Le passé antérieur exprime une action terminée juste avant une autre action au passé simple. On l'emploie surtout après «quand, lorsque, dès que, après que, aussitôt que» et dans «à peine eut-il fini que…». Si la principale est à l'imparfait (habitude), on met le plus-que-parfait.",
+  "forme": "Auxiliaire au passé simple + participe : «il eut fini», «ils eurent dîné» ; avec être : «elle fut partie», «ils furent arrivés». Accords du passé composé : avec être, accord avec le sujet ; avec avoir, jamais avec le sujet («quand elle eut fini»).",
+  "exemples": [
+   "Quand il eut payé, il quitta le restaurant.",
+   "Dès qu'elles furent sorties, on ferma les portes.",
+   "Aussitôt qu'il eut compris, il s'excusa."
+  ],
+  "pieges": [
+   "«Eut fini», sans accent, est un passé antérieur ; «eût fini», avec accent, est un subjonctif plus-que-parfait.",
+   "«Après que» se construit avec l'indicatif, même si l'on entend souvent le subjonctif."
+  ],
+  "voir": "passe-simple-ou-subjonctif-imparfait"
+ },
+ "passe-simple-conditionnel-passe-2e-forme": {
+  "quand": "En langue littéraire, le subjonctif plus-que-parfait («il eût été») peut remplacer le conditionnel passé («il aurait été») : c'est le «conditionnel passé 2e forme». Il faut surtout le reconnaître ; pour écrire, le conditionnel passé ordinaire convient.",
+  "forme": "«eût / fût + participe» = «aurait / serait + participe» : il eût été = il aurait été ; elle fût venue = elle serait venue. En tête de phrase avec inversion, il exprime une condition : «eût-il voulu» = «s'il avait voulu».",
+  "exemples": [
+   "J'eusse préféré une autre solution.",
+   "Elle fût partie plus tôt si elle avait pu.",
+   "Eussions-nous été prévenus, nous serions restés."
+  ],
+  "pieges": [
+   "«Il eût été» n'est pas un fait passé : c'est un irréel (= «il aurait été»), comme «on eût dit», fréquent dans les comparaisons.",
+   "«Eût-il voulu» (accent, inversion) = une condition ; «quand il eut fini» (sans accent) = un passé antérieur, un fait réel."
+  ],
+  "voir": "si-pqp-conditionnel-passe"
+ },
+ "connecteurs-cause": {
+  "quand": "Pour donner une cause, le choix dépend de la place et du sens. «Comme» : en tête de phrase, avant la conséquence. «Puisque» : cause évidente ou déjà connue de l'autre (= «já que»). «Car» : justification ajoutée après, jamais en tête. «Vu que, étant donné que» : cause présentée comme un fait.",
+  "forme": "Tous sont suivis de l'indicatif : «comme il pleuvait», «puisque tu es là», «étant donné qu'il est absent».",
+  "exemples": [
+   "Comme la route était fermée, nous avons fait un détour.",
+   "Puisque tu insistes, je viendrai.",
+   "Je rentre tôt, car je travaille demain.",
+   "Étant donné que le magasin est fermé, revenons lundi."
+  ],
+  "pieges": [
+   "«Car» ne se place jamais avant la principale : «Comme il était tard, …», pas «Car il était tard, …».",
+   "Pas de subjonctif après une cause réelle : «étant donné qu'il est», pas «qu'il soit».",
+   "«Comme» causal ne se met pas après la principale : on dit alors «parce que» ou «car»."
+  ],
+  "voir": "connecteurs-consequence"
+ },
+ "connecteurs-consequence": {
+  "quand": "Pour une conséquence réelle : «si bien que», «de sorte que» + indicatif (ou «donc», «c'est pourquoi»). Pour une conséquence liée à une intensité : «si, tellement, tant… que». «Sinon» annonce ce qui arrivera si on ne fait pas quelque chose.",
+  "forme": "«si bien que + indicatif» ; «si / tellement + adjectif ou adverbe + que» ; «tant / tellement + verbe + que» ; «tant de / tellement de + nom + que». Ordre ou conseil, puis «sinon» + futur ou présent.",
+  "exemples": [
+   "Il était si fatigué qu'il s'est endormi au cinéma.",
+   "Elle a tant travaillé qu'elle a obtenu une bourse.",
+   "Le vol a été annulé, si bien que nous avons dormi à l'aéroport.",
+   "Prends ta veste, sinon tu auras froid."
+  ],
+  "pieges": [
+   "Une conséquence constatée prend l'indicatif : «si bien que les cours sont annulés», pas «soient annulés».",
+   "«Si bien que» ne suit pas un impératif : pour avertir, on dit «sinon»."
+  ],
+  "voir": "connecteurs-but"
+ },
+ "connecteurs-but": {
+  "quand": "Le but (ce qu'on cherche à obtenir) s'exprime avec «pour que, afin que, de sorte que» + subjonctif quand le sujet change, et avec «pour / afin de + infinitif» quand le sujet est le même. «À condition que» (condition à remplir) prend aussi le subjonctif.",
+  "forme": "Deux sujets : «je parle fort pour que tu m'entendes». Même sujet : «il court afin de ne pas rater le bus». «De sorte que» : + subjonctif = but ; + indicatif = conséquence déjà réalisée («il a parlé fort, de sorte que tout le monde l'a entendu»).",
+  "exemples": [
+   "Je t'envoie le plan afin que tu ne te perdes pas.",
+   "Elle économise pour s'acheter une voiture.",
+   "Range tes affaires de sorte qu'on puisse passer.",
+   "J'accepte, à condition que tu m'aides."
+  ],
+  "pieges": [
+   "Pas d'indicatif après «pour que» : «pour que tu comprennes», pas «comprends».",
+   "Même sujet, pas de «que» : «elle s'est levée tôt pour être prête», pas «pour qu'elle soit prête»."
+  ],
+  "voir": "connecteurs-de-peur-que"
+ },
+ "connecteurs-de-peur-que": {
+  "quand": "«De peur que» et «de crainte que» expriment un but à éviter (= «com medo de que»). Ils demandent le subjonctif, souvent précédé d'un «ne» explétif, qui ne nie rien et reste facultatif (registre soutenu).",
+  "forme": "«de peur que + (ne) + subjonctif» : «de peur qu'il ne tombe». Même sujet : «de peur de + infinitif» : «il se tait de peur de dire une bêtise».",
+  "exemples": [
+   "Elle parlait bas de peur que les enfants ne se réveillent.",
+   "J'ai noté l'adresse de crainte de l'oublier.",
+   "Il a caché la lettre de peur qu'on ne la lise."
+  ],
+  "pieges": [
+   "Le «ne» explétif ne nie rien : «de peur qu'il ne pleuve» = parce qu'on craint qu'il pleuve. Pour une vraie négation : «de peur qu'il ne vienne pas».",
+   "Pas d'indicatif : «de peur qu'on le voie», pas «qu'on le voit».",
+   "Même sens, autre construction : «pour qu'il ne se perde pas» = «de peur qu'il ne se perde»."
+  ],
+  "voir": "connecteurs-but"
+ },
+ "connecteurs-bien-que": {
+  "quand": "«Bien que» et «quoique» (en un mot) expriment une concession : un fait qui aurait dû empêcher l'autre, mais ne l'empêche pas (= «embora»). Ils demandent toujours le subjonctif.",
+  "forme": "«bien que / quoique + subjonctif» : «bien qu'il pleuve», «quoiqu'elle soit riche». Action antérieure : subjonctif passé, «bien qu'elle soit partie tôt». En littérature, subjonctif imparfait : «bien qu'il fût».",
+  "exemples": [
+   "Bien qu'il soit tard, la boulangerie est encore ouverte.",
+   "Quoiqu'elle ait beaucoup voyagé, elle n'a jamais vu la mer.",
+   "Il accepte, bien qu'il n'en ait pas très envie."
+  ],
+  "pieges": [
+   "«Quoique» (= bien que) s'écrit en un mot ; «quoi que» en deux mots veut dire «quelle que soit la chose que» : «quoi que tu dises, je pars».",
+   "«Embora» et «bien que» prennent le subjonctif ; mais «même si» (= «mesmo se») prend l'indicatif."
+  ],
+  "voir": "connecteurs-meme-si"
+ },
+ "connecteurs-meme-si": {
+  "quand": "«Même si» exprime une concession ou une hypothèse qu'on écarte (= «mesmo que», «ainda que»). Comme «si», il est suivi de l'indicatif, jamais du subjonctif.",
+  "forme": "«même si + indicatif» : «même s'il fait beau», «même s'il était riche» (avec le conditionnel dans la principale). Mêmes temps qu'après si : ni futur ni conditionnel.",
+  "exemples": [
+   "Même si elle est fatiguée, elle va courir chaque matin.",
+   "Je t'aiderai même si je n'ai pas beaucoup de temps.",
+   "Même s'il avait plu, la fête aurait eu lieu."
+  ],
+  "pieges": [
+   "Le portugais «mesmo que seja» pousse au subjonctif : en français, «même s'il est».",
+   "Même sens, mode différent : «bien qu'il soit fatigué» (subjonctif) = «même s'il est fatigué» (indicatif)."
+  ],
+  "voir": "si-meme-si"
+ },
+ "connecteurs-alors-que": {
+  "quand": "«Alors que» et «tandis que» opposent deux faits, souvent simultanés (= «enquanto», «ao passo que»). Contrairement à «bien que», ils se construisent avec l'indicatif.",
+  "forme": "«alors que / tandis que + indicatif», au temps qui convient : «alors qu'il est riche», «alors que tout le monde était parti» (plus-que-parfait pour une action antérieure).",
+  "exemples": [
+   "Il porte un pull alors qu'il fait trente degrés.",
+   "Ma mère se lève tôt, tandis que mon père dort jusqu'à midi.",
+   "Elle a menti alors qu'elle savait la vérité."
+  ],
+  "pieges": [
+   "«Alors qu'il soit» est fautif : l'opposition avec «alors que» reste à l'indicatif.",
+   "«Alors que» et «tandis que» peuvent aussi vouloir dire «pendant que» ; le sens d'opposition se reconnaît au contraste entre les deux faits."
+  ],
+  "voir": "connecteurs-bien-que"
+ },
+ "connecteurs-malgre": {
+  "quand": "Pour exprimer la concession sans subordonnée : «malgré» ou «en dépit de» devant un nom ; «avoir beau» devant un infinitif, pour un effort qui ne sert à rien (= «por mais que»).",
+  "forme": "«malgré + nom» : «malgré la pluie», «malgré sa fatigue». «avoir beau + infinitif» : seul avoir se conjugue → «j'ai beau chercher», «elle avait beau insister», suivi du résultat décevant.",
+  "exemples": [
+   "Malgré le froid, ils ont dîné en terrasse.",
+   "En dépit des critiques, le film a eu du succès.",
+   "Nous avons beau répéter, il ne comprend rien.",
+   "Elle avait beau courir, elle ne le rattrapait pas."
+  ],
+  "pieges": [
+   "«Malgré» + nom, «bien que» + subjonctif : «malgré son retard» = «bien qu'il soit en retard». «Malgré que + subjonctif» est courant à l'oral mais critiqué : à l'écrit soigné, dites «bien que».",
+   "Avec «avoir beau», l'infinitif ne se conjugue pas : «il a beau essayer»."
+  ],
+  "voir": "connecteurs-bien-que"
+ },
+ "connecteurs-articulateurs": {
+  "quand": "Les articulateurs relient deux phrases et indiquent leur lien logique. Opposition à ce qu'on attendait : «pourtant, cependant, néanmoins». Comparaison de deux éléments : «en revanche» (oral : «par contre»). Correction après une négation : «au contraire». Ajout d'un argument dans le même sens : «d'ailleurs, en outre, de plus».",
+  "forme": "",
+  "exemples": [
+   "Le restaurant était cher ; pourtant, la cuisine était médiocre.",
+   "Le premier chapitre est lent ; le second, en revanche, est passionnant.",
+   "Elle n'est pas fâchée ; au contraire, elle est ravie.",
+   "Ce quartier est calme ; en outre, il est bien desservi."
+  ],
+  "pieges": [
+   "«Au contraire» suit une négation et affirme l'inverse ; «en revanche» compare deux éléments différents.",
+   "«D'ailleurs» n'oppose rien : il ajoute une raison de plus (= «aliás»).",
+   "«Par contre» est courant à l'oral ; à l'écrit soutenu, préférez «en revanche»."
+  ],
+  "voir": "connecteurs-alors-que"
+ },
+ "nominalisation-ation": {
+  "quand": "Pour transformer un verbe en nom d'action (presse, rapports, titres), beaucoup de verbes, surtout en -er, prennent le suffixe «-ation» ou «-tion». Ces noms sont toujours féminins.",
+  "forme": "augmenter → «l'augmentation» ; organiser → l'organisation ; interdire → l'interdiction ; réduire → la réduction ; réagir → la réaction. Forme irrégulière : arrêter quelqu'un → «l'arrestation».",
+  "exemples": [
+   "La création de l'entreprise date de 2010.",
+   "L'interdiction de fumer s'applique partout.",
+   "La construction du pont a pris trois ans."
+  ],
+  "pieges": [
+   "Le nom ne suit pas toujours le modèle : arrêter un suspect → «l'arrestation» ; «l'arrêt» = le fait de s'arrêter ou une décision de justice.",
+   "Ne confondez pas le nom de l'action et celui de la qualité : «la réaction» (l'acte) ≠ «la réactivité» (l'aptitude)."
+  ],
+  "voir": "nominalisation-genre-suffixe"
+ },
+ "nominalisation-ment": {
+  "quand": "Le suffixe «-ment» forme des noms d'action ou de processus à partir de verbes. Ces noms sont toujours masculins. Les verbes en -ir comme finir font souvent «-issement».",
+  "forme": "s'effondrer → «l'effondrement» ; développer → le développement ; licencier → le licenciement. Verbes comme finir : vieillir → «le vieillissement» ; investir → l'investissement ; ralentir → le ralentissement.",
+  "exemples": [
+   "Le ralentissement de l'économie inquiète les investisseurs.",
+   "Le déménagement est prévu pour samedi.",
+   "L'enrichissement de quelques-uns choque l'opinion."
+  ],
+  "pieges": [
+   "Adjectifs et participes s'accordent au masculin : «le licenciement a été annoncé», «un changement important».",
+   "Tous les verbes n'ont pas de nom en -ment : signer → la signature, échouer → l'échec."
+  ],
+  "voir": "nominalisation-ure"
+ },
+ "nominalisation-ure": {
+  "quand": "Deux autres façons de nommer une action : le suffixe «-ure» (féminin), et le participe passé employé comme nom féminin («la découverte», «l'arrivée»).",
+  "forme": "-ure : fermer → «la fermeture» ; ouvrir → l'ouverture ; signer → la signature ; rompre → la rupture. Participe féminin : découvrir → «la découverte» ; arriver → l'arrivée ; entrer → l'entrée ; sortir → la sortie ; prendre → la prise.",
+  "exemples": [
+   "L'ouverture du musée est prévue en mai.",
+   "La sortie du film a été repoussée.",
+   "La rupture du contrat coûtera cher."
+  ],
+  "pieges": [
+   "Pas de «signement» ni de «fermement» comme nom d'action : «la signature», «la fermeture».",
+   "Ces noms sont féminins : l'adjectif et le participe s'accordent («l'entrée est gratuite»)."
+  ],
+  "voir": "nominalisation-genre-suffixe"
+ },
+ "nominalisation-genre-suffixe": {
+  "quand": "En style nominal, le genre du nom commande les accords (article, adjectif, participe). Pour les noms tirés d'un verbe ou d'un adjectif, le suffixe indique presque toujours ce genre.",
+  "forme": "Féminins : «-tion, -sion, -ure, -ée, -ance, -ence, -té» et «-eur» de qualité : la réduction, l'arrivée, la croissance, la lenteur. Masculins : «-ment, -age» : le développement, le chômage. Hors de ces dérivés, il y a des exceptions (le musée, l'été, le silence). L'adjectif ou le participe s'accorde avec le nom principal, pas avec son complément.",
+  "exemples": [
+   "La fermeture des écoles a été décidée hier.",
+   "Le lancement des nouvelles fusées est reporté.",
+   "L'entrée des visiteurs est gratuite."
+  ],
+  "pieges": [
+   "Accordez avec le nom principal : «la construction des ponts est terminée» (c'est la construction qui est terminée), pas «terminés».",
+   "En portugais «a viagem, a mensagem» sont féminins ; en français «le voyage, le message» sont masculins."
+  ],
+  "voir": "nominalisation-titre"
+ },
+ "nominalisation-sans-suffixe": {
+  "quand": "Certains noms d'action se forment sans suffixe : on enlève simplement la terminaison du verbe (baisser → la baisse). Ce sont souvent les noms les plus courants de la presse, notamment économique.",
+  "forme": "baisser → «la baisse» ; hausser → la hausse ; geler (des prix) → «le gel» ; chuter → la chute ; échouer → «l'échec» ; refuser → le refus ; appeler → l'appel ; débattre → le débat.",
+  "exemples": [
+   "La hausse des taxes a provoqué des manifestations.",
+   "Le refus du ministre a été rendu public.",
+   "Le débat a duré trois heures."
+  ],
+  "pieges": [
+   "Le nom habituel empêche le dérivé «régulier» : «l'échec» (et non «l'échouement», qui se dit d'un bateau), «la baisse» (et non «le baissement»).",
+   "Attention aux mots voisins de sens différent : «le gel» des salaires ≠ «la gelée» (météo, cuisine) ; «la baisse» ≠ «la bassesse» (défaut moral)."
+  ],
+  "voir": "nominalisation-ation"
+ },
+ "nominalisation-qualite": {
+  "quand": "Pour nommer une qualité à partir d'un adjectif (lent → la lenteur), on utilise surtout trois suffixes féminins : «-eur», «-té», «-ité». Très utile pour résumer et argumenter à l'écrit.",
+  "forme": "-eur : lent → «la lenteur» ; épais → l'épaisseur ; pâle → la pâleur. -té : clair → «la clarté» ; cher → la cherté ; beau → la beauté. -ité : gratuit → «la gratuité» ; complexe → la complexité ; modique → la modicité ; rapide → la rapidité.",
+  "exemples": [
+   "La rapidité du service nous a surpris.",
+   "L'épaisseur des murs garde la maison fraîche.",
+   "La beauté du paysage fait oublier la fatigue."
+  ],
+  "pieges": [
+   "Faux amis : «la complexion» = la constitution physique, pas la complexité ; «la modestie» se dit d'une personne, «la modicité» d'une somme.",
+   "Les noms de qualité en -eur sont féminins : «la lenteur», «la grandeur» (mais «le bonheur», «le malheur»)."
+  ],
+  "voir": "nominalisation-genre-suffixe"
+ },
+ "nominalisation-titre": {
+  "quand": "Les titres de presse et les notes de synthèse transforment souvent une phrase en groupe nominal : le verbe devient un nom et la phrase perd son verbe conjugué.",
+  "forme": "Verbe → nom : démissionner → démission. Sujet → complément avec «de» : «le ministre démissionne» → «démission du ministre». Adverbe → adjectif accordé : nettement → «net (recul)», rapidement → rapide. Le passif disparaît : «un hôpital sera construit» → «construction d'un hôpital».",
+  "exemples": [
+   "Les loyers baissent légèrement. → Légère baisse des loyers.",
+   "Le président a été réélu. → Réélection du président.",
+   "Les syndicats rejettent fermement la réforme. → Ferme rejet de la réforme par les syndicats."
+  ],
+  "pieges": [
+   "Accordez l'adjectif avec le nom : «vive inquiétude», «net recul».",
+   "N'oubliez pas les contractions : «de + le» → «du», «de + les» → «des» («départ du ministre»)."
+  ],
+  "voir": "nominalisation-subordonnee"
+ },
+ "nominalisation-subordonnee": {
+  "quand": "Pour alléger une phrase, on remplace une subordonnée (que…, avant que…, parce que…) par une préposition suivie d'un nom. C'est typique du style administratif et journalistique.",
+  "forme": "avant que → «avant + nom» ; après que → «après + nom» ; dès que → «dès + nom» ; parce que → «en raison de, à cause de, du fait de + nom» ; bien que → «malgré + nom». Le sujet devient «de + nom» ou un possessif : «après qu'il a été élu» → «après son élection».",
+  "exemples": [
+   "Quand il est arrivé, tout le monde s'est levé. → À son arrivée, tout le monde s'est levé.",
+   "Parce que la grève continue, les trains sont supprimés. → En raison de la grève, les trains sont supprimés.",
+   "Bien qu'il ait plu, la course a eu lieu. → Malgré la pluie, la course a eu lieu."
+  ],
+  "pieges": [
+   "Choisissez le bon nom d'action : partir → le départ, naître → la naissance, mourir → la mort.",
+   "«Dès réception», «à réception» s'emploient sans article dans le style administratif ; avec l'article, c'est aussi correct."
+  ],
+  "voir": "nominalisation-titre"
+ },
+ "inversion-t-euphonique": {
+  "quand": "Quand on inverse le sujet (question soignée, incise, après peut-être), on évite que deux voyelles se touchent : si le verbe finit par une voyelle et que le pronom est «il, elle, on», on ajoute un «t» entre deux traits d'union.",
+  "forme": "«verbe en voyelle + -t- + il / elle / on» : a-t-il, va-t-on, parle-t-elle. Au passé simple des verbes en -er (il entra) : «entra-t-il», «demanda-t-elle».",
+  "exemples": [
+   "Que cherche-t-elle exactement ?",
+   "Y a-t-il encore des places ?",
+   "« Pourquoi ? » demanda-t-il.",
+   "Comment appelle-t-on ce plat ?"
+  ],
+  "pieges": [
+   "Ce «t» n'est pas une élision : pas d'apostrophe, «va-t-il», jamais «va-t'il» («va-t'en» est autre chose : c'est «te» élidé).",
+   "Seulement devant il, elle, on : «parlent-ils» a déjà son t."
+  ],
+  "voir": "inversion-sans-t"
+ },
+ "inversion-sans-t": {
+  "quand": "Le «t» euphonique ne sert que si le verbe finit par une voyelle. Si le verbe se termine déjà par «-t» ou «-d», ces lettres se prononcent [t] dans la liaison : on n'ajoute rien.",
+  "forme": "«vient-il», «dit-elle», «sait-on», «prend-il», «répond-elle», «sont-ils», «font-elles».",
+  "exemples": [
+   "Que fait-il ce week-end ?",
+   "Comprend-elle bien la situation ?",
+   "Où vont-ils dîner ?"
+  ],
+  "pieges": [
+   "Pas de double t : «dit-il», jamais «dit-t-il».",
+   "Le «d» final se prononce [t] devant le pronom : «prend-elle» se dit comme s'il y avait un t, mais s'écrit sans."
+  ],
+  "voir": "inversion-t-euphonique"
+ },
+ "inversion-complexe": {
+  "quand": "Avec un sujet nom, une question oui/non ne peut pas simplement mettre le nom après le verbe : le nom reste en tête et un pronom le reprend après le verbe. C'est l'«inversion complexe», typique de l'écrit soigné.",
+  "forme": "«nom + verbe-pronom» : «Votre fille travaille-t-elle ici ?». Après «que» : seulement l'inversion simple → «Que veut ton père ?». Après où, quand, comment, combien, si le verbe n'a pas de COD, les deux sont possibles → «Où travaille ton frère ?» ou «Où ton frère travaille-t-il ?». Après «pourquoi» : inversion complexe.",
+  "exemples": [
+   "Ton patron est-il au courant ?",
+   "Les invités sont-ils arrivés ?",
+   "Que dit la presse de cette affaire ?",
+   "Pourquoi ce magasin ferme-t-il si tôt ?"
+  ],
+  "pieges": [
+   "Pas de «Parle votre frère espagnol ?» : «Votre frère parle-t-il espagnol ?».",
+   "Avec «que», l'inversion complexe est impossible : «Que pense ta mère ?», pas «Que ta mère pense-t-elle ?»."
+  ],
+  "voir": "inversion-temps-composes"
+ },
+ "inversion-temps-composes": {
+  "quand": "Aux temps composés (passé composé, plus-que-parfait…), c'est l'auxiliaire qui est conjugué : c'est donc lui qui s'inverse avec le pronom. Le participe reste après.",
+  "forme": "«auxiliaire-pronom + participe» : «as-tu fini ?», «avez-vous compris ?», «est-elle partie ?», «a-t-il répondu ?» (-t- entre deux voyelles). Avec un sujet nom : «Le colis est-il arrivé ?».",
+  "exemples": [
+   "Avez-vous déjà visité Lyon ?",
+   "Où sont-ils allés en vacances ?",
+   "Pourquoi ta sœur a-t-elle démissionné ?"
+  ],
+  "pieges": [
+   "Le pronom ne se place jamais après le participe : «est-il arrivé», pas «est arrivé-il».",
+   "«Est-il» n'a pas de -t- : «est» finit déjà par t."
+  ],
+  "voir": "inversion-complexe"
+ },
+ "inversion-peut-etre": {
+  "quand": "Quand «peut-être» ou «sans doute» ouvrent la phrase, la langue soignée inverse le pronom sujet (comme après «aussi», «à peine»). Avec «peut-être», on peut aussi éviter l'inversion grâce à «que».",
+  "forme": "Trois possibilités : «Il partira peut-être.» (adverbe après le verbe) ; «Peut-être partira-t-il.» (inversion) ; «Peut-être qu'il partira.» (avec que, plus courant à l'oral). Temps composé : pronom après l'auxiliaire. Verbe pronominal : le pronom réfléchi reste devant le verbe.",
+  "exemples": [
+   "Peut-être a-t-elle raté son train.",
+   "Sans doute ignorait-il tout de l'affaire.",
+   "Peut-être qu'on se reverra un jour.",
+   "Peut-être se trompe-t-il."
+  ],
+  "pieges": [
+   "«Peut-être il partira» est fautif à l'écrit : inversion ou «que».",
+   "Le pronom réfléchi ne bouge pas : «peut-être se souvient-elle», pas «souvient-elle-se».",
+   "«Sans doute» en tête veut surtout dire «probablement», pas «sans aucun doute»."
+  ],
+  "voir": "inversion-a-peine"
+ },
+ "inversion-a-peine": {
+  "quand": "«À peine» en tête de phrase dit qu'une action a été aussitôt suivie d'une autre (comme «mal» en portugais : «mal saiu, começou a chover»). En langue soignée, il entraîne l'inversion du sujet, et la deuxième action est introduite par «que».",
+  "forme": "«À peine + auxiliaire-pronom + participe + que…» : «À peine fut-il sorti que la pluie commença» (passé antérieur ou plus-que-parfait, puis passé simple ou passé composé ; un temps simple est possible aussi : «à peine arrive-t-il qu'on l'appelle»). Sujet nom : «À peine le train était-il parti que…». Sans inversion, «à peine» suit l'auxiliaire : «Il était à peine sorti que…».",
+  "exemples": [
+   "À peine avait-elle raccroché que le téléphone sonna de nouveau.",
+   "À peine étions-nous assis que le spectacle commença.",
+   "À peine s'était-il endormi qu'un bruit le réveilla."
+  ],
+  "pieges": [
+   "N'oubliez pas «que» devant la deuxième action : «À peine était-il sorti qu'il se mit à pleuvoir».",
+   "Le pronom réfléchi reste devant l'auxiliaire : «à peine s'était-il assis»."
+  ],
+  "voir": "inversion-peut-etre"
+ },
+ "inversion-aussi-encore": {
+  "quand": "Certains mots, en tête de proposition et suivis de l'inversion, changent de sens. «Aussi» + inversion = «c'est pourquoi» (conséquence), et non «também». «Encore» + inversion = «mais il faut encore», une restriction. «Toujours est-il que» = «quoi qu'il en soit, le fait est que».",
+  "forme": "«Aussi a-t-il démissionné.» = c'est pourquoi il a démissionné. «Encore faut-il le prouver.» = mais il reste à le prouver. «Toujours est-il que» : expression figée, suivie de l'indicatif.",
+  "exemples": [
+   "Le loyer était trop élevé ; aussi avons-nous déménagé.",
+   "L'idée est bonne ; encore faudrait-il des volontaires.",
+   "Je ne sais pas pourquoi il est parti ; toujours est-il qu'il ne reviendra pas."
+  ],
+  "pieges": [
+   "En tête de phrase avec inversion, «aussi» ne veut jamais dire «também» : il annonce une conséquence.",
+   "Ici, «encore» n'a rien de temporel (ni «ainda», ni «de novo») : il pose une condition qui reste à remplir."
+  ],
+  "voir": "inversion-peut-etre"
+ },
+ "inversion-incise": {
+  "quand": "L'incise est la courte proposition qui indique qui parle, insérée dans une citation ou placée après elle : «dit-elle», «répondit le médecin». Le sujet se place toujours après le verbe, qu'il soit pronom ou nom.",
+  "forme": "Pronom : «dit-il», «a-t-elle répondu» (temps composé : pronom après l'auxiliaire), «murmura-t-elle» (-t- entre deux voyelles). Nom : inversion simple, «dit le médecin», «répondit sa mère», sans pronom de reprise.",
+  "exemples": [
+   "« Je reviens tout de suite », promit-il.",
+   "« Quelle heure est-il ? » demanda la vieille dame.",
+   "« Ce n'est rien, a-t-elle ajouté, juste un rhume. »"
+  ],
+  "pieges": [
+   "Après une citation, pas d'ordre normal : «« Venez », dit-elle», jamais «elle dit».",
+   "Avec un nom sujet, pas d'inversion complexe dans l'incise : «dit le médecin», pas «le médecin dit-il»."
+  ],
+  "voir": "inversion-t-euphonique"
+ },
+ "inversion-relative": {
+  "quand": "Dans une relative en «que», «dont» ou «où», le sujet nom peut passer après le verbe (inversion stylistique, fréquente quand le sujet est long). Le sens ne change pas, mais il faut repérer le vrai sujet pour l'accord.",
+  "forme": "«les fleurs que m'a offertes ma sœur» (= que ma sœur m'a offertes) ; «le film dont parlent les journaux» ; «le jardin où jouaient les enfants». Le verbe s'accorde avec ce sujet placé après lui ; avec avoir, le participe s'accorde avec le COD «que» placé avant.",
+  "exemples": [
+   "Les tableaux qu'expose le musée viennent d'Espagne.",
+   "C'est le quartier où habitent mes grands-parents.",
+   "Voici la chanson dont rêvaient tous les fans."
+  ],
+  "pieges": [
+   "N'accordez pas le verbe avec le mot que le relatif reprend : «les problèmes que pose la réforme» (sujet : la réforme).",
+   "Pas d'inversion si le verbe a un COD : «le jour où mon frère a vendu sa voiture», pas «où a vendu mon frère sa voiture»."
+  ],
+  "voir": "relatifs-dont-verbe"
+ }
+}

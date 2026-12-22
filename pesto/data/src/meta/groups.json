@@ -1,0 +1,109 @@
+[
+ {
+  "id": "basi-1",
+  "label": "Le basi (1)",
+  "topics": [
+   "articoli",
+   "genere-plurale",
+   "essere-avere",
+   "presente-regolari",
+   "presente-irregolari",
+   "preposizioni-semplici"
+  ]
+ },
+ {
+  "id": "basi-2",
+  "label": "Le basi (2)",
+  "topics": [
+   "possessivi",
+   "pronomi-soggetto-riflessivi",
+   "interrogativi",
+   "negazione",
+   "numeri-ore",
+   "piacere",
+   "passato-prossimo-base"
+  ]
+ },
+ {
+  "id": "preposizioni",
+  "label": "Articoli e preposizioni",
+  "topics": [
+   "preposizioni-articolate",
+   "preposizioni-uso",
+   "partitivo"
+  ]
+ },
+ {
+  "id": "pronomi",
+  "label": "I pronomi",
+  "topics": [
+   "pronomi-diretti-indiretti",
+   "pronomi-combinati",
+   "ci-ne",
+   "relativi",
+   "si-impersonale"
+  ]
+ },
+ {
+  "id": "passato",
+  "label": "I tempi del passato",
+  "topics": [
+   "ausiliare",
+   "participio-accordo",
+   "imperfetto-prossimo",
+   "trapassato",
+   "passato-remoto"
+  ]
+ },
+ {
+  "id": "modi",
+  "label": "Futuro, condizionale, congiuntivo",
+  "topics": [
+   "futuro",
+   "condizionale",
+   "congiuntivo-presente",
+   "congiuntivo-imperfetto",
+   "periodo-ipotetico",
+   "concordanza"
+  ]
+ },
+ {
+  "id": "verbo",
+  "label": "Il verbo nella frase",
+  "topics": [
+   "imperativo",
+   "stare-gerundio",
+   "verbi-pronominali",
+   "discorso-indiretto"
+  ]
+ },
+ {
+  "id": "frase",
+  "label": "Frasi, connettivi e registro",
+  "topics": [
+   "connettivi",
+   "infinito-gerundio",
+   "registro-parlato"
+  ]
+ },
+ {
+  "id": "trappole",
+  "label": "Parole e trappole",
+  "topics": [
+   "accenti-doppie",
+   "comparativi",
+   "alterati"
+  ]
+ },
+ {
+  "id": "avanzato",
+  "label": "Italiano avanzato",
+  "topics": [
+   "passivo",
+   "congiuntivo-relative",
+   "connettivi-formali",
+   "forme-implicite",
+   "frase-marcata"
+  ]
+ }
+]

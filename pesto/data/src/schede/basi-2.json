@@ -1,0 +1,384 @@
+{
+  "possessivi-accordo": {
+    "quando": "Il possessivo (mio, tuo, suo…) cambia come un aggettivo: segue il genere e il numero della cosa posseduta, non della persona che la possiede. Attenzione alle parole che in italiano hanno un genere diverso dal portoghese.",
+    "forma": "mio → il mio, la mia, i miei, le mie · tuo → il tuo, la tua, i tuoi, le tue · suo → il suo, la sua, i suoi, le sue · nostro → il nostro, la nostra, i nostri, le nostre · vostro → il vostro, la vostra, i vostri, le vostre · loro → il loro, la loro, i loro, le loro (non cambia mai)",
+    "esempi": [
+      "Grazie per i tuoi fiori!",
+      "Com'è andato il tuo viaggio?",
+      "I miei amici arrivano stasera.",
+      "Qual è il tuo colore preferito?"
+    ],
+    "trappole": [
+      "Il genere a volte è diverso dal portoghese: il fiore (a flor), il viaggio (a viagem), il colore (a cor), il ponte (a ponte).",
+      "Il plurale maschile è irregolare: i miei, i tuoi, i suoi (non «i mii», «i tui»)."
+    ],
+    "vedi": "possessivi-suo"
+  },
+  "possessivi-articolo": {
+    "quando": "In italiano il possessivo con le cose vuole quasi sempre l'articolo. In portoghese l'articolo si può togliere («meu passaporte»), in italiano no.",
+    "forma": "articolo + possessivo + nome: il mio telefono, la mia valigia, i nostri biglietti. L'articolo va con la parola che segue: il mio indirizzo (non «l'mio»).",
+    "esempi": [
+      "Non trovo il mio passaporto.",
+      "La mia valigia è ancora sul treno.",
+      "Ti mando il mio indirizzo.",
+      "Questa è la nostra camera."
+    ],
+    "trappole": [
+      "«Mia valigia» senza articolo è sbagliato: «la mia valigia».",
+      "Senza articolo vanno solo i parenti al singolare (mia madre): è l'unica eccezione da sapere adesso."
+    ],
+    "vedi": "possessivi-famiglia"
+  },
+  "possessivi-famiglia": {
+    "quando": "Con i nomi di parenti al singolare (madre, padre, fratello, sorella, marito, moglie, figlio, zio, nonno, cugino…) il possessivo va senza articolo. L'articolo torna al plurale, con «loro» e con le parole cambiate con -ino, -etto (fratellino, sorellina).",
+    "forma": "mia madre, tuo padre, suo marito, da mio fratello · ma: i miei fratelli, le mie sorelle, la loro madre, il mio fratellino",
+    "esempi": [
+      "Mia sorella vive a Milano.",
+      "Stasera ceno da mio fratello.",
+      "I miei cugini studiano a Padova.",
+      "Abitano ancora con la loro madre."
+    ],
+    "trappole": [
+      "In portoghese «a minha mãe», «na casa do meu irmão»; in italiano «mia madre», «da mio fratello» (non «dal mio»).",
+      "«Loro» vuole sempre l'articolo: la loro madre, non «loro madre».",
+      "Con «mamma» e «papà» l'uso cambia: «la mia mamma» va sempre bene, «mia mamma» si sente molto al Nord."
+    ],
+    "vedi": "possessivi-articolo"
+  },
+  "possessivi-suo": {
+    "quando": "Il «seu» brasiliano serve per molte persone; in italiano ogni persona ha il suo possessivo. «Suo» vuol dire solo «di lui», «di lei» e «del Lei» (il signore, la signora a cui parli). A un amico (tu) si dice «tuo», a più persone (voi) «vostro», per «deles/delas» «loro».",
+    "forma": "tu → il tuo · lui, lei → il suo · Lei → il Suo (spesso con la maiuscola) · voi → il vostro · loro → il loro (non cambia mai)",
+    "esempi": [
+      "Auguri, Matteo! Come festeggi il tuo compleanno?",
+      "Marco non trova la sua bicicletta.",
+      "Signor Rossi, ecco la Sua carta d'imbarco.",
+      "Marco e Giulia hanno venduto la loro macchina."
+    ],
+    "trappole": [
+      "In Brasile «seu aniversário» si dice anche a un amico; in italiano, con il «tu», «il tuo compleanno».",
+      "«O carro deles» → «la loro macchina», non «la sua».",
+      "«De vocês» → «vostro»: «Ragazzi, questa è la vostra camera»."
+    ],
+    "vedi": "possessivi-accordo"
+  },
+  "pronomi-soggetto-riflessivi-soggetto": {
+    "quando": "In italiano il verbo dice già chi fa l'azione, quindi il pronome soggetto (io, tu, lui, lei, noi, voi, loro) di solito non si dice. Si dice quando serve per contrasto o per insistere: «io prendo un caffè, tu?». Per le cose non si usa mai «lui» o «lei».",
+    "forma": "io, tu, lui, lei, Lei · noi, voi, loro",
+    "esempi": [
+      "Lavoro a Firenze.",
+      "Il museo? È chiuso il lunedì.",
+      "Ho un telefono nuovo, ma non funziona.",
+      "— Sono stanca. — Anch'io!"
+    ],
+    "trappole": [
+      "In portoghese «ele não funciona» per un oggetto; in italiano «non funziona», senza pronome.",
+      "«Anch'io», non «anche me» (come il francese «moi aussi»)."
+    ],
+    "vedi": "pronomi-soggetto-riflessivi-lei"
+  },
+  "pronomi-soggetto-riflessivi-lei": {
+    "quando": "Con una persona che non conosci bene (in negozio, in albergo, con una persona più grande) si usa il «Lei». Il verbo, i pronomi e i possessivi vanno alla 3ª persona, come per «lui/lei». È simile a «o senhor / a senhora».",
+    "forma": "Scusi (Lei) · scusa (tu) · scusate (voi) · Lei è · Lei vuole · Come si chiama? · Di dov'è? · il Suo, la Sua",
+    "esempi": [
+      "Scusi, sa a che ora parte l'autobus?",
+      "Buongiorno, come si chiama?",
+      "Signor Bianchi, vuole un caffè?",
+      "Signora, è Sua questa borsa?"
+    ],
+    "trappole": [
+      "In Brasile «desculpa» si dice a tutti; in italiano «scusi» con il Lei, «scusa» solo con il tu.",
+      "Non mescolare: «Scusi» e «signora» vogliono «abita», non «abiti».",
+      "Il «voi» (volete, vi chiamate) è per più persone, non per una persona sola."
+    ],
+    "vedi": "pronomi-soggetto-riflessivi-forme"
+  },
+  "pronomi-soggetto-riflessivi-forme": {
+    "quando": "Il verbo riflessivo (alzarsi, vestirsi, chiamarsi) ha un pronome che cambia con la persona. Il pronome va prima del verbo.",
+    "forma": "io mi alzo · tu ti alzi · lui/lei/Lei si alza · noi ci alziamo · voi vi alzate · loro si alzano",
+    "esempi": [
+      "Mi chiamo Sara.",
+      "A che ora ti alzi?",
+      "Ci vestiamo in fretta.",
+      "Vi divertite?"
+    ],
+    "trappole": [
+      "In Brasile «se» va con tutte le persone («a gente se veste», «tu se levanta»); in italiano «si» è solo per lui, lei, Lei e loro: ci vestiamo, ti alzi."
+    ],
+    "vedi": "pronomi-soggetto-riflessivi-portoghese"
+  },
+  "pronomi-soggetto-riflessivi-portoghese": {
+    "quando": "Molti verbi sono riflessivi in italiano ma non in portoghese, e qualche volta succede il contrario. Bisogna impararli uno per uno.",
+    "forma": "Riflessivi in italiano: fermarsi (parar), svegliarsi (acordar), addormentarsi (pegar no sono), fidarsi (confiar), arrabbiarsi (ficar bravo), accorgersi (perceber) · Non riflessivi: essere in ritardo / fare tardi (atrasar-se), stare zitto (calar-se)",
+    "esempi": [
+      "Quando perde la Roma, Luca si arrabbia.",
+      "Mi sveglio alle sette.",
+      "Non mi fido di lui.",
+      "Scusa, sono in ritardo."
+    ],
+    "trappole": [
+      "«Bravo» in italiano vuol dire «bom, capaz»: «ficar bravo» si dice «arrabbiarsi».",
+      "«Mi sono ritardata» non esiste: si dice «sono in ritardo» o «ho fatto tardi».",
+      "In portoghese «durmo no sofá»; in italiano, per l'inizio del sonno, «mi addormento sul divano»."
+    ],
+    "vedi": "pronomi-soggetto-riflessivi-forme"
+  },
+  "interrogativi-quale-quanto": {
+    "quando": "«Quale» chiede una scelta tra più cose; «quanto» chiede una quantità o un prezzo. Tutti e due cambiano con il nome che segue.",
+    "forma": "quale (sing.) → quali (plur.), uguale per maschile e femminile · qual è (senza apostrofo) · quanto, quanta, quanti, quante · Quanto costa? Quanti anni hai?",
+    "esempi": [
+      "Qual è il binario per Firenze?",
+      "Quali sono i tuoi musei preferiti?",
+      "Quanti colori ha la bandiera?",
+      "Quanto costano questi biglietti?"
+    ],
+    "trappole": [
+      "«Qual è» non vuole l'apostrofo (invece «com'è», «dov'è» sì).",
+      "«Quanti» segue il genere italiano: quanti colori (as cores), quanti messaggi (as mensagens)."
+    ],
+    "vedi": "interrogativi-parole"
+  },
+  "interrogativi-parole": {
+    "quando": "Le parole per fare domande: chi (persone), che cosa / cosa / che (cose, azioni), dove, quando, come, perché. Nel parlato si sente molto anche «come mai?» = perché?",
+    "forma": "Chi è? · Che cosa fai? · Dove abiti? · Quando parti? · Come stai? · Perché ridi? · Come mai sei qui?",
+    "esempi": [
+      "Chi ha chiamato?",
+      "Cosa prendi da bere?",
+      "Perché sei arrivata tardi?",
+      "Come mai non sei venuto?"
+    ],
+    "trappole": [
+      "«Chi» è «quem»; «che» è «que». Non confonderli.",
+      "«O que você faz?» → «Che cosa fai?», non «quello che fai?» («quello che» = aquilo que).",
+      "«Perché» è una parola sola, con l'accento (non «per che»), e serve per domandare e per rispondere (por que / porque)."
+    ],
+    "vedi": "interrogativi-ordine"
+  },
+  "interrogativi-ordine": {
+    "quando": "Nella domanda la preposizione va sempre all'inizio, prima della parola che domanda. Il soggetto di solito va dopo il verbo. Davanti a «è», dove e come si accorciano: dov'è, com'è.",
+    "forma": "Di dove sei? · Di chi è? · Con chi esci? · A che ora parte il treno? · Da quanto tempo abiti qui? · Dov'è il bagno?",
+    "esempi": [
+      "Di dove sei? — Sono di Recife.",
+      "A che ora apre il museo?",
+      "Da quanto tempo studi l'italiano?",
+      "Scusi, dov'è la stazione?"
+    ],
+    "trappole": [
+      "L'origine è «di dove», non «da dove» (che vuol dire «da quale posto arrivi»).",
+      "In portoghese «que horas o trem sai?» e «há quanto tempo?»; in italiano «a che ora parte il treno?» e «da quanto tempo?».",
+      "«Onde tem banheiro?» non si traduce con «avere»: «C'è un bagno?» o «Dov'è il bagno?»."
+    ],
+    "vedi": "interrogativi-parole"
+  },
+  "negazione-doppia": {
+    "quando": "«Non» va prima del verbo. Con mai, niente, nessuno, più, neanche dopo il verbo il «non» resta: è la doppia negazione, come in portoghese «não vi ninguém».",
+    "forma": "non… mai (nunca) · non… niente / nulla (nada) · non… nessuno (ninguém) · non… più (não… mais) · neanche io / nemmeno io (nem eu)",
+    "esempi": [
+      "Non ha risposto nessuno.",
+      "Non voglio niente, grazie.",
+      "Non sono mai stata a Napoli.",
+      "Luca non fuma più."
+    ],
+    "trappole": [
+      "«Nunca fui» va senza «não»; in italiano, con «mai» dopo il verbo, il «non» ci vuole: «non sono mai stata».",
+      "«Não fuma mais» = «non fuma più», senza «di» («di più» = mais quantidade).",
+      "«Nem eu» = «neanche io», non «né io» né «anche io»."
+    ],
+    "vedi": "negazione-posizione"
+  },
+  "negazione-posizione": {
+    "quando": "«Non» va prima di tutto il gruppo del verbo, quindi anche prima dei pronomi (mi, ci, lo). Se nessuno, niente o mai vengono all'inizio, prima del verbo, il «non» non c'è.",
+    "forma": "non + pronome + verbo: non lo so, non ci vediamo, non mi piace · nessuno / niente all'inizio + verbo, senza non: Nessuno è venuto.",
+    "esempi": [
+      "Non lo so.",
+      "Non ci vediamo stasera.",
+      "Nessuno è venuto alla riunione.",
+      "Nessuno mi ha detto niente."
+    ],
+    "trappole": [
+      "«Nessuno non è venuto» è sbagliato: «Nessuno è venuto» o «Non è venuto nessuno».",
+      "In portoghese «não sei»; in italiano, quando rispondi a una domanda, «non lo so»."
+    ],
+    "vedi": "negazione-doppia"
+  },
+  "negazione-mica": {
+    "quando": "«Mica» è del parlato. Con «non» rafforza la negazione (= per niente). Nelle domande vuol dire «per caso». Basta riconoscerlo quando lo senti.",
+    "forma": "non… mica = per niente · Mica male! = buono · Hai mica…? = hai per caso…?",
+    "esempi": [
+      "Non è mica caro!",
+      "Mica male, questo vino.",
+      "Hai mica visto le mie chiavi?",
+      "Non sono mica stupida!"
+    ],
+    "trappole": [
+      "Anche da solo, prima del verbo, «mica» è già negativo: «Mica è facile!» = non è facile.",
+      "«Mica male» è un complimento, non una critica."
+    ]
+  },
+  "numeri-ore-numeri": {
+    "quando": "I numeri da 20 in poi si scrivono tutti attaccati. Davanti a «uno» e «otto» la vocale finale di venti, trenta, quaranta… cade. «Cento» e «mille» vanno senza «un».",
+    "forma": "ventuno, ventotto, trentuno, trentotto · trentatré (con l'accento) · cento, duecento · mille, duemila, tremila",
+    "esempi": [
+      "Ho ventotto anni.",
+      "Il biglietto costa ventuno euro.",
+      "La camera costa cento euro.",
+      "Il volo costa duemila euro."
+    ],
+    "trappole": [
+      "Non «ventiuno», «ventiotto»: ventuno, ventotto.",
+      "1000 = mille, ma 2000 = duemila (non «due mille»)."
+    ],
+    "vedi": "numeri-ore-ore"
+  },
+  "numeri-ore-ore": {
+    "quando": "Le ore vogliono l'articolo femminile (le ore): sono le tre. L'una è singolare. Mezzogiorno e mezzanotte vanno senza articolo.",
+    "forma": "Che ore sono? / Che ora è? · Sono le tre · È l'una · È mezzogiorno · A che ora? → alle otto, all'una, a mezzogiorno · e un quarto, e mezza, meno dieci",
+    "esempi": [
+      "Sono le tre e un quarto.",
+      "Il museo apre alle nove.",
+      "Il treno parte all'una e dieci.",
+      "Ci vediamo a mezzogiorno."
+    ],
+    "trappole": [
+      "In portoghese «são três», «às oito»; in italiano «sono le tre», «alle otto».",
+      "«Alle mezzogiorno» è sbagliato: «a mezzogiorno»."
+    ],
+    "vedi": "numeri-ore-date"
+  },
+  "numeri-ore-date": {
+    "quando": "Le date vogliono l'articolo «il», e di solito tra giorno e mese non c'è «di». Il primo giorno del mese si dice «primo». Con gli anni si usa «nel». Con i giorni della settimana non si usa «in»: «il lunedì» = ogni lunedì, «lunedì» = questo lunedì.",
+    "forma": "il 5 maggio · il primo maggio · nel 2026 · il lunedì (ogni settimana) · lunedì (questa settimana) · Che giorno è oggi? — È il 22 dicembre.",
+    "esempi": [
+      "Il concerto è il 5 maggio.",
+      "Il primo maggio è festa.",
+      "Molti musei sono chiusi il lunedì.",
+      "Sono arrivata in Italia nel 2026."
+    ],
+    "trappole": [
+      "«No dia 12 de outubro» → «il 12 ottobre» (si sente anche «il 12 di ottobre», ma la forma normale è senza «di»).",
+      "«Na segunda» → «lunedì» o «il lunedì», mai «nel lunedì».",
+      "«Em 2026» → «nel 2026», con l'articolo."
+    ],
+    "vedi": "numeri-ore-ore"
+  },
+  "piacere-numero": {
+    "quando": "In italiano «piacere» funziona al contrario del portoghese «gostar»: la cosa che piace è il soggetto, e la persona è «a qualcuno». Quindi il verbo segue la cosa.",
+    "forma": "mi piace + singolare o infinito: mi piace Roma, mi piace viaggiare · mi piacciono + plurale: mi piacciono i musei · non mi piace",
+    "esempi": [
+      "Mi piace questo ristorante.",
+      "Ti piace camminare in montagna?",
+      "Mi piacciono le canzoni di Lucio Dalla.",
+      "Non mi piacciono i film dell'orrore."
+    ],
+    "trappole": [
+      "«Eu gosto dos museus» → «mi piacciono i musei», non «mi piace».",
+      "Con un verbo all'infinito è sempre «piace»: mi piace leggere."
+    ],
+    "vedi": "piacere-pronomi"
+  },
+  "piacere-pronomi": {
+    "quando": "La persona a cui piace la cosa si dice con un pronome corto (mi, ti, gli, le, ci, vi, gli) o con «a» + pronome lungo (a me, a te, a lui, a lei…) quando si vuole insistere o fare un contrasto.",
+    "forma": "mi piace = a me piace · ti = a te · gli = a lui · le = a lei · Le = a Lei · ci = a noi · vi = a voi · gli = a loro · A Marco piace…",
+    "esempi": [
+      "Non le piace la carne.",
+      "Gli piace il calcio.",
+      "A me piace tantissimo.",
+      "Vi piace l'albergo?"
+    ],
+    "trappole": [
+      "Mai «io piace»: «mi piace» o «a me piace».",
+      "«A lei» è «le», non «la» né «lei».",
+      "«A me mi piace» si sente nel parlato, ma è meglio usare uno solo dei due: «a me piace» o «mi piace»."
+    ],
+    "vedi": "piacere-numero"
+  },
+  "piacere-passato": {
+    "quando": "Al passato prossimo «piacere» vuole «essere». Il participio segue la cosa che è piaciuta, come un aggettivo.",
+    "forma": "mi è piaciuto (masch. sing.) · mi è piaciuta (femm. sing.) · mi sono piaciuti (masch. plur.) · mi sono piaciute (femm. plur.)",
+    "esempi": [
+      "Il film mi è piaciuto molto.",
+      "La mostra mi è piaciuta.",
+      "Mi sono piaciute le spiagge della Sardegna.",
+      "Ti sono piaciuti i ravioli?"
+    ],
+    "trappole": [
+      "«Gostei» non è «ho piaciuto»: è «mi è piaciuto/a».",
+      "Il participio segue la cosa, non la persona: «la mostra mi è piaciuta» anche se parla un uomo."
+    ],
+    "vedi": "passato-prossimo-base-accordo"
+  },
+  "piacere-altri": {
+    "quando": "Altri verbi funzionano come «piacere»: la cosa è il soggetto e la persona è «a qualcuno». I più comuni: servire (precisar), mancare (sentir falta), sembrare (parecer).",
+    "forma": "mi serve / mi servono · mi manca / mi mancano · mi sembra / mi sembrano",
+    "esempi": [
+      "Mi serve un caricabatterie.",
+      "Mi servono due biglietti.",
+      "Mi mancano i miei amici.",
+      "Questi pantaloni mi sembrano stretti."
+    ],
+    "trappole": [
+      "«Sinto falta dos amigos» → «mi mancano gli amici»: i soggetti sono gli amici.",
+      "«Preciso de» → «mi serve» oppure «ho bisogno di» (con «di»)."
+    ],
+    "vedi": "piacere-numero"
+  },
+  "passato-prossimo-base-avere": {
+    "quando": "Il passato prossimo racconta un fatto finito, ieri o anche molto tempo fa: nel parlato è il passato più usato (in portoghese: comi, fui). Si fa con «avere» o «essere» + participio. La maggior parte dei verbi vuole «avere».",
+    "forma": "avere + participio: -are → -ato (mangiato), -ere → -uto (venduto), -ire → -ito (dormito) · con «avere» il participio non cambia",
+    "esempi": [
+      "Ieri sera abbiamo mangiato in trattoria.",
+      "Non ho dormito bene.",
+      "L'anno scorso ho viaggiato molto.",
+      "Marta ha pagato con la carta."
+    ],
+    "trappole": [
+      "Non è il «tenho comido» del portoghese: «ho mangiato» = «comi».",
+      "Anche viaggiare, camminare, passeggiare vogliono «avere»: ho viaggiato."
+    ],
+    "vedi": "passato-prossimo-base-essere"
+  },
+  "passato-prossimo-base-essere": {
+    "quando": "Vogliono «essere» i verbi che indicano movimento verso un posto (andare, venire, arrivare, partire, tornare, uscire), di stato o di cambiamento (stare, restare, nascere, morire, diventare) e anche succedere e piacere.",
+    "forma": "essere + participio: sono andato, è restata, è nato, è successo",
+    "esempi": [
+      "Paolo è andato al mare.",
+      "Sono restata a casa.",
+      "Mio nonno è nato a Lecce.",
+      "Cos'è successo?"
+    ],
+    "trappole": [
+      "«Ho andato» non esiste: «sono andato/a».",
+      "«Cos'ha successo?» è sbagliato: «Cos'è successo?» («avere successo» = fare carriera)."
+    ],
+    "vedi": "passato-prossimo-base-accordo"
+  },
+  "passato-prossimo-base-accordo": {
+    "quando": "Con «essere» il participio cambia come un aggettivo: segue il genere e il numero del soggetto. Con «avere» resta sempre in -o.",
+    "forma": "-o (lui), -a (lei), -i (loro, maschile o misto), -e (loro, solo donne): è partito, è partita, sono partiti, sono partite",
+    "esempi": [
+      "Giulia è partita stamattina.",
+      "Le mie amiche sono tornate tardi.",
+      "Io e Chiara siamo arrivati in ritardo.",
+      "Le ragazze sono uscite alle dieci."
+    ],
+    "trappole": [
+      "In portoghese il verbo non cambia («ela partiu»); in italiano sì: è partita.",
+      "Con «avere» niente accordo: Maria ha mangiato (non «ha mangiata»)."
+    ],
+    "vedi": "passato-prossimo-base-essere"
+  },
+  "passato-prossimo-base-irregolari": {
+    "quando": "Molti verbi comuni hanno un participio irregolare: bisogna impararli a memoria. Il portoghese a volte aiuta (fatto, detto, scritto, aperto, morto), ma spesso no.",
+    "forma": "fare → fatto · dire → detto · vedere → visto · prendere → preso · mettere → messo · scrivere → scritto · leggere → letto · aprire → aperto · chiudere → chiuso · venire → venuto · essere/stare → stato · nascere → nato · morire → morto",
+    "esempi": [
+      "Ho chiuso la finestra.",
+      "Dove hai messo le chiavi?",
+      "Ho preso un taxi.",
+      "Ho letto tutto il libro."
+    ],
+    "trappole": [
+      "Non «chiudito», «mettuto», «prenduto», «leggiuto»: chiuso, messo, preso, letto.",
+      "«Stato» serve per essere e per stare: sono stato a Roma."
+    ],
+    "vedi": "passato-prossimo-base-avere"
+  }
+}

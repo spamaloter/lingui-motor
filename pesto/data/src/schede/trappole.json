@@ -1,0 +1,144 @@
+{
+ "accenti-doppie-doppie": {
+  "quando": "In italiano le consonanti doppie si pronunciano più lunghe e più forti. Non sono un dettaglio: spesso una doppia cambia completamente la parola.",
+  "forma": "Si scrivono due lettere uguali e si pronuncia la consonante un po' più a lungo: se-te (sete) / set-te (sette).",
+  "esempi": [
+   "Ho sete: prendo un'acqua frizzante.",
+   "Il treno parte alle sette.",
+   "Mio nonno abita a Bari, al nono piano.",
+   "Ho trovato un capello nel cappello."
+  ],
+  "trappole": [
+   "Il portoghese ha poche doppie (rr, ss), quindi è facile dimenticarle: macchina, accademia, pubblico, febbre.",
+   "Papa (il capo della Chiesa), papà (il padre), pappa (il cibo dei bambini): tre parole diverse.",
+   "Caro e carro esistono anche in portoghese, ma il carro italiano è tirato da animali (o è il carro di Carnevale): l'automobile è la macchina."
+  ]
+ },
+ "accenti-doppie-monosillabi": {
+  "quando": "Alcune parole di una sola sillaba si scrivono uguali ma hanno due significati. L'accento serve a distinguerle: è (verbo) / e (congiunzione).",
+  "forma": "Con accento: è (essere), dà (dare), sì (risposta), là e lì (luogo), né (né… né). Senza accento: e, da, si, la, li, ne.",
+  "esempi": [
+   "Il museo è chiuso il lunedì.",
+   "Questa finestra dà sul mare.",
+   "«Ti piace?» «Sì, moltissimo.»",
+   "Non ho né tempo né soldi."
+  ],
+  "trappole": [
+   "In italiano quasi tutti gli accenti sono gravi (è, sì, là, più): il portoghese «é» diventa è, non é.",
+   "Né ha l'accento acuto, come perché: nè è sbagliato.",
+   "Il pronome si non ha accento (si chiama Paolo); sì con l'accento è la risposta, come «sim»."
+  ],
+  "vedi": "accenti-doppie-grafia"
+ },
+ "accenti-doppie-grafia": {
+  "quando": "Nelle parole di più sillabe l'accento si scrive solo quando la vocale tonica è l'ultima: città, perché, così. Nelle parole di una sillaba si scrive su alcune parole (più, può, già, è). L'apostrofo invece indica che è caduta una parte della parola: po' = poco.",
+  "forma": "Accento grave (à, è, ì, ò, ù) quasi sempre: città, più, può, così. Accento acuto solo sulla é chiusa: perché, poiché, ventitré.",
+  "esempi": [
+   "Perché non prendiamo un taxi?",
+   "A Roma ci sono più turisti in estate.",
+   "Si può pagare con la carta?",
+   "Aspetta un po', arrivo subito."
+  ],
+  "trappole": [
+   "Po' si scrive con l'apostrofo, non con l'accento: pò è sbagliato.",
+   "Qual è non ha apostrofo, perché qual esiste anche da solo: qual è il tuo numero?",
+   "Il portoghese mette accenti anche dentro la parola (público, fácil); l'italiano no: pubblico, facile."
+  ],
+  "vedi": "accenti-doppie-monosillabi"
+ },
+ "comparativi-di-che": {
+  "quando": "Per confrontare due cose si usa più o meno, e poi di oppure che. Per dire che due cose sono uguali si usa tanto… quanto o così… come (spesso basta quanto o come).",
+  "forma": "Di davanti a un nome o a un pronome: più alto di Marco, più alto di me. Che davanti a due aggettivi, due verbi o una preposizione: più bella che pratica, più facile capire che parlare, meno turisti che in estate.",
+  "esempi": [
+   "Roma è più grande di Firenze.",
+   "Mio fratello è più alto di me.",
+   "Questa borsa è più bella che pratica.",
+   "Il treno è comodo quanto la macchina."
+  ],
+  "trappole": [
+   "In portoghese «mais alto que você»; in italiano, davanti a un nome o a un pronome, serve di: più alto di te.",
+   "Dopo di il pronome è me, te, lui, lei: più giovane di me, mai «di io».",
+   "Tanto va con quanto, così va con come: non si mettono insieme a che."
+  ]
+ },
+ "comparativi-meglio": {
+  "quando": "Buono e bene hanno comparativi speciali. Migliore e peggiore sono aggettivi e vanno con un nome; meglio e peggio sono avverbi e vanno con un verbo. Nel parlato si sente anche «questo è meglio di quello», ma dopo un nome si usa sempre migliore: una camera migliore.",
+  "forma": "buono → migliore, cattivo → peggiore; bene → meglio, male → peggio. Per l'età: grande → maggiore, piccolo → minore.",
+  "esempi": [
+   "Questo vino è migliore di quello di ieri.",
+   "Oggi mi sento meglio.",
+   "Con gli occhiali vedo meglio.",
+   "Mio fratello maggiore vive a Torino."
+  ],
+  "trappole": [
+   "In portoghese «melhor» e «pior» servono per tutti e due; in italiano bisogna scegliere: un ristorante migliore, ma qui si mangia meglio.",
+   "Più migliore e più meglio sono sbagliati: migliore e meglio contengono già il «più».",
+   "Fratello maggiore = «irmão mais velho»; si dice anche fratello più grande."
+  ],
+  "vedi": "comparativi-superlativo"
+ },
+ "comparativi-superlativo": {
+  "quando": "Il superlativo dice che una cosa è al massimo grado. Il più… di indica il primo di un gruppo (il museo più famoso di Firenze); -issimo vuol dire semplicemente molto (bellissimo).",
+  "forma": "il/la più + aggettivo + di: la città più bella d'Italia. Aggettivo senza l'ultima vocale + -issimo: bello → bellissimo, stanco → stanchissimo. Buono → ottimo o il migliore; cattivo → pessimo o il peggiore.",
+  "esempi": [
+   "Il Monte Bianco è la montagna più alta d'Italia.",
+   "Questa pizza è buonissima!",
+   "Abbiamo mangiato in un ristorante ottimo.",
+   "È stata la giornata più lunga della mia vita."
+  ],
+  "trappole": [
+   "Ottimo e pessimo vogliono già dire molto buono e molto cattivo: «molto ottimo» è sbagliato (in portoghese si sente «muito ótimo»).",
+   "Con le parole in -co e -go spesso si aggiunge h: ricco → ricchissimo, lungo → lunghissimo.",
+   "La migliore pizzeria, non «la più migliore»."
+  ],
+  "vedi": "comparativi-meglio"
+ },
+ "alterati-suffissi": {
+  "quando": "Con un suffisso si cambia il senso di un nome o di un aggettivo senza usare piccolo, grande o brutto. Nel parlato si usano tantissimo.",
+  "forma": "-ino, -etto: piccolo e carino (gattino, casetta). -one: grande (librone, febbrone). -accio: brutto o cattivo (tempaccio). -uccio: piccolo, con affetto (casuccia; caruccio = un po' caro).",
+  "esempi": [
+   "Abbiamo affittato una casetta al mare.",
+   "Ho un febbrone, resto a letto.",
+   "Che tempaccio! Prendi l'ombrello.",
+   "Il mio fratellino ha dieci anni."
+  ],
+  "trappole": [
+   "Con -one il nome femminile spesso diventa maschile: la scatola → lo scatolone, la febbre → il febbrone, la porta → il portone.",
+   "Il portoghese «-ão» non funziona sempre come -one: «um tempão» in italiano è un sacco di tempo.",
+   "Non si può mettere un suffisso a ogni parola: nel dubbio, usa piccolo, grande o brutto."
+  ],
+  "vedi": "alterati-falsi"
+ },
+ "alterati-falsi": {
+  "quando": "Alcune parole finiscono in -ino, -etto o -one ma non sono diminutivi o accrescitivi: hanno un significato tutto loro. Si chiamano falsi alterati.",
+  "forma": "",
+  "esempi": [
+   "Il mulino non è un piccolo mulo: serve a fare la farina.",
+   "Mi si è staccato un bottone della giacca.",
+   "Il tacchino è un animale; un tacco piccolo è un tacchetto.",
+   "Il cavalletto regge la macchina fotografica; il cavallino è un piccolo cavallo."
+  ],
+  "trappole": [
+   "In italiano il burro è la «manteiga», non l'asino del portoghese; e il burrone non c'entra: è un precipizio.",
+   "Il rubinetto («torneira») non è un piccolo rubino.",
+   "Il casino è una gran confusione (che casino!); il casinò, con l'accento, è il posto dove si gioca."
+  ],
+  "vedi": "alterati-suffissi"
+ },
+ "alterati-uso": {
+  "quando": "Gli alterati servono soprattutto a dare un tono: gentile, affettuoso, ironico o negativo. Nel parlato sono molto comuni, anche nelle frasi di cortesia.",
+  "forma": "Un attimino, un momentino, un pochino = un attimo, un momento, un po', ma più gentile. -accio dà un tono negativo: ragazzaccio, parolaccia.",
+  "esempi": [
+   "Aspetti un attimino, controllo la prenotazione.",
+   "Mi dai un pochino d'acqua?",
+   "Non dire parolacce davanti ai bambini!",
+   "Quel ragazzaccio ha rotto il vetro con il pallone."
+  ],
+  "trappole": [
+   "La parola volgare è la parolaccia (in portoghese «palavrão»); il parolone è una parola difficile ed elegante.",
+   "-accio è quasi sempre negativo: non serve per fare un complimento.",
+   "Poco → pochino, con h, come stanco → stanchissimo."
+  ],
+  "vedi": "alterati-suffissi"
+ }
+}

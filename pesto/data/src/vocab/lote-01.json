@@ -1,0 +1,2786 @@
+{
+ "questions": [
+  {
+   "id": "v-ma",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 19,
+   "word": "ma",
+   "pos": "cong.",
+   "contexts": [
+    {
+     "text": "Volevo venire, ma ho troppo lavoro stasera.",
+     "form": "ma"
+    }
+   ],
+   "options": [
+    "perciò",
+    "però",
+    "oppure",
+    "infatti"
+   ],
+   "answers": [
+    "però"
+   ],
+   "explanation": "Ma = però, introduce un contrasto. Non è il portoghese «mais» (che in italiano è «più»): corrisponde a «mas».",
+   "translation": "mas"
+  },
+  {
+   "id": "v-ora",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 55,
+   "word": "ora",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Ora non posso, ti richiamo dopo cena.",
+     "form": "Ora"
+    }
+   ],
+   "options": [
+    "adesso",
+    "di solito",
+    "ieri",
+    "fra un anno"
+   ],
+   "answers": [
+    "adesso"
+   ],
+   "explanation": "Ora all'inizio di frase vuol dire adesso («agora»). Come sostantivo è anche «hora»: le ore.",
+   "translation": "agora; hora"
+  },
+  {
+   "id": "v-andare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 63,
+   "word": "andare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Domani andiamo al mare con i bambini.",
+     "form": "andiamo"
+    }
+   ],
+   "options": [
+    "restare a casa",
+    "chiamare qualcuno",
+    "tornare indietro",
+    "muoversi verso un posto"
+   ],
+   "answers": [
+    "muoversi verso un posto"
+   ],
+   "explanation": "Andare = spostarsi verso un luogo. Non ha parenti in portoghese: corrisponde a «ir».",
+   "translation": "ir"
+  },
+  {
+   "id": "v-mai",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 66,
+   "word": "mai",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Non sono mai stato a Napoli, ma vorrei andarci.",
+     "form": "mai"
+    }
+   ],
+   "options": [
+    "molte volte",
+    "l'anno scorso",
+    "in nessun momento",
+    "di solito"
+   ],
+   "answers": [
+    "in nessun momento"
+   ],
+   "explanation": "Mai = in nessun momento («nunca»). Non è «mais» del portoghese, che in italiano è «più».",
+   "translation": "nunca; jamais"
+  },
+  {
+   "id": "v-anche",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 69,
+   "word": "anche",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Vengo anche io, se c'è posto in macchina.",
+     "form": "anche"
+    }
+   ],
+   "options": [
+    "soltanto",
+    "pure",
+    "ancora",
+    "mai"
+   ],
+   "answers": [
+    "pure"
+   ],
+   "explanation": "Anche = pure, in aggiunta («também»). Non ha parenti in portoghese.",
+   "translation": "também; até"
+  },
+  {
+   "id": "v-piu",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 78,
+   "word": "più",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Vorrei un po' più di tempo per decidere.",
+     "form": "più"
+    }
+   ],
+   "options": [
+    "una quantità maggiore",
+    "meno",
+    "mai",
+    "già"
+   ],
+   "answers": [
+    "una quantità maggiore"
+   ],
+   "explanation": "Più = in quantità maggiore («mais»). Il contrario è «meno».",
+   "translation": "mais"
+  },
+  {
+   "id": "v-volere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 79,
+   "word": "volere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Che cosa vuoi mangiare stasera? Io voglio la pizza.",
+     "form": "vuoi"
+    }
+   ],
+   "options": [
+    "dovere",
+    "potere",
+    "sapere",
+    "desiderare"
+   ],
+   "answers": [
+    "desiderare"
+   ],
+   "explanation": "Volere = desiderare qualcosa («querer»). Non ha parenti in portoghese.",
+   "translation": "querer"
+  },
+  {
+   "id": "v-prima",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 90,
+   "word": "prima",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Prima di partire, controlla di avere il passaporto.",
+     "form": "Prima"
+    }
+   ],
+   "options": [
+    "dopo",
+    "durante",
+    "in anticipo rispetto a",
+    "senza"
+   ],
+   "answers": [
+    "in anticipo rispetto a"
+   ],
+   "explanation": "Prima (di) = in anticipo rispetto a qualcosa («antes de»). Non ha parenti in portoghese.",
+   "translation": "antes; primeiro"
+  },
+  {
+   "id": "v-niente",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 93,
+   "word": "niente",
+   "pos": "pron.",
+   "contexts": [
+    {
+     "text": "Non ho capito niente di quello che ha detto.",
+     "form": "niente"
+    }
+   ],
+   "options": [
+    "tutto",
+    "nulla",
+    "qualcosa",
+    "molto"
+   ],
+   "answers": [
+    "nulla"
+   ],
+   "explanation": "Niente = nulla («nada»). Con il verbo si usa la doppia negazione: «non ... niente».",
+   "translation": "nada"
+  },
+  {
+   "id": "v-cosi",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 98,
+   "word": "così",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Non è difficile, vedi? Si fa così.",
+     "form": "così"
+    }
+   ],
+   "options": [
+    "in questo modo",
+    "in fretta",
+    "per sempre",
+    "di nuovo"
+   ],
+   "answers": [
+    "in questo modo"
+   ],
+   "explanation": "Così = in questo modo («assim»). Può anche voler dire «tanto»: «così bello!».",
+   "translation": "assim; tão"
+  },
+  {
+   "id": "v-davvero",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 99,
+   "word": "davvero",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Davvero? Non lo sapevo, mi sembra incredibile!",
+     "form": "Davvero"
+    }
+   ],
+   "options": [
+    "per scherzo",
+    "per fortuna",
+    "per sbaglio",
+    "sul serio"
+   ],
+   "answers": [
+    "sul serio"
+   ],
+   "explanation": "Davvero = sul serio («de verdade»). Si usa anche come domanda di sorpresa.",
+   "translation": "de verdade; sério"
+  },
+  {
+   "id": "v-ancora",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 100,
+   "word": "ancora",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Sei ancora al lavoro? Sono quasi le dieci!",
+     "form": "ancora"
+    }
+   ],
+   "options": [
+    "già finito",
+    "sempre meno",
+    "di nuovo",
+    "non più"
+   ],
+   "answers": [
+    "di nuovo"
+   ],
+   "explanation": "Ancora = tuttora, oppure di nuovo («ainda, de novo»). Non ha niente a che fare con l'«âncora» della nave, che in italiano è «àncora» (accento sulla prima).",
+   "translation": "ainda; de novo"
+  },
+  {
+   "id": "v-dove",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 108,
+   "word": "dove",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Scusi, dove si trova la stazione dei treni?",
+     "form": "dove"
+    }
+   ],
+   "options": [
+    "quando",
+    "in quale luogo",
+    "come",
+    "perché"
+   ],
+   "answers": [
+    "in quale luogo"
+   ],
+   "explanation": "Dove = in quale luogo («onde»). Non ha parenti in portoghese.",
+   "translation": "onde"
+  },
+  {
+   "id": "v-quindi",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 114,
+   "word": "quindi",
+   "pos": "cong.",
+   "contexts": [
+    {
+     "text": "Il treno è in ritardo, quindi arriverò dopo le nove.",
+     "form": "quindi"
+    }
+   ],
+   "options": [
+    "perciò",
+    "nonostante",
+    "anche se",
+    "invece"
+   ],
+   "answers": [
+    "perciò"
+   ],
+   "explanation": "Quindi = perciò, di conseguenza («então, portanto»).",
+   "translation": "então; portanto"
+  },
+  {
+   "id": "v-po",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 124,
+   "word": "po'",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Aspetta un po', arrivo subito.",
+     "form": "po'"
+    }
+   ],
+   "options": [
+    "tutta la notte",
+    "per sempre",
+    "molto tempo",
+    "una piccola quantità"
+   ],
+   "answers": [
+    "una piccola quantità"
+   ],
+   "explanation": "Po' è la forma abbreviata di «poco». «Un po'» = un poco («um pouco»).",
+   "translation": "pouco"
+  },
+  {
+   "id": "v-forse",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 128,
+   "word": "forse",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Non so se piove, forse prendo l'ombrello.",
+     "form": "forse"
+    }
+   ],
+   "options": [
+    "sicuramente",
+    "mai",
+    "può darsi",
+    "sempre"
+   ],
+   "answers": [
+    "può darsi"
+   ],
+   "explanation": "Forse = può darsi («talvez»). Non è parente di «força».",
+   "translation": "talvez"
+  },
+  {
+   "id": "v-proprio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 130,
+   "word": "proprio",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "È proprio quello che cercavo, grazie mille!",
+     "form": "proprio"
+    }
+   ],
+   "options": [
+    "per niente",
+    "esattamente",
+    "quasi",
+    "forse"
+   ],
+   "answers": [
+    "esattamente"
+   ],
+   "explanation": "Proprio, come rafforzativo, = esattamente, davvero. Molto usato nel parlato; non è il «próprio» aggettivo.",
+   "translation": "mesmo; justamente; realmente"
+  },
+  {
+   "id": "v-poi",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 134,
+   "word": "poi",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Prima mangiamo, poi andiamo a fare un giro in centro.",
+     "form": "poi"
+    }
+   ],
+   "options": [
+    "dopo",
+    "prima",
+    "mai",
+    "mentre"
+   ],
+   "answers": [
+    "dopo"
+   ],
+   "explanation": "Poi = dopo, in seguito («depois»). Non è il «pois» del portoghese.",
+   "translation": "depois; então"
+  },
+  {
+   "id": "v-vedere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 148,
+   "word": "vedere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Da qui si vede il mare, che bello!",
+     "form": "vede"
+    }
+   ],
+   "options": [
+    "sentire un rumore",
+    "toccare con la mano",
+    "sognare",
+    "scorgere con gli occhi"
+   ],
+   "answers": [
+    "scorgere con gli occhi"
+   ],
+   "explanation": "Vedere = percepire con gli occhi («ver»). Non ha un parente evidente in portoghese.",
+   "translation": "ver"
+  },
+  {
+   "id": "v-qualcuno",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 149,
+   "word": "qualcuno",
+   "pos": "pron.",
+   "contexts": [
+    {
+     "text": "C'è qualcuno alla porta, vai ad aprire?",
+     "form": "qualcuno"
+    }
+   ],
+   "options": [
+    "nessuno",
+    "tutti",
+    "una persona",
+    "il vicino"
+   ],
+   "answers": [
+    "una persona"
+   ],
+   "explanation": "Qualcuno = una persona qualsiasi («alguém»). Il contrario è «nessuno».",
+   "translation": "alguém"
+  },
+  {
+   "id": "v-lavoro",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 151,
+   "word": "lavoro",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Domani ho tanto lavoro e devo alzarmi presto.",
+     "form": "lavoro"
+    }
+   ],
+   "options": [
+    "giorno di riposo",
+    "impegno per guadagnare",
+    "viaggio di piacere",
+    "festa in famiglia"
+   ],
+   "answers": [
+    "impegno per guadagnare"
+   ],
+   "explanation": "Lavoro = attività che si fa per guadagnare («trabalho»). Non ha parenti evidenti in portoghese.",
+   "translation": "trabalho"
+  },
+  {
+   "id": "v-volta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 155,
+   "word": "volta",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Una volta al mese andiamo a trovare i nonni.",
+     "form": "volta"
+    }
+   ],
+   "options": [
+    "occasione",
+    "settimana",
+    "stagione",
+    "distanza"
+   ],
+   "answers": [
+    "occasione"
+   ],
+   "explanation": "Volta = occasione («vez»): «una volta» = uma vez, «due volte» = duas vezes. Non è il portoghese «volta» (ritorno).",
+   "translation": "vez"
+  },
+  {
+   "id": "v-dopo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 156,
+   "word": "dopo",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Ceniamo adesso o dopo il film?",
+     "form": "dopo"
+    }
+   ],
+   "options": [
+    "prima",
+    "sempre",
+    "mai",
+    "più tardi"
+   ],
+   "answers": [
+    "più tardi"
+   ],
+   "explanation": "Dopo = in un momento successivo («depois»). Il contrario è «prima».",
+   "translation": "depois"
+  },
+  {
+   "id": "v-adesso",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 157,
+   "word": "adesso",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Adesso devo proprio andare, il bus parte alle otto.",
+     "form": "Adesso"
+    }
+   ],
+   "options": [
+    "domani",
+    "l'anno scorso",
+    "ora",
+    "ogni tanto"
+   ],
+   "answers": [
+    "ora"
+   ],
+   "explanation": "Adesso = ora, in questo momento («agora»). Non somiglia a nessuna parola portoghese.",
+   "translation": "agora"
+  },
+  {
+   "id": "v-padre",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 160,
+   "word": "padre",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mio padre lavora in banca da trent'anni.",
+     "form": "padre"
+    }
+   ],
+   "options": [
+    "il fratello maggiore",
+    "il genitore maschio",
+    "il prete",
+    "lo zio"
+   ],
+   "answers": [
+    "il genitore maschio"
+   ],
+   "explanation": "In italiano «padre» è il papà. Il «padre» portoghese (sacerdote) si dice «prete».",
+   "translation": "pai"
+  },
+  {
+   "id": "v-bisogno",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 162,
+   "word": "bisogno",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ho bisogno di un caffè prima di cominciare.",
+     "form": "bisogno"
+    }
+   ],
+   "options": [
+    "necessità",
+    "voglia",
+    "paura",
+    "abitudine"
+   ],
+   "answers": [
+    "necessità"
+   ],
+   "explanation": "Avere bisogno di = aver necessità di («precisar de»).",
+   "translation": "necessidade; precisar de"
+  },
+  {
+   "id": "v-gia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 163,
+   "word": "già",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Hai già mangiato o vuoi ancora qualcosa?",
+     "form": "già"
+    }
+   ],
+   "options": [
+    "mai",
+    "più tardi",
+    "adesso",
+    "ancora"
+   ],
+   "answers": [
+    "ancora"
+   ],
+   "explanation": "Già = prima di adesso («já»). Si usa per qualcosa di già avvenuto.",
+   "translation": "já"
+  },
+  {
+   "id": "v-posto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 166,
+   "word": "posto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Scusi, questo posto è libero? Posso sedermi?",
+     "form": "posto"
+    }
+   ],
+   "options": [
+    "tavolo rotondo",
+    "uscita",
+    "luogo dove sedersi",
+    "biglietto"
+   ],
+   "answers": [
+    "luogo dove sedersi"
+   ],
+   "explanation": "Posto = luogo, spazio per sedersi o parcheggiare («lugar, vaga»). Non è il «posto» (de gasolina) portoghese.",
+   "translation": "lugar; vaga"
+  },
+  {
+   "id": "v-nessuno",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 167,
+   "word": "nessuno",
+   "pos": "pron.",
+   "contexts": [
+    {
+     "text": "Non c'è nessuno in casa, sono tutti usciti.",
+     "form": "nessuno"
+    }
+   ],
+   "options": [
+    "molte persone",
+    "non una persona",
+    "soltanto uno",
+    "qualcuno"
+   ],
+   "answers": [
+    "non una persona"
+   ],
+   "explanation": "Nessuno = non una persona («ninguém»). Con il verbo di solito si usa «non».",
+   "translation": "ninguém; nenhum"
+  },
+  {
+   "id": "v-via",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 168,
+   "word": "via",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Abito in via Garibaldi, vicino alla stazione.",
+     "form": "via"
+    }
+   ],
+   "options": [
+    "strada urbana",
+    "quartiere",
+    "palazzo",
+    "incrocio"
+   ],
+   "answers": [
+    "strada urbana"
+   ],
+   "explanation": "Via = strada di città, anche nei nomi. «Andare via» = andarsene («ir embora»).",
+   "translation": "rua; embora"
+  },
+  {
+   "id": "v-dai",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 174,
+   "word": "dai",
+   "pos": "inter.",
+   "contexts": [
+    {
+     "text": "Dai, non fare così, vieni con noi!",
+     "form": "Dai"
+    }
+   ],
+   "options": [
+    "vieni",
+    "stai zitto",
+    "non importa",
+    "su, coraggio"
+   ],
+   "answers": [
+    "su, coraggio"
+   ],
+   "explanation": "«Dai!» è un incoraggiamento («vamos!, vai!»): viene dal verbo «dare» ma ha un uso a parte.",
+   "translation": "vamos!; vai!"
+  },
+  {
+   "id": "v-sembrare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 177,
+   "word": "sembrare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Questo posto sembra tranquillo, ci fermiamo qui?",
+     "form": "sembra"
+    }
+   ],
+   "options": [
+    "diventare",
+    "sapere di",
+    "avere l'aspetto di",
+    "costare"
+   ],
+   "answers": [
+    "avere l'aspetto di"
+   ],
+   "explanation": "Sembrare = dare l'impressione di essere («parecer»). Non ha parenti in portoghese.",
+   "translation": "parecer"
+  },
+  {
+   "id": "v-giorno",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 178,
+   "word": "giorno",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Che bel giorno! Oggi c'è il sole e non fa freddo.",
+     "form": "giorno"
+    }
+   ],
+   "options": [
+    "mattina presto",
+    "ventiquattro ore",
+    "settimana",
+    "mese"
+   ],
+   "answers": [
+    "ventiquattro ore"
+   ],
+   "explanation": "Giorno = periodo di ventiquattro ore, o parte luminosa («dia»).",
+   "translation": "dia"
+  },
+  {
+   "id": "v-ogni",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 179,
+   "word": "ogni",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Ogni mattina prendo il caffè al bar sotto casa.",
+     "form": "Ogni"
+    }
+   ],
+   "options": [
+    "tutte le",
+    "qualche",
+    "nessuna",
+    "la metà delle"
+   ],
+   "answers": [
+    "tutte le"
+   ],
+   "explanation": "Ogni = tutti i, ciascuno («cada, todo»). Si usa sempre con il singolare: «ogni giorno».",
+   "translation": "cada; todo"
+  },
+  {
+   "id": "v-senza",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 181,
+   "word": "senza",
+   "pos": "prep.",
+   "contexts": [
+    {
+     "text": "Sono uscita senza ombrello e ora sono tutta bagnata.",
+     "form": "senza"
+    }
+   ],
+   "options": [
+    "con",
+    "dopo",
+    "prima di",
+    "privo di"
+   ],
+   "answers": [
+    "privo di"
+   ],
+   "explanation": "Senza = privo di («sem»). Non ha parenti in portoghese.",
+   "translation": "sem"
+  },
+  {
+   "id": "v-qualche",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 185,
+   "word": "qualche",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Ho qualche amico a Roma che può ospitarci.",
+     "form": "qualche"
+    }
+   ],
+   "options": [
+    "nessun",
+    "tutti",
+    "un po' di",
+    "molti"
+   ],
+   "answers": [
+    "un po' di"
+   ],
+   "explanation": "Qualche = alcuni («algum, alguns»). Il nome resta sempre al singolare: «qualche amico».",
+   "translation": "algum; alguns"
+  },
+  {
+   "id": "v-dispiacere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 186,
+   "word": "dispiacere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Mi dispiace molto, ma stasera non riesco a venire.",
+     "form": "dispiace"
+    }
+   ],
+   "options": [
+    "essere contento",
+    "essere dispiaciuto",
+    "non importare",
+    "avere fretta"
+   ],
+   "answers": [
+    "essere dispiaciuto"
+   ],
+   "explanation": "Mi dispiace = mi spiace («sinto muito»). Si dice per chiedere scusa o condividere un dolore.",
+   "translation": "sentir muito; lamentar"
+  },
+  {
+   "id": "v-ecco",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 188,
+   "word": "ecco",
+   "pos": "inter.",
+   "contexts": [
+    {
+     "text": "Ecco il suo biglietto, il treno è al binario tre.",
+     "form": "Ecco"
+    }
+   ],
+   "options": [
+    "pronto",
+    "ancora",
+    "anche",
+    "adesso"
+   ],
+   "answers": [
+    "pronto"
+   ],
+   "explanation": "Ecco serve per presentare qualcosa che si porge o si indica («eis, aqui está»).",
+   "translation": "eis; aqui está"
+  },
+  {
+   "id": "v-tra",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 190,
+   "word": "tra",
+   "pos": "prep.",
+   "contexts": [
+    {
+     "text": "Il treno parte tra dieci minuti, ci sbrighiamo?",
+     "form": "tra"
+    }
+   ],
+   "options": [
+    "sotto",
+    "dopo",
+    "da",
+    "fra"
+   ],
+   "answers": [
+    "fra"
+   ],
+   "explanation": "Tra = fra («entre»). Con un tempo vuol dire «daqui a»: tra dieci minuti = daqui a dez minutos.",
+   "translation": "entre; daqui a"
+  },
+  {
+   "id": "v-troppo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 195,
+   "word": "troppo",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Questo caffè è troppo caldo, non riesco a berlo.",
+     "form": "troppo"
+    }
+   ],
+   "options": [
+    "abbastanza",
+    "poco",
+    "più del giusto",
+    "un po'"
+   ],
+   "answers": [
+    "più del giusto"
+   ],
+   "explanation": "Troppo = più del necessario («demais»). Non ha parenti in portoghese.",
+   "translation": "demais; muito"
+  },
+  {
+   "id": "v-succedere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 205,
+   "word": "succedere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Che cosa è successo? C'è tanta gente in strada.",
+     "form": "successo"
+    }
+   ],
+   "options": [
+    "finire",
+    "accadere",
+    "cominciare",
+    "mancare"
+   ],
+   "answers": [
+    "accadere"
+   ],
+   "explanation": "Succedere = accadere («acontecer»). Attenzione: il sostantivo «successo» vuol dire «sucesso» (fama), ma qui è il participio.",
+   "translation": "acontecer"
+  },
+  {
+   "id": "v-aspettare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 211,
+   "word": "aspettare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Ti aspetto davanti al museo, non ci metto molto.",
+     "form": "aspetto"
+    }
+   ],
+   "options": [
+    "rimanere in attesa di",
+    "accompagnare",
+    "cercare",
+    "guardare"
+   ],
+   "answers": [
+    "rimanere in attesa di"
+   ],
+   "explanation": "Aspettare = attendere qualcuno («esperar»). Falso amico: «sperare» è «ter esperança».",
+   "translation": "esperar"
+  },
+  {
+   "id": "v-ragazzo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 221,
+   "word": "ragazzo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Quel ragazzo laggiù è il fidanzato di mia sorella.",
+     "form": "ragazzo"
+    }
+   ],
+   "options": [
+    "adulto anziano",
+    "bambino piccolo",
+    "cameriere",
+    "giovane maschio"
+   ],
+   "answers": [
+    "giovane maschio"
+   ],
+   "explanation": "Ragazzo = giovane maschio, anche «fidanzato» («garoto, rapaz, namorado»).",
+   "translation": "garoto; rapaz; namorado"
+  },
+  {
+   "id": "v-prego",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 226,
+   "word": "prego",
+   "pos": "inter.",
+   "contexts": [
+    {
+     "text": "— Grazie mille! — Prego, si figuri.",
+     "form": "Prego"
+    }
+   ],
+   "options": [
+    "aspetti",
+    "arrivederci",
+    "di nulla",
+    "scusi"
+   ],
+   "answers": [
+    "di nulla"
+   ],
+   "explanation": "Prego = risposta a «grazie» («de nada»). Si dice anche per invitare: «Prego, si accomodi».",
+   "translation": "de nada; por favor"
+  },
+  {
+   "id": "v-sentire",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 229,
+   "word": "sentire",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Scusa, non ti sento bene, c'è troppo rumore.",
+     "form": "sento"
+    }
+   ],
+   "options": [
+    "toccare",
+    "percepire con le orecchie",
+    "vedere",
+    "ricordare"
+   ],
+   "answers": [
+    "percepire con le orecchie"
+   ],
+   "explanation": "Sentire = percepire un suono («ouvir»), ma anche provare un'emozione. Non è solo «sentir».",
+   "translation": "ouvir; sentir"
+  },
+  {
+   "id": "v-appena",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 230,
+   "word": "appena",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Ti chiamo appena arrivo in albergo, aspettami.",
+     "form": "appena"
+    }
+   ],
+   "options": [
+    "subito dopo che",
+    "molto tardi",
+    "forse",
+    "mai"
+   ],
+   "answers": [
+    "subito dopo che"
+   ],
+   "explanation": "Appena = non appena, «assim que». Può anche voler dire «a malapena» o «da poco».",
+   "translation": "assim que; acabou de; mal"
+  },
+  {
+   "id": "v-soldi",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 232,
+   "word": "soldi",
+   "pos": "s. m. pl.",
+   "contexts": [
+    {
+     "text": "Non ho abbastanza soldi per pagare il taxi.",
+     "form": "soldi"
+    }
+   ],
+   "options": [
+    "monete antiche",
+    "biglietti",
+    "scontrini",
+    "denaro"
+   ],
+   "answers": [
+    "denaro"
+   ],
+   "explanation": "Soldi = denaro («dinheiro»). Si usa sempre al plurale. Non c'entra con i «soldados».",
+   "translation": "dinheiro"
+  },
+  {
+   "id": "v-oggi",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 236,
+   "word": "oggi",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Oggi fa troppo caldo, restiamo in albergo.",
+     "form": "Oggi"
+    }
+   ],
+   "options": [
+    "ieri sera",
+    "fra una settimana",
+    "in questo giorno",
+    "da sempre"
+   ],
+   "answers": [
+    "in questo giorno"
+   ],
+   "explanation": "Oggi = nel giorno presente («hoje»). Non ha parenti in portoghese.",
+   "translation": "hoje"
+  },
+  {
+   "id": "v-piacere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 238,
+   "word": "piacere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Questa canzone mi piace molto, la ascolto sempre.",
+     "form": "piace"
+    }
+   ],
+   "options": [
+    "dare fastidio",
+    "essere gradito",
+    "far paura",
+    "far dormire"
+   ],
+   "answers": [
+    "essere gradito"
+   ],
+   "explanation": "«Mi piace» = gosto. Il soggetto è la cosa che piace: «mi piacciono i gatti». Come sostantivo vuol dire anche «prazer».",
+   "translation": "gostar; agradar; prazer"
+  },
+  {
+   "id": "v-guardare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 249,
+   "word": "guardare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Guarda che bel tramonto! Facciamo una foto?",
+     "form": "Guarda"
+    }
+   ],
+   "options": [
+    "osservare",
+    "ascoltare",
+    "custodire",
+    "aspettare"
+   ],
+   "answers": [
+    "osservare"
+   ],
+   "explanation": "Guardare = osservare con attenzione («olhar»). Non è «guardar» (conservar).",
+   "translation": "olhar"
+  },
+  {
+   "id": "v-trovare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 251,
+   "word": "trovare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Non trovo le chiavi, le hai viste da qualche parte?",
+     "form": "trovo"
+    }
+   ],
+   "options": [
+    "perdere",
+    "comprare",
+    "rompere",
+    "scoprire dove sta"
+   ],
+   "answers": [
+    "scoprire dove sta"
+   ],
+   "explanation": "Trovare = riuscire a individuare qualcosa che si cercava («achar, encontrar»).",
+   "translation": "achar; encontrar"
+  },
+  {
+   "id": "v-prendere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 268,
+   "word": "prendere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Prendiamo un taxi o andiamo a piedi fino al ristorante?",
+     "form": "Prendiamo"
+    }
+   ],
+   "options": [
+    "comprare",
+    "guidare",
+    "usare",
+    "vendere"
+   ],
+   "answers": [
+    "usare"
+   ],
+   "explanation": "Prendere = afferrare, usare un mezzo, ordinare («pegar, tomar»). Non è «prender» (arrestare).",
+   "translation": "pegar; tomar"
+  },
+  {
+   "id": "v-nulla",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 269,
+   "word": "nulla",
+   "pos": "pron.",
+   "contexts": [
+    {
+     "text": "Non c'è nulla da vedere qui, andiamo via.",
+     "form": "nulla"
+    }
+   ],
+   "options": [
+    "molto",
+    "niente",
+    "qualcosa",
+    "tutto"
+   ],
+   "answers": [
+    "niente"
+   ],
+   "explanation": "Nulla = niente («nada»); è un sinonimo un po' più formale.",
+   "translation": "nada"
+  },
+  {
+   "id": "v-donna",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 271,
+   "word": "donna",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Quella donna con il cappello è la mia professoressa.",
+     "form": "donna"
+    }
+   ],
+   "options": [
+    "persona adulta di sesso femminile",
+    "bambina piccola",
+    "persona anziana",
+    "ragazza giovane"
+   ],
+   "answers": [
+    "persona adulta di sesso femminile"
+   ],
+   "explanation": "Donna = femmina adulta («mulher»). Non è «dona» (senhora della casa) del portoghese.",
+   "translation": "mulher"
+  },
+  {
+   "id": "v-insieme",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 274,
+   "word": "insieme",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Andiamo al cinema insieme? Così non ci perdiamo.",
+     "form": "insieme"
+    }
+   ],
+   "options": [
+    "da soli",
+    "senza biglietto",
+    "a piedi",
+    "in compagnia"
+   ],
+   "answers": [
+    "in compagnia"
+   ],
+   "explanation": "Insieme = l'uno con l'altro («juntos»). Non ha parenti in portoghese.",
+   "translation": "juntos; junto"
+  },
+  {
+   "id": "v-ragazza",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 276,
+   "word": "ragazza",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La mia ragazza lavora a Milano, la vedo il sabato.",
+     "form": "ragazza"
+    }
+   ],
+   "options": [
+    "amica di infanzia",
+    "mamma",
+    "fidanzata",
+    "cugina"
+   ],
+   "answers": [
+    "fidanzata"
+   ],
+   "explanation": "Ragazza = giovane donna, anche «fidanzata» («garota, moça, namorada»).",
+   "translation": "garota; moça; namorada"
+  },
+  {
+   "id": "v-subito",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 277,
+   "word": "subito",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Vieni qui subito! Il pranzo è già in tavola.",
+     "form": "subito"
+    }
+   ],
+   "options": [
+    "con calma",
+    "immediatamente",
+    "tra un po'",
+    "ogni tanto"
+   ],
+   "answers": [
+    "immediatamente"
+   ],
+   "explanation": "Subito = immediatamente («já»). Non è il portoghese «de súbito» (all'improvviso).",
+   "translation": "já; imediatamente"
+  },
+  {
+   "id": "v-stesso",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 284,
+   "word": "stesso",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Abbiamo lo stesso cognome, ma non siamo parenti.",
+     "form": "stesso"
+    }
+   ],
+   "options": [
+    "uguale",
+    "diverso",
+    "antico",
+    "vicino"
+   ],
+   "answers": [
+    "uguale"
+   ],
+   "explanation": "Stesso = uguale, identico («mesmo»). Non ha parenti in portoghese.",
+   "translation": "mesmo"
+  },
+  {
+   "id": "v-testa",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 291,
+   "word": "testa",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Ho mal di testa, vado a stendermi un po'.",
+     "form": "testa"
+    }
+   ],
+   "options": [
+    "la fronte",
+    "lo stomaco",
+    "la schiena",
+    "la parte superiore del corpo"
+   ],
+   "answers": [
+    "la parte superiore del corpo"
+   ],
+   "explanation": "Testa = la parte del corpo dove sta il cervello («cabeça»). In portoghese «testa» è la fronte, che in italiano si dice «fronte».",
+   "translation": "cabeça"
+  },
+  {
+   "id": "v-servire",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 292,
+   "word": "servire",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Mi serve una penna, ne hai una da prestarmi?",
+     "form": "serve"
+    }
+   ],
+   "options": [
+    "sembrare utile",
+    "portare il cibo",
+    "essere necessario",
+    "provare"
+   ],
+   "answers": [
+    "essere necessario"
+   ],
+   "explanation": "«Mi serve» = ho bisogno di («preciso de»). Vuol dire anche servire al tavolo, come in portoghese.",
+   "translation": "servir; ser preciso"
+  },
+  {
+   "id": "v-sotto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 294,
+   "word": "sotto",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Il gatto dorme sotto il tavolo, non disturbarlo.",
+     "form": "sotto"
+    }
+   ],
+   "options": [
+    "accanto a",
+    "più in basso di",
+    "davanti a",
+    "dentro"
+   ],
+   "answers": [
+    "più in basso di"
+   ],
+   "explanation": "Sotto = in posizione più bassa («embaixo, debaixo de»). Il contrario è «sopra».",
+   "translation": "embaixo; debaixo de"
+  },
+  {
+   "id": "v-moglie",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 310,
+   "word": "moglie",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Mia moglie e io festeggiamo domani vent'anni di matrimonio.",
+     "form": "moglie"
+    }
+   ],
+   "options": [
+    "la donna sposata",
+    "la sorella",
+    "la madre",
+    "la cugina"
+   ],
+   "answers": [
+    "la donna sposata"
+   ],
+   "explanation": "Moglie = la donna sposata («esposa»). Il marito si dice «marito».",
+   "translation": "esposa; mulher"
+  },
+  {
+   "id": "v-cercare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 315,
+   "word": "cercare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Sto cercando un albergo economico vicino alla stazione.",
+     "form": "cercando"
+    }
+   ],
+   "options": [
+    "girare il mondo",
+    "trovare",
+    "comprare",
+    "provare a trovare"
+   ],
+   "answers": [
+    "provare a trovare"
+   ],
+   "explanation": "Cercare = provare a trovare («procurar»). Non è «cercar» (rodear).",
+   "translation": "procurar; tentar"
+  },
+  {
+   "id": "v-mentre",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 329,
+   "word": "mentre",
+   "pos": "cong.",
+   "contexts": [
+    {
+     "text": "Mentre cucino, ascolto sempre la radio.",
+     "form": "Mentre"
+    }
+   ],
+   "options": [
+    "dopo che",
+    "perché",
+    "durante il tempo in cui",
+    "anche se"
+   ],
+   "answers": [
+    "durante il tempo in cui"
+   ],
+   "explanation": "Mentre = nel tempo in cui («enquanto»). Non ha parenti in portoghese.",
+   "translation": "enquanto"
+  },
+  {
+   "id": "v-letto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 330,
+   "word": "letto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il letto è comodo ma la stanza è troppo piccola.",
+     "form": "letto"
+    }
+   ],
+   "options": [
+    "il divano",
+    "dove si dorme",
+    "la sedia",
+    "il comodino"
+   ],
+   "answers": [
+    "dove si dorme"
+   ],
+   "explanation": "Letto = mobile dove si dorme («cama»). È anche il participio di «leggere».",
+   "translation": "cama"
+  },
+  {
+   "id": "v-fino",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 331,
+   "word": "fino",
+   "pos": "prep.",
+   "contexts": [
+    {
+     "text": "Resto qui fino a domani sera, poi riparto.",
+     "form": "fino"
+    }
+   ],
+   "options": [
+    "sino",
+    "dopo",
+    "per",
+    "senza"
+   ],
+   "answers": [
+    "sino"
+   ],
+   "explanation": "Fino a = sino a («até»). Non confondere con l'aggettivo «fino» (sottile).",
+   "translation": "até"
+  },
+  {
+   "id": "v-paura",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 336,
+   "word": "paura",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Ho paura del buio e dormo con la luce accesa.",
+     "form": "paura"
+    }
+   ],
+   "options": [
+    "gioia",
+    "rabbia",
+    "sonno",
+    "timore"
+   ],
+   "answers": [
+    "timore"
+   ],
+   "explanation": "Paura = sentimento di timore («medo»). Non esiste una parola uguale in portoghese.",
+   "translation": "medo"
+  },
+  {
+   "id": "v-domani",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 341,
+   "word": "domani",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Domani parto alle sei, quindi stasera vado a letto presto.",
+     "form": "Domani"
+    }
+   ],
+   "options": [
+    "ieri",
+    "stasera",
+    "il giorno dopo oggi",
+    "fra un'ora"
+   ],
+   "answers": [
+    "il giorno dopo oggi"
+   ],
+   "explanation": "Domani = il giorno dopo oggi («amanhã»). Non ha parenti in portoghese.",
+   "translation": "amanhã"
+  },
+  {
+   "id": "v-capo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 344,
+   "word": "capo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il mio capo mi ha chiesto di restare fino alle sette.",
+     "form": "capo"
+    }
+   ],
+   "options": [
+    "collega",
+    "chi comanda",
+    "stagista",
+    "cliente"
+   ],
+   "answers": [
+    "chi comanda"
+   ],
+   "explanation": "Capo = chi comanda («chefe»). Non è il «capo» (cappa, fronte) del portoghese.",
+   "translation": "chefe; líder"
+  },
+  {
+   "id": "v-uccidere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 347,
+   "word": "uccidere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Il giornale dice che qualcuno ha cercato di uccidere il sindaco.",
+     "form": "uccidere"
+    }
+   ],
+   "options": [
+    "togliere la vita",
+    "salvare",
+    "ferire",
+    "accusare"
+   ],
+   "answers": [
+    "togliere la vita"
+   ],
+   "explanation": "Uccidere = togliere la vita («matar»). Non ha parenti in portoghese.",
+   "translation": "matar"
+  },
+  {
+   "id": "v-piano",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 349,
+   "word": "piano",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Parla più piano, il bambino sta dormendo!",
+     "form": "piano"
+    }
+   ],
+   "options": [
+    "più forte",
+    "più chiaro",
+    "più in fretta",
+    "a bassa voce"
+   ],
+   "answers": [
+    "a bassa voce"
+   ],
+   "explanation": "Piano = adagio, a bassa voce («devagar»). Come sostantivo è anche il «piano» dell'edificio («andar») o il progetto («plano»).",
+   "translation": "devagar; andar; plano"
+  },
+  {
+   "id": "v-macchina",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 350,
+   "word": "macchina",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Ho lasciato la macchina in un parcheggio fuori città.",
+     "form": "macchina"
+    }
+   ],
+   "options": [
+    "la bicicletta",
+    "la valigia",
+    "l'automobile",
+    "il treno"
+   ],
+   "answers": [
+    "l'automobile"
+   ],
+   "explanation": "Nel parlato macchina = automobile («carro»). In portoghese «máquina» è solo l'apparecchio.",
+   "translation": "carro; máquina"
+  },
+  {
+   "id": "v-comunque",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 352,
+   "word": "comunque",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Non so perché, comunque grazie dell'aiuto.",
+     "form": "comunque"
+    }
+   ],
+   "options": [
+    "di nuovo",
+    "in ogni caso",
+    "per sempre",
+    "invece"
+   ],
+   "answers": [
+    "in ogni caso"
+   ],
+   "explanation": "Comunque = in ogni caso («de qualquer jeito»). Non somiglia a «comum».",
+   "translation": "de qualquer jeito; em todo caso"
+  },
+  {
+   "id": "v-nemmeno",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 355,
+   "word": "nemmeno",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Non ho nemmeno un euro con me, scusami.",
+     "form": "nemmeno"
+    }
+   ],
+   "options": [
+    "neanche",
+    "soltanto",
+    "quasi",
+    "ancora"
+   ],
+   "answers": [
+    "neanche"
+   ],
+   "explanation": "Nemmeno = neanche («nem sequer»). Si usa con «non».",
+   "translation": "nem sequer; nem"
+  },
+  {
+   "id": "v-bambino",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 362,
+   "word": "bambino",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Quel bambino piange perché ha perso il gelato.",
+     "form": "bambino"
+    }
+   ],
+   "options": [
+    "ragazzo adolescente",
+    "uomo anziano",
+    "neonato",
+    "piccolo maschio"
+   ],
+   "answers": [
+    "piccolo maschio"
+   ],
+   "explanation": "Bambino = bimbo («criança, menino»). Non ha parenti in portoghese.",
+   "translation": "criança; menino"
+  },
+  {
+   "id": "v-tornare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 365,
+   "word": "tornare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Torno a casa verso le sei, ci vediamo dopo.",
+     "form": "Torno"
+    }
+   ],
+   "options": [
+    "uscire",
+    "partire",
+    "ritornare",
+    "fermarsi"
+   ],
+   "answers": [
+    "ritornare"
+   ],
+   "explanation": "Tornare = ritornare («voltar»). Non è «tornar» (fare diventare).",
+   "translation": "voltar"
+  },
+  {
+   "id": "v-cio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 367,
+   "word": "ciò",
+   "pos": "pron.",
+   "contexts": [
+    {
+     "text": "Ciò che dici è giusto, ma non è facile.",
+     "form": "Ciò"
+    }
+   ],
+   "options": [
+    "dove",
+    "quello",
+    "quando",
+    "perché"
+   ],
+   "answers": [
+    "quello"
+   ],
+   "explanation": "Ciò = questa cosa, quello («isso, o que»). Si usa soprattutto nello scritto e nel parlato formale.",
+   "translation": "isso; o que"
+  },
+  {
+   "id": "v-sera",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 371,
+   "word": "sera",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Di sera facciamo una passeggiata sul lungomare.",
+     "form": "sera"
+    }
+   ],
+   "options": [
+    "fine del giorno",
+    "pomeriggio caldo",
+    "notte fonda",
+    "alba"
+   ],
+   "answers": [
+    "fine del giorno"
+   ],
+   "explanation": "Sera = parte finale del giorno («noite, fim de tarde»). Non ha parenti in portoghese.",
+   "translation": "noite; fim de tarde"
+  },
+  {
+   "id": "v-qua",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 375,
+   "word": "qua",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Vieni qua, ti faccio vedere una cosa.",
+     "form": "qua"
+    }
+   ],
+   "options": [
+    "lì",
+    "laggiù",
+    "dentro",
+    "qui"
+   ],
+   "answers": [
+    "qui"
+   ],
+   "explanation": "Qua = qui («cá, aqui»). Il contrario è «là».",
+   "translation": "cá; aqui"
+  },
+  {
+   "id": "v-chiedere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 395,
+   "word": "chiedere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Posso chiederti un favore? Mi presti la macchina?",
+     "form": "chiederti"
+    }
+   ],
+   "options": [
+    "rispondere",
+    "offrire",
+    "domandare",
+    "negare"
+   ],
+   "answers": [
+    "domandare"
+   ],
+   "explanation": "Chiedere = domandare («pedir, perguntar»). Non ha parenti in portoghese.",
+   "translation": "pedir; perguntar"
+  },
+  {
+   "id": "v-invece",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 396,
+   "word": "invece",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Pensavo che piovesse, invece c'è il sole.",
+     "form": "invece"
+    }
+   ],
+   "options": [
+    "per fortuna",
+    "al contrario",
+    "di sicuro",
+    "di nuovo"
+   ],
+   "answers": [
+    "al contrario"
+   ],
+   "explanation": "Invece = al contrario («em vez disso»). Si usa per introdurre qualcosa di diverso da quanto atteso.",
+   "translation": "em vez disso; ao contrário"
+  },
+  {
+   "id": "v-magari",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 410,
+   "word": "magari",
+   "pos": "inter.",
+   "contexts": [
+    {
+     "text": "— Vieni al mare con noi? — Magari! Ma devo lavorare.",
+     "form": "Magari"
+    }
+   ],
+   "options": [
+    "che bello, se fosse possibile",
+    "non voglio",
+    "sicuramente",
+    "quando vuoi"
+   ],
+   "answers": [
+    "che bello, se fosse possibile"
+   ],
+   "explanation": "Magari! = «quem dera!»: esprime un desiderio difficile da realizzare. In altre frasi può voler dire «forse».",
+   "translation": "quem dera; talvez"
+  },
+  {
+   "id": "v-strada",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 414,
+   "word": "strada",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Questa strada è chiusa per lavori, prendiamo un'altra.",
+     "form": "strada"
+    }
+   ],
+   "options": [
+    "palazzo",
+    "parco",
+    "piazza",
+    "via di traffico"
+   ],
+   "answers": [
+    "via di traffico"
+   ],
+   "explanation": "Strada = via per il traffico, in città o fuori («rua, estrada, caminho»).",
+   "translation": "rua; estrada; caminho"
+  },
+  {
+   "id": "v-salve",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 419,
+   "word": "salve",
+   "pos": "inter.",
+   "contexts": [
+    {
+     "text": "Salve, avete una camera libera per stanotte?",
+     "form": "Salve"
+    }
+   ],
+   "options": [
+    "arrivederci",
+    "grazie",
+    "buongiorno",
+    "scusi"
+   ],
+   "answers": [
+    "buongiorno"
+   ],
+   "explanation": "Salve = saluto neutro, né troppo formale né troppo amichevole («olá»).",
+   "translation": "olá"
+  },
+  {
+   "id": "v-uscire",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 422,
+   "word": "uscire",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Stasera usciamo con degli amici, vuoi venire?",
+     "form": "usciamo"
+    }
+   ],
+   "options": [
+    "entrare",
+    "andare fuori",
+    "restare in casa",
+    "partire in treno"
+   ],
+   "answers": [
+    "andare fuori"
+   ],
+   "explanation": "Uscire = andare fuori da un luogo («sair»). Non ha parenti in portoghese.",
+   "translation": "sair"
+  },
+  {
+   "id": "v-stasera",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 425,
+   "word": "stasera",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Stasera ceniamo in terrazza se non fa freddo.",
+     "form": "Stasera"
+    }
+   ],
+   "options": [
+    "oggi dopo il tramonto",
+    "a pranzo",
+    "a mezzanotte",
+    "ogni giorno"
+   ],
+   "answers": [
+    "oggi dopo il tramonto"
+   ],
+   "explanation": "Stasera = questa sera («hoje à noite»). Non ha parenti in portoghese.",
+   "translation": "hoje à noite"
+  },
+  {
+   "id": "v-occhio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 428,
+   "word": "occhio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ho un occhio rosso e mi fa male, vado dal medico.",
+     "form": "occhio"
+    }
+   ],
+   "options": [
+    "orecchio",
+    "dito",
+    "labbro",
+    "organo della vista"
+   ],
+   "answers": [
+    "organo della vista"
+   ],
+   "explanation": "Occhio = organo della vista («olho»). Anche «Occhio!» = attenzione!",
+   "translation": "olho"
+  },
+  {
+   "id": "v-indietro",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 441,
+   "word": "indietro",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Torniamo indietro, abbiamo sbagliato strada.",
+     "form": "indietro"
+    }
+   ],
+   "options": [
+    "verso avanti",
+    "verso casa",
+    "verso dietro",
+    "verso l'alto"
+   ],
+   "answers": [
+    "verso dietro"
+   ],
+   "explanation": "Indietro = verso dietro, verso il punto di partenza («atrás, de volta»).",
+   "translation": "atrás; de volta"
+  },
+  {
+   "id": "v-riuscire",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 442,
+   "word": "riuscire",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Non riesco ad aprire la porta, la chiave non gira.",
+     "form": "riesco"
+    }
+   ],
+   "options": [
+    "provare",
+    "avere successo in qualcosa",
+    "dovere",
+    "dimenticare"
+   ],
+   "answers": [
+    "avere successo in qualcosa"
+   ],
+   "explanation": "Riuscire (a) = avere successo, farcela («conseguir»). Non è «reuscir».",
+   "translation": "conseguir"
+  },
+  {
+   "id": "v-mettere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 445,
+   "word": "mettere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Metti le valigie nel bagagliaio, io pago il parcheggio.",
+     "form": "Metti"
+    }
+   ],
+   "options": [
+    "posare",
+    "portare",
+    "aprire",
+    "lasciare"
+   ],
+   "answers": [
+    "posare"
+   ],
+   "explanation": "Mettere = porre qualcosa in un posto («pôr, colocar»). Non è «meter» (introdurre).",
+   "translation": "pôr; colocar"
+  },
+  {
+   "id": "v-piccolo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 446,
+   "word": "piccolo",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "La camera è piccola ma pulita e vicina al centro.",
+     "form": "piccola"
+    }
+   ],
+   "options": [
+    "molto bella",
+    "grande",
+    "luminosa",
+    "di poco spazio"
+   ],
+   "answers": [
+    "di poco spazio"
+   ],
+   "explanation": "Piccolo = di dimensioni ridotte («pequeno»). Non ha parenti in portoghese.",
+   "translation": "pequeno"
+  },
+  {
+   "id": "v-ieri",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 453,
+   "word": "ieri",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Ieri sera abbiamo mangiato fuori, era tutto ottimo.",
+     "form": "Ieri"
+    }
+   ],
+   "options": [
+    "domani",
+    "stasera",
+    "il giorno prima di oggi",
+    "fra poco"
+   ],
+   "answers": [
+    "il giorno prima di oggi"
+   ],
+   "explanation": "Ieri = il giorno prima di oggi («ontem»). Non ha parenti in portoghese.",
+   "translation": "ontem"
+  },
+  {
+   "id": "v-sperare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 454,
+   "word": "sperare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Spero che il treno non sia in ritardo anche oggi.",
+     "form": "Spero"
+    }
+   ],
+   "options": [
+    "aspettare",
+    "avere fiducia che",
+    "temere",
+    "vedere"
+   ],
+   "answers": [
+    "avere fiducia che"
+   ],
+   "explanation": "Sperare = avere speranza. In portoghese «esperar» vale anche «aspettare»: attenzione!",
+   "translation": "esperar (ter esperança); torcer"
+  },
+  {
+   "id": "v-lasciare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 458,
+   "word": "lasciare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Lascio le chiavi alla reception, sono qui accanto.",
+     "form": "Lascio"
+    }
+   ],
+   "options": [
+    "mettere da parte",
+    "portare con sé",
+    "guardare",
+    "cercare"
+   ],
+   "answers": [
+    "mettere da parte"
+   ],
+   "explanation": "Lasciare = non portare con sé («deixar»). Non è «laçar».",
+   "translation": "deixar"
+  },
+  {
+   "id": "v-ascoltare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 459,
+   "word": "ascoltare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Ascolta bene, ti spiego come arrivare all'albergo.",
+     "form": "Ascolta"
+    }
+   ],
+   "options": [
+    "rispondere",
+    "leggere",
+    "dimenticare",
+    "fare attenzione ai suoni"
+   ],
+   "answers": [
+    "fare attenzione ai suoni"
+   ],
+   "explanation": "Ascoltare = sentire con attenzione («escutar»). Non ha parenti in portoghese.",
+   "translation": "escutar; ouvir"
+  },
+  {
+   "id": "v-portare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 483,
+   "word": "portare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Posso portare un amico alla festa di sabato?",
+     "form": "portare"
+    }
+   ],
+   "options": [
+    "regalare",
+    "chiamare",
+    "condurre con sé",
+    "invitare"
+   ],
+   "answers": [
+    "condurre con sé"
+   ],
+   "explanation": "Portare = condurre qualcosa o qualcuno con sé («levar, trazer»). Non è «portar-se» (comportar-se).",
+   "translation": "levar; trazer"
+  },
+  {
+   "id": "v-stanza",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 484,
+   "word": "stanza",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La stanza ha il bagno privato e la vista sul mare.",
+     "form": "stanza"
+    }
+   ],
+   "options": [
+    "strada",
+    "camera",
+    "lettera",
+    "scala"
+   ],
+   "answers": [
+    "camera"
+   ],
+   "explanation": "Stanza = camera di una casa o di un albergo («quarto, cômodo»). Non c'entra con «estância».",
+   "translation": "quarto; cômodo"
+  },
+  {
+   "id": "v-roba",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 490,
+   "word": "roba",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Metti via la tua roba, la camera è un disastro.",
+     "form": "roba"
+    }
+   ],
+   "options": [
+    "cose",
+    "vestiti puliti",
+    "amici",
+    "regali"
+   ],
+   "answers": [
+    "cose"
+   ],
+   "explanation": "Roba = oggetti, cose in generale. Non è «roupa», anche se i vestiti ne fanno parte.",
+   "translation": "coisa(s); tralha"
+  },
+  {
+   "id": "v-dietro",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 492,
+   "word": "dietro",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Il bar è proprio qui dietro, a due passi.",
+     "form": "dietro"
+    }
+   ],
+   "options": [
+    "davanti",
+    "dall'altra parte",
+    "in alto",
+    "alle spalle"
+   ],
+   "answers": [
+    "alle spalle"
+   ],
+   "explanation": "Dietro = dalla parte posteriore («atrás»). Il contrario è «davanti».",
+   "translation": "atrás"
+  },
+  {
+   "id": "v-parere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 494,
+   "word": "parere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Mi pare che manchi qualcosa, hai preso tutto?",
+     "form": "pare"
+    }
+   ],
+   "options": [
+    "sapere",
+    "volere",
+    "sembrare",
+    "dovere"
+   ],
+   "answers": [
+    "sembrare"
+   ],
+   "explanation": "Parere = sembrare («parecer»). Come sostantivo è anche «parere» (opinione).",
+   "translation": "parecer"
+  },
+  {
+   "id": "v-vicino",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 502,
+   "word": "vicino",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "L'albergo è vicino alla stazione, ci arriviamo a piedi.",
+     "form": "vicino"
+    }
+   ],
+   "options": [
+    "molto lontano",
+    "a poca distanza",
+    "lungo la strada",
+    "dentro"
+   ],
+   "answers": [
+    "a poca distanza"
+   ],
+   "explanation": "Vicino = a poca distanza («perto»). Come sostantivo è il «vizinho» di casa.",
+   "translation": "perto; vizinho"
+  },
+  {
+   "id": "v-sacco",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 504,
+   "word": "sacco",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "C'era un sacco di gente in piazza ieri sera.",
+     "form": "sacco"
+    }
+   ],
+   "options": [
+    "molto",
+    "pochissimo",
+    "sempre",
+    "nessuno"
+   ],
+   "answers": [
+    "molto"
+   ],
+   "explanation": "Un sacco di = tantissimo («um monte de»). Il sacco vero e proprio è il «saco».",
+   "translation": "saco; um monte de"
+  },
+  {
+   "id": "v-bravo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 514,
+   "word": "bravo",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Il nostro cuoco è molto bravo, fa una pasta eccezionale.",
+     "form": "bravo"
+    }
+   ],
+   "options": [
+    "arrabbiato",
+    "antipatico",
+    "giovane",
+    "capace"
+   ],
+   "answers": [
+    "capace"
+   ],
+   "explanation": "Bravo = capace, che fa bene qualcosa. Non è il portoghese «bravo» (arrabbiato).",
+   "translation": "bom; competente; habilidoso"
+  },
+  {
+   "id": "v-attimo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 521,
+   "word": "attimo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Aspetta un attimo, arrivo subito!",
+     "form": "attimo"
+    }
+   ],
+   "options": [
+    "ora",
+    "giorno",
+    "istante",
+    "anno"
+   ],
+   "answers": [
+    "istante"
+   ],
+   "explanation": "Attimo = un istante molto breve («instante, momento»).",
+   "translation": "instante; momento"
+  },
+  {
+   "id": "v-sorella",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 522,
+   "word": "sorella",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Mia sorella vive a Berlino, la vado a trovare spesso.",
+     "form": "sorella"
+    }
+   ],
+   "options": [
+    "la madre",
+    "la figlia degli stessi genitori",
+    "la zia",
+    "la cugina"
+   ],
+   "answers": [
+    "la figlia degli stessi genitori"
+   ],
+   "explanation": "Sorella = figlia degli stessi genitori («irmã»). Non ha parenti in portoghese.",
+   "translation": "irmã"
+  },
+  {
+   "id": "v-pure",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 523,
+   "word": "pure",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Entri pure, la porta è aperta, non faccia complimenti.",
+     "form": "pure"
+    }
+   ],
+   "options": [
+    "senza problemi",
+    "a fatica",
+    "di nuovo",
+    "subito"
+   ],
+   "answers": [
+    "senza problemi"
+   ],
+   "explanation": "Pure (con l'imperativo) = senza problemi («à vontade»). Può anche voler dire «anche».",
+   "translation": "também; à vontade; ainda assim"
+  },
+  {
+   "id": "v-ufficio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 527,
+   "word": "ufficio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "L'ufficio chiude alle cinque, passa domani mattina.",
+     "form": "ufficio"
+    }
+   ],
+   "options": [
+    "negozio",
+    "ristorante",
+    "ospedale",
+    "luogo di lavoro"
+   ],
+   "answers": [
+    "luogo di lavoro"
+   ],
+   "explanation": "Ufficio = posto dove si lavora o si sbrigano pratiche («escritório»). Non è «ofício».",
+   "translation": "escritório"
+  }
+ ]
+}

@@ -1,0 +1,1434 @@
+{
+ "lang": "fr",
+ "topics": [
+  {
+   "id": "concordance",
+   "label": "Concordance des temps",
+   "fr": true
+  },
+  {
+   "id": "passe-simple",
+   "label": "Passé simple et temps littéraires",
+   "fr": true
+  },
+  {
+   "id": "inversion",
+   "label": "Inversion du sujet",
+   "fr": true
+  }
+ ],
+ "questions": [
+  {
+   "id": "g5-conc-01",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Il m'a juré qu'il ne ___ (recommencer) jamais.",
+   "answers": [
+    "recommencerait"
+   ],
+   "explanation": "Un fait futur vu depuis un verbe au passé se met au conditionnel présent : c'est le « futur dans le passé »."
+  },
+  {
+   "id": "g5-conc-02",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Je savais bien que tu ___ par accepter.",
+   "options": [
+    "finirais",
+    "finiras",
+    "finissais"
+   ],
+   "answers": [
+    "finirais"
+   ],
+   "explanation": "Après un verbe principal au passé, le futur de la subordonnée devient conditionnel présent (futur dans le passé)."
+  },
+  {
+   "id": "g5-conc-03",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Il pensait qu'il pourrait se reposer quand il ___ ses examens.",
+   "options": [
+    "aurait passé",
+    "aura passé",
+    "avait passé"
+   ],
+   "answers": [
+    "aurait passé"
+   ],
+   "explanation": "Le futur antérieur vu depuis le passé devient conditionnel passé : c'est l'antériorité dans le futur du passé."
+  },
+  {
+   "id": "g5-conc-04",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Les prévisions annonçaient qu'il ___ (pleuvoir) probablement dans la soirée.",
+   "answers": [
+    "pleuvrait"
+   ],
+   "explanation": "L'événement est postérieur à « annonçaient », verbe au passé : conditionnel présent, comme futur dans le passé."
+  },
+  {
+   "id": "g5-conc-05",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Je ne savais pas que vous ___ médecin.",
+   "options": [
+    "étiez",
+    "soyez"
+   ],
+   "answers": [
+    "étiez"
+   ],
+   "explanation": "« Savoir » demande l'indicatif, même à la forme négative ; un fait simultané à un verbe principal au passé se met à l'imparfait."
+  },
+  {
+   "id": "g5-conc-06",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Il croyait que sa sœur ___ (partir) la veille.",
+   "answers": [
+    "était partie"
+   ],
+   "explanation": "Un fait antérieur à un verbe principal au passé se met au plus-que-parfait ; « partir » se conjugue avec être et s'accorde."
+  },
+  {
+   "id": "g5-conc-07",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Quand je l'ai rencontré, il m'a dit qu'il ___ à Lyon depuis deux ans.",
+   "options": [
+    "vivait",
+    "avait vécu",
+    "vivra"
+   ],
+   "answers": [
+    "vivait"
+   ],
+   "explanation": "Une situation simultanée au verbe de parole au passé se met à l'imparfait ; avec « depuis », c'est l'imparfait qui prolonge l'action."
+  },
+  {
+   "id": "g5-conc-08",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Il fallait que tu ___ ce dossier avant lundi.",
+   "options": [
+    "rendes",
+    "rendais",
+    "rendrais"
+   ],
+   "answers": [
+    "rendes"
+   ],
+   "explanation": "En français courant, le subjonctif reste au présent même après un verbe principal au passé ; l'imparfait du subjonctif est réservé à la langue littéraire."
+  },
+  {
+   "id": "g5-conc-09",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Dans la langue classique : « Il fallait qu'il ___ avant l'aube. »",
+   "options": [
+    "partît",
+    "partait",
+    "partirait"
+   ],
+   "answers": [
+    "partît"
+   ],
+   "explanation": "La concordance classique met au subjonctif imparfait la subordonnée d'un verbe principal au passé : « qu'il partît », avec accent circonflexe."
+  },
+  {
+   "id": "g5-conc-10",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Elle était ravie que nous ___ (venir) la veille.",
+   "answers": [
+    "soyons venus",
+    "soyons venues",
+    "fussions venus",
+    "fussions venues"
+   ],
+   "explanation": "Le sentiment demande le subjonctif ; un fait antérieur se met au subjonctif passé (« que nous soyons venus »), ou au plus-que-parfait du subjonctif en langue littéraire."
+  },
+  {
+   "id": "g5-conc-11",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Elle doutait que son frère avait dit la vérité.",
+   "options": [
+    "Elle doutait",
+    "que son frère avait dit",
+    "la vérité"
+   ],
+   "answers": [
+    "que son frère avait dit"
+   ],
+   "explanation": "Le doute demande le subjonctif, même après un verbe principal au passé ; l'antériorité se marque par le subjonctif passé : « que son frère ait dit » (« eût dit » en langue littéraire)."
+  },
+  {
+   "id": "g5-conc-12",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "transforma",
+   "instruction": "Mettez le verbe principal à l'imparfait et adaptez la subordonnée.",
+   "prompt": "Je crois qu'il viendra.",
+   "answers": [
+    "Je croyais qu'il viendrait"
+   ],
+   "explanation": "Quand le verbe principal passe au passé, le futur de la subordonnée devient conditionnel présent."
+  },
+  {
+   "id": "g5-conc-14",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "transforma",
+   "instruction": "Mettez le verbe principal à l'imparfait et adaptez la subordonnée.",
+   "prompt": "Elle affirme qu'elle aura fini à midi.",
+   "answers": [
+    "Elle affirmait qu'elle aurait fini à midi"
+   ],
+   "explanation": "Le futur antérieur devient conditionnel passé quand le verbe principal est au passé."
+  },
+  {
+   "id": "g5-conc-15",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Il m'a demandé ce que je ferais si je ___ à sa place.",
+   "options": [
+    "étais",
+    "serais",
+    "suis"
+   ],
+   "answers": [
+    "étais"
+   ],
+   "explanation": "Après « si » hypothétique, l'imparfait ne change pas quand la phrase est rapportée au passé ; jamais de conditionnel après ce « si »."
+  },
+  {
+   "id": "g5-conc-16",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "Elle m'a dit que si elle ___ (avoir) plus de temps, elle apprendrait le russe.",
+   "answers": [
+    "avait"
+   ],
+   "explanation": "Dans une hypothèse rapportée au passé, « si + imparfait » reste tel quel et la principale est au conditionnel présent."
+  },
+  {
+   "id": "g5-conc-17",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "erro",
+   "prompt": "Il m'a expliqué que s'il gagnerait au loto, il quitterait son travail.",
+   "options": [
+    "m'a expliqué",
+    "s'il gagnerait",
+    "il quitterait"
+   ],
+   "answers": [
+    "s'il gagnerait"
+   ],
+   "explanation": "Même dans un discours rapporté, le « si » hypothétique n'accepte pas le conditionnel : « s'il gagnait »."
+  },
+  {
+   "id": "g5-conc-18",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Il a dit : « Si je peux, je viendrai. » Rapporté au passé : il a dit que s'il ___, il viendrait.",
+   "options": [
+    "pouvait",
+    "pourrait",
+    "peut"
+   ],
+   "answers": [
+    "pouvait"
+   ],
+   "explanation": "Rapporté au passé, « si + présent / futur » devient « si + imparfait / conditionnel présent »."
+  },
+  {
+   "id": "g5-conc-19",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Il a avoué que, s'il avait su, il ___ plus tôt.",
+   "options": [
+    "serait venu",
+    "viendra",
+    "était venu"
+   ],
+   "answers": [
+    "serait venu"
+   ],
+   "explanation": "L'hypothèse irréelle du passé (« si + plus-que-parfait ») garde le conditionnel passé, même rapportée par un verbe au passé."
+  },
+  {
+   "id": "g5-conc-20",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Je me demandais s'il ___ (accepter) un jour notre proposition.",
+   "answers": [
+    "accepterait"
+   ],
+   "explanation": "Le « si » interrogatif de la question indirecte accepte le conditionnel : c'est le futur dans le passé."
+  },
+  {
+   "id": "g5-conc-21",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Elle m'avait promis qu'elle m'appellera dès son arrivée.",
+   "options": [
+    "m'avait promis",
+    "qu'elle m'appellera",
+    "dès son arrivée"
+   ],
+   "answers": [
+    "qu'elle m'appellera"
+   ],
+   "explanation": "Après un verbe principal au plus-que-parfait, le futur devient conditionnel : « qu'elle m'appellerait »."
+  },
+  {
+   "id": "g5-conc-22",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Je regrettais qu'il n'était pas là.",
+   "options": [
+    "Je regrettais",
+    "qu'il n'était",
+    "pas là"
+   ],
+   "answers": [
+    "qu'il n'était"
+   ],
+   "explanation": "Le regret demande le subjonctif, même si le verbe principal est au passé : « qu'il ne soit pas là »."
+  },
+  {
+   "id": "g5-conc-23",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "Dans un roman du XIXe siècle, en respectant la concordance classique : « Elle craignait que l'enfant ne ___ (tomber) malade. »",
+   "answers": [
+    "tombât"
+   ],
+   "explanation": "« Craindre que » demande le subjonctif (le « ne » est explétif) ; la concordance classique met l'imparfait du subjonctif après un verbe principal au passé : « qu'il tombât », avec accent circonflexe."
+  },
+  {
+   "id": "g5-conc-24",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Langue littéraire : « Je voulais qu'elle ___ heureuse. »",
+   "options": [
+    "fût",
+    "fut",
+    "était"
+   ],
+   "answers": [
+    "fût"
+   ],
+   "explanation": "« Vouloir que » demande le subjonctif ; en concordance classique, l'imparfait du subjonctif « fût » (avec accent) se distingue du passé simple « fut »."
+  },
+  {
+   "id": "g5-conc-25",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Style soutenu : « Il était parti sans que personne ___ rien remarqué. »",
+   "options": [
+    "eût",
+    "eut",
+    "avait"
+   ],
+   "answers": [
+    "eût"
+   ],
+   "explanation": "« Sans que » demande le subjonctif ; l'antériorité dans le passé se marque, en langue soutenue, par le plus-que-parfait du subjonctif (« eût remarqué »)."
+  },
+  {
+   "id": "g5-conc-26",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Il était sûr qu'un jour elle lui ___ (donner) raison.",
+   "answers": [
+    "donnerait"
+   ],
+   "explanation": "Fait postérieur à un moment passé : le conditionnel présent joue le rôle de futur dans le passé."
+  },
+  {
+   "id": "g5-conc-27",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Elle a découvert que quelqu'un ___ son ordinateur pendant son absence.",
+   "options": [
+    "avait fouillé",
+    "fouillerait",
+    "a fouillé"
+   ],
+   "answers": [
+    "avait fouillé"
+   ],
+   "explanation": "L'action est antérieure à la découverte, déjà passée : plus-que-parfait."
+  },
+  {
+   "id": "g5-conc-28",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Ce soir-là, il m'a raconté qu'il a vu ce film trois fois.",
+   "options": [
+    "m'a raconté",
+    "qu'il a vu",
+    "trois fois"
+   ],
+   "answers": [
+    "qu'il a vu"
+   ],
+   "explanation": "Un fait antérieur au verbe de parole au passé se met au plus-que-parfait : « qu'il avait vu »."
+  },
+  {
+   "id": "g5-conc-29",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "transforma",
+   "instruction": "Mettez la phrase au passé en commençant par « Je pensais ».",
+   "prompt": "Je pense qu'il faut que tu partes.",
+   "answers": [
+    "Je pensais qu'il fallait que tu partes",
+    "Je pensais qu'il fallait que tu partisses"
+   ],
+   "explanation": "« Il faut » devient « il fallait » ; le subjonctif reste au présent en français courant (l'imparfait du subjonctif « partisses » est littéraire)."
+  },
+  {
+   "id": "g5-conc-30",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "Le directeur exigea que chacun ___ (être) présent à huit heures.",
+   "answers": [
+    "soit",
+    "fût"
+   ],
+   "explanation": "« Exiger que » demande le subjonctif ; après un passé simple, le français courant garde le présent (« soit »), la langue littéraire met l'imparfait (« fût »)."
+  },
+  {
+   "id": "g5-conc-31",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Il ignorait encore qu'il ___ bientôt célèbre.",
+   "options": [
+    "deviendrait",
+    "devenait",
+    "deviendra"
+   ],
+   "answers": [
+    "deviendrait"
+   ],
+   "explanation": "« Bientôt » situe le fait après le moment passé d'« ignorait » : conditionnel présent, futur dans le passé."
+  },
+  {
+   "id": "g5-conc-32",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "erro",
+   "prompt": "On m'avait dit que le colis arriverait avant que je serais rentré.",
+   "options": [
+    "m'avait dit",
+    "arriverait",
+    "avant que je serais rentré"
+   ],
+   "answers": [
+    "avant que je serais rentré"
+   ],
+   "explanation": "« Avant que » demande le subjonctif, même dans le futur du passé : « avant que je sois rentré »."
+  },
+  {
+   "id": "g5-conc-33",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Nous espérions que tu ___ (réussir) ton concours l'année suivante.",
+   "answers": [
+    "réussirais"
+   ],
+   "explanation": "« Espérer » demande l'indicatif ; le fait est postérieur à « espérions » : conditionnel présent."
+  },
+  {
+   "id": "g5-conc-34",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Si j'avais su qu'il ___ si tôt, je serais venu lui dire au revoir.",
+   "options": [
+    "partirait",
+    "partira",
+    "part"
+   ],
+   "answers": [
+    "partirait"
+   ],
+   "explanation": "Dans la complétive de « savoir » au plus-que-parfait, un fait postérieur se met au conditionnel présent."
+  },
+  {
+   "id": "g5-conc-35",
+   "topic": "concordance",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Il ne savait pas que son père ___ (mourir) deux ans plus tôt.",
+   "answers": [
+    "était mort"
+   ],
+   "explanation": "« Deux ans plus tôt » marque l'antériorité par rapport à un verbe au passé : plus-que-parfait, avec être pour « mourir »."
+  },
+  {
+   "id": "g5-conc-36",
+   "topic": "concordance",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Il était peu probable qu'il ___ à temps.",
+   "options": [
+    "arrive",
+    "arrivait",
+    "arriverait"
+   ],
+   "answers": [
+    "arrive"
+   ],
+   "explanation": "Contrairement à « probable », « peu probable » exprime le doute et demande le subjonctif, au présent en français courant même après un passé."
+  },
+  {
+   "id": "g5-ps-01",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Dans « Il crut l'avoir convaincue. », le verbe « crut » est : ___",
+   "options": [
+    "croire au passé simple",
+    "croître au passé simple",
+    "croire au subjonctif imparfait"
+   ],
+   "answers": [
+    "croire au passé simple"
+   ],
+   "explanation": "« Il crut », sans accent, est le passé simple de croire ; « crût » avec accent est soit croître au passé simple, soit croire au subjonctif imparfait."
+  },
+  {
+   "id": "g5-ps-02",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Dans « Sa fortune crût en quelques années. », le verbe « crût » est : ___",
+   "options": [
+    "croître au passé simple",
+    "croire au passé simple",
+    "croire au subjonctif imparfait"
+   ],
+   "answers": [
+    "croître au passé simple"
+   ],
+   "explanation": "Le passé simple de croître prend un accent circonflexe (il crût) pour se distinguer de « il crut » (croire) ; ici le sens est « augmenter »."
+  },
+  {
+   "id": "g5-ps-03",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Dans « Bien qu'il crût à sa sincérité, il se méfiait. », le verbe « crût » est : ___",
+   "options": [
+    "croire au subjonctif imparfait",
+    "croître au passé simple",
+    "croire au passé simple"
+   ],
+   "answers": [
+    "croire au subjonctif imparfait"
+   ],
+   "explanation": "« Bien que » demande le subjonctif ; « qu'il crût » est l'imparfait du subjonctif de croire, forme de la concordance littéraire."
+  },
+  {
+   "id": "g5-ps-04",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Ils ___ (venir, passé simple) le lendemain, comme promis.",
+   "answers": [
+    "vinrent"
+   ],
+   "explanation": "Venir a un passé simple en -in- : je vins, il vint, ils vinrent."
+  },
+  {
+   "id": "g5-ps-05",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Victor Hugo ___ (naître, passé simple) à Besançon en 1802.",
+   "answers": [
+    "naquit"
+   ],
+   "explanation": "Le passé simple de naître est irrégulier, sur le radical « naqu- » : il naquit, ils naquirent."
+  },
+  {
+   "id": "g5-ps-06",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Il ___ (vivre, passé simple) dix ans à Paris avant de revenir en province.",
+   "answers": [
+    "vécut"
+   ],
+   "explanation": "Vivre a un passé simple en -u : il vécut, ils vécurent ; ne pas confondre avec « il vit » (voir)."
+  },
+  {
+   "id": "g5-ps-07",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Elle ___ (avoir, passé simple) soudain une idée.",
+   "answers": [
+    "eut"
+   ],
+   "explanation": "Le passé simple d'avoir est « il eut », sans accent ; « qu'il eût », avec accent, est le subjonctif imparfait."
+  },
+  {
+   "id": "g5-ps-08",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Dans « Il leva les yeux et vit sa mère à la fenêtre. », « vit » est : ___",
+   "options": [
+    "voir au passé simple",
+    "vivre au présent",
+    "vivre au passé simple"
+   ],
+   "answers": [
+    "voir au passé simple"
+   ],
+   "explanation": "« Vit » peut être vivre au présent ou voir au passé simple ; ici, coordonné à « leva », c'est le passé simple de voir (vivre fait « il vécut »)."
+  },
+  {
+   "id": "g5-ps-09",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Dans « Il valut mieux se taire. », « valut » vient de : ___",
+   "options": [
+    "valoir",
+    "vouloir",
+    "venir"
+   ],
+   "answers": [
+    "valoir"
+   ],
+   "explanation": "Valoir fait « il valut » au passé simple ; vouloir fait « il voulut » et venir « il vint »."
+  },
+  {
+   "id": "g5-ps-10",
+   "topic": "passe-simple",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Dans « Elle fut surprise de le voir. », « fut » est : ___",
+   "options": [
+    "être au passé simple",
+    "être au subjonctif imparfait",
+    "avoir au passé simple"
+   ],
+   "answers": [
+    "être au passé simple"
+   ],
+   "explanation": "« Il fut », sans accent, est le passé simple d'être ; le subjonctif imparfait s'écrit « qu'il fût »."
+  },
+  {
+   "id": "g5-ps-11",
+   "topic": "passe-simple",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Dans « Il fit froid tout l'hiver. », « fit » vient de : ___",
+   "options": [
+    "faire",
+    "fuir",
+    "finir"
+   ],
+   "answers": [
+    "faire"
+   ],
+   "explanation": "Faire a un passé simple en -i- : il fit, ils firent ; finir fait « il finit » et fuir « il fuit »."
+  },
+  {
+   "id": "g5-ps-12",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "Nous ___ (faire, passé simple) route ensemble jusqu'à Rouen.",
+   "answers": [
+    "fîmes"
+   ],
+   "explanation": "Aux deux premières personnes du pluriel, le passé simple prend un accent circonflexe : nous fîmes, vous fîtes."
+  },
+  {
+   "id": "g5-ps-13",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Les soldats ___ (prendre, passé simple) la ville à l'aube.",
+   "answers": [
+    "prirent"
+   ],
+   "explanation": "Prendre a un passé simple en -i- sur le radical « pr- » : il prit, ils prirent."
+  },
+  {
+   "id": "g5-ps-14",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "« Vous ___ (dire, passé simple) alors des mots terribles », lui rappela-t-elle.",
+   "answers": [
+    "dîtes"
+   ],
+   "explanation": "Au passé simple, « vous dîtes » prend un accent circonflexe, ce qui le distingue du présent « vous dites »."
+  },
+  {
+   "id": "g5-ps-15",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Ils ___ (être, passé simple) obligés de partir avant la nuit.",
+   "answers": [
+    "furent"
+   ],
+   "explanation": "Le passé simple d'être est « je fus, il fut, ils furent » ; « fussent » est le subjonctif imparfait."
+  },
+  {
+   "id": "g5-ps-16",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Dans « Nous reçûmes une longue lettre. », « reçûmes » vient de : ___",
+   "options": [
+    "recevoir",
+    "recueillir",
+    "reconnaître"
+   ],
+   "answers": [
+    "recevoir"
+   ],
+   "explanation": "Recevoir a un passé simple en -u : il reçut, nous reçûmes ; la cédille garde le son [s] devant u."
+  },
+  {
+   "id": "g5-ps-17",
+   "topic": "passe-simple",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Dans « Il mourut en 1850. », « mourut » vient de : ___",
+   "options": [
+    "mourir",
+    "mouvoir",
+    "murer"
+   ],
+   "answers": [
+    "mourir"
+   ],
+   "explanation": "Mourir fait « il mourut » au passé simple ; mouvoir ferait « il mut »."
+  },
+  {
+   "id": "g5-ps-18",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Dans « Il tint parole. », « tint » est le passé simple de : ___",
+   "options": [
+    "tenir",
+    "teindre",
+    "tendre"
+   ],
+   "answers": [
+    "tenir"
+   ],
+   "explanation": "Tenir se conjugue comme venir : il tint, ils tinrent ; teindre fait « il teignit » et tendre « il tendit »."
+  },
+  {
+   "id": "g5-ps-19",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Ce soir-là, il vena me voir et repartit aussitôt.",
+   "options": [
+    "Ce soir-là",
+    "il vena",
+    "repartit aussitôt"
+   ],
+   "answers": [
+    "il vena"
+   ],
+   "explanation": "Venir n'a pas de passé simple en -a : « il vint »."
+  },
+  {
+   "id": "g5-ps-20",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Ils prenèrent le premier train pour Marseille.",
+   "options": [
+    "Ils prenèrent",
+    "le premier train",
+    "pour Marseille"
+   ],
+   "answers": [
+    "Ils prenèrent"
+   ],
+   "explanation": "Prendre est un verbe du 3e groupe au passé simple en -i- : « ils prirent »."
+  },
+  {
+   "id": "g5-ps-21",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "erro",
+   "prompt": "Quand elle eut finie sa lettre, elle la cacheta.",
+   "options": [
+    "eut finie",
+    "sa lettre",
+    "la cacheta"
+   ],
+   "answers": [
+    "eut finie"
+   ],
+   "explanation": "Au passé antérieur, le participe conjugué avec avoir ne s'accorde pas avec le sujet ; le COD est placé après : « eut fini »."
+  },
+  {
+   "id": "g5-ps-22",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Elle naissa dans une famille de marchands.",
+   "options": [
+    "Elle naissa",
+    "dans une famille",
+    "de marchands"
+   ],
+   "answers": [
+    "Elle naissa"
+   ],
+   "explanation": "Naître a un passé simple irrégulier : « elle naquit »."
+  },
+  {
+   "id": "g5-ps-23",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Dès qu'il ___ son repas, il sortit.",
+   "options": [
+    "eut terminé",
+    "avait terminé",
+    "a terminé"
+   ],
+   "answers": [
+    "eut terminé"
+   ],
+   "explanation": "Une action ponctuelle immédiatement antérieure à un passé simple se met au passé antérieur après « dès que, quand, lorsque, après que » ; le plus-que-parfait irait avec une principale à l'imparfait (habitude : « dès qu'il avait terminé, il sortait »)."
+  },
+  {
+   "id": "g5-ps-24",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "Lorsqu'elle ___ (partir, passé antérieur), il se mit à pleurer.",
+   "answers": [
+    "fut partie"
+   ],
+   "explanation": "Le passé antérieur se forme avec l'auxiliaire au passé simple ; partir prend être et s'accorde : « elle fut partie »."
+  },
+  {
+   "id": "g5-ps-25",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "Après qu'ils ___ (dîner, passé antérieur), ils passèrent au salon.",
+   "answers": [
+    "eurent dîné"
+   ],
+   "explanation": "Passé antérieur : avoir au passé simple + participe passé ; « après que » demande l'indicatif."
+  },
+  {
+   "id": "g5-ps-26",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Dans « À peine eut-il fini qu'on frappa à la porte. », « eut fini » est au : ___",
+   "options": [
+    "passé antérieur",
+    "plus-que-parfait",
+    "subjonctif plus-que-parfait"
+   ],
+   "answers": [
+    "passé antérieur"
+   ],
+   "explanation": "« Eut », sans accent, est avoir au passé simple : « eut fini » est un passé antérieur, antériorité immédiate par rapport à « frappa »."
+  },
+  {
+   "id": "g5-ps-27",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Dans « Il attendit qu'elle eût fini de parler. », « eût fini » est au : ___",
+   "options": [
+    "subjonctif plus-que-parfait",
+    "passé antérieur",
+    "conditionnel présent"
+   ],
+   "answers": [
+    "subjonctif plus-que-parfait"
+   ],
+   "explanation": "« Attendre que » demande le subjonctif ; « eût », avec accent, est avoir au subjonctif imparfait, d'où un subjonctif plus-que-parfait."
+  },
+  {
+   "id": "g5-ps-28",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Dans « Eût-il su la vérité, il ne serait pas parti. », « eût-il su » équivaut à : ___",
+   "options": [
+    "s'il avait su",
+    "quand il eut su",
+    "bien qu'il sût"
+   ],
+   "answers": [
+    "s'il avait su"
+   ],
+   "explanation": "Le subjonctif plus-que-parfait avec inversion exprime une hypothèse irréelle du passé (conditionnel passé 2e forme) : « eût-il su » = « s'il avait su »."
+  },
+  {
+   "id": "g5-ps-29",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "« Il eût été préférable de se taire. » Cette phrase signifie : ___",
+   "options": [
+    "Il aurait été préférable de se taire.",
+    "Il avait été préférable de se taire.",
+    "Il fut préférable de se taire."
+   ],
+   "answers": [
+    "Il aurait été préférable de se taire."
+   ],
+   "explanation": "En langue littéraire, le subjonctif plus-que-parfait peut remplacer le conditionnel passé : c'est le conditionnel passé 2e forme."
+  },
+  {
+   "id": "g5-ps-30",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Dans « Je craignais qu'il ne fût trop tard. », « fût » est : ___",
+   "options": [
+    "être au subjonctif imparfait",
+    "être au passé simple",
+    "être au conditionnel présent"
+   ],
+   "answers": [
+    "être au subjonctif imparfait"
+   ],
+   "explanation": "« Craindre que » demande le subjonctif ; « fût », avec accent, est l'imparfait du subjonctif d'être (le « ne » est explétif)."
+  },
+  {
+   "id": "g5-ps-31",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "Bien qu'il ___ (avoir, subjonctif imparfait) peu d'argent, il donnait volontiers.",
+   "answers": [
+    "eût"
+   ],
+   "explanation": "Le subjonctif imparfait se forme sur le passé simple (il eut, ils eurent → qu'ils eussent) ; à la 3e personne du singulier, pas de -sse mais un accent circonflexe : « qu'il eût »."
+  },
+  {
+   "id": "g5-ps-32",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "Il fallait qu'elle ___ (venir, subjonctif imparfait) seule.",
+   "answers": [
+    "vînt"
+   ],
+   "explanation": "Subjonctif imparfait de venir : que je vinsse, qu'il vînt ; l'accent distingue « qu'il vînt » du passé simple « il vint »."
+  },
+  {
+   "id": "g5-ps-33",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "« On eût dit un enfant perdu. » Cette phrase signifie : ___",
+   "options": [
+    "On aurait dit un enfant perdu.",
+    "On avait dit un enfant perdu.",
+    "On dit un enfant perdu."
+   ],
+   "answers": [
+    "On aurait dit un enfant perdu."
+   ],
+   "explanation": "« On eût dit » est un conditionnel passé 2e forme, très fréquent dans les romans pour une comparaison : « on aurait dit »."
+  },
+  {
+   "id": "g5-ps-34",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "transforma",
+   "instruction": "Mettez les verbes au passé simple.",
+   "prompt": "Il ouvre la porte et entre sans bruit.",
+   "answers": [
+    "Il ouvrit la porte et entra sans bruit"
+   ],
+   "explanation": "Ouvrir, bien qu'en -ir, fait « il ouvrit » ; les verbes en -er font « -a » à la 3e personne : « il entra »."
+  },
+  {
+   "id": "g5-ps-35",
+   "topic": "passe-simple",
+   "level": "C1",
+   "type": "transforma",
+   "instruction": "Mettez les verbes au passé simple.",
+   "prompt": "Ils se lèvent, saluent et s'en vont.",
+   "answers": [
+    "Ils se levèrent, saluèrent et s'en allèrent"
+   ],
+   "explanation": "Les verbes en -er font « -èrent » au pluriel ; s'en aller suit aller : « ils s'en allèrent »."
+  },
+  {
+   "id": "g5-ps-36",
+   "topic": "passe-simple",
+   "level": "B2",
+   "type": "transforma",
+   "instruction": "Remplacez le passé simple par le passé composé.",
+   "prompt": "Elle reçut la nouvelle et ne dit rien.",
+   "answers": [
+    "Elle a reçu la nouvelle et n'a rien dit"
+   ],
+   "explanation": "Le passé simple écrit correspond au passé composé de l'oral : « reçut » = « a reçu », « dit » = « a dit », avec « rien » avant le participe."
+  },
+  {
+   "id": "g5-inv-01",
+   "topic": "inversion",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Que pense___elle de ton projet ?",
+   "options": [
+    "-t-",
+    "-",
+    "-t'"
+   ],
+   "answers": [
+    "-t-"
+   ],
+   "explanation": "Quand le verbe se termine par une voyelle devant il, elle ou on, on intercale un « t » euphonique entre deux traits d'union."
+  },
+  {
+   "id": "g5-inv-02",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Votre frère ___ à Lyon ?",
+   "options": [
+    "habite-t-il",
+    "habite-il",
+    "habite-t'il"
+   ],
+   "answers": [
+    "habite-t-il"
+   ],
+   "explanation": "Avec un sujet nom, l'inversion complexe garde le nom en tête et reprend le sujet par un pronom après le verbe, avec « -t- » si nécessaire."
+  },
+  {
+   "id": "g5-inv-03",
+   "topic": "inversion",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Va-t'il pleuvoir demain ?",
+   "options": [
+    "Va-t'il",
+    "pleuvoir",
+    "demain"
+   ],
+   "answers": [
+    "Va-t'il"
+   ],
+   "explanation": "Le « t » euphonique n'est pas une élision : il s'écrit entre deux traits d'union, « Va-t-il »."
+  },
+  {
+   "id": "g5-inv-04",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Pierre vient-t-il avec nous ?",
+   "options": [
+    "Pierre",
+    "vient-t-il",
+    "avec nous"
+   ],
+   "answers": [
+    "vient-t-il"
+   ],
+   "explanation": "On n'ajoute pas de « t » quand le verbe se termine déjà par -t ou -d : « vient-il »."
+  },
+  {
+   "id": "g5-inv-05",
+   "topic": "inversion",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "___ de cette décision ?",
+   "options": [
+    "Que pense ton frère",
+    "Que ton frère pense-t-il",
+    "Que ton frère pense"
+   ],
+   "answers": [
+    "Que pense ton frère"
+   ],
+   "explanation": "Après « que » interrogatif, l'inversion complexe est impossible ; on emploie l'inversion simple : « Que pense ton frère de cette décision ? »."
+  },
+  {
+   "id": "g5-inv-06",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "Le colis ___ ?",
+   "options": [
+    "est-il arrivé",
+    "est arrivé-il",
+    "est-t-il arrivé"
+   ],
+   "answers": [
+    "est-il arrivé"
+   ],
+   "explanation": "Aux temps composés, le pronom inversé se place après l'auxiliaire : « est-il arrivé »."
+  },
+  {
+   "id": "g5-inv-07",
+   "topic": "inversion",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "Peut-être ___ (se tromper, nous, présent, avec inversion) sur ses intentions.",
+   "answers": [
+    "nous trompons-nous"
+   ],
+   "explanation": "En tête de phrase, « peut-être » entraîne l'inversion du pronom sujet ; avec un verbe pronominal, le pronom réfléchi reste devant le verbe."
+  },
+  {
+   "id": "g5-inv-09",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "Peut-être il viendra demain, mais rien n'est sûr.",
+   "options": [
+    "Peut-être il viendra",
+    "demain",
+    "rien n'est sûr"
+   ],
+   "answers": [
+    "Peut-être il viendra"
+   ],
+   "explanation": "En tête de phrase, « peut-être » demande l'inversion (« Peut-être viendra-t-il ») ou « que » (« Peut-être qu'il viendra »)."
+  },
+  {
+   "id": "g5-inv-10",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "transforma",
+   "instruction": "Commencez la phrase par « Peut-être », sans employer « que ».",
+   "prompt": "Il a oublié notre rendez-vous.",
+   "answers": [
+    "Peut-être a-t-il oublié notre rendez-vous"
+   ],
+   "explanation": "Sans « que », « peut-être » en tête impose l'inversion du pronom après l'auxiliaire, avec « -t- » entre deux voyelles."
+  },
+  {
+   "id": "g5-inv-11",
+   "topic": "inversion",
+   "level": "C1",
+   "type": "transforma",
+   "instruction": "Réécrivez la phrase avec « À peine… que » et l'inversion du sujet.",
+   "prompt": "Dès qu'elle fut entrée, le téléphone sonna.",
+   "answers": [
+    "À peine fut-elle entrée que le téléphone sonna",
+    "À peine était-elle entrée que le téléphone sonna"
+   ],
+   "explanation": "« À peine » en tête de phrase entraîne l'inversion du pronom sujet, et la principale est introduite par « que »."
+  },
+  {
+   "id": "g5-inv-12",
+   "topic": "inversion",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Dans « Il était épuisé ; aussi a-t-il refusé l'invitation. », « aussi » signifie : ___",
+   "options": [
+    "c'est pourquoi",
+    "également",
+    "même"
+   ],
+   "answers": [
+    "c'est pourquoi"
+   ],
+   "explanation": "En tête de proposition et suivi de l'inversion, « aussi » marque la conséquence (« c'est pourquoi »), et non l'addition."
+  },
+  {
+   "id": "g5-inv-13",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "« Je ne viendrai pas », ___.",
+   "options": [
+    "dit-elle",
+    "elle dit",
+    "elle a dit"
+   ],
+   "answers": [
+    "dit-elle"
+   ],
+   "explanation": "Dans une incise qui suit une citation, l'inversion du sujet est obligatoire."
+  },
+  {
+   "id": "g5-inv-14",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "« Tu as raison », ___ (répondre, il, passé composé).",
+   "answers": [
+    "a-t-il répondu"
+   ],
+   "explanation": "Dans l'incise, le pronom s'inverse après l'auxiliaire, avec un « t » euphonique : « a-t-il répondu »."
+  },
+  {
+   "id": "g5-inv-15",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "« Entrez », ___ (murmurer, elle, passé simple).",
+   "answers": [
+    "murmura-t-elle"
+   ],
+   "explanation": "Le passé simple des verbes en -er finit par une voyelle à la 3e personne : l'incise demande « -t- » (« murmura-t-elle »)."
+  },
+  {
+   "id": "g5-inv-16",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "« Nous partirons à l'aube », il annonça.",
+   "options": [
+    "Nous partirons",
+    "à l'aube",
+    "il annonça"
+   ],
+   "answers": [
+    "il annonça"
+   ],
+   "explanation": "Dans une incise placée après la citation, le sujet se place après le verbe : « annonça-t-il »."
+  },
+  {
+   "id": "g5-inv-17",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "erro",
+   "prompt": "« C'est trop tard », dit-t-il.",
+   "options": [
+    "C'est",
+    "trop tard",
+    "dit-t-il"
+   ],
+   "answers": [
+    "dit-t-il"
+   ],
+   "explanation": "« Dit » finit déjà par -t : pas de « t » euphonique, « dit-il »."
+  },
+  {
+   "id": "g5-inv-18",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "escolha",
+   "prompt": "« Asseyez-vous », ___.",
+   "options": [
+    "dit le médecin",
+    "le médecin dit-il",
+    "le médecin dit"
+   ],
+   "answers": [
+    "dit le médecin"
+   ],
+   "explanation": "Dans une incise, le sujet nom se place simplement après le verbe ; l'inversion complexe (nom + pronom) n'y est pas possible."
+  },
+  {
+   "id": "g5-inv-19",
+   "topic": "inversion",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "Voici la lettre que m'___ ton père.",
+   "options": [
+    "a envoyée",
+    "ont envoyée",
+    "a envoyé"
+   ],
+   "answers": [
+    "a envoyée"
+   ],
+   "explanation": "Dans la relative, le sujet « ton père » est placé après le verbe (inversion stylistique) : le verbe est au singulier, et le participe s'accorde avec le COD « que » (la lettre)."
+  },
+  {
+   "id": "g5-inv-20",
+   "topic": "inversion",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "La difficulté que ___ les élèves est surtout d'ordre lexical.",
+   "options": [
+    "rencontrent",
+    "rencontre"
+   ],
+   "answers": [
+    "rencontrent"
+   ],
+   "explanation": "Après « que », le sujet de la relative est « les élèves », placé après le verbe : le verbe s'accorde avec lui, pas avec l'antécédent."
+  },
+  {
+   "id": "g5-inv-21",
+   "topic": "inversion",
+   "level": "C1",
+   "type": "erro",
+   "prompt": "Le livre dont parle tous les critiques est déjà épuisé.",
+   "options": [
+    "dont",
+    "parle",
+    "tous les critiques",
+    "épuisé"
+   ],
+   "answers": [
+    "parle"
+   ],
+   "explanation": "Le sujet inversé de la relative est « tous les critiques » : le verbe s'accorde au pluriel, « dont parlent tous les critiques »."
+  },
+  {
+   "id": "g5-inv-22",
+   "topic": "inversion",
+   "level": "C1",
+   "type": "transforma",
+   "instruction": "Placez le sujet après le verbe dans la relative (inversion stylistique).",
+   "prompt": "C'est la ville où mes parents se sont rencontrés.",
+   "answers": [
+    "C'est la ville où se sont rencontrés mes parents"
+   ],
+   "explanation": "Dans une relative sans complément d'objet, le sujet nom peut se placer après le verbe (inversion stylistique), ce qui allège la phrase."
+  },
+  {
+   "id": "g5-inv-23",
+   "topic": "inversion",
+   "level": "B1",
+   "type": "transforma",
+   "instruction": "Posez la question avec l'inversion du sujet.",
+   "prompt": "Tu as fini tes devoirs ?",
+   "answers": [
+    "As-tu fini tes devoirs"
+   ],
+   "explanation": "Avec un pronom sujet, l'inversion place le pronom après l'auxiliaire, relié par un trait d'union."
+  },
+  {
+   "id": "g5-inv-24",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "transforma",
+   "instruction": "Posez la question avec l'inversion complexe.",
+   "prompt": "Ta sœur parle espagnol ?",
+   "answers": [
+    "Ta sœur parle-t-elle espagnol"
+   ],
+   "explanation": "Un sujet nom ne s'inverse pas directement : il reste en tête et un pronom de reprise suit le verbe, avec « -t- » entre deux voyelles."
+  },
+  {
+   "id": "g5-inv-25",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Sans doute ___ (avoir, il, avec inversion) déjà reçu ma lettre.",
+   "answers": [
+    "a-t-il"
+   ],
+   "explanation": "En tête de phrase, « sans doute » entraîne en langue soignée l'inversion du pronom sujet, comme « peut-être »."
+  },
+  {
+   "id": "g5-inv-26",
+   "topic": "inversion",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "« Toujours est-il qu'il n'est pas venu. » Cette expression signifie : ___",
+   "options": [
+    "Quoi qu'il en soit, il n'est pas venu.",
+    "Il n'est jamais venu.",
+    "Il est toujours absent."
+   ],
+   "answers": [
+    "Quoi qu'il en soit, il n'est pas venu."
+   ],
+   "explanation": "« Toujours est-il que » est une tournure figée avec inversion qui signifie « en tout cas, le fait est que »."
+  },
+  {
+   "id": "g5-inv-27",
+   "topic": "inversion",
+   "level": "C1",
+   "type": "escolha",
+   "prompt": "« Le projet est séduisant ; encore faut-il le financer. » signifie : ___",
+   "options": [
+    "mais il reste nécessaire de le financer",
+    "il faut le financer une nouvelle fois",
+    "il faut toujours le financer davantage"
+   ],
+   "answers": [
+    "mais il reste nécessaire de le financer"
+   ],
+   "explanation": "« Encore » en tête de proposition, avec inversion, introduit une restriction : « mais il faut aussi, il reste à »."
+  },
+  {
+   "id": "g5-inv-28",
+   "topic": "inversion",
+   "level": "C1",
+   "type": "lacuna",
+   "prompt": "À peine ___ (se coucher, nous, plus-que-parfait, avec inversion) que l'orage éclata.",
+   "answers": [
+    "nous étions-nous couchés",
+    "nous étions-nous couchées"
+   ],
+   "explanation": "Après « à peine » en tête, le pronom s'inverse après l'auxiliaire ; le pronom réfléchi reste devant : « nous étions-nous couchés »."
+  },
+  {
+   "id": "g5-inv-29",
+   "topic": "inversion",
+   "level": "B2",
+   "type": "lacuna",
+   "prompt": "Que ___ (répondre, elle, présent) à cette accusation ?",
+   "answers": [
+    "répond-elle"
+   ],
+   "explanation": "Le verbe finit par -d, prononcé [t] dans la liaison : pas de « t » euphonique, « répond-elle »."
+  },
+  {
+   "id": "g5-inv-30",
+   "topic": "inversion",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Où ___ (aller, on, présent, avec inversion) ce soir ?",
+   "answers": [
+    "va-t-on"
+   ],
+   "explanation": "Devant « on », comme devant il et elle, un verbe terminé par une voyelle prend un « t » euphonique : « va-t-on »."
+  }
+ ]
+}

@@ -1,0 +1,922 @@
+{
+  "changes": [
+    {
+      "id": "v-flaner",
+      "action": "drop",
+      "why": "cognato transparente para brasileiro culto (flanar, flâneur) e palavra básica de B2"
+    },
+    {
+      "id": "v-fortune",
+      "action": "drop",
+      "why": "no sentido das frases (feliz, favorecido pela sorte) é o português «afortunado», transparente; a armadilha real (fortuné = rico) não é testada"
+    },
+    {
+      "id": "v-advenir",
+      "action": "fix",
+      "set": {
+        "options": [
+          "convenir, être à propos",
+          "paraître, sembler",
+          "importer, compter",
+          "se produire, arriver"
+        ],
+        "answers": [
+          "se produire, arriver"
+        ]
+      },
+      "why": "«résulter nécessairement» também servia em «De là il advenait que…» (= de là il résultait que)"
+    },
+    {
+      "id": "v-refouler",
+      "action": "fix",
+      "set": {
+        "options": [
+          "contenir, empêcher de se manifester",
+          "nourrir en silence, sans le laisser voir",
+          "ressasser sans fin dans ses pensées",
+          "examiner froidement pour mieux le juger"
+        ],
+        "answers": [
+          "contenir, empêcher de se manifester"
+        ]
+      },
+      "why": "contexto único: os três distratores contradiziam a própria frase («afin qu'il ne parût pas», «pour le diminuer») e se eliminavam sozinhos; agora são confusões plausíveis do mesmo campo"
+    },
+    {
+      "id": "v-fouillis",
+      "action": "fix",
+      "set": {
+        "explanation": "Amas désordonné de choses diverses, enchevêtrées; désordre où tout est mêlé."
+      },
+      "why": "fouillis não é «familier»; é palavra corrente"
+    },
+    {
+      "id": "v-butte",
+      "action": "fix",
+      "set": {
+        "translation": "sujeito a, exposto a",
+        "options": [
+          "(être en butte à) être exposé à, en proie à",
+          "(être en butte à) rester tout à fait indifférent à",
+          "(être en butte à) s'accommoder sans peine de",
+          "(être en butte à) être soi-même à l'origine de"
+        ],
+        "answers": [
+          "(être en butte à) être exposé à, en proie à"
+        ]
+      },
+      "why": "a frase fala de «anomalies» (males), não de ataques: «exposé à des attaques» não cabia; «être protégé contre» era antônimo que se eliminava; tradução «alvo de» não se encaixa em «sujeitos a essas anomalias»"
+    },
+    {
+      "id": "v-echafaudage",
+      "action": "fix",
+      "set": {
+        "options": [
+          "potence de bois dressée pour une exécution publique",
+          "bâti provisoire pour travailler en hauteur",
+          "grue de bois servant à hisser les pierres",
+          "toit provisoire de planches"
+        ],
+        "answers": [
+          "bâti provisoire pour travailler en hauteur"
+        ]
+      },
+      "why": "a certa era de longe a mais longa (55 car.)"
+    },
+    {
+      "id": "v-brouter",
+      "action": "fix",
+      "set": {
+        "options": [
+          "manger l'herbe ou les feuilles sur place",
+          "ruminer longuement couché à l'ombre",
+          "fouiller la terre du groin pour trouver des racines",
+          "piétiner l'herbe d'un pré en tous sens"
+        ],
+        "answers": [
+          "manger l'herbe ou les feuilles sur place"
+        ]
+      },
+      "why": "a certa (48 car.) era o triplo dos distratores (15) e começava pelo sinônimo «paître»"
+    },
+    {
+      "id": "v-deroute",
+      "action": "fix",
+      "set": {
+        "options": [
+          "changement d'itinéraire en chemin",
+          "fuite d'une troupe vaincue",
+          "trêve conclue entre deux camps ennemis",
+          "retraite lente et en bon ordre"
+        ],
+        "answers": [
+          "fuite d'une troupe vaincue"
+        ]
+      },
+      "why": "«attaque soudaine et victorieuse» também servia: Quasimodo se alegra ao ver o ataque dos arqueiros do rei"
+    },
+    {
+      "id": "v-chaudron",
+      "action": "fix",
+      "set": {
+        "options": [
+          "plat creux en terre cuite où l'on sert les mets à table",
+          "cruche à bec étroit pour verser l'eau proprement",
+          "seau de bois pour puiser",
+          "pot de métal à anse, pour chauffer ou cuire"
+        ],
+        "answers": [
+          "pot de métal à anse, pour chauffer ou cuire"
+        ]
+      },
+      "why": "no contexto de Germinal o chaudron esquenta a água do banho, não cozinha"
+    },
+    {
+      "id": "v-bariole",
+      "action": "fix",
+      "set": {
+        "options": [
+          "d'une seule teinte, sombre et parfaitement uniforme",
+          "rayé régulièrement de noir et de blanc",
+          "mêlé de teintes nombreuses et voyantes",
+          "terni par le temps"
+        ],
+        "answers": [
+          "mêlé de teintes nombreuses et voyantes"
+        ]
+      },
+      "why": "«criardes mal assorties» é pejorativo demais para a robe de chambre «correct et merveilleusement soigné» de Stendhal"
+    },
+    {
+      "id": "v-faction",
+      "action": "fix",
+      "set": {
+        "translation": "turno de guarda",
+        "explanation": "Service de surveillance d'un soldat en armes posté à un endroit (être en faction: monter la garde). À ne pas confondre avec la faction, groupe de partisans."
+      },
+      "why": "«sentinela» é a pessoa, não o serviço; explicação reescrita"
+    },
+    {
+      "id": "v-allegre",
+      "action": "fix",
+      "set": {
+        "options": [
+          "plein d'entrain, vif et dispos",
+          "mélancolique et las de tout",
+          "lourd et paresseux après le repas",
+          "calme, posé et réfléchi"
+        ],
+        "answers": [
+          "plein d'entrain, vif et dispos"
+        ]
+      },
+      "why": "certa curta e genérica («vif et alerte»); agora mais precisa e de tamanho médio"
+    },
+    {
+      "id": "v-coquin",
+      "action": "fix",
+      "set": {
+        "synonym": "canaille",
+        "options": [
+          "individu malhonnête, sans scrupules",
+          "homme naïf, que l'on dupe aisément",
+          "homme grossier, sans éducation",
+          "mendiant sans domicile"
+        ],
+        "answers": [
+          "individu malhonnête, sans scrupules"
+        ]
+      },
+      "why": "«courtisan servile» quase servia em Stendhal (coquin subalterne) e no feminino evoca «courtisane», que caberia para Milady; a certa trazia o sinônimo «fripon»"
+    },
+    {
+      "id": "v-boiteux",
+      "action": "fix",
+      "set": {
+        "options": [
+          "qui cloche, dont une jambe est faible",
+          "qui bégaie, parle avec peine",
+          "qui a le dos voûté, courbé par les années",
+          "à qui il manque un bras"
+        ],
+        "answers": [
+          "qui cloche, dont une jambe est faible"
+        ]
+      },
+      "why": "«aveugle» e «sourd» se eliminavam: a própria frase de Madame Bovary já cita «les aveugles» e «les sourds»"
+    },
+    {
+      "id": "v-brodequin",
+      "action": "fix",
+      "set": {
+        "options": [
+          "soulier bas et découvert, à boucle",
+          "botte de cuir haute jusqu'au genou",
+          "chaussure montante, couvrant la cheville",
+          "guêtre de toile qui couvre le soulier"
+        ],
+        "answers": [
+          "chaussure montante, couvrant la cheville"
+        ]
+      },
+      "why": "contexto único «brodequins sans lacet»: chaussette, sabot e pantoufle não têm cadarço e se eliminavam; certa curta e genérica"
+    },
+    {
+      "id": "v-borgne",
+      "action": "fix",
+      "set": {
+        "translation": "mal-afamado, suspeito"
+      },
+      "why": "tradução mais natural para «cabaret borgne»"
+    },
+    {
+      "id": "v-tressaillement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "long sanglot qu'on étouffe avec peine",
+          "lent mouvement de recul du buste",
+          "frisson brusque qui secoue le corps",
+          "geste de colère vite réprimé"
+        ],
+        "answers": [
+          "frisson brusque qui secoue le corps"
+        ]
+      },
+      "why": "certa curta e genérica («brusque frisson», 15 car.) entre distratores mais específicos"
+    },
+    {
+      "id": "v-rencherir",
+      "action": "fix",
+      "set": {
+        "options": [
+          "se taire par prudence, de peur de se compromettre",
+          "contredire vivement et sans ménagement l'autre",
+          "en dire ou en faire plus que les autres",
+          "approuver du bout des lèvres"
+        ],
+        "answers": [
+          "en dire ou en faire plus que les autres"
+        ]
+      },
+      "why": "«en paroles» não cobre «renchérissait… en sentiments paternels» (Germinal)"
+    },
+    {
+      "id": "v-verbe",
+      "action": "fix",
+      "set": {
+        "translation": "fala, modo de falar",
+        "options": [
+          "manière de parler, ton de la voix",
+          "allure, rapidité de la démarche",
+          "attitude du corps, port de la tête",
+          "regard fixe et dominateur"
+        ],
+        "answers": [
+          "manière de parler, ton de la voix"
+        ]
+      },
+      "why": "o distrator gramatical «mot qui exprime une action» se eliminava sozinho (é o sentido que todo mundo conhece e não cabe em «son verbe haut»); trocado por confusão plausível com «il accourait à cheval»"
+    },
+    {
+      "id": "v-degat",
+      "action": "drop",
+      "why": "básica: «dégâts» é vocabulário corrente de B1/B2"
+    },
+    {
+      "id": "v-louche",
+      "action": "drop",
+      "why": "as frases têm dois sentidos: luz turva (Germinal, 2 frases) e caso suspeito (Trois Mousquetaires); a definição juntava os dois. Recuperável num lote futuro só com as duas frases de Germinal e a resposta «trouble, d'une clarté douteuse»"
+    },
+    {
+      "id": "v-lievre",
+      "action": "drop",
+      "why": "básica e quase transparente (lebre); contexto único de cardápio"
+    },
+    {
+      "id": "v-amende",
+      "action": "drop",
+      "why": "básica: «payer une amende» é vocabulário de B1/B2"
+    },
+    {
+      "id": "v-chauve-souris",
+      "action": "drop",
+      "why": "básica: qualquer B2 conhece chauve-souris"
+    },
+    {
+      "id": "v-contremaitre",
+      "action": "drop",
+      "why": "cognato transparente (contramestre) e composição evidente (contre + maître)"
+    },
+    {
+      "id": "v-pair",
+      "action": "fix",
+      "set": {
+        "options": [
+          "magistrat qui préside un tribunal de province",
+          "grand du royaume siégeant à la Chambre haute",
+          "officier de haut rang chargé de la garde du roi",
+          "député élu par les électeurs d'un département"
+        ],
+        "answers": [
+          "grand du royaume siégeant à la Chambre haute"
+        ]
+      },
+      "why": "a certa era a mais longa e a única com marca histórica precisa («sous la Restauration»)"
+    },
+    {
+      "id": "v-stupefiant",
+      "action": "fix",
+      "set": {
+        "options": [
+          "qui enivre de joie et d'enthousiasme",
+          "qui plonge les sens dans la torpeur",
+          "qui étourdit par son vacarme assourdissant",
+          "qui écœure par son odeur forte et fade"
+        ],
+        "answers": [
+          "qui plonge les sens dans la torpeur"
+        ]
+      },
+      "why": "contexto único: «comme une drogue» repetia a comparação da frase («comme une vapeur d'opium»)"
+    },
+    {
+      "id": "v-trappe",
+      "action": "fix",
+      "set": {
+        "options": [
+          "lucarne étroite percée dans un mur épais",
+          "grille de fer fermant une cellule",
+          "soupirail grillé donnant sur la rue",
+          "panneau à abattant au sol ou au plafond"
+        ],
+        "answers": [
+          "panneau à abattant au sol ou au plafond"
+        ]
+      },
+      "why": "a certa era de longe a mais longa (50 car.)"
+    },
+    {
+      "id": "v-daim",
+      "action": "fix",
+      "set": {
+        "options": [
+          "jeune cerf de moins d'un an",
+          "chèvre sauvage des montagnes",
+          "cervidé tacheté aux bois en palette",
+          "sanglier de petite taille"
+        ],
+        "answers": [
+          "cervidé tacheté aux bois en palette"
+        ]
+      },
+      "why": "a certa era de longe a mais longa"
+    },
+    {
+      "id": "v-gresiller",
+      "action": "fix",
+      "set": {
+        "options": [
+          "fumer en dégageant une odeur âcre",
+          "faire entendre de petits bruits secs",
+          "fondre lentement en coulant goutte à goutte",
+          "s'éteindre en sifflant"
+        ],
+        "answers": [
+          "faire entendre de petits bruits secs"
+        ]
+      },
+      "why": "a certa era a mais longa e repetia o sinônimo «crépiter»"
+    },
+    {
+      "id": "v-effaroucher",
+      "action": "fix",
+      "set": {
+        "options": [
+          "endormir peu à peu la vigilance de",
+          "attendrir en faisant appel à la pitié",
+          "effrayer, rendre craintif et ombrageux",
+          "attirer à soi par des flatteries"
+        ],
+        "answers": [
+          "effrayer, rendre craintif et ombrageux"
+        ]
+      },
+      "why": "a certa (46 car.) tinha mais que o dobro dos distratores (19–24)"
+    },
+    {
+      "id": "v-meconnaitre",
+      "action": "fix",
+      "set": {
+        "translation": "subestimar, não reconhecer",
+        "options": [
+          "ne pas apprécier à sa juste valeur",
+          "oublier complètement, effacer de sa mémoire",
+          "ignorer jusqu'à l'existence de",
+          "imiter maladroitement"
+        ],
+        "answers": [
+          "ne pas apprécier à sa juste valeur"
+        ]
+      },
+      "why": "certa era a mais longa; «menosprezar» implica desprezo ativo, o que não está nas frases"
+    },
+    {
+      "id": "v-cintre",
+      "action": "fix",
+      "set": {
+        "options": [
+          "arc brisé en pointe, de style gothique",
+          "courbure en arc d'une voûte",
+          "colonne qui soutient une galerie",
+          "fenêtre ronde au-dessus d'une porte"
+        ],
+        "answers": [
+          "courbure en arc d'une voûte"
+        ]
+      },
+      "why": "«support pour suspendre les vêtements» (cabide, sentido moderno) se eliminava sozinho em «galerie à plein cintre»; trocado pela confusão real plein cintre × ogive"
+    },
+    {
+      "id": "v-aveuglement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "obstination à ne pas changer d'avis",
+          "orgueil démesuré",
+          "perte du discernement, de la lucidité",
+          "ignorance due au manque d'instruction"
+        ],
+        "answers": [
+          "perte du discernement, de la lucidité"
+        ]
+      },
+      "why": "a certa era a mais longa"
+    },
+    {
+      "id": "v-buffle",
+      "action": "fix",
+      "set": {
+        "options": [
+          "velours épais à côtes",
+          "fourrure de bête sauvage",
+          "cuir épais et jaunâtre",
+          "toile cirée imperméable"
+        ],
+        "answers": [
+          "cuir épais et jaunâtre"
+        ]
+      },
+      "why": "a certa era de longe a mais longa"
+    },
+    {
+      "id": "v-etayer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "consolider en bouchant les fissures",
+          "élever, construire en hauteur",
+          "creuser, entailler profondément",
+          "soutenir au moyen d'un support"
+        ],
+        "answers": [
+          "soutenir au moyen d'un support"
+        ]
+      },
+      "why": "fendre, renverser e percer não combinavam com «bois qui étayait la roche» nem com «plan étayé par de bons raisonnements»: se eliminavam"
+    },
+    {
+      "id": "v-ecumer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "grincer des dents en serrant les mâchoires",
+          "pâlir brusquement",
+          "rejeter une bave mousseuse",
+          "trembler de tous ses membres"
+        ],
+        "answers": [
+          "rejeter une bave mousseuse"
+        ]
+      },
+      "why": "«baver de fureur» não serve na 3ª frase (aprender a «écumer» mastigando sabão para fingir epilepsia, sem fúria)"
+    },
+    {
+      "id": "v-donjon",
+      "action": "fix",
+      "set": {
+        "options": [
+          "cachot souterrain d'une prison",
+          "salle d'armes d'une forteresse",
+          "tour maîtresse d'un château fort",
+          "chemin de ronde sur les remparts"
+        ],
+        "answers": [
+          "tour maîtresse d'un château fort"
+        ]
+      },
+      "why": "a certa era de longe a mais longa"
+    },
+    {
+      "id": "v-perorer",
+      "action": "fix",
+      "set": {
+        "translation": "discursar com empáfia"
+      },
+      "why": "tradução mais natural"
+    },
+    {
+      "id": "v-fele",
+      "action": "fix",
+      "set": {
+        "synonym": "éraillé"
+      },
+      "why": "o sinônimo «fendu» repetia a resposta certa"
+    },
+    {
+      "id": "v-maconnerie",
+      "action": "fix",
+      "set": {
+        "options": [
+          "revêtement de bois sculpté sur les murs",
+          "charpente de grosses poutres apparentes",
+          "ouvrage de pierres liées au mortier",
+          "enduit de plâtre blanc"
+        ],
+        "answers": [
+          "ouvrage de pierres liées au mortier"
+        ]
+      },
+      "why": "«société secrète des francs-maçons» se eliminava sozinha («voûtée en maçonnerie»)"
+    },
+    {
+      "id": "v-marc",
+      "action": "fix",
+      "set": {
+        "options": [
+          "sucre roux non raffiné",
+          "filtre de toile tendu sur la cafetière",
+          "dernière goutte de la cafetière",
+          "résidu moulu qui reste après infusion"
+        ],
+        "answers": [
+          "résidu moulu qui reste après infusion"
+        ]
+      },
+      "why": "a certa era a mais longa"
+    },
+    {
+      "id": "v-eclabousser",
+      "action": "fix",
+      "set": {
+        "options": [
+          "asperger de gouttes de boue ou de liquide",
+          "couler lentement le long d'une paroi",
+          "imbiber entièrement une surface poreuse",
+          "recouvrir d'une couche épaisse"
+        ],
+        "answers": [
+          "asperger de gouttes de boue ou de liquide"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais longa)"
+    },
+    {
+      "id": "v-se-gaver",
+      "action": "fix",
+      "set": {
+        "options": [
+          "manger avec excès, jusqu'à satiété",
+          "manger du bout des dents",
+          "boire jusqu'à l'ivresse",
+          "grignoter entre les repas"
+        ],
+        "answers": [
+          "manger avec excès, jusqu'à satiété"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais longa)"
+    },
+    {
+      "id": "v-hutte",
+      "action": "fix",
+      "set": {
+        "options": [
+          "tente de toile tendue sur des piquets",
+          "petite chapelle au bord d'un chemin",
+          "grenier aménagé sous un toit",
+          "abri rudimentaire de branches ou de terre"
+        ],
+        "answers": [
+          "abri rudimentaire de branches ou de terre"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais longa)"
+    },
+    {
+      "id": "v-taupe",
+      "action": "fix",
+      "set": {
+        "options": [
+          "oiseau de nuit des vieux clochers",
+          "ver qui vit dans le sol",
+          "petit rongeur des greniers",
+          "petit mammifère fouisseur, presque aveugle"
+        ],
+        "answers": [
+          "petit mammifère fouisseur, presque aveugle"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais longa)"
+    },
+    {
+      "id": "v-saillir",
+      "action": "fix",
+      "set": {
+        "options": [
+          "former une avancée, se dessiner en relief",
+          "disparaître peu à peu dans l'ombre",
+          "se fondre dans l'ensemble",
+          "trembler légèrement"
+        ],
+        "answers": [
+          "former une avancée, se dessiner en relief"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais longa)"
+    },
+    {
+      "id": "v-tablette",
+      "action": "fix",
+      "set": {
+        "options": [
+          "petit meuble de chevet à tiroir",
+          "panneau de bois peint accroché au mur",
+          "planche fixée à plat pour poser des objets",
+          "petit coffre où l'on range la vaisselle"
+        ],
+        "answers": [
+          "planche fixée à plat pour poser des objets"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais longa)"
+    },
+    {
+      "id": "v-pioche",
+      "action": "fix",
+      "set": {
+        "options": [
+          "outil à fer pointu pour creuser la terre dure",
+          "outil à lame plate pour ramasser la terre",
+          "outil à dents pour égaliser le sol",
+          "outil à lame courbe pour couper l'herbe"
+        ],
+        "answers": [
+          "outil à fer pointu pour creuser la terre dure"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais longa)"
+    },
+    {
+      "id": "v-charpentier",
+      "action": "fix",
+      "set": {
+        "options": [
+          "artisan qui fait meubles, portes et fenêtres",
+          "artisan des gros ouvrages de bois d'un bâtiment",
+          "artisan qui taille et pose les pierres",
+          "artisan qui fabrique roues et voitures"
+        ],
+        "answers": [
+          "artisan des gros ouvrages de bois d'un bâtiment"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais longa)"
+    },
+    {
+      "id": "v-etain",
+      "action": "fix",
+      "set": {
+        "options": [
+          "métal gris et mou, jadis employé en vaisselle",
+          "alliage jaune de cuivre et de zinc",
+          "métal rouge et dur des casseroles",
+          "faïence recouverte d'un vernis blanc"
+        ],
+        "answers": [
+          "métal gris et mou, jadis employé en vaisselle"
+        ]
+      },
+      "why": "«métal gris et mou» também descreve o chumbo; resposta curta e genérica"
+    },
+    {
+      "id": "v-dedale",
+      "action": "fix",
+      "set": {
+        "options": [
+          "enfilade de pièces en ligne droite",
+          "souterrain étroit et sans issue",
+          "ensemble compliqué où l'on s'égare",
+          "passage secret dans un mur"
+        ],
+        "answers": [
+          "ensemble compliqué où l'on s'égare"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais longa)"
+    },
+    {
+      "id": "v-ecrou",
+      "action": "fix",
+      "set": {
+        "options": [
+          "pièce percée qui se visse sur un boulon",
+          "tige filetée munie d'une tête",
+          "anneau de fer d'une chaîne",
+          "clou à large tête plate"
+        ],
+        "answers": [
+          "pièce percée qui se visse sur un boulon"
+        ]
+      },
+      "why": "a certa era de longe a mais longa (54 car.)"
+    },
+    {
+      "id": "v-desservir",
+      "action": "fix",
+      "set": {
+        "translation": "oficiar em, atender (igreja)",
+        "options": [
+          "garder les clés et sonner les cloches",
+          "administrer les biens et les revenus",
+          "entretenir à ses frais, en mécène",
+          "assurer le service religieux d'un lieu"
+        ],
+        "answers": [
+          "assurer le service religieux d'un lieu"
+        ]
+      },
+      "why": "«débarrasser la table» (outro sentido real) quase cabia em «desservait l'autel»; «paroisse» não corresponde a uma igreja de convento nem a um altar; tradução «servir» vaga"
+    },
+    {
+      "id": "v-sanglier",
+      "action": "fix",
+      "set": {
+        "options": [
+          "porc sauvage aux fortes défenses",
+          "grand cervidé des forêts",
+          "chien de chasse au flair puissant",
+          "loup solitaire qui rôde dans les bois"
+        ],
+        "answers": [
+          "porc sauvage aux fortes défenses"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa deixa de ser sempre a 2ª mais longa)"
+    },
+    {
+      "id": "v-goguenard",
+      "action": "fix",
+      "set": {
+        "options": [
+          "sévère et plein d'un mépris glacial",
+          "triste, abattu et découragé de tout",
+          "qui se moque avec un air narquois",
+          "naïf et crédule"
+        ],
+        "answers": [
+          "qui se moque avec un air narquois"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa deixa de ser sempre a 2ª mais longa)"
+    },
+    {
+      "id": "v-fluet",
+      "action": "fix",
+      "set": {
+        "options": [
+          "trapu, large d'épaules et vigoureux",
+          "voûté par le poids de l'âge",
+          "mince et d'apparence frêle",
+          "gras et mou"
+        ],
+        "answers": [
+          "mince et d'apparence frêle"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa deixa de ser sempre a 2ª mais longa)"
+    },
+    {
+      "id": "v-flechir",
+      "action": "fix",
+      "set": {
+        "options": [
+          "plier, céder sous une pression",
+          "se rompre net d'un coup",
+          "se raidir de toutes ses forces pour résister",
+          "s'enfoncer peu à peu dans la boue"
+        ],
+        "answers": [
+          "plier, céder sous une pression"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa deixa de ser sempre a 2ª mais longa)"
+    },
+    {
+      "id": "v-aise",
+      "action": "fix",
+      "set": {
+        "options": [
+          "agréable, qui fait plaisir",
+          "permis, autorisé par l'usage et la loi",
+          "facile, qui se fait sans peine",
+          "nécessaire, qu'on ne peut éviter"
+        ],
+        "answers": [
+          "facile, qui se fait sans peine"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa deixa de ser sempre a 2ª mais longa)"
+    },
+    {
+      "id": "v-emboiter",
+      "action": "fix",
+      "set": {
+        "options": [
+          "encastrer exactement à sa place",
+          "fixer solidement avec de longs clous",
+          "recouvrir d'un drap noir",
+          "sceller avec du plomb fondu coulé à chaud"
+        ],
+        "answers": [
+          "encastrer exactement à sa place"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa deixa de ser sempre a 2ª mais longa)"
+    },
+    {
+      "id": "v-s-abstenir",
+      "action": "fix",
+      "set": {
+        "options": [
+          "se forcer à faire une chose qui déplaît",
+          "oublier de faire ce qu'on avait promis",
+          "différer sans cesse le moment d'agir",
+          "renoncer volontairement à une chose"
+        ],
+        "answers": [
+          "renoncer volontairement à une chose"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais curta)"
+    },
+    {
+      "id": "v-parvis",
+      "action": "fix",
+      "set": {
+        "options": [
+          "place devant la façade d'une église",
+          "nef centrale d'une grande cathédrale",
+          "galerie couverte qui entoure un cloître",
+          "marché couvert installé au cœur d'une ville"
+        ],
+        "answers": [
+          "place devant la façade d'une église"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais curta)"
+    },
+    {
+      "id": "v-crouler",
+      "action": "fix",
+      "set": {
+        "options": [
+          "trembler sur ses bases sans tomber",
+          "rouler en descendant une pente",
+          "se fendre de haut en bas, se lézarder",
+          "s'effondrer, tomber en ruine"
+        ],
+        "answers": [
+          "s'effondrer, tomber en ruine"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais curta)"
+    },
+    {
+      "id": "v-saper",
+      "action": "fix",
+      "set": {
+        "options": [
+          "attaquer de front et ouvertement",
+          "remplacer par quelque chose de neuf",
+          "ridiculiser par des moqueries répétées",
+          "détruire peu à peu par la base"
+        ],
+        "answers": [
+          "détruire peu à peu par la base"
+        ]
+      },
+      "why": "equilíbrio de comprimento (a certa passa a ser a mais curta)"
+    }
+  ]
+}

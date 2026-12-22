@@ -1,0 +1,1164 @@
+{
+  "changes": [
+    {
+      "id": "v-epouvantable",
+      "action": "drop",
+      "why": "basique : tout B2 connaît épouvantable (et effroyable reste dans band-litt-3)"
+    },
+    {
+      "id": "v-souhait",
+      "action": "drop",
+      "why": "basique : souhait/souhaiter sont connus dès le B1"
+    },
+    {
+      "id": "v-affaiblir",
+      "action": "drop",
+      "why": "basique (faible) et la bonne réponse répétait le radical « faible »"
+    },
+    {
+      "id": "v-volaille",
+      "action": "drop",
+      "why": "basique : mot courant de la cuisine, connu de tout B2"
+    },
+    {
+      "id": "v-loyer",
+      "action": "drop",
+      "why": "basique : tout B2 connaît loyer"
+    },
+    {
+      "id": "v-clochette",
+      "action": "drop",
+      "why": "basique, et la bonne réponse « petite cloche » répète le radical"
+    },
+    {
+      "id": "v-guerison",
+      "action": "drop",
+      "why": "basique : guérir/guérison connus dès le B1"
+    },
+    {
+      "id": "v-delier",
+      "action": "drop",
+      "why": "transparent (dé- + lier) ; la bonne réponse répétait « lie »"
+    },
+    {
+      "id": "v-rougeur",
+      "action": "drop",
+      "why": "transparent (rouge) ; la bonne réponse répétait « rouge »"
+    },
+    {
+      "id": "v-ruche",
+      "action": "drop",
+      "why": "basique, et les deux phrases contiennent « abeilles », qui était aussi dans la bonne réponse"
+    },
+    {
+      "id": "v-franchise",
+      "action": "drop",
+      "why": "cognat transparent (franqueza) et mot de niveau B2"
+    },
+    {
+      "id": "v-pouls",
+      "action": "drop",
+      "why": "basique et cognat transparent (pulso)"
+    },
+    {
+      "id": "v-defaillir",
+      "action": "drop",
+      "why": "cognat transparent avec le même sens (desfalecer)"
+    },
+    {
+      "id": "v-soubresaut",
+      "action": "drop",
+      "why": "cognat transparent avec le même sens (sobressalto)"
+    },
+    {
+      "id": "v-oranger",
+      "action": "drop",
+      "why": "basique/transparent (orange) ; la bonne réponse répétait « oranges »"
+    },
+    {
+      "id": "v-coureur",
+      "action": "fix",
+      "set": {
+        "translation": "lacaio batedor",
+        "options": [
+          "laquais qui se tenait debout derrière la voiture",
+          "laquais qui précédait à pied la voiture d'un grand",
+          "homme qui court sans cesse après les femmes",
+          "palefrenier qui soigne les chevaux"
+        ],
+        "answers": [
+          "laquais qui précédait à pied la voiture d'un grand"
+        ]
+      },
+      "why": "« carrosse » de la phrase était dans la bonne réponse ; le distracteur « cavalier porteur de dépêches » pouvait servir (coureur = éclaireur à cheval) ; équilibrage des longueurs"
+    },
+    {
+      "id": "v-positif",
+      "action": "fix",
+      "set": {
+        "explanation": "Vieilli : certain, précis, formel, qui ne prête pas à discussion (« une invitation si positive »). Ne veut pas dire ici « favorable »."
+      },
+      "why": "l'explication parlait de Flaubert alors que la phrase est de Dumas"
+    },
+    {
+      "id": "v-pesanteur",
+      "action": "fix",
+      "set": {
+        "translation": "peso, torpor",
+        "options": [
+          "lourdeur du corps ou de l'esprit, engourdissement",
+          "agitation nerveuse et inquiète qui empêche le repos",
+          "chaleur excessive et étouffante qui accable le corps",
+          "dégoût profond mêlé d'une lassitude qui accable l'esprit"
+        ],
+        "answers": [
+          "lourdeur du corps ou de l'esprit, engourdissement"
+        ]
+      },
+      "why": "« impression » ne convenait pas à la 1re phrase (la pesanteur sereine de Charles = lourdeur d'esprit) ; équilibrage des longueurs"
+    },
+    {
+      "id": "v-aucunement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "à peine, très peu, presque pas",
+          "en partie seulement",
+          "pas du tout, nullement",
+          "de façon discrète"
+        ],
+        "answers": [
+          "pas du tout, nullement"
+        ]
+      },
+      "why": "la bonne réponse répétait le radical « aucun »"
+    },
+    {
+      "id": "v-percant",
+      "action": "fix",
+      "set": {
+        "options": [
+          "vif et pénétrant, qui semble voir au fond",
+          "voilé et vague, sans expression",
+          "rougi et gonflé de fatigue",
+          "petit et profondément enfoncé"
+        ],
+        "answers": [
+          "vif et pénétrant, qui semble voir au fond"
+        ]
+      },
+      "why": "deux distracteurs quasi identiques (voilé/terne, sans expression)"
+    },
+    {
+      "id": "v-surlendemain",
+      "action": "fix",
+      "set": {
+        "options": [
+          "deux jours après le jour en question",
+          "le soir de la veille",
+          "le jour même, un peu plus tard",
+          "la semaine qui suit"
+        ],
+        "answers": [
+          "deux jours après le jour en question"
+        ]
+      },
+      "why": "la bonne réponse répétait le radical (et le mot « lendemain » de la phrase)"
+    },
+    {
+      "id": "v-hasarder",
+      "action": "fix",
+      "set": {
+        "options": [
+          "répéter une chose déjà dite par quelqu'un d'autre",
+          "avancer une remarque au risque de déplaire",
+          "affirmer une chose avec une grande assurance",
+          "dire une chose à voix très basse, en confidence"
+        ],
+        "answers": [
+          "avancer une remarque au risque de déplaire"
+        ]
+      },
+      "why": "« timidement » est dans les deux phrases et dans la bonne réponse ; équilibrage des longueurs"
+    },
+    {
+      "id": "v-bruyere",
+      "action": "fix",
+      "set": {
+        "options": [
+          "herbe haute et coupante qui pousse au bord des marais",
+          "arbrisseau des landes aux minuscules clochettes mauves",
+          "fougère aux larges feuilles qui pousse dans les sous-bois",
+          "mousse épaisse qui couvre les rochers"
+        ],
+        "answers": [
+          "arbrisseau des landes aux minuscules clochettes mauves"
+        ]
+      },
+      "why": "« fleurs » et « violettes » de la 3e phrase étaient dans la bonne réponse"
+    },
+    {
+      "id": "v-marchepied",
+      "action": "fix",
+      "set": {
+        "options": [
+          "siège du cocher, placé tout à l'avant de la voiture",
+          "coffre fixé à l'arrière d'une voiture de voyage",
+          "portière d'une voiture à chevaux",
+          "degré qui sert à monter dans une voiture"
+        ],
+        "answers": [
+          "degré qui sert à monter dans une voiture"
+        ]
+      },
+      "why": "la bonne réponse répétait le radical « marche »"
+    },
+    {
+      "id": "v-petiller",
+      "action": "fix",
+      "set": {
+        "options": [
+          "se consumer lentement, sans flamme et sans bruit",
+          "dégager une épaisse fumée noire",
+          "s'éteindre doucement, peu à peu",
+          "crépiter en jetant de vifs éclats"
+        ],
+        "answers": [
+          "crépiter en jetant de vifs éclats"
+        ]
+      },
+      "why": "« étincelles » de la 2e phrase était dans la bonne réponse"
+    },
+    {
+      "id": "v-liqueur",
+      "action": "fix",
+      "set": {
+        "options": [
+          "toute substance fluide, quelle qu'elle soit",
+          "boisson alcoolisée et sucrée, servie après le repas",
+          "onguent épais et parfumé",
+          "sauce préparée au vin"
+        ],
+        "answers": [
+          "toute substance fluide, quelle qu'elle soit"
+        ]
+      },
+      "why": "la bonne réponse répétait le radical « liqu- »"
+    },
+    {
+      "id": "v-vasistas",
+      "action": "fix",
+      "set": {
+        "translation": "postigo, janelinha",
+        "options": [
+          "petite fenêtre vitrée qui s'ouvre à part",
+          "rideau de cuir qui ferme une voiture",
+          "lanterne accrochée à une voiture",
+          "volet de bois plein devant une fenêtre"
+        ],
+        "answers": [
+          "petite fenêtre vitrée qui s'ouvre à part"
+        ]
+      },
+      "why": "« châssis » de la 2e phrase était dans la bonne réponse ; « basculante » remplacé"
+    },
+    {
+      "id": "v-portemanteau",
+      "action": "fix",
+      "set": {
+        "options": [
+          "meuble muni de crochets où l'on suspend les habits",
+          "valise de cuir qu'on attache à la selle",
+          "coffre de bois placé sous le siège",
+          "manteau épais porté pour voyager"
+        ],
+        "answers": [
+          "valise de cuir qu'on attache à la selle"
+        ]
+      },
+      "why": "« voyage » de la phrase était dans la bonne réponse"
+    },
+    {
+      "id": "v-clerc",
+      "action": "fix",
+      "set": {
+        "options": [
+          "employé d'une étude de notaire ou d'avoué",
+          "commis voyageur d'une maison de commerce",
+          "élève d'un collège religieux",
+          "secrétaire particulier d'un riche marchand"
+        ],
+        "answers": [
+          "employé d'une étude de notaire ou d'avoué"
+        ]
+      },
+      "why": "le distracteur « membre du clergé » est un sens réel (vieilli) que les phrases n'excluent pas"
+    },
+    {
+      "id": "v-singulierement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "à un degré remarquable, beaucoup",
+          "d'une manière isolée, à part des autres",
+          "à peine, de façon tout à fait négligeable",
+          "en secret, sans témoin"
+        ],
+        "answers": [
+          "à un degré remarquable, beaucoup"
+        ]
+      },
+      "why": "le distracteur « de façon étrange » est un sens réel du mot qui pouvait passer dans la phrase ; équilibrage des longueurs"
+    },
+    {
+      "id": "v-dupe",
+      "action": "fix",
+      "set": {
+        "synonym": "abusé",
+        "translation": "enganado, ludibriado",
+        "options": [
+          "qui cherche à tromper les autres",
+          "qui feint de croire ce qu'on dit",
+          "qui se laisse tromper",
+          "qui se moque d'autrui sans pitié"
+        ],
+        "answers": [
+          "qui se laisse tromper"
+        ]
+      },
+      "why": "« victime » et « otário » (nom) ne rendent pas l'adjectif « être dupe » ; équilibrage des longueurs"
+    },
+    {
+      "id": "v-soustraire",
+      "action": "fix",
+      "set": {
+        "translation": "livrar de, pôr a salvo"
+      },
+      "why": "« subtrair » ne veut pas dire « mettre à l'abri » en portugais"
+    },
+    {
+      "id": "v-etourdir",
+      "action": "fix",
+      "set": {
+        "options": [
+          "attendrir jusqu'aux larmes, émouvoir",
+          "troubler les sens, faire tourner la tête",
+          "rendre fou de colère",
+          "réveiller brusquement"
+        ],
+        "answers": [
+          "troubler les sens, faire tourner la tête"
+        ]
+      },
+      "why": "le distracteur « endormir » pouvait servir dans la 2e phrase (« elle s'endormait un peu »)"
+    },
+    {
+      "id": "v-conjurer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "ordonner sèchement, sans réplique",
+          "comploter en secret contre",
+          "supplier avec insistance",
+          "consoler doucement, apaiser"
+        ],
+        "answers": [
+          "supplier avec insistance"
+        ]
+      },
+      "why": "équilibrage : la bonne réponse était la plus longue"
+    },
+    {
+      "id": "v-encombrement",
+      "action": "fix",
+      "set": {
+        "synonym": "engorgement"
+      },
+      "why": "« embouteillage » = circulation automobile, anachronique ici"
+    },
+    {
+      "id": "v-grisonnant",
+      "action": "fix",
+      "set": {
+        "options": [
+          "de teinte terne et sale",
+          "frisé et très épais",
+          "déjà tout blanc",
+          "dont le poil commence à blanchir"
+        ],
+        "answers": [
+          "dont le poil commence à blanchir"
+        ]
+      },
+      "why": "la bonne réponse répétait le radical « gris »"
+    },
+    {
+      "id": "v-rosee",
+      "action": "fix",
+      "set": {
+        "options": [
+          "brume légère qui monte des prés et des rivières au matin",
+          "petite pluie fine qui tombe au lever du jour",
+          "givre léger qui couvre l'herbe en hiver",
+          "eau condensée la nuit sur l'herbe et les feuilles"
+        ],
+        "answers": [
+          "eau condensée la nuit sur l'herbe et les feuilles"
+        ]
+      },
+      "why": "« gouttes » des deux phrases était dans la bonne réponse"
+    },
+    {
+      "id": "v-canot",
+      "action": "fix",
+      "set": {
+        "options": [
+          "petite embarcation légère, non pontée",
+          "grand navire de guerre à plusieurs ponts",
+          "radeau de troncs liés par des cordes",
+          "bac plat qui fait traverser un fleuve"
+        ],
+        "answers": [
+          "petite embarcation légère, non pontée"
+        ]
+      },
+      "why": "« rames » de la phrase était dans la bonne réponse"
+    },
+    {
+      "id": "v-echelon",
+      "action": "fix",
+      "set": {
+        "options": [
+          "montant vertical qui soutient une échelle",
+          "traverse où l'on pose le pied pour grimper",
+          "palier d'un escalier",
+          "corde à nœuds"
+        ],
+        "answers": [
+          "traverse où l'on pose le pied pour grimper"
+        ]
+      },
+      "why": "la bonne réponse répétait le radical et le mot « échelle » de la phrase"
+    },
+    {
+      "id": "v-lingerie",
+      "action": "fix",
+      "set": {
+        "options": [
+          "sous-vêtements féminins fins et élégants, en soie",
+          "étoffes de soie pour robes",
+          "dentelles pour garnir les cols",
+          "draps, chemises et pièces de toile, et leur couture"
+        ],
+        "answers": [
+          "draps, chemises et pièces de toile, et leur couture"
+        ]
+      },
+      "why": "la bonne réponse répétait le radical « linge »"
+    },
+    {
+      "id": "v-lampion",
+      "action": "fix",
+      "set": {
+        "options": [
+          "torche de résine que l'on porte à la main",
+          "lanterne fixée à une voiture",
+          "petite lanterne de fête, souvent colorée",
+          "chandelle de suif bon marché"
+        ],
+        "answers": [
+          "petite lanterne de fête, souvent colorée"
+        ]
+      },
+      "why": "la bonne réponse répétait le radical « lampe »"
+    },
+    {
+      "id": "v-soutane",
+      "action": "fix",
+      "set": {
+        "options": [
+          "manteau à capuchon des moines",
+          "aube blanche portée à l'autel",
+          "cape courte des séminaristes",
+          "robe des prêtres, boutonnée devant"
+        ],
+        "answers": [
+          "robe des prêtres, boutonnée devant"
+        ]
+      },
+      "why": "« longue » et « noire » de la 2e phrase étaient dans la bonne réponse"
+    },
+    {
+      "id": "v-tringle",
+      "action": "fix",
+      "set": {
+        "options": [
+          "barre de métal mince servant à suspendre",
+          "chaîne de fer qui retient une enseigne au mur",
+          "crochet fixé au mur",
+          "ressort de lit"
+        ],
+        "answers": [
+          "barre de métal mince servant à suspendre"
+        ]
+      },
+      "why": "« anneaux » de la 1re phrase était dans la bonne réponse"
+    },
+    {
+      "id": "v-fourche",
+      "action": "fix",
+      "set": {
+        "options": [
+          "outil à long manche terminé par des dents",
+          "outil à long manche et à lame courbe pour faucher",
+          "lourd bâton ferré des bergers",
+          "pelle large pour remuer le grain"
+        ],
+        "answers": [
+          "outil à long manche terminé par des dents"
+        ]
+      },
+      "why": "« manche » de la phrase n'apparaissait que dans la bonne réponse"
+    },
+    {
+      "id": "v-latte",
+      "action": "fix",
+      "set": {
+        "options": [
+          "baguette de fer plantée en terre pour servir de tuteur",
+          "bande de toile qui sert à tenir un pansement",
+          "longue planchette de bois mince et étroite",
+          "petit fagot de branches sèches pour allumer le feu"
+        ],
+        "answers": [
+          "longue planchette de bois mince et étroite"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-amasser",
+      "action": "fix",
+      "set": {
+        "options": [
+          "effacer peu à peu, faire oublier tout à fait",
+          "répandre au grand jour, divulguer partout",
+          "dissimuler avec soin, cacher aux regards de tous",
+          "réunir en grande quantité, accumuler"
+        ],
+        "answers": [
+          "réunir en grande quantité, accumuler"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-gazon",
+      "action": "fix",
+      "set": {
+        "options": [
+          "allée sablée qui traverse un jardin de part en part",
+          "herbe courte et serrée qui couvre un terrain",
+          "massif de fleurs qui borde une allée de jardin",
+          "terre fraîchement retournée, prête pour les semis"
+        ],
+        "answers": [
+          "herbe courte et serrée qui couvre un terrain"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-souper",
+      "action": "fix",
+      "set": {
+        "options": [
+          "repas léger qu'on prend au milieu de l'après-midi",
+          "repas pris tard dans la soirée",
+          "premier repas de la journée, pris au lever",
+          "soupe épaisse servie dans les auberges"
+        ],
+        "answers": [
+          "repas pris tard dans la soirée"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-jupon",
+      "action": "fix",
+      "set": {
+        "options": [
+          "large ceinture de soie nouée à la taille",
+          "châle léger posé sur les épaules et noué devant",
+          "jupe de dessous portée sous la robe",
+          "tablier de toile noué devant la robe"
+        ],
+        "answers": [
+          "jupe de dessous portée sous la robe"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-echauffer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "s'animer, s'emporter en parlant",
+          "se tromper lourdement sur quelqu'un",
+          "se mêler de ce qui ne vous regarde pas",
+          "s'inquiéter en silence, sans rien laisser voir"
+        ],
+        "answers": [
+          "s'animer, s'emporter en parlant"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-broderie",
+      "action": "fix",
+      "set": {
+        "options": [
+          "galon d'or ou d'argent tissé à part puis rapporté",
+          "dentelle fine qu'on pose en bordure des manches",
+          "ornement cousu à l'aiguille sur une étoffe",
+          "pierreries et perles cousues sur un habit de cour"
+        ],
+        "answers": [
+          "ornement cousu à l'aiguille sur une étoffe"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-ombrelle",
+      "action": "fix",
+      "set": {
+        "options": [
+          "éventail de plumes ou de soie peinte",
+          "voile léger que les dames posaient sur le chapeau",
+          "canne fine et légère à pommeau d'ivoire",
+          "petit parasol porté par les dames"
+        ],
+        "answers": [
+          "petit parasol porté par les dames"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-complaisant",
+      "action": "fix",
+      "set": {
+        "options": [
+          "qui est très satisfait de lui-même et de ses mérites",
+          "qui aime rendre service, obligeant",
+          "qui parle beaucoup et sans jamais réfléchir",
+          "qui se montre méfiant et réservé avec tous"
+        ],
+        "answers": [
+          "qui aime rendre service, obligeant"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-breche",
+      "action": "fix",
+      "set": {
+        "options": [
+          "ouverture pratiquée dans un mur ou un rempart",
+          "chemin de ronde au sommet d'un rempart",
+          "tranchée creusée au pied des remparts",
+          "amas de pierres servant de barricade"
+        ],
+        "answers": [
+          "ouverture pratiquée dans un mur ou un rempart"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-essouffle",
+      "action": "fix",
+      "set": {
+        "options": [
+          "qui tremble de froid et de fatigue",
+          "qui est trempé de sueur",
+          "qui a du mal à reprendre son souffle",
+          "qui a le visage rouge d'émotion"
+        ],
+        "answers": [
+          "qui a du mal à reprendre son souffle"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-chatiment",
+      "action": "fix",
+      "set": {
+        "options": [
+          "punition sévère infligée pour une faute",
+          "remords qui ronge le coupable",
+          "pardon accordé après un aveu",
+          "humiliation subie par pure vengeance"
+        ],
+        "answers": [
+          "punition sévère infligée pour une faute"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-nourrice",
+      "action": "fix",
+      "set": {
+        "options": [
+          "religieuse qui instruit les fillettes",
+          "domestique chargée de la cuisine",
+          "sage-femme qui aide aux accouchements",
+          "femme qui allaite et garde l'enfant d'une autre"
+        ],
+        "answers": [
+          "femme qui allaite et garde l'enfant d'une autre"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-guet",
+      "action": "fix",
+      "set": {
+        "options": [
+          "état de demi-sommeil, de somnolence",
+          "action de surveiller attentivement, d'épier",
+          "mouvement brusque de surprise",
+          "attitude de mépris et de défi"
+        ],
+        "answers": [
+          "action de surveiller attentivement, d'épier"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-gage",
+      "action": "fix",
+      "set": {
+        "options": [
+          "objet remis en témoignage d'un sentiment",
+          "petite somme donnée en récompense",
+          "objet précieux que l'on cache à tous",
+          "présent offert pour se faire pardonner"
+        ],
+        "answers": [
+          "objet remis en témoignage d'un sentiment"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-eperon",
+      "action": "fix",
+      "set": {
+        "options": [
+          "pointe de métal fixée au talon du cavalier",
+          "lanière de cuir pour fouetter le cheval",
+          "anneau de fer où le cavalier pose le pied",
+          "fer passé dans la bouche du cheval"
+        ],
+        "answers": [
+          "pointe de métal fixée au talon du cavalier"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-succomber",
+      "action": "fix",
+      "set": {
+        "options": [
+          "ne plus résister, céder malgré soi",
+          "s'affaiblir peu à peu sans disparaître",
+          "se révolter contre une contrainte injuste",
+          "se transformer sous l'effet d'une épreuve"
+        ],
+        "answers": [
+          "ne plus résister, céder malgré soi"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-acharnement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "violence soudaine, brève et sans suite",
+          "habileté technique remarquable",
+          "rancune silencieuse et tenace",
+          "ardeur obstinée et furieuse"
+        ],
+        "answers": [
+          "ardeur obstinée et furieuse"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-ressaisir",
+      "action": "fix",
+      "set": {
+        "options": [
+          "se laisser aller au désespoir",
+          "reprendre le contrôle de soi",
+          "se rappeler un souvenir précis",
+          "se reprocher amèrement une faute passée"
+        ],
+        "answers": [
+          "reprendre le contrôle de soi"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-auvent",
+      "action": "fix",
+      "set": {
+        "options": [
+          "petit toit en saillie au-dessus d'une porte",
+          "volet de bois qui ferme une fenêtre",
+          "rideau de toile qui protège du soleil",
+          "grille de fer scellée devant une fenêtre"
+        ],
+        "answers": [
+          "volet de bois qui ferme une fenêtre"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-emphase",
+      "action": "fix",
+      "set": {
+        "options": [
+          "insistance sur un point important",
+          "chaleur sincère de l'émotion",
+          "grandiloquence, ton pompeux",
+          "clarté et sobriété de l'expression"
+        ],
+        "answers": [
+          "grandiloquence, ton pompeux"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-louis",
+      "action": "fix",
+      "set": {
+        "options": [
+          "pièce d'argent de cinq francs",
+          "pièce d'or de vingt francs",
+          "billet de banque de cent francs",
+          "petite monnaie de cuivre ou de billon"
+        ],
+        "answers": [
+          "pièce d'or de vingt francs"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-geolier",
+      "action": "fix",
+      "set": {
+        "options": [
+          "juge d'instruction",
+          "gardien de prison",
+          "bourreau chargé des exécutions",
+          "greffier du tribunal"
+        ],
+        "answers": [
+          "gardien de prison"
+        ]
+      },
+      "why": "le distracteur « espion » pouvait servir dans les deux phrases ; équilibrage des longueurs"
+    },
+    {
+      "id": "v-bassesse",
+      "action": "fix",
+      "set": {
+        "options": [
+          "faible condition sociale",
+          "manque de courage physique",
+          "petitesse de la taille d'une personne",
+          "action vile et indigne"
+        ],
+        "answers": [
+          "action vile et indigne"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-langueur",
+      "action": "fix",
+      "set": {
+        "options": [
+          "tristesse amère et révoltée",
+          "abattement doux et rêveur",
+          "désir vif, impatient et brûlant",
+          "ennui mêlé d'irritation sourde"
+        ],
+        "answers": [
+          "abattement doux et rêveur"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-acheminer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "s'arrêter devant un lieu",
+          "se diriger vers un lieu",
+          "s'enfuir en courant loin d'un lieu",
+          "se cacher dans un lieu écarté"
+        ],
+        "answers": [
+          "se diriger vers un lieu"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-gentilhomme",
+      "action": "fix",
+      "set": {
+        "options": [
+          "homme de naissance noble",
+          "homme poli, courtois et bien élevé",
+          "riche bourgeois anobli par charge",
+          "officier de la garde royale"
+        ],
+        "answers": [
+          "homme de naissance noble"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-buvette",
+      "action": "fix",
+      "set": {
+        "options": [
+          "fontaine publique sur la place",
+          "grande salle de banquet d'un château",
+          "cave à vin d'une maison bourgeoise",
+          "petit débit de boissons"
+        ],
+        "answers": [
+          "petit débit de boissons"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-aplomb",
+      "action": "fix",
+      "set": {
+        "options": [
+          "assurance tranquille, sûreté de soi",
+          "politesse pleine de ménagements et de détours",
+          "lenteur calculée et prudente dans chaque geste",
+          "brusquerie un peu grossière"
+        ],
+        "answers": [
+          "assurance tranquille, sûreté de soi"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-conter",
+      "action": "fix",
+      "set": {
+        "options": [
+          "calculer, faire le compte de",
+          "avouer une faute à contrecœur, en rougissant",
+          "raconter, faire le récit de",
+          "répéter à voix basse"
+        ],
+        "answers": [
+          "raconter, faire le récit de"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-facheux",
+      "action": "fix",
+      "set": {
+        "options": [
+          "qui contrarie, qui a des suites regrettables",
+          "qui irrite par son insolence et son manque d'égards",
+          "qui surprend par son étrangeté et son caractère insolite",
+          "qui ennuie par sa monotonie"
+        ],
+        "answers": [
+          "qui contrarie, qui a des suites regrettables"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-bahut",
+      "action": "fix",
+      "set": {
+        "options": [
+          "grand coffre ou buffet ancien",
+          "lit clos en bois sculpté des fermes bretonnes",
+          "tapisserie à sujets historiques",
+          "armoire à glace moderne"
+        ],
+        "answers": [
+          "grand coffre ou buffet ancien"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-grade",
+      "action": "fix",
+      "set": {
+        "options": [
+          "décoration accordée pour faits de bravoure",
+          "rang dans une hiérarchie militaire",
+          "solde versée à un officier",
+          "uniforme et couleurs propres à un régiment"
+        ],
+        "answers": [
+          "rang dans une hiérarchie militaire"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-devancer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "rejoindre quelqu'un en chemin, le rattraper",
+          "suivre quelqu'un de très près, sur ses talons",
+          "barrer le passage à quelqu'un",
+          "arriver avant quelqu'un, le précéder"
+        ],
+        "answers": [
+          "arriver avant quelqu'un, le précéder"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-toque",
+      "action": "fix",
+      "set": {
+        "options": [
+          "large chapeau de feutre orné de plumes",
+          "capuchon attaché au manteau",
+          "coiffure ronde sans bord",
+          "bonnet de nuit en coton"
+        ],
+        "answers": [
+          "coiffure ronde sans bord"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-cachot",
+      "action": "fix",
+      "set": {
+        "options": [
+          "cellule de prison étroite et obscure",
+          "cachette secrète aménagée dans une maison",
+          "salle d'interrogatoire d'un tribunal criminel",
+          "cave voûtée où l'on garde le vin"
+        ],
+        "answers": [
+          "cellule de prison étroite et obscure"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-echeance",
+      "action": "fix",
+      "set": {
+        "options": [
+          "intérêt ajouté au montant d'une dette",
+          "date où une dette doit être payée",
+          "garantie donnée par un tiers pour un emprunt",
+          "remise accordée sur une dette"
+        ],
+        "answers": [
+          "date où une dette doit être payée"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-broche",
+      "action": "fix",
+      "set": {
+        "options": [
+          "bijou qu'on agrafe au corsage d'une robe",
+          "tige de fer pour rôtir la viande",
+          "tisonnier de fer pour attiser les braises du feu",
+          "long couteau de cuisine"
+        ],
+        "answers": [
+          "tige de fer pour rôtir la viande"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-ouragan",
+      "action": "fix",
+      "set": {
+        "options": [
+          "averse soudaine et courte qui noie les champs",
+          "vent frais et régulier qui souffle le soir",
+          "coup de tonnerre isolé",
+          "tempête d'une extrême violence"
+        ],
+        "answers": [
+          "tempête d'une extrême violence"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    },
+    {
+      "id": "v-enlevement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "action d'emmener quelqu'un de force",
+          "fuite volontaire et secrète avec un amant",
+          "évasion d'une prison",
+          "disparition inexpliquée, sans aucune trace"
+        ],
+        "answers": [
+          "action d'emmener quelqu'un de force"
+        ]
+      },
+      "why": "équilibrage des longueurs"
+    }
+  ]
+}

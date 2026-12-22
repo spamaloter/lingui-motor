@@ -1,0 +1,232 @@
+{"changes": [
+  {"id": "v-tavolo", "action": "fix", "set": {
+    "explanation": "Il tavolo è il mobile dove si mangia o si lavora: «mesa». A casa si dice anche «tavola»: «A tavola!» = «A comida está na mesa!».",
+    "options": ["il mobile dove si mangia", "la porta della cucina", "la cassa per pagare", "il bancone del bar"],
+    "answers": ["il mobile dove si mangia"]}},
+  {"id": "v-incinta", "action": "fix", "set": {
+    "explanation": "Incinta = che aspetta un bambino, «grávida». Il portoghese «encinta» esiste, ma è parola letteraria: nella vita di tutti i giorni si dice «grávida»."}},
+  {"id": "v-rotto", "action": "fix", "set": {
+    "explanation": "Rotto = che non funziona più, spezzato (participio di «rompere»): «quebrado, estragado». Il portoghese «roto» si dice di un vestito strappato.",
+    "options": ["che non funziona", "pieno di calcare", "troppo vecchio", "molto freddo"],
+    "answers": ["che non funziona"]}},
+  {"id": "v-caldo", "action": "fix", "set": {
+    "topic": "natura",
+    "explanation": "Caldo = con temperatura alta, «quente»; «fa caldo» = «está calor». Falso amico: il «caldo» portoghese in italiano è «brodo»."}},
+  {"id": "v-leggere", "action": "drop", "why": "transparente (ler; «un libro prima di dormire» entrega)"},
+  {"id": "v-pomeriggio", "action": "fix", "set": {
+    "explanation": "Il pomeriggio va da dopo pranzo fino a sera: «tarde». Attenzione: la «sera» comincia prima della «noite»: «buonasera» si dice già dalle cinque circa.",
+    "options": ["le ore dopo pranzo", "le prime ore del mattino", "le ore della notte", "il fine settimana"],
+    "answers": ["le ore dopo pranzo"]}},
+  {"id": "v-destra", "action": "fix", "set": {
+    "explanation": "Destra = il lato opposto al cuore: «a destra» = «à direita»; il contrario è «sinistra». È parente del portoghese «destro» (a mão destra).",
+    "options": ["dalla parte opposta al cuore", "dalla parte del cuore", "tornando indietro", "dritto davanti a sé"],
+    "answers": ["dalla parte opposta al cuore"]}},
+  {"id": "v-ringraziare", "action": "fix", "set": {
+    "topic": "azioni",
+    "explanation": "Ringraziare = dire «grazie» a qualcuno, «agradecer»: «ti ringrazio» = «te agradeço»; «grazie a te» = «obrigado a você»."}},
+  {"id": "v-arrivederci", "action": "fix", "set": {
+    "explanation": "Arrivederci = il saluto quando ci si lascia, più formale di «ciao»: «até logo». Non viene da «arrivare»: è «a rivederci», «até nos vermos de novo».",
+    "translation": "até logo; até mais"}},
+  {"id": "v-partire", "action": "drop", "why": "transparente (o voo «parte» às seis também em português; o falso amigo da explicação não existe)"},
+  {"id": "v-sposato", "action": "drop", "why": "transparente (esposo, esposado; a explicação dizia o contrário)"},
+  {"id": "v-cattivo", "action": "fix", "set": {
+    "explanation": "Cattivo = che si comporta male, che fa del male: «mau, malvado»; per un bambino, «malcriado». Falso amico: non è il «cativo» portoghese, che in italiano è «prigioniero».",
+    "options": ["che si comporta male", "che si vergogna", "che si lamenta", "che si offende per niente"],
+    "answers": ["che si comporta male"],
+    "translation": "mau; malvado; malcriado"}},
+  {"id": "v-imparare", "action": "fix", "set": {
+    "explanation": "Imparare = arrivare a sapere qualcosa studiando o facendo: «aprender». Attenzione: chi spiega agli altri non impara, «insegna» (ensinar).",
+    "options": ["arrivare a sapere", "insegnare ad altri", "ripassare un po'", "smettere di studiare"],
+    "answers": ["arrivare a sapere"]}},
+  {"id": "v-farcela", "action": "fix", "set": {
+    "options": ["ci riesco", "ci rinuncio", "mi riposo", "mi vergogno"],
+    "answers": ["ci riesco"]}},
+  {"id": "v-segno", "action": "drop", "why": "transparente (signo, sinal; «con la mano per dirmi di aspettare» entrega)"},
+  {"id": "v-accidenti", "action": "fix", "set": {
+    "explanation": "Accidenti! = esclamazione leggera di fastidio o sorpresa: «caramba!», «droga!», «puxa!». Non parla di incidenti: un incidente stradale è un «incidente».",
+    "translation": "caramba; droga; puxa"}},
+  {"id": "v-rosso", "action": "fix", "set": {
+    "explanation": "Rosso è il colore del sangue: «vermelho». Falso amico: il «roxo» portoghese in italiano è «viola».",
+    "options": ["del colore del sangue", "del colore del cielo", "del colore dell'erba", "del colore del limone"],
+    "answers": ["del colore del sangue"]}},
+  {"id": "v-zia", "action": "drop", "why": "transparente (tia) e a frase define («la sorella di mia madre»)"},
+  {"id": "v-gamba", "action": "fix", "set": {
+    "explanation": "La gamba è la parte del corpo con cui si cammina: «perna». Non c'entra con il «gambá» (l'animale); «in gamba» vuol dire bravo, capace.",
+    "options": ["la parte del corpo per camminare", "la parte del corpo per afferrare", "la parte bassa della schiena", "la parte sotto il piede"],
+    "answers": ["la parte del corpo per camminare"]}},
+  {"id": "v-nascondere", "action": "drop", "why": "transparente (esconder; a explicação dizia que não tem parente)"},
+  {"id": "v-indirizzo", "action": "fix", "set": {
+    "explanation": "L'indirizzo è via, numero civico e città: «endereço» (stessa origine). Attenzione: non è la «direção», che in italiano è «direzione».",
+    "options": ["la via e il numero civico", "il numero di telefono", "il prezzo di una notte", "il codice della prenotazione"],
+    "answers": ["la via e il numero civico"]}},
+  {"id": "v-piangere", "action": "fix", "set": {
+    "options": ["versare lacrime", "ridere forte", "urlare di rabbia", "nascondersi sotto la sedia"],
+    "answers": ["versare lacrime"]}},
+  {"id": "v-arrabbiato", "action": "fix", "set": {
+    "explanation": "Arrabbiato = pieno di rabbia, «zangado, bravo, com raiva» («rabbia» = «raiva»). Da qui la pasta all'arrabbiata, piccante.",
+    "options": ["irritato", "deluso", "triste", "preoccupato"],
+    "answers": ["irritato"]}},
+  {"id": "v-mossa", "action": "fix", "set": {
+    "topic": "notizie",
+    "explanation": "Mossa = un movimento, o una scelta fatta per ottenere qualcosa, come negli scacchi: «jogada, lance». Viene da «muovere».",
+    "options": ["un'azione calcolata", "un errore grave", "una dichiarazione", "un ritardo"],
+    "answers": ["un'azione calcolata"]}},
+  {"id": "v-finestra", "action": "fix", "set": {
+    "explanation": "La finestra è l'apertura con i vetri nel muro, che fa entrare luce e aria: «janela». In portoghese ne resta solo «defenestrar».",
+    "options": ["l'apertura con i vetri", "la porta d'ingresso", "il frigorifero", "il rubinetto dell'acqua"],
+    "answers": ["l'apertura con i vetri"]}},
+  {"id": "v-fregare", "action": "fix", "set": {
+    "explanation": "Nel parlato «non me ne frega niente» = non mi importa niente, «não tô nem aí» (familiare). Il senso base è strofinare; «mi hanno fregato» = mi hanno imbrogliato.",
+    "options": ["importare a qualcuno", "pentirsi di qualcosa", "ricordarsi di qualcosa", "accorgersi di qualcosa"],
+    "answers": ["importare a qualcuno"],
+    "translation": "importar (em «non me ne frega»); enganar; esfregar"}},
+  {"id": "v-colazione", "action": "fix", "set": {
+    "explanation": "La colazione è il primo pasto del giorno, il «café da manhã»; il pranzo è l'«almoço». Non è la «colação» (de grau).",
+    "options": ["il primo pasto del giorno", "il pranzo", "la cena", "lo spuntino del pomeriggio"],
+    "answers": ["il primo pasto del giorno"]}},
+  {"id": "v-collo", "action": "fix", "set": {
+    "explanation": "Il collo unisce la testa al corpo: «pescoço». Falso amico: il «colo» portoghese (dove si tiene un bambino) è «grembo»; «in braccio» = «no colo»."}},
+  {"id": "v-meta", "action": "fix", "set": {
+    "explanation": "Meta = il luogo dove si vuole arrivare, «destino»; anche obiettivo, come in portoghese. Attenzione: «metà», con l'accento, è la «metade».",
+    "options": ["il posto dove si va", "il paese più fotografato", "il modello da imitare", "la cucina più amata"],
+    "answers": ["il posto dove si va"],
+    "translation": "destino; meta"}},
+  {"id": "v-aiutare", "action": "drop", "why": "transparente (ajudar)"},
+  {"id": "v-rumore", "action": "fix", "set": {
+    "options": ["un suono fastidioso", "una notizia non confermata", "un odore sgradevole", "una luce troppo forte"],
+    "answers": ["un suono fastidioso"]}},
+  {"id": "v-torta", "action": "drop", "why": "transparente (torta de chocolate de aniversário se entende)"},
+  {"id": "v-accanto", "action": "fix", "set": {
+    "explanation": "Accanto = di fianco, vicinissimo: «ao lado»; «accanto a me» = «ao meu lado». Attenzione: non vuol dire «no canto», che è «nell'angolo».",
+    "options": ["di fianco", "lontano", "di fronte", "al piano di sopra"],
+    "answers": ["di fianco"]}},
+  {"id": "v-entrambi", "action": "drop", "why": "transparente (ambos; «Luca e Marta» entrega)"},
+  {"id": "v-persino", "action": "fix", "set": {
+    "explanation": "Persino = anche, e sottolinea la sorpresa: «até (mesmo)». Si dice anche «perfino».",
+    "options": ["anche", "quasi", "soltanto", "nemmeno"],
+    "answers": ["anche"]}},
+  {"id": "v-coppia", "action": "fix", "set": {
+    "explanation": "Coppia = due persone che stanno insieme (fidanzati, sposati) o due cose: «casal; par». Non è la «cópia», che è «copia».",
+    "options": ["due persone insieme", "un gruppo numeroso", "una famiglia con bambini", "un collega di lavoro"],
+    "answers": ["due persone insieme"]}},
+  {"id": "v-ridere", "action": "drop", "why": "transparente (rir)"},
+  {"id": "v-naso", "action": "drop", "why": "transparente (nasal; «naso chiuso… profumo» entrega)"},
+  {"id": "v-nemico", "action": "drop", "why": "transparente (inimigo)"},
+  {"id": "v-palla", "action": "fix", "set": {
+    "topic": "casa",
+    "explanation": "Palla = oggetto rotondo per giocare, «bola»; quella del calcio si chiama anche «pallone». Non c'entra con «palha», che è «paglia».",
+    "options": ["un oggetto rotondo", "un aquilone di carta", "una corda per saltare", "una macchinina"],
+    "answers": ["un oggetto rotondo"]}},
+  {"id": "v-laggiu", "action": "fix", "set": {
+    "explanation": "Laggiù = là, lontano (e spesso più in basso): «lá longe, lá embaixo». Il contrario è «quassù».",
+    "options": ["là, lontano da qui", "qui, vicinissimo", "proprio dietro di noi", "qui sopra di noi"],
+    "answers": ["là, lontano da qui"]}},
+  {"id": "v-scatola", "action": "fix", "set": {
+    "explanation": "La scatola è un contenitore con coperchio, spesso di cartone: «caixa». Una «cassa» è più grande, o è il posto dove si paga.",
+    "options": ["una cassa di cartone", "un sacco della spazzatura", "una valigia vecchia", "un armadio"],
+    "answers": ["una cassa di cartone"]}},
+  {"id": "v-albero", "action": "drop", "why": "transparente (árvore, arborizado; «alto che fa molta ombra» entrega)"},
+  {"id": "v-anzi", "action": "fix", "set": {
+    "explanation": "Anzi = al contrario: corregge o rafforza quello che si è appena detto, «pelo contrário; aliás». «Non è brutto, anzi!» = «Não é feio, pelo contrário!»."}},
+  {"id": "v-cane", "action": "drop", "why": "transparente (cão, canino; «a spasso» entrega)"},
+  {"id": "v-fidanzato", "action": "fix", "set": {
+    "explanation": "Fidanzato = il ragazzo con cui si ha una relazione seria: in Italia vale sia per «namorado» sia per «noivo».",
+    "options": ["compagno in una relazione", "compagno di classe", "collega d'ufficio", "amico d'infanzia del quartiere"],
+    "answers": ["compagno in una relazione"]}},
+  {"id": "v-compito", "action": "fix", "set": {
+    "explanation": "Compito = lavoro assegnato: a scuola l'esercizio per casa («lição de casa»), al lavoro un incarico («tarefa»). Con l'accento sulla i, «compìto» vuol dire educato.",
+    "options": ["l'esercizio assegnato", "l'esame orale", "la lezione del professore", "il libro di testo"],
+    "answers": ["l'esercizio assegnato"]}},
+  {"id": "v-pesce", "action": "drop", "why": "transparente (peixe)"},
+  {"id": "v-isola", "action": "drop", "why": "transparente (ilha, isolado, insular)"},
+  {"id": "v-stavolta", "action": "fix", "set": {
+    "explanation": "Stavolta = questa volta, «desta vez». Qui «volta» è la «vez» portoghese, non la «volta» portoghese, che in italiano è «ritorno»."}},
+  {"id": "v-affrontare", "action": "drop", "why": "transparente (afrontar também é enfrentar em português; o falso amigo da explicação é falso)"},
+  {"id": "v-ballare", "action": "drop", "why": "transparente (bailar, baile)"},
+  {"id": "v-bacio", "action": "drop", "why": "transparente (beijo; «sulla guancia» entrega)"},
+  {"id": "v-alzare", "action": "drop", "why": "transparente (alçar, alto; «la mano» entrega)"},
+  {"id": "v-guidare", "action": "drop", "why": "transparente (guiar um carro)"},
+  {"id": "v-fidarsi", "action": "drop", "why": "transparente (fiar-se, confiar; a explicação dizia que não tem parente)"},
+  {"id": "v-sveglio", "action": "fix", "set": {
+    "options": ["che non dorme", "che ha sonno", "stanco morto", "con la febbre"],
+    "answers": ["che non dorme"]}},
+  {"id": "v-scopo", "action": "drop", "why": "transparente (escopo = objetivo em português; o falso amigo da explicação não se sustenta)"},
+  {"id": "v-coltello", "action": "drop", "why": "frase entrega («per tagliare il pane») e tem parente (cutelo)"},
+  {"id": "v-pantaloni", "action": "drop", "why": "transparente (pantalona)"},
+  {"id": "v-nipote", "action": "fix", "set": {
+    "options": ["la figlia del fratello o del figlio", "la sorella del padre o della madre", "la moglie del fratello o del cugino", "la figlia del vicino di casa"],
+    "answers": ["la figlia del fratello o del figlio"]}},
+  {"id": "v-stampa", "action": "fix", "set": {
+    "explanation": "La stampa sono i giornali e i giornalisti, la «imprensa»; vuol dire anche l'atto di stampare, «impressão». Non è la «estampa» di un tessuto."}},
+  {"id": "v-sottotitoli", "action": "drop", "why": "transparente (subtítulos)"},
+  {"id": "v-angolo", "action": "fix", "set": {
+    "explanation": "Angolo = il punto dove due strade o due muri si incontrano: «esquina» per la strada, «canto» in casa. L'«ângulo» della geometria è solo uno dei sensi.",
+    "options": ["l'incrocio di due strade", "il centro della piazza", "l'ingresso della metro", "la fermata dell'autobus più vicina"],
+    "answers": ["l'incrocio di due strade"]}},
+  {"id": "v-buio", "action": "fix", "set": {
+    "explanation": "Il buio = mancanza di luce: «escuro, escuridão»; «è buio» = «está escuro»; «al buio» = «no escuro»."}},
+  {"id": "v-malattia", "action": "fix", "set": {
+    "explanation": "Malattia = stato di cattiva salute, «doença»; «essere in malattia» = «estar de licença médica». «Malato» = «doente».",
+    "options": ["un problema di salute", "un incidente stradale", "una lunga vacanza", "un corso di formazione all'estero"],
+    "answers": ["un problema di salute"]}},
+  {"id": "v-estate", "action": "fix", "set": {
+    "explanation": "Estate = la stagione più calda, «verão»: in Italia va da giugno a settembre. È parente del portoghese «estio» e «estival»."}},
+  {"id": "v-fiume", "action": "fix", "set": {
+    "options": ["un grande corso d'acqua", "una catena di monti", "un'autostrada", "una linea ferroviaria importante"],
+    "answers": ["un grande corso d'acqua"]}},
+  {"id": "v-schiena", "action": "fix", "set": {
+    "explanation": "La schiena è la parte posteriore del tronco: «costas». Attenzione: in italiano è singolare, «mi fa male la schiena».",
+    "options": ["la parte dietro del busto", "la pancia e lo stomaco", "il polso e la mano", "la testa, intorno agli occhi"],
+    "answers": ["la parte dietro del busto"]}},
+  {"id": "v-campagna", "action": "fix", "set": {
+    "explanation": "Campagna = zona rurale, fuori città: «campo, interior». Vuol dire anche «campanha» (elettorale, pubblicitaria).",
+    "options": ["tra i campi, fuori città", "in riva al mare", "in centro città", "in alta montagna, sulla neve"],
+    "answers": ["tra i campi, fuori città"]}},
+  {"id": "v-parecchio", "action": "fix", "set": {
+    "explanation": "Parecchio = molto, una buona quantità: «bastante». Come aggettivo: «parecchie persone» = «muitas pessoas»."}},
+  {"id": "v-insegnare", "action": "drop", "why": "transparente (ensinar; «matematica al liceo» entrega)"},
+  {"id": "v-faccenda", "action": "fix", "set": {
+    "explanation": "Faccenda = una questione, una cosa da sbrigare; «le faccende di casa» = i lavori domestici. Falso amico: la «fazenda» portoghese è una «tenuta» o «azienda agricola».",
+    "options": ["una cosa da sistemare", "una tenuta agricola", "una persona importante", "una fila lunghissima"],
+    "answers": ["una cosa da sistemare"],
+    "translation": "assunto; coisa a resolver; tarefa"}},
+  {"id": "v-salire", "action": "fix", "set": {
+    "options": ["andare su", "scendere giù", "uscire fuori", "fermarsi"],
+    "answers": ["andare su"]}},
+  {"id": "v-buco", "action": "drop", "why": "transparente (buraco; «nel muro dove passava il tubo» entrega)"},
+  {"id": "v-attesa", "action": "fix", "set": {
+    "explanation": "Attesa = il tempo in cui si aspetta: «espera»; «sala d'attesa» = «sala de espera». Attenzione: «attendere» è esperar, non «atender» (in italiano «servire, ricevere»).",
+    "options": ["il tempo in cui si aspetta", "una visita molto accurata", "una discussione con l'infermiera", "un esame del sangue"],
+    "answers": ["il tempo in cui si aspetta"]}},
+  {"id": "v-malato", "action": "fix", "set": {
+    "options": ["in cattiva salute", "in vacanza con i nonni", "in castigo", "stanca"],
+    "answers": ["in cattiva salute"]}},
+  {"id": "v-sedia", "action": "drop", "why": "frase entrega («e siediti») e tem parente (sede, sedentário)"},
+  {"id": "v-impronta", "action": "fix", "set": {
+    "explanation": "Impronta = il segno lasciato da un dito, un piede o una scarpa: «impressão digital», «pegada».",
+    "options": ["un segno lasciato", "una lettera anonima", "una firma", "una fotografia"],
+    "answers": ["un segno lasciato"]}},
+  {"id": "v-sistemare", "action": "fix", "set": {
+    "options": ["mettere in ordine", "rompere", "comprare", "dipingere di bianco"],
+    "answers": ["mettere in ordine"]}},
+  {"id": "v-ghiaccio", "action": "fix", "set": {
+    "explanation": "Il ghiaccio è acqua congelata: «gelo». Attenzione: il «gelo» italiano è il freddo intenso, e il «gelato» è il «sorvete».",
+    "options": ["acqua congelata", "una fetta di limone", "zucchero", "menta"],
+    "answers": ["acqua congelata"]}},
+  {"id": "v-traccia", "action": "drop", "why": "transparente (traço, rastro; «nessuna traccia del ladro» se entende)"},
+  {"id": "v-bottiglia", "action": "drop", "why": "transparente (botelha, bottle; «di vino rosso» entrega)"},
+  {"id": "v-eppure", "action": "fix", "set": {
+    "explanation": "Eppure = e tuttavia: introduce una cosa che non ci si aspetta dopo quello che si è detto, «e no entanto», «mesmo assim»."}},
+  {"id": "v-cadere", "action": "drop", "why": "transparente (cair, cadente, decair)"},
+  {"id": "v-palazzo", "action": "fix", "set": {
+    "options": ["un condominio", "la residenza di un re", "una villa con giardino", "un albergo di lusso"],
+    "answers": ["un condominio"]}},
+  {"id": "v-minaccia", "action": "fix", "set": {
+    "explanation": "Minaccia = l'annuncio di voler fare del male: «ameaça». Il verbo è «minacciare».",
+    "options": ["l'annuncio di un male", "l'annuncio di un lutto", "una richiesta di soldi", "un'offerta di lavoro"],
+    "answers": ["l'annuncio di un male"]}},
+  {"id": "v-eta", "action": "fix", "set": {
+    "explanation": "Età = gli anni di una persona: «idade». «Che età hai?» si dice, ma è più comune «Quanti anni hai?».",
+    "options": ["gli anni che si hanno", "il segno zodiacale", "il giorno del compleanno", "la città dove si è nati"],
+    "answers": ["gli anni che si hanno"]}}
+]}

@@ -1,0 +1,744 @@
+{
+ "changes": [
+  {
+   "id": "v-bavarder",
+   "action": "drop",
+   "why": "Básica demais (A2/B1)."
+  },
+  {
+   "id": "v-poumon",
+   "action": "drop",
+   "why": "Básica demais (qualquer B2 sabe)."
+  },
+  {
+   "id": "v-veau",
+   "action": "drop",
+   "why": "Básica demais."
+  },
+  {
+   "id": "v-mairie",
+   "action": "drop",
+   "why": "Básica demais."
+  },
+  {
+   "id": "v-quinzaine",
+   "action": "drop",
+   "why": "Básica demais."
+  },
+  {
+   "id": "v-chauve",
+   "action": "drop",
+   "why": "Básica demais."
+  },
+  {
+   "id": "v-horloge",
+   "action": "drop",
+   "why": "Básica demais (A2/B1)."
+  },
+  {
+   "id": "v-corne",
+   "action": "drop",
+   "why": "Básica e quase transparente (corno/chifre)."
+  },
+  {
+   "id": "v-parier",
+   "action": "drop",
+   "why": "Básica e redundante com v-pari (band-freq-5)."
+  },
+  {
+   "id": "v-meurtre",
+   "action": "drop",
+   "why": "Básica demais."
+  },
+  {
+   "id": "v-rancune",
+   "action": "drop",
+   "why": "Cognato transparente (rancor), mesmo sentido."
+  },
+  {
+   "id": "v-bruyant",
+   "action": "drop",
+   "why": "Básica demais (B1)."
+  },
+  {
+   "id": "v-romanesque",
+   "action": "drop",
+   "why": "Cognato transparente (romanesco), mesmo sentido."
+  },
+  {
+   "id": "v-lenteur",
+   "action": "drop",
+   "why": "Transparente (lentidão); o plural «lenteurs» se entende pelo contexto."
+  },
+  {
+   "id": "v-matelas",
+   "action": "drop",
+   "why": "Básica demais."
+  },
+  {
+   "id": "v-coutume",
+   "action": "drop",
+   "why": "Cognato transparente (ter o costume de)."
+  },
+  {
+   "id": "v-fendre",
+   "action": "fix",
+   "set": {
+    "translation": "abrir caminho por"
+   },
+   "why": "Tradução mais natural (abriu caminho pela multidão)."
+  },
+  {
+   "id": "v-mousse",
+   "action": "fix",
+   "set": {
+    "options": [
+     "fine couche de sable sec déposée sur le sol",
+     "petite plante basse qui tapisse sol et pierres",
+     "brindilles sèches tombées des arbres",
+     "petites fleurs blanches qui poussent dans les sous-bois"
+    ],
+    "answers": [
+     "petite plante basse qui tapisse sol et pierres"
+    ]
+   },
+   "why": "A certa repetia «rase», que está na frase."
+  },
+  {
+   "id": "v-bond",
+   "action": "fix",
+   "set": {
+    "options": [
+     "pas de course rapide",
+     "saut vif et soudain",
+     "longue enjambée régulière",
+     "chute brusque en avant"
+    ],
+    "answers": [
+     "saut vif et soudain"
+    ]
+   },
+   "why": "Distrator se eliminava sozinho (lento contradiz a frase)."
+  },
+  {
+   "id": "v-detour",
+   "action": "fix",
+   "set": {
+    "options": [
+     "raccourci qui coupe à travers champs",
+     "tracé qui s'écarte de la ligne droite",
+     "arrêt prolongé en cours de route",
+     "retour en arrière sur ses pas"
+    ],
+    "answers": [
+     "tracé qui s'écarte de la ligne droite"
+    ]
+   },
+   "why": "A certa agora cobre também «aux détours du sentier» (curvas)."
+  },
+  {
+   "id": "v-sieur",
+   "action": "fix",
+   "set": {
+    "translation": "senhor (arcaico)"
+   },
+   "why": "Tradução mais clara."
+  },
+  {
+   "id": "v-portefeuille",
+   "action": "fix",
+   "set": {
+    "explanation": "Étui de cuir plié en deux, à compartiments, où l'on range papiers, billets ou notes ; aujourd'hui, petit étui où l'on garde billets et papiers d'identité. Désigne aussi la charge d'un ministre ou un ensemble de titres."
+   },
+   "why": "A nota de falso amigo («porte-folio») não fazia sentido; explicação reescrita."
+  },
+  {
+   "id": "v-credit",
+   "action": "fix",
+   "set": {
+    "options": [
+     "somme d'argent prêtée à intérêt",
+     "réputation de bravoure au combat",
+     "influence due à la faveur d'un puissant",
+     "confiance que l'on accorde soi-même à autrui"
+    ],
+    "answers": [
+     "influence due à la faveur d'un puissant"
+    ]
+   },
+   "why": "Distrator «charge officielle» também servia em «perdre mon crédit près de Son Éminence»."
+  },
+  {
+   "id": "v-collier",
+   "action": "fix",
+   "set": {
+    "options": [
+     "barbe courte qui suit le bas du visage",
+     "fine moustache aux pointes relevées",
+     "favoris épais qui couvrent le haut des joues",
+     "mèche rabattue sur le front"
+    ],
+    "answers": [
+     "barbe courte qui suit le bas du visage"
+    ],
+    "translation": "barba rente ao queixo"
+   },
+   "why": "A certa repetia «mâchoire», que está na frase. «Barba em colar» não é usual no Brasil."
+  },
+  {
+   "id": "v-composition",
+   "action": "fix",
+   "set": {
+    "translation": "de fácil trato"
+   },
+   "why": "«Être de bonne composition» = ser de fácil trato."
+  },
+  {
+   "id": "v-quete",
+   "action": "fix",
+   "set": {
+    "options": [
+     "action d'aller chercher quelqu'un",
+     "attente patiente de quelqu'un",
+     "poursuite armée d'un ennemi",
+     "surveillance discrète de quelqu'un"
+    ],
+    "answers": [
+     "action d'aller chercher quelqu'un"
+    ]
+   },
+   "why": "Opções eram palavras soltas (garde, route) e a certa era idêntica ao sinônimo."
+  },
+  {
+   "id": "v-serment",
+   "action": "fix",
+   "set": {
+    "options": [
+     "promesse solennelle qui engage l'honneur",
+     "confidence faite à voix basse à un ami",
+     "plainte douloureuse adressée au ciel",
+     "reproche amer et violent"
+    ],
+    "answers": [
+     "promesse solennelle qui engage l'honneur"
+    ]
+   },
+   "why": "«Serments de vengeance» não são necessariamente feitos diante de Deus."
+  },
+  {
+   "id": "v-jument",
+   "action": "fix",
+   "set": {
+    "explanation": "Femelle du cheval. Faux ami : ne veut pas dire « jumento » (âne)."
+   },
+   "why": "Explicitar o falso amigo, que é o motivo de manter a palavra."
+  },
+  {
+   "id": "v-roulement",
+   "action": "fix",
+   "set": {
+    "translation": "rodar (ruído), rufar",
+    "options": [
+     "grincement aigu et intermittent",
+     "bruit sec et isolé",
+     "tintement clair et léger",
+     "bruit sourd et continu (roues, tambour)"
+    ],
+    "answers": [
+     "bruit sourd et continu (roues, tambour)"
+    ]
+   },
+   "why": "Era só verbo; o substantivo designa o ruído. A certa repetia o radical (roule/roulement)."
+  },
+  {
+   "id": "v-emploi",
+   "action": "fix",
+   "set": {
+    "options": [
+     "catégorie de rôles d'un même genre",
+     "troupe de théâtre qui va de ville en ville",
+     "salle où les comédiens répètent",
+     "costume porté en scène par l'acteur"
+    ],
+    "answers": [
+     "catégorie de rôles d'un même genre"
+    ]
+   },
+   "why": "A certa dizia «d'habitude» e a frase diz «qu'il n'a pas l'habitude de tenir»: contraditório e eco da frase."
+  },
+  {
+   "id": "v-bourse",
+   "action": "fix",
+   "set": {
+    "translation": "bolsa (de dinheiro)"
+   },
+   "why": "Tradução mais natural."
+  },
+  {
+   "id": "v-grenier",
+   "action": "fix",
+   "set": {
+    "options": [
+     "pièce souterraine où l'on garde le vin",
+     "remise où l'on range les outils du jardin",
+     "réserve à provisions près de la cuisine",
+     "étage sous le toit d'une maison"
+    ],
+    "answers": [
+     "étage sous le toit d'une maison"
+    ]
+   },
+   "why": "Distrator (quarto de mansarda) servia quase igual nas três frases."
+  },
+  {
+   "id": "v-glorieux",
+   "action": "fix",
+   "set": {
+    "pos": "n. m.",
+    "explanation": "Vieilli : un glorieux, homme vaniteux qui tire gloire de lui-même et aime paraître. Adjectif au sens courant : qui procure ou mérite la gloire.",
+    "options": [
+     "célèbre pour ses hauts faits",
+     "généreux, qui dépense sans compter",
+     "joyeux, toujours de bonne humeur",
+     "vaniteux, qui aime briller et paraître"
+    ],
+    "answers": [
+     "vaniteux, qui aime briller et paraître"
+    ]
+   },
+   "why": "Na frase («en vrai glorieux») é substantivo. A certa repetia o radical («gloire»)."
+  },
+  {
+   "id": "v-industrie",
+   "action": "fix",
+   "set": {
+    "options": [
+     "usine, fabrique où travaillent des ouvriers",
+     "activité, métier, moyen d'existence",
+     "complot, association secrète",
+     "charge publique, emploi payé par l'État"
+    ],
+    "answers": [
+     "activité, métier, moyen d'existence"
+    ]
+   },
+   "why": "«Entreprise risquée» também servia nas duas frases; agora o distrator é o sentido moderno. Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-entamer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "interrompre net (une conversation, un discours)",
+     "orienter (une conversation, un discours)",
+     "commencer, engager (une conversation, un discours)",
+     "prolonger (une conversation, un discours)"
+    ],
+    "answers": [
+     "commencer, engager (une conversation, un discours)"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-loger",
+   "action": "fix",
+   "set": {
+    "options": [
+     "habiter, demeurer quelque part",
+     "travailler quelque part",
+     "se cacher quelque part",
+     "fréquenter un lieu souvent"
+    ],
+    "answers": [
+     "habiter, demeurer quelque part"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-neant",
+   "action": "fix",
+   "set": {
+    "options": [
+     "la crainte de ce qui suit la mort",
+     "l'ennui profond d'une vie sans but",
+     "la séparation de l'âme et du corps",
+     "l'inexistence, l'état de ce qui n'existe pas"
+    ],
+    "answers": [
+     "l'inexistence, l'état de ce qui n'existe pas"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-issue",
+   "action": "fix",
+   "set": {
+    "options": [
+     "enjeu, ce que l'on risque d'y perdre",
+     "manière dont une affaire se termine, résultat final",
+     "question litigieuse, point en discussion",
+     "début, premier moment d'un affrontement"
+    ],
+    "answers": [
+     "manière dont une affaire se termine, résultat final"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-emerveiller",
+   "action": "fix",
+   "set": {
+    "options": [
+     "inquiéter, troubler profondément",
+     "amuser, divertir vivement",
+     "agacer par un excès de zèle",
+     "remplir d'admiration et d'étonnement ravi"
+    ],
+    "answers": [
+     "remplir d'admiration et d'étonnement ravi"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-maladroit",
+   "action": "fix",
+   "set": {
+    "options": [
+     "qui manque d'habileté, gauche et lourd",
+     "qui manque de courage, craintif",
+     "qui manque de franchise, sournois",
+     "qui manque de mesure, excessif"
+    ],
+    "answers": [
+     "qui manque d'habileté, gauche et lourd"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa). E «adresse» repetia o radical de (mal)adroit."
+  },
+  {
+   "id": "v-fouet",
+   "action": "fix",
+   "set": {
+    "options": [
+     "lanière de cuir ou corde fixée à un manche",
+     "bâton ferré dont on pique les bœufs",
+     "baguette pour corriger les enfants",
+     "corde pour attacher le cheval à l'arrêt"
+    ],
+    "answers": [
+     "lanière de cuir ou corde fixée à un manche"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-epingle",
+   "action": "fix",
+   "set": {
+    "options": [
+     "anneau de métal cousu aux vêtements",
+     "aiguille percée qui sert à coudre",
+     "bouton de nacre ou d'os pour fermer",
+     "petite tige pointue servant à attacher"
+    ],
+    "answers": [
+     "petite tige pointue servant à attacher"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-commission",
+   "action": "fix",
+   "set": {
+    "options": [
+     "somme versée en paiement d'un service",
+     "lettre officielle scellée du sceau royal",
+     "faveur accordée par grâce particulière",
+     "mission ou tâche dont on charge quelqu'un"
+    ],
+    "answers": [
+     "mission ou tâche dont on charge quelqu'un"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-equipage",
+   "action": "fix",
+   "set": {
+    "options": [
+     "costume de cour richement brodé d'or",
+     "suite de voitures, de chevaux et de laquais",
+     "escorte de soldats en armes et à cheval",
+     "ensemble des marins servant sur un navire"
+    ],
+    "answers": [
+     "suite de voitures, de chevaux et de laquais"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-deguiser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "exagérer pour se faire valoir",
+     "partager volontiers avec autrui",
+     "dissimuler sous une fausse apparence",
+     "justifier, trouver une excuse à"
+    ],
+    "answers": [
+     "dissimuler sous une fausse apparence"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-jouissance",
+   "action": "fix",
+   "set": {
+    "options": [
+     "fatigue heureuse qui suit un effort",
+     "désir ardent d'une chose absente",
+     "plaisir intense qu'on savoure pleinement",
+     "joie bruyante partagée en groupe"
+    ],
+    "answers": [
+     "plaisir intense qu'on savoure pleinement"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-culture",
+   "action": "fix",
+   "set": {
+    "options": [
+     "travail de la terre, agriculture",
+     "savoir acquis par l'étude",
+     "élevage du bétail et des porcs",
+     "commerce des grains et du foin"
+    ],
+    "answers": [
+     "travail de la terre, agriculture"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-mollement",
+   "action": "fix",
+   "set": {
+    "options": [
+     "doucement, avec langueur, sans vigueur",
+     "avec raideur, d'un geste maladroit",
+     "avec précipitation et en désordre",
+     "avec une régularité toute mécanique"
+    ],
+    "answers": [
+     "doucement, avec langueur, sans vigueur"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa). E «sans effort» estava na 2ª frase."
+  },
+  {
+   "id": "v-farce",
+   "action": "fix",
+   "set": {
+    "options": [
+     "plaisanterie, tour qu'on joue pour rire",
+     "mensonge grave, inventé pour nuire à autrui",
+     "rumeur colportée de bouche en bouche",
+     "récit pathétique qui fait pleurer"
+    ],
+    "answers": [
+     "plaisanterie, tour qu'on joue pour rire"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-ordonnance",
+   "action": "fix",
+   "set": {
+    "options": [
+     "disposition, organisation d'ensemble",
+     "prescription écrite d'un médecin pour un malade",
+     "budget prévu pour la dépense",
+     "liste des invités conviés à une réception"
+    ],
+    "answers": [
+     "disposition, organisation d'ensemble"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-goulot",
+   "action": "fix",
+   "set": {
+    "options": [
+     "bouchon de liège d'une bouteille",
+     "col étroit d'une bouteille",
+     "fond d'une bouteille",
+     "étiquette collée sur une bouteille"
+    ],
+    "answers": [
+     "col étroit d'une bouteille"
+    ]
+   },
+   "why": "Reequilíbrio de comprimento (em band-freq-5 a certa nunca era a mais longa)."
+  },
+  {
+   "id": "v-s-aplatir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "rebondir en changeant de direction",
+     "s'écraser sous l'effet du choc",
+     "s'enfoncer profondément dans le sol",
+     "éclater en mille morceaux"
+    ],
+    "answers": [
+     "s'écraser sous l'effet du choc"
+    ]
+   },
+   "why": "A certa repetia o radical (plat/aplatir)."
+  },
+  {
+   "id": "v-ivrogne",
+   "action": "fix",
+   "set": {
+    "options": [
+     "personne qui boit trop, par habitude",
+     "personne qui joue et perd tout son argent",
+     "personne qui mange avec excès",
+     "personne qui vit de la mendicité"
+    ],
+    "answers": [
+     "personne qui boit trop, par habitude"
+    ]
+   },
+   "why": "A certa repetia o radical (ivre/ivrogne)."
+  },
+  {
+   "id": "v-convenable",
+   "action": "fix",
+   "set": {
+    "options": [
+     "commode, qui rapporte un avantage",
+     "généreux, digne d'éloges et de respect",
+     "décent, conforme aux usages",
+     "agréable, plaisant à voir"
+    ],
+    "answers": [
+     "décent, conforme aux usages"
+    ]
+   },
+   "why": "A certa repetia o radical (convient/convenable)."
+  },
+  {
+   "id": "v-monture",
+   "action": "fix",
+   "set": {
+    "options": [
+     "voiture légère à deux roues",
+     "harnais de cuir du cheval",
+     "animal qu'on chevauche",
+     "bête qui tire une charrue"
+    ],
+    "answers": [
+     "animal qu'on chevauche"
+    ]
+   },
+   "why": "A certa repetia o radical (monte/monture); agora também é a mais curta (reequilíbrio)."
+  },
+  {
+   "id": "v-savant",
+   "action": "fix",
+   "set": {
+    "options": [
+     "tremblant, nerveux, hésitant",
+     "distrait, négligent, lent",
+     "habile, expérimenté",
+     "timide, gauche, maladroit"
+    ],
+    "answers": [
+     "habile, expérimenté"
+    ]
+   },
+   "why": "Reequilíbrio: em band-freq-4 a certa era pouco a mais curta."
+  },
+  {
+   "id": "v-pendant",
+   "action": "fix",
+   "set": {
+    "options": [
+     "croisé sur la poitrine, mains jointes",
+     "qui tombe librement vers le bas",
+     "tendu droit en avant",
+     "serré contre le corps"
+    ],
+    "answers": [
+     "qui tombe librement vers le bas"
+    ]
+   },
+   "why": "A certa repetia o radical (pend/pendant)."
+  },
+  {
+   "id": "v-tricot",
+   "action": "fix",
+   "set": {
+    "options": [
+     "toile épaisse de lin écru",
+     "lainage fait à l'aiguille, chandail",
+     "dentelle fine faite au fuseau",
+     "cuir souple et tanné"
+    ],
+    "answers": [
+     "lainage fait à l'aiguille, chandail"
+    ]
+   },
+   "why": "A certa repetia «mailles», que está na 1ª frase."
+  },
+  {
+   "id": "v-eventail",
+   "action": "fix",
+   "set": {
+    "options": [
+     "ombrelle légère contre le soleil",
+     "mouchoir brodé de dentelle",
+     "petit sac du soir perlé",
+     "accessoire qu'on agite pour se rafraîchir"
+    ],
+    "answers": [
+     "accessoire qu'on agite pour se rafraîchir"
+    ]
+   },
+   "why": "A certa repetia o radical (éventer/éventail)."
+  },
+  {
+   "id": "v-grelotter",
+   "action": "fix",
+   "set": {
+    "options": [
+     "bâiller d'ennui",
+     "trembler de froid",
+     "soupirer d'aise et de bien-être",
+     "s'engourdir de froid"
+    ],
+    "answers": [
+     "trembler de froid"
+    ]
+   },
+   "why": "A 2ª frase traz «froid» e só a certa falava de frio; agora um distrator também fala."
+  }
+ ]
+}

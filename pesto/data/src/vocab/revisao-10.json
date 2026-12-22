@@ -1,0 +1,180 @@
+{"changes": [
+  {"id": "v-staccare", "action": "fix", "set": {
+    "options": ["scollegare", "collegare", "spegnere", "ricaricare"], "answers": ["scollegare"],
+    "explanation": "Staccare = separare una cosa da un'altra, scollegare: il contrario di attaccare. Nel parlato vuol dire anche finire il turno («stacco alle sei»).",
+    "translation": "desconectar; tirar (da tomada); soltar"}},
+  {"id": "v-immondizia", "action": "drop", "why": "transparente (imundície; buttare + camion entregam «lixo»); a explicação dizia «senza parente»"},
+  {"id": "v-legna", "action": "drop", "why": "transparente (lenha)"},
+  {"id": "v-feccia", "action": "fix", "set": {
+    "options": ["la parte peggiore", "la parte più ricca", "la parte più giovane", "la parte più rumorosa"], "answers": ["la parte peggiore"]}},
+  {"id": "v-manzo", "action": "fix", "set": {
+    "explanation": "Il manzo è il bovino e soprattutto la sua carne: al ristorante è la carne de boi. La carne di animale giovane è il vitello (vitela)."}},
+  {"id": "v-cantiere", "action": "fix", "set": {
+    "options": ["lavori in corso", "un mercato all'aperto", "una frana", "una manifestazione"], "answers": ["lavori in corso"],
+    "explanation": "Il cantiere è il luogo dove si costruisce o si ripara qualcosa: il canteiro de obras. Non è mai il canteiro di fiori (in italiano l'aiuola); il cantiere navale è l'estaleiro."}},
+  {"id": "v-secchio", "action": "fix", "set": {
+    "explanation": "Il secchio è il recipiente con il manico per l'acqua: il balde. Non confonderlo con l'aggettivo secco (seco)."}},
+  {"id": "v-forbici", "action": "fix", "set": {
+    "options": ["attrezzo per tagliare", "attrezzo per svitare", "attrezzo per incollare", "attrezzo per legare"], "answers": ["attrezzo per tagliare"]}},
+  {"id": "v-palude", "action": "fix", "set": {
+    "options": ["terreno allagato e fangoso", "bosco fitto e scuro", "pianura secca e brulla", "collina bassa e verde"], "answers": ["terreno allagato e fangoso"],
+    "explanation": "La palude è una zona di acqua ferma e fango: il pântano, il brejo. In portoghese esiste «paludoso», ma è una parola rara."}},
+  {"id": "v-zucca", "action": "fix", "set": {
+    "explanation": "La zucca è l'abóbora, ortaggio d'autunno (e di Halloween). La zucchina, piccola e verde, è l'abobrinha."}},
+  {"id": "v-mais", "action": "fix", "set": {
+    "options": ["cereale giallo", "legume secco", "tubero bianco", "castagna secca"], "answers": ["cereale giallo"],
+    "explanation": "Il mais è il milho: con la sua farina si fa la polenta (pensa alla maisena). Non è il portoghese «mais», che in italiano è «più»."}},
+  {"id": "v-arancia", "action": "drop", "why": "transparente (arance ~ laranjas, no suco); a explicação dizia que não se parece com «laranja»"},
+  {"id": "v-coppa", "action": "drop", "why": "transparente (Copa do Mundo: «ganhou a copa»); explicação errada («copa» = sala) e topic parlato errado"},
+  {"id": "v-richiamare", "action": "drop", "why": "transparente (re-chamar; «non posso parlare ora, ti richiamo» = ligo de volta)"},
+  {"id": "v-riguardare", "action": "fix", "set": {
+    "options": ["concernere", "divertire", "spaventare", "annoiare"], "answers": ["concernere"],
+    "explanation": "Riguardare = avere a che fare con qualcuno («non ti riguarda» = não é da sua conta); «per quanto riguarda» = quanto a. Vuol dire anche guardare di nuovo, rivedere.",
+    "translation": "dizer respeito a; interessar; rever"}},
+  {"id": "v-menta", "action": "drop", "why": "transparente (menta existe em português: bala de menta)"},
+  {"id": "v-caserma", "action": "drop", "why": "transparente (caserna; «i soldati dormono in caserma»)"},
+  {"id": "v-ahia", "action": "drop", "why": "transparente (= «ai!», e a frase do dedo na porta entrega)"},
+  {"id": "v-tessera", "action": "fix", "set": {
+    "options": ["carta personale", "ricevuta stampata", "prenotazione online", "mappa della linea"], "answers": ["carta personale"]}},
+  {"id": "v-marciapiede", "action": "fix", "set": {
+    "options": ["parte rialzata per i pedoni", "pista per le biciclette", "strisce per attraversare", "aiuola in mezzo alla strada"], "answers": ["parte rialzata per i pedoni"]}},
+  {"id": "v-corriere", "action": "drop", "why": "transparente na frase (correio deixou o pacote na portaria)"},
+  {"id": "v-voltare", "action": "fix", "set": {
+    "explanation": "Voltare = girare, cambiare direzione («volta a destra» = vire à direita). Non è il portoghese «voltar»: per quello si dice «tornare»."}},
+  {"id": "v-parata", "action": "drop", "why": "transparente (parada militar); a explicação dizia que «parada» faz pensar só em ponto de ônibus"},
+  {"id": "v-addetto", "action": "fix", "set": {
+    "options": ["incaricato di un compito", "cliente abituale", "visitatore straniero", "diplomatico all'estero"], "answers": ["incaricato di un compito"],
+    "explanation": "L'addetto è chi ha un compito preciso: addetto alla sicurezza, alle pulizie, alla cassa. Ricorda «adido», ma non è solo il diplomatico.",
+    "translation": "encarregado; responsável; funcionário"}},
+  {"id": "v-fazzoletto", "action": "fix", "set": {
+    "options": ["quadrato di stoffa o carta", "asciugamano da bagno", "spray per il raffreddore", "sciroppo per la tosse"], "answers": ["quadrato di stoffa o carta"]}},
+  {"id": "v-maresciallo", "action": "fix", "set": {
+    "options": ["sottufficiale esperto", "generale di grado massimo", "soldato appena arruolato", "medico militare"], "answers": ["sottufficiale esperto"],
+    "explanation": "Il maresciallo è un sottufficiale, spesso il comandante dei carabinieri di un paese. Non è il «marechal» brasiliano, grado altissimo.",
+    "translation": "suboficial; sargento (dos Carabinieri)"}},
+  {"id": "v-perquisizione", "action": "fix", "set": {
+    "options": ["ricerca di prove", "arresto del sospetto", "interrogatorio del sospetto", "sorveglianza a distanza"], "answers": ["ricerca di prove"]}},
+  {"id": "v-livido", "action": "drop", "why": "frase pouco natural («Cadendo dalla bici ho un livido»: gerúndio passado com presente)"},
+  {"id": "v-graffio", "action": "fix", "set": {
+    "options": ["segno lasciato dalle unghie", "segno lasciato dai denti", "macchia lasciata da un colpo", "bolla lasciata da un insetto"], "answers": ["segno lasciato dalle unghie"]}},
+  {"id": "v-fienile", "action": "fix", "set": {
+    "options": ["deposito del fieno", "stalla delle mucche", "casa del contadino", "cantina del vino"], "answers": ["deposito del fieno"],
+    "explanation": "Il fienile è il locale della fattoria dove si tiene il fieno (il feno): il palheiro.",
+    "translation": "palheiro; celeiro"}},
+  {"id": "v-granche", "action": "fix", "set": {
+    "options": ["una cosa speciale", "una cosa lunga", "una cosa nuova", "una cosa difficile"], "answers": ["una cosa speciale"],
+    "pos": "pron.",
+    "explanation": "«Non è un granché» = non è niente di speciale, não é grande coisa. Si usa quasi sempre con la negazione."}},
+  {"id": "v-scoppiare", "action": "fix", "set": {
+    "options": ["esplodere di colpo", "sgonfiarsi piano", "prendere fuoco", "staccarsi dalla ruota"], "answers": ["esplodere di colpo"]}},
+  {"id": "v-libreria", "action": "drop", "why": "transparente (libreria = livraria; o falso amigo é para inglês/espanhol, não para o brasileiro)"},
+  {"id": "v-spiritoso", "action": "drop", "why": "transparente (espirituoso = engraçado); a explicação comparava com «espiritual»"},
+  {"id": "v-contabile", "action": "drop", "why": "transparente (contábil/contador; a dúvida do redator)"},
+  {"id": "v-lampo", "action": "drop", "why": "transparente (lampejo, relâmpago; com «tuono» ao lado)"},
+  {"id": "v-procura", "action": "fix", "set": {
+    "explanation": "La procura è l'ufficio dei pubblici ministeri, il Ministério Público. Non è la «procura» portoghese (ricerca): ricorda piuttosto «procuradoria».",
+    "translation": "Ministério Público; procuradoria"}},
+  {"id": "v-spaccio", "action": "fix", "set": {
+    "options": ["vendita di droga", "consumo di droga", "furto in negozio", "guida senza patente"], "answers": ["vendita di droga"],
+    "explanation": "Lo spaccio è la vendita di droga; chi lo fa è lo spacciatore. Lo spaccio aziendale, invece, è il negozio di fabbrica.",
+    "translation": "venda de drogas; tráfico"}},
+  {"id": "v-marmellata", "action": "drop", "why": "transparente (marmelada de damasco = doce de fruta); a explicação dava «marmelada» só como trapaça"},
+  {"id": "v-municipio", "action": "drop", "why": "transparente (município → prefeitura); e em Roma «municipio» é também a circunscrição, o que tornava o distrator «zona amministrativa» certo"},
+  {"id": "v-vabbe", "action": "fix", "set": {
+    "options": ["pazienza, d'accordo", "che bello, evviva", "davvero, non ci credo", "aspetta, un attimo"], "answers": ["pazienza, d'accordo"]}},
+  {"id": "v-fontana", "action": "drop", "why": "transparente (fonte; Fontana di Trevi)"},
+  {"id": "v-asino", "action": "drop", "why": "transparente (asno)"},
+  {"id": "v-mutuo", "action": "fix", "set": {
+    "options": ["prestito della banca", "affitto mensile", "condominio", "tassa sui rifiuti"], "answers": ["prestito della banca"],
+    "explanation": "Il mutuo è il prestito della banca per comprare casa, da pagare a rate: o financiamento imobiliário. Come aggettivo vuol dire reciproco («mútuo»).",
+    "translation": "financiamento (imobiliário); empréstimo"}},
+  {"id": "v-laureato", "action": "fix", "set": {
+    "options": ["che ha finito l'università", "che ha vinto un premio", "che studia al primo anno", "che insegna all'università"], "answers": ["che ha finito l'università"],
+    "explanation": "Laureato = chi ha preso la laurea, il diploma universitario: «formado». Non è il «laureado» portoghese (premiato)."}},
+  {"id": "v-salsiccia", "action": "fix", "set": {
+    "options": ["insaccato fresco di maiale", "würstel affumicato", "spiedino di verdure", "fetta di pancetta"], "answers": ["insaccato fresco di maiale"],
+    "explanation": "La salsiccia è la linguiça: carne di maiale fresca nel budello, da cuocere. La salsicha dell'hot dog in italiano è il würstel."}},
+  {"id": "v-confidenza", "action": "fix", "set": {
+    "options": ["familiarità", "fiducia", "sicurezza di sé", "distanza"], "answers": ["familiarità"],
+    "explanation": "Confidenza = familiarità, intimità: «prendersi troppa confidenza» = tomar liberdades. La confiança in italiano è la fiducia.",
+    "translation": "intimidade; familiaridade; liberdade"}},
+  {"id": "v-camino", "action": "fix", "set": {
+    "options": ["focolare in muratura", "sentiero nel bosco", "forno della cucina", "lampadario del salotto"], "answers": ["focolare in muratura"]}},
+  {"id": "v-fedina", "action": "fix", "set": {
+    "options": ["elenco delle condanne", "elenco dei debiti", "elenco dei voti", "elenco delle multe"], "answers": ["elenco delle condanne"],
+    "translation": "antecedentes criminais; ficha criminal"}},
+  {"id": "v-tifo", "action": "fix", "set": {
+    "options": ["sostegno del pubblico", "epidemia infettiva", "rissa tra giocatori", "silenzio del pubblico"], "answers": ["sostegno del pubblico"],
+    "explanation": "Il tifo è il sostegno appassionato dei tifosi, la torcida; «fare il tifo per» = torcer por. È anche la febbre tifoide, ma nel parlato è quasi sempre lo sport."}},
+  {"id": "v-compenso", "action": "drop", "why": "transparente (compensação/pagamento: «ho ricevuto un compenso di cento euro»)"},
+  {"id": "v-tabulato", "action": "fix", "set": {
+    "options": ["elenco delle chiamate", "registrazioni delle telefonate", "immagini delle telecamere", "testi dei messaggi"], "answers": ["elenco delle chiamate"],
+    "explanation": "Il tabulato telefonico è l'elenco delle chiamate di un numero (chi, quando, quanto), senza il contenuto: le conversazioni registrate sono le intercettazioni.",
+    "translation": "registro de chamadas; extrato telefônico"}},
+  {"id": "v-foro", "action": "drop", "why": "transparente (foro ~ furo; a própria tradução era «furo»)"},
+  {"id": "v-finanziaria", "action": "fix", "set": {
+    "options": ["legge di bilancio annuale", "riforma della scuola", "legge elettorale", "società di prestiti"], "answers": ["legge di bilancio annuale"],
+    "explanation": "La finanziaria è la legge che fissa ogni anno entrate e spese dello Stato (oggi si chiama anche legge di bilancio). Il brasiliano pensa alla «financeira»: in italiano è la società finanziaria."}},
+  {"id": "v-sigaro", "action": "fix", "set": {
+    "options": ["foglie di tabacco arrotolate", "sigaretta col filtro di carta", "pipa di legno scuro", "tabacco da masticare"], "answers": ["foglie di tabacco arrotolate"],
+    "explanation": "Il sigaro è il charuto, foglie di tabacco arrotolate. Il «cigarro» brasiliano in italiano è la sigaretta."}},
+  {"id": "v-ictus", "action": "fix", "set": {
+    "options": ["danno improvviso al cervello", "attacco di cuore", "frattura del femore", "febbre molto alta"], "answers": ["danno improvviso al cervello"],
+    "explanation": "L'ictus è l'AVC: un vaso del cervello si chiude o si rompe. L'attacco di cuore è l'infarto."}},
+  {"id": "v-subire", "action": "fix", "set": {
+    "options": ["patire", "evitare", "causare", "riparare"], "answers": ["patire"],
+    "explanation": "Subire = ricevere qualcosa di negativo (danni, torti, un'operazione). Non è il portoghese «subir», che in italiano è salire; e attenzione: «subito» è anche l'avverbio «imediatamente»."}},
+  {"id": "v-comunale", "action": "drop", "why": "semitransparente (piscina comunal/municipal) e a opção certa «del comune» era a raiz da própria palavra; a dúvida do redator"},
+  {"id": "v-truffatore", "action": "fix", "set": {
+    "options": ["imbroglione", "borseggiatore", "contrabbandiere", "venditore ambulante"], "answers": ["imbroglione"]}},
+  {"id": "v-ordinanza", "action": "fix", "set": {
+    "options": ["provvedimento ufficiale", "petizione dei cittadini", "lettera di protesta", "accordo con i bar"], "answers": ["provvedimento ufficiale"],
+    "translation": "decreto municipal; portaria"}},
+  {"id": "v-stupratore", "action": "drop", "why": "transparente (estuprador)"},
+  {"id": "v-rapina", "action": "fix", "set": {
+    "options": ["furto con le armi", "presa di ostaggi", "sparatoria tra bande", "attentato terroristico"], "answers": ["furto con le armi"],
+    "explanation": "Rapina = furto con armi, minacce o violenza: o assalto. Il furto senza violenza si dice solo «furto»."}},
+  {"id": "v-commissariato", "action": "drop", "why": "transparente na frase (comissariado/comissário de polícia + «denunciare il furto»)"},
+  {"id": "v-segnalazione", "action": "fix", "set": {
+    "options": ["avviso alle autorità", "lite rumorosa", "festa rumorosa", "segnaletica stradale"], "answers": ["avviso alle autorità"],
+    "explanation": "La segnalazione è l'avviso dato alla polizia o a un ufficio, una piccola denuncia. Non è la «sinalização» delle strade: quella è la segnaletica.",
+    "translation": "aviso; denúncia; alerta"}},
+  {"id": "v-affido", "action": "fix", "set": {
+    "options": ["custodia", "adozione", "diritto di visita", "assegno di mantenimento"], "answers": ["custodia"]}},
+  {"id": "v-rapitore", "action": "drop", "why": "transparente (raptor, rapto; resgate e refém na frase)"},
+  {"id": "v-suvvia", "action": "fix", "set": {
+    "options": ["dai, coraggio", "peccato", "attenzione", "finalmente"], "answers": ["dai, coraggio"]}},
+  {"id": "v-morbido", "action": "fix", "set": {
+    "options": ["soffice", "rigido", "macabro", "fresco"], "answers": ["soffice"]}},
+  {"id": "v-effrazione", "action": "fix", "set": {
+    "options": ["forzatura per entrare", "bruciatura da incendio", "colpi di pistola", "vernice fresca"], "answers": ["forzatura per entrare"]}},
+  {"id": "v-nomina", "action": "drop", "why": "transparente (nomear/nomeação; a dúvida do redator)"},
+  {"id": "v-imbarazzato", "action": "drop", "why": "transparente (embaraçado = constrangido também no Brasil); a explicação dizia o contrário"},
+  {"id": "v-perquisire", "action": "fix", "set": {
+    "options": ["cercare prove", "sorvegliare", "sgomberare", "circondare"], "answers": ["cercare prove"]}},
+  {"id": "v-quotidiano", "action": "drop", "why": "transparente (cotidiano; ler a notícia num diário)"},
+  {"id": "v-sviluppo", "action": "fix", "set": {
+    "options": ["evoluzioni", "errori", "colpevoli", "testimoni"], "answers": ["evoluzioni"],
+    "explanation": "Gli sviluppi di un caso sono le novità, come va avanti la storia: os desdobramentos. Vuol dire anche crescita, progresso (paesi in via di sviluppo)."}},
+  {"id": "v-bleah", "action": "drop", "why": "transparente (onomatopeia de nojo, como «eca»/«blé»)"},
+  {"id": "v-carica", "action": "fix", "set": {
+    "options": ["ruolo ufficiale", "stipendio fisso", "ufficio privato", "auto di servizio"], "answers": ["ruolo ufficiale"],
+    "explanation": "La carica è un ruolo ufficiale in un'istituzione: o cargo. Vuol dire anche la carica della batteria e l'attacco della polizia (carica)."}},
+  {"id": "v-testata", "action": "fix", "set": {
+    "options": ["giornale o rivista", "giornalista freelance", "casa editrice", "università"], "answers": ["giornale o rivista"],
+    "explanation": "La testata è un giornale, una rivista o un telegiornale come marchio («testata giornalistica»). Vuol dire anche il colpo dato con la testa, come quello di Zidane; il colpo di testa nel calcio è un'altra cosa.",
+    "translation": "veículo (de imprensa); jornal; cabeçada"}},
+  {"id": "v-spacciare", "action": "fix", "set": {
+    "options": ["vendere", "consumare", "produrre", "nascondere"], "answers": ["vendere"]}},
+  {"id": "v-sondaggio", "action": "drop", "why": "transparente (sondagem eleitoral)"},
+  {"id": "v-licenziamento", "action": "fix", "set": {
+    "options": ["perdita forzata del posto", "concessione di una licenza", "trasferimento in un'altra sede", "aumento dello stipendio"], "answers": ["perdita forzata del posto"],
+    "explanation": "Il licenziamento è quando l'azienda manda via un dipendente: a demissão. Non è il «licenciamento» portoghese (licença, permesso)."}},
+  {"id": "v-patteggiamento", "action": "fix", "set": {
+    "translation": "acordo com a acusação (redução de pena)"}},
+  {"id": "v-altronde", "action": "fix", "set": {
+    "word": "d'altronde",
+    "options": ["del resto", "soltanto", "per fortuna", "al contrario"], "answers": ["del resto"],
+    "explanation": "D'altronde = del resto, d'altra parte: aggiunge un motivo o una considerazione. Si usa sempre con «d'» davanti."}},
+  {"id": "v-eventuale", "action": "drop", "why": "transparente (no Brasil «eventual» = possível: «em caso de eventual atraso»); a explicação dizia o contrário"}
+]}

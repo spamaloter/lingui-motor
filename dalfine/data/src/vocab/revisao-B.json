@@ -1,0 +1,532 @@
+{
+ "changes": [
+  {
+   "id": "v-benitier",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Chandelier à plusieurs branches",
+     "Vasque où l'on trempe les doigts pour se signer",
+     "Coffret où l'on garde les hosties",
+     "Tronc pour les offrandes des fidèles"
+    ],
+    "answers": [
+     "Vasque où l'on trempe les doigts pour se signer"
+    ]
+   },
+   "why": "a resposta repetia o radical da palavra (bénit-) e se denunciava"
+  },
+  {
+   "id": "v-cruchon",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Gobelet d'étain à anse",
+     "Petit pot de grès à col étroit",
+     "Tonnelet cerclé de fer",
+     "Flacon de verre taillé"
+    ],
+    "answers": [
+     "Petit pot de grès à col étroit"
+    ]
+   },
+   "why": "a resposta trazia «cruche», que entrega «cruchon»"
+  },
+  {
+   "id": "v-douceatre",
+   "action": "fix",
+   "set": {
+    "options": [
+     "D'une froideur polie et distante",
+     "D'une douceur tendre et sincère",
+     "D'une douceur fade et déplaisante",
+     "D'une amertume légère et piquante"
+    ],
+    "answers": [
+     "D'une douceur fade et déplaisante"
+    ]
+   },
+   "why": "era a única opção com «douceur»; agora um distrator obriga a captar o pejorativo de -âtre"
+  },
+  {
+   "id": "v-poularde",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Jeune coq châtré et engraissé",
+     "Pintade élevée en basse-cour",
+     "Canard sauvage des marais",
+     "Jeune poule engraissée"
+    ],
+    "answers": [
+     "Jeune poule engraissée"
+    ]
+   },
+   "why": "a resposta era a única ave (e «poule» está na palavra); distratores agora são aves de mesa"
+  },
+  {
+   "id": "v-desemplir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Baisser ses prix",
+     "Changer de propriétaire",
+     "Perdre sa bonne réputation",
+     "Se vider, cesser d'être plein"
+    ],
+    "answers": [
+     "Se vider, cesser d'être plein"
+    ]
+   },
+   "why": "«ne fermait pas ses portes» também servia na frase com sentido quase igual"
+  },
+  {
+   "id": "v-seringa",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Herbe aquatique des bords de rivière",
+     "Petite pompe pour arroser les fleurs",
+     "Grand arbre aux fleurs jaunes odorantes",
+     "Arbuste à fleurs blanches très parfumées"
+    ],
+    "answers": [
+     "Arbuste à fleurs blanches très parfumées"
+    ]
+   },
+   "why": "«le parfum des seringas» deixava a resposta como única planta perfumada"
+  },
+  {
+   "id": "v-coussinet",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Petit rembourrage d'étoffe",
+     "Petit sac de glace",
+     "Bande de toile enroulée",
+     "Planchette de bois mince"
+    ],
+    "answers": [
+     "Petit rembourrage d'étoffe"
+    ]
+   },
+   "why": "a resposta trazia «coussin», que entrega «coussinet»"
+  },
+  {
+   "id": "v-amazone",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Jument docile réservée aux dames",
+     "Tenue de femme pour monter à cheval",
+     "Leçon d'équitation donnée à une femme",
+     "Cravache légère de cavalière"
+    ],
+    "answers": [
+     "Tenue de femme pour monter à cheval"
+    ]
+   },
+   "why": "«selle de dame» é quase «monter en amazone» e passaria como resposta defensável"
+  },
+  {
+   "id": "v-sous-pied",
+   "action": "fix",
+   "set": {
+    "translation": "presilha (tira sob o pé)"
+   },
+   "why": "«presilha de calça» no Brasil de hoje é o passador do cinto"
+  },
+  {
+   "id": "v-encrouter",
+   "action": "fix",
+   "set": {
+    "translation": "ficar bitolado, enferrujar"
+   },
+   "why": "«bitolar-se» soa forçado; forma mais natural"
+  },
+  {
+   "id": "v-margelle",
+   "action": "fix",
+   "set": {
+    "translation": "beirada (de poço ou mureta)"
+   },
+   "why": "«parapeito» é outra coisa (a própria mureta de proteção)"
+  },
+  {
+   "id": "v-rince-bouche",
+   "action": "drop",
+   "why": "composto transparente para C1 (rincer + bouche); a resposta repetia a palavra"
+  },
+  {
+   "id": "v-escamoteur",
+   "action": "drop",
+   "why": "transparente para brasileiro culto: «escamotear» = fazer sumir, e a resposta diz exatamente isso"
+  },
+  {
+   "id": "v-plumet",
+   "action": "drop",
+   "why": "transparente (plume/pluma) e era a única opção com penas"
+  },
+  {
+   "id": "v-pourceau",
+   "action": "drop",
+   "why": "transparente (porc/porco), única opção que é porco"
+  },
+  {
+   "id": "v-amourette",
+   "action": "drop",
+   "why": "transparente (amour + diminutivo = amorzinho), única opção sobre amor"
+  },
+  {
+   "id": "v-sis",
+   "action": "drop",
+   "why": "transparente: «sito à rua tal» é português jurídico corrente"
+  },
+  {
+   "id": "v-eclos",
+   "action": "drop",
+   "why": "transparente (eclodir/eclosão)"
+  },
+  {
+   "id": "v-decacheter",
+   "action": "drop",
+   "why": "quase duplicata de v-cacheter (lote 4) e transparente pelo radical «cachet»"
+  },
+  {
+   "id": "v-nu-tete",
+   "action": "drop",
+   "why": "transparente para C1 e para brasileiro (nu + tête = de cabeça nua)"
+  },
+  {
+   "id": "v-paletot",
+   "action": "drop",
+   "why": "transparente: «paletó»; nenhum distrator explora a diferença de sentido"
+  },
+  {
+   "id": "v-breloque",
+   "action": "drop",
+   "why": "transparente: «berloque» (pulseira de berloques) é corrente no Brasil"
+  },
+  {
+   "id": "v-rosette",
+   "action": "drop",
+   "why": "transparente (rose/roseta) e era a única opção em forma de rosa"
+  },
+  {
+   "id": "v-paterne",
+   "action": "fix",
+   "set": {
+    "options": [
+     "D’une bienveillance doucereuse et condescendante",
+     "D’une sévérité sèche et méprisante",
+     "D’une monotonie lasse et nasillarde",
+     "D’une impatience à peine contenue"
+    ],
+    "answers": [
+     "D’une bienveillance doucereuse et condescendante"
+    ],
+    "translation": "bonachão, paternalista"
+   },
+   "why": "a resposta dizia «paternelle» e se entregava; tradução sem a nuance condescendente"
+  },
+  {
+   "id": "v-grisette",
+   "action": "fix",
+   "set": {
+    "translation": "costureirinha namoradeira"
+   },
+   "why": "«jovem costureira galante» não é português natural"
+  },
+  {
+   "id": "v-marmotter",
+   "action": "fix",
+   "set": {
+    "translation": "murmurar, balbuciar"
+   },
+   "why": "«resmungar» implica queixa; no contexto é o padre murmurando orações"
+  },
+  {
+   "id": "v-delasser",
+   "action": "fix",
+   "set": {
+    "word": "se délasser"
+   },
+   "why": "verbo pronominal: padronizar com «se récrier», «s'encroûter»"
+  },
+  {
+   "id": "v-goberger",
+   "action": "fix",
+   "set": {
+    "word": "se goberger"
+   },
+   "why": "verbo pronominal: padronizar com «se récrier», «s'encroûter»"
+  },
+  {
+   "id": "v-ebahir",
+   "action": "fix",
+   "set": {
+    "word": "s’ébahir"
+   },
+   "why": "verbo pronominal: padronizar com «se récrier», «s'encroûter»"
+  },
+  {
+   "id": "v-ecaillure",
+   "action": "fix",
+   "set": {
+    "translation": "parte descascada (da parede)"
+   },
+   "why": "tradução vinha como adjetivo para um substantivo"
+  },
+  {
+   "id": "v-mareyeur",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Voiturier qui transporte le foin des fermes",
+     "Marchand ambulant de vin et d’eau-de-vie",
+     "Pêcheur qui revient de la mer à l’aube",
+     "Marchand en gros de poisson et de coquillages"
+    ],
+    "answers": [
+     "Marchand en gros de poisson et de coquillages"
+    ]
+   },
+   "why": "mare- lembra «mar/maré» e a resposta era a única ligada ao mar"
+  },
+  {
+   "id": "v-bourrelier",
+   "action": "fix",
+   "set": {
+    "translation": "correeiro (fabricante de arreios)"
+   },
+   "why": "«seleiro» é o sellier; quem faz arreios e coelheiras é o correeiro"
+  },
+  {
+   "id": "v-semonce",
+   "action": "fix",
+   "set": {
+    "topic": "societe"
+   },
+   "why": "repreensão não é traço de caráter"
+  },
+  {
+   "id": "v-clenche",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Pièce du loquet qui sert à ouvrir la porte",
+     "Charnière sur laquelle pivote le battant",
+     "Clé laissée dans la serrure",
+     "Seuil de pierre au pied de la porte"
+    ],
+    "answers": [
+     "Pièce du loquet qui sert à ouvrir la porte"
+    ]
+   },
+   "why": "«tourna la clenche» eliminava sozinho os distratores que não giram"
+  },
+  {
+   "id": "v-panonceau",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Heurtoir de bronze fixé au battant",
+     "Écusson armorié à la porte d’un officier public",
+     "Lanterne suspendue au-dessus de l’entrée",
+     "Grille de fer forgé devant une fenêtre"
+    ],
+    "answers": [
+     "Écusson armorié à la porte d’un officier public"
+    ]
+   },
+   "why": "a resposta dizia «notaire», palavra que está no segundo contexto"
+  },
+  {
+   "id": "v-garenne",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Étang où l’on élève des carpes",
+     "Champ de blé prêt à moissonner",
+     "Bois ou lande peuplés de lapins sauvages",
+     "Clapier où l’on élève les lapins domestiques"
+    ],
+    "answers": [
+     "Bois ou lande peuplés de lapins sauvages"
+    ]
+   },
+   "why": "«tirer un lapin» deixava a resposta como única opção com coelhos; garenne x clapier é a distinção real"
+  },
+  {
+   "id": "v-clapotement",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Grincement du bois qui frotte",
+     "Bruit léger de l’eau qui remue",
+     "Sillage d’écume laissé par la barque",
+     "Craquement des cordages tendus"
+    ],
+    "answers": [
+     "Bruit léger de l’eau qui remue"
+    ],
+    "translation": "marulho"
+   },
+   "why": "«dans l’eau» deixava a resposta como única ligada à água; tradução misturava substantivo e verbo"
+  },
+  {
+   "id": "v-degoutter",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Laisser tomber des gouttes",
+     "Se hérisser en épis",
+     "Luire, briller",
+     "Se coller, poisser"
+    ],
+    "answers": [
+     "Laisser tomber des gouttes"
+    ]
+   },
+   "why": "só a resposta combinava com «dégouttait de sueur»; agora os distratores também aceitam «de sueur»"
+  },
+  {
+   "id": "v-falot",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Fouet de cocher",
+     "Pipe allumée entre les dents",
+     "Grande lanterne portative",
+     "Lampe à huile fixée au mur"
+    ],
+    "answers": [
+     "Grande lanterne portative"
+    ]
+   },
+   "why": "«faisait comme une étoile dans l’obscurité» eliminava todo distrator que não dá luz"
+  },
+  {
+   "id": "v-genievre",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Algue séchée des bords de mer",
+     "Arbuste épineux aux baies rouges",
+     "Écorce d’un arbre exotique",
+     "Arbuste aux baies noires et aromatiques"
+    ],
+    "answers": [
+     "Arbuste aux baies noires et aromatiques"
+    ]
+   },
+   "why": "«baies de genièvre» no contexto deixava a resposta como única com bagas"
+  },
+  {
+   "id": "v-officine",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Lieu où l’on prépare et vend les remèdes",
+     "Atelier de menuisier ou de charron",
+     "Bureau où travaille un notaire",
+     "Salle de classe d’une école"
+    ],
+    "answers": [
+     "Lieu où l’on prépare et vend les remèdes"
+    ]
+   },
+   "why": "a resposta repetia «pharmacien», que está na frase"
+  },
+  {
+   "id": "v-linceul",
+   "action": "fix",
+   "set": {
+    "options": [
+     "Robe blanche des enfants de chœur",
+     "Habit noir des veuves en deuil",
+     "Drap de lit brodé du trousseau",
+     "Drap dans lequel on enveloppe un mort"
+    ],
+    "answers": [
+     "Drap dans lequel on enveloppe un mort"
+    ]
+   },
+   "why": "cognato de «lençol»: sem um distrator de lençol comum, o brasileiro acerta sem saber"
+  },
+  {
+   "id": "v-renfrogner",
+   "action": "fix",
+   "set": {
+    "word": "renfrogné",
+    "pos": "adj.",
+    "options": [
+     "Assombri par la mauvaise humeur",
+     "Rayonnant d’une joie naïve",
+     "Ridé par la vieillesse",
+     "Rougi par le froid"
+    ],
+    "answers": [
+     "Assombri par la mauvaise humeur"
+    ],
+    "explanation": "Participe passé de se renfrogner (contracter le visage en signe de mécontentement) : qui a l’air maussade, boudeur et fermé.",
+    "synonym": "maussade"
+   },
+   "why": "no livro só aparece «renfrogné(e)» adjetivo, e as opções são adjetivos: word/pos/sinônimo eram de verbo"
+  },
+  {
+   "id": "v-museler",
+   "action": "fix",
+   "set": {
+    "word": "muselé",
+    "pos": "adj.",
+    "topic": "campagne",
+    "options": [
+     "Le museau pris dans une muselière",
+     "Attaché par une chaîne à un piquet",
+     "Paré de rubans et de fleurs",
+     "Marqué au fer rouge sur le flanc"
+    ],
+    "answers": [
+     "Le museau pris dans une muselière"
+    ],
+    "explanation": "Participe passé de museler : à qui l’on a mis une muselière ; au figuré, réduit au silence.",
+    "synonym": "",
+    "translation": "com focinheira"
+   },
+   "why": "forma do livro é «muselé» e as opções são particípios: word/pos/explicação eram de verbo; «bâillonner» não serve para um touro; «qui l’empêche de mordre» é estranho para touro"
+  },
+  {
+   "id": "v-enchasser",
+   "action": "fix",
+   "set": {
+    "word": "enchâssé",
+    "pos": "adj.",
+    "topic": "qualites",
+    "options": [
+     "Gravé d’inscriptions pieuses",
+     "Peint d’une couleur imitant la pierre",
+     "Orné de pierres serties dans le métal",
+     "Rempli de pierres placées à l’intérieur"
+    ],
+    "answers": [
+     "Orné de pierres serties dans le métal"
+    ],
+    "explanation": "Participe passé d’enchâsser : fixer une pierre dans une monture, sertir ; enchâssé de : orné de pierres ainsi serties. (Enchâsser une relique : la placer dans une châsse.)",
+    "synonym": "serti",
+    "translation": "cravejado"
+   },
+   "why": "forma do livro é «enchâssé» com opções de particípio: word/pos eram de verbo; e só a resposta combinava com «d’émeraudes»"
+  },
+  {
+   "id": "v-sautoir",
+   "action": "fix",
+   "set": {
+    "word": "en sautoir",
+    "pos": "adv.",
+    "translation": "cruzados em X"
+   },
+   "why": "as opções definem a locução «en sautoir» (disposés en croix), não o substantivo; «em xis» por extenso é estranho"
+  }
+ ]
+}

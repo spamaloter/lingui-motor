@@ -1,0 +1,1025 @@
+{
+  "changes": [
+    {
+      "id": "v-gourmand",
+      "action": "drop",
+      "why": "basique : tout B2 connaît gourmand"
+    },
+    {
+      "id": "v-proprete",
+      "action": "drop",
+      "why": "basique : propre/propreté connus dès le B1"
+    },
+    {
+      "id": "v-panache",
+      "action": "drop",
+      "why": "transparent : le sens littéral du contexte est le portugais « penacho » ; la bonne réponse était en outre la plus longue de loin"
+    },
+    {
+      "id": "v-trousseau",
+      "action": "drop",
+      "why": "contexte unique sans aucune piste (« s'occupa de son trousseau ») : les quatre options y conviennent"
+    },
+    {
+      "id": "v-escamoter",
+      "action": "drop",
+      "why": "transparent : « escamotear » a le même sens en portugais"
+    },
+    {
+      "id": "v-chenil",
+      "action": "drop",
+      "why": "transparent (canil) et le contexte unique (« les chiens au chenil ») donne la réponse"
+    },
+    {
+      "id": "v-fournaise",
+      "action": "drop",
+      "why": "transparent : « fornalha » en portugais, même sens"
+    },
+    {
+      "id": "v-delivrance",
+      "action": "drop",
+      "why": "basique/transparent : délivrer est connu dès le B2 (port. livrar, libertar)"
+    },
+    {
+      "id": "v-dru",
+      "action": "fix",
+      "set": {
+        "options": [
+          "serré, nombreux et très abondant",
+          "clairsemé et rare, par touffes",
+          "léger et irrégulier, intermittent",
+          "sec et cassant sous le pied"
+        ],
+        "answers": [
+          "serré, nombreux et très abondant"
+        ]
+      },
+      "why": "la bonne réponse contenait « épais », déjà dans la 2e phrase (« herbe épaisse »)"
+    },
+    {
+      "id": "v-osseux",
+      "action": "fix",
+      "set": {
+        "synonym": "efflanqué"
+      },
+      "why": "le synonyme répétait un mot de la bonne réponse"
+    },
+    {
+      "id": "v-lever",
+      "action": "fix",
+      "set": {
+        "translation": "cerimônia do despertar"
+      },
+      "why": "« recepção matinal » ne rend pas le terme ; c'est la cérémonie du lever du roi/des grands"
+    },
+    {
+      "id": "v-brancard",
+      "action": "fix",
+      "set": {
+        "options": [
+          "timon unique fixé au milieu de l'avant-train",
+          "courroie de cuir qui retient la voiture dans les descentes",
+          "chacune des deux barres qui encadrent la bête de trait",
+          "siège du cocher à l'avant de la voiture"
+        ],
+        "answers": [
+          "chacune des deux barres qui encadrent la bête de trait"
+        ]
+      },
+      "why": "distracteur « civière » = sens courant du mot (remplacé par timon, confusion réelle) ; la bonne réponse disait « s'attelle », même radical que « dételèrent » dans la 2e phrase"
+    },
+    {
+      "id": "v-arche",
+      "action": "fix",
+      "set": {
+        "options": [
+          "ouverture voûtée sous laquelle passe l'eau",
+          "pilier massif qui soutient le tablier d'un pont",
+          "parapet de pierre au bord d'un pont",
+          "porte fortifiée percée dans un rempart de ville"
+        ],
+        "answers": [
+          "ouverture voûtée sous laquelle passe l'eau"
+        ]
+      },
+      "why": "la bonne réponse « voûte en arc » faisait écho visuel à arche ; distracteur « porte voûtée » rendu distinct"
+    },
+    {
+      "id": "v-jais",
+      "action": "fix",
+      "set": {
+        "options": [
+          "bois d'ébène, très dur, poli et verni au tour",
+          "corne de buffle noircie et polie",
+          "lignite d'un noir brillant qu'on polit",
+          "charbon de bois éteint et refroidi"
+        ],
+        "answers": [
+          "lignite d'un noir brillant qu'on polit"
+        ]
+      },
+      "why": "« pierre fossile » était imprécis : le jais est une variété de lignite (charbon fossile), pas une pierre"
+    },
+    {
+      "id": "v-debacle",
+      "action": "fix",
+      "set": {
+        "options": [
+          "rupture des glaces qui partent en blocs",
+          "crue soudaine d'un fleuve qui déborde",
+          "gel complet d'un fleuve en hiver",
+          "brouillard épais qui monte de l'eau"
+        ],
+        "answers": [
+          "rupture des glaces qui partent en blocs"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-brasier",
+      "action": "fix",
+      "set": {
+        "synonym": "fournaise"
+      },
+      "why": "« incendie » n'est qu'une extension ; fournaise est plus juste"
+    },
+    {
+      "id": "v-soufflet",
+      "action": "fix",
+      "set": {
+        "options": [
+          "coup du plat de la main au visage",
+          "coup de canne sur les épaules",
+          "coup de pied donné par derrière",
+          "coup de genou dans le ventre"
+        ],
+        "explanation": "Vieilli ou littéraire : coup donné du plat de la main sur la joue, gifle ; c'était une injure grave qui appelait le duel. Désigne aussi l'instrument qui souffle de l'air sur le feu.",
+        "answers": [
+          "coup du plat de la main au visage"
+        ]
+      },
+      "why": "contexte unique « en donnant un soufflet » : provocation écrite, injure et crachat ne se « donnent » pas et s'éliminaient seuls ; distracteurs remplacés par d'autres coups. Explication reformulée (« gifle, injure grave » était bancal)"
+    },
+    {
+      "id": "v-s-apitoyer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "être touché par le malheur d'autrui",
+          "s'indigner bruyamment d'une chose",
+          "s'inquiéter vivement pour sa propre sécurité",
+          "se réjouir en secret du malheur des autres"
+        ],
+        "answers": [
+          "être touché par le malheur d'autrui"
+        ]
+      },
+      "why": "« se lamenter sur son propre sort » est un emploi réel du verbe (s'apitoyer sur son sort) : distracteur remplacé"
+    },
+    {
+      "id": "v-infirme",
+      "action": "fix",
+      "set": {
+        "explanation": "Atteint d'une infirmité, d'une faiblesse durable qui empêche de se servir normalement d'un membre ou d'un organe ; s'emploie aussi comme nom (« le vieil infirme »). Faux ami : ne veut pas dire « malade » (port. enfermo)."
+      },
+      "why": "la 3e phrase emploie le mot comme nom : l'explication le dit explicitement ; pos laissé « adj. » (catégorie dominante, la définition convient aux deux)"
+    },
+    {
+      "id": "v-tapage",
+      "action": "fix",
+      "set": {
+        "options": [
+          "querelle violente entre deux personnes",
+          "vacarme, agitation qui fait de l'éclat",
+          "rumeur sourde et lointaine qu'on entend à peine",
+          "plainte déposée en justice"
+        ],
+        "answers": [
+          "vacarme, agitation qui fait de l'éclat"
+        ]
+      },
+      "why": "1re et 3e phrases ont le sens figuré (éclat, scandale) : la bonne réponse ne couvrait que le bruit"
+    },
+    {
+      "id": "v-hochement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "clin d'œil complice et entendu",
+          "mouvement de la tête de haut en bas",
+          "léger sourire du coin des lèvres",
+          "geste de la main qui encourage"
+        ],
+        "answers": [
+          "mouvement de la tête de haut en bas"
+        ]
+      },
+      "why": "contexte unique « hochement d'approbation » : « haussement d'épaules (doute, indifférence) » et « froncement de sourcils » s'éliminaient seuls ; distracteurs compatibles avec l'approbation"
+    },
+    {
+      "id": "v-s-arc-bouter",
+      "action": "fix",
+      "set": {
+        "options": [
+          "se raidir en poussant fort contre un support",
+          "s'accroupir en pliant fortement les genoux",
+          "glisser prudemment les pieds en tâtonnant",
+          "se suspendre à la force des bras"
+        ],
+        "answers": [
+          "se raidir en poussant fort contre un support"
+        ]
+      },
+      "why": "contexte unique (pieds contre les bois) : « se replier en boule », « se laisser glisser » s'éliminaient ; longueurs rééquilibrées"
+    },
+    {
+      "id": "v-etau",
+      "action": "fix",
+      "set": {
+        "translation": "morsa"
+      },
+      "why": "au Brésil l'outil s'appelle morsa (torno de bancada = usage portugais)"
+    },
+    {
+      "id": "v-hebete",
+      "action": "fix",
+      "set": {
+        "synonym": "ahuri"
+      },
+      "why": "« abasourdi » = étourdi par la surprise, moins juste"
+    },
+    {
+      "id": "v-calotte",
+      "action": "fix",
+      "set": {
+        "translation": "solidéu, barrete"
+      },
+      "why": "la 1re phrase n'est pas forcément ecclésiastique"
+    },
+    {
+      "id": "v-gueux",
+      "action": "fix",
+      "set": {
+        "options": [
+          "homme de basse naissance, roturier",
+          "miséreux, qui n'a pas un sou",
+          "buveur habituel, ivrogne",
+          "homme vaniteux et fanfaron"
+        ],
+        "explanation": "Vieilli ou littéraire : personne très pauvre, misérable, réduite parfois à mendier ; s'emploie aussi comme adjectif (« fort gueux » : très pauvre). Autrefois aussi, coquin, fripon.",
+        "translation": "pobretão, miserável",
+        "answers": [
+          "miséreux, qui n'a pas un sou"
+        ]
+      },
+      "why": "dans Le Rouge et le Noir et Les Trois Mousquetaires « gueux » = très pauvre (adjectif), pas « qui vit de mendicité »"
+    },
+    {
+      "id": "v-branlant",
+      "action": "fix",
+      "set": {
+        "options": [
+          "mal fixé, qui oscille et va céder",
+          "enfumé et noirci par la suie",
+          "étroit et très long, comme un couloir",
+          "tout neuf et brillant de peinture fraîche"
+        ],
+        "answers": [
+          "mal fixé, qui oscille et va céder"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-oseille",
+      "action": "fix",
+      "set": {
+        "options": [
+          "racine potagère à la chair blanche et sucrée",
+          "herbe aromatique à petites feuilles parfumées",
+          "chou aux feuilles frisées et serrées",
+          "plante potagère aux feuilles acidulées"
+        ],
+        "answers": [
+          "plante potagère aux feuilles acidulées"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-jointure",
+      "action": "fix",
+      "set": {
+        "options": [
+          "point où deux os ou deux pièces s'assemblent",
+          "surface lisse et polie d'une pierre taillée",
+          "partie la plus épaisse et la plus solide",
+          "fente qui traverse toute la pièce"
+        ],
+        "answers": [
+          "point où deux os ou deux pièces s'assemblent"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-boutonniere",
+      "action": "fix",
+      "set": {
+        "options": [
+          "poche intérieure cousue dans la doublure d'une veste",
+          "fente cousue où passe ce qui ferme l'habit",
+          "revers du col d'un habit de cérémonie",
+          "galon doré cousu le long d'une manche"
+        ],
+        "answers": [
+          "fente cousue où passe ce qui ferme l'habit"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-mander",
+      "action": "fix",
+      "set": {
+        "options": [
+          "renvoyer de son service",
+          "réprimander sévèrement en public",
+          "faire venir auprès de soi, convoquer",
+          "recommander chaudement"
+        ],
+        "answers": [
+          "faire venir auprès de soi, convoquer"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-boise",
+      "action": "fix",
+      "set": {
+        "options": [
+          "garni de lambris ou d'étais",
+          "tendu d'étoffe ou de cuir repoussé",
+          "creusé à même la roche nue",
+          "peint d'un vert sombre et sourd"
+        ],
+        "level": "C1",
+        "answers": [
+          "garni de lambris ou d'étais"
+        ]
+      },
+      "why": "distracteur « couvert d'arbres » = sens courant du mot (remplacé) ; C2 trop haut"
+    },
+    {
+      "id": "v-verdatre",
+      "action": "drop",
+      "why": "transparent (vert + -âtre, port. esverdeado), toutes les options disaient « vert », et « trouble » contredisait la 3e phrase (« limpidité verdâtre ... si claire »)"
+    },
+    {
+      "id": "v-bucher",
+      "action": "drop",
+      "why": "contexte unique sans piste (« par la cuisine et le bûcher ») : remise, cellier, arrière-cour y conviennent aussi"
+    },
+    {
+      "id": "v-orteil",
+      "action": "drop",
+      "why": "basique : tout B2 connaît orteil"
+    },
+    {
+      "id": "v-sautiller",
+      "action": "drop",
+      "why": "transparent : sauter → saltitar, même sens"
+    },
+    {
+      "id": "v-accoucher",
+      "action": "drop",
+      "why": "basique : connu de tout B2"
+    },
+    {
+      "id": "v-correction",
+      "action": "drop",
+      "why": "contexte unique qui donne la réponse (« une forte correction, une fessée ») ; sens proche du port. correção (castigo)"
+    },
+    {
+      "id": "v-embaucher",
+      "action": "drop",
+      "why": "basique : vocabulaire du travail connu de tout B2"
+    },
+    {
+      "id": "v-hirondelle",
+      "action": "drop",
+      "why": "basique : oiseau connu de tout B2 (« une hirondelle ne fait pas le printemps »)"
+    },
+    {
+      "id": "v-assieger",
+      "action": "drop",
+      "why": "transparent : siège/assiéger, port. assediar (une cidade), même sens"
+    },
+    {
+      "id": "v-parlant",
+      "action": "drop",
+      "why": "transparent (« ações que falam por si ») et contextes faibles, tous deux « actions parlantes » du même livre"
+    },
+    {
+      "id": "v-grossesse",
+      "action": "drop",
+      "why": "basique : connu de tout B2"
+    },
+    {
+      "id": "v-complaire",
+      "action": "drop",
+      "why": "transparent : port. comprazer, même sens ; contexte unique"
+    },
+    {
+      "id": "v-gres",
+      "action": "drop",
+      "why": "transparent : port. grés, même sens"
+    },
+    {
+      "id": "v-entaille",
+      "action": "drop",
+      "why": "transparent : port. entalhe, même sens"
+    },
+    {
+      "id": "v-crachat",
+      "action": "drop",
+      "why": "basique (cracher) et la 1re phrase contient « il cracha »"
+    },
+    {
+      "id": "v-presbytere",
+      "action": "drop",
+      "why": "transparent : port. presbitério = casa paroquial (même sens)"
+    },
+    {
+      "id": "v-potager",
+      "action": "drop",
+      "why": "basique : jardin potager connu de tout B2"
+    },
+    {
+      "id": "v-nacelle",
+      "action": "drop",
+      "why": "contextes faibles : les deux disent seulement « en forme de nacelle » / « berceau en nacelle » ; coquillage, char et traîneau y conviennent aussi"
+    },
+    {
+      "id": "v-juron",
+      "action": "fix",
+      "set": {
+        "options": [
+          "plainte étouffée arrachée par la souffrance",
+          "parole de menace adressée à un ennemi",
+          "formule de serment prononcée solennellement",
+          "mot grossier lâché sous le coup de la colère"
+        ],
+        "answers": [
+          "mot grossier lâché sous le coup de la colère"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-bise",
+      "action": "fix",
+      "set": {
+        "options": [
+          "vent froid et sec venu du nord",
+          "vent chaud et humide qui souffle du sud",
+          "brise légère qui monte de la mer le soir",
+          "pluie fine et glacée poussée par le vent"
+        ],
+        "translation": "vento frio do norte",
+        "answers": [
+          "vent froid et sec venu du nord"
+        ]
+      },
+      "why": "la bonne réponse était la seule à décrire un vent froid, et la plus longue ; distracteurs rapprochés (autres vents)"
+    },
+    {
+      "id": "v-attabler",
+      "action": "fix",
+      "set": {
+        "options": [
+          "s'accouder en attendant d'être servi",
+          "s'étendre après un repas copieux",
+          "prendre place pour manger ou boire",
+          "se réunir à la veillée autour du feu"
+        ],
+        "answers": [
+          "prendre place pour manger ou boire"
+        ]
+      },
+      "why": "« longuement » était faux (s'attabler n'implique pas la durée)"
+    },
+    {
+      "id": "v-eloignement",
+      "action": "fix",
+      "set": {
+        "translation": "aversão, distanciamento",
+        "options": [
+          "antipathie qui pousse à éviter quelqu'un",
+          "respect mêlé de crainte",
+          "jalousie envers un rival plus doué",
+          "pitié dédaigneuse pour les faibles"
+        ],
+        "answers": [
+          "antipathie qui pousse à éviter quelqu'un"
+        ]
+      },
+      "why": "nuance de distance morale"
+    },
+    {
+      "id": "v-perche",
+      "action": "fix",
+      "set": {
+        "options": [
+          "corde tendue entre deux poteaux du grenier",
+          "fil de fer tendu sous la charpente du toit",
+          "longue pièce de bois mince et droite",
+          "planche étroite fixée au mur en saillie"
+        ],
+        "answers": [
+          "longue pièce de bois mince et droite"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-liberal",
+      "action": "fix",
+      "set": {
+        "level": "C1"
+      },
+      "why": "C2 trop haut pour ce sens classique"
+    },
+    {
+      "id": "v-hospice",
+      "action": "fix",
+      "set": {
+        "translation": "asilo (de pobres)"
+      },
+      "why": "préciser : pas asilo de loucos"
+    },
+    {
+      "id": "v-parterre",
+      "action": "fix",
+      "set": {
+        "options": [
+          "galerie haute sous les combles où s'entassent les pauvres",
+          "loge privée et grillagée des spectateurs riches",
+          "places du bas de la salle, au rez-de-chaussée",
+          "coulisses où se tiennent les acteurs avant d'entrer"
+        ],
+        "answers": [
+          "places du bas de la salle, au rez-de-chaussée"
+        ]
+      },
+      "why": "« derrière l'orchestre » inexact pour le parterre ancien ; la bonne réponse était la plus longue de loin"
+    },
+    {
+      "id": "v-sourdement",
+      "action": "fix",
+      "set": {
+        "translation": "surdamente, às ocultas"
+      },
+      "why": "« surdamente » est l'équivalent exact"
+    },
+    {
+      "id": "v-haineux",
+      "action": "fix",
+      "set": {
+        "translation": "odiento, rancoroso"
+      },
+      "why": "« rancoroso » seul est plus faible que haineux"
+    },
+    {
+      "id": "v-demeler",
+      "action": "fix",
+      "set": {
+        "options": [
+          "expliquer à voix haute aux autres assistants",
+          "parvenir à distinguer clairement",
+          "deviner par intuition",
+          "se rappeler avec précision"
+        ],
+        "translation": "deslindar, discernir",
+        "answers": [
+          "parvenir à distinguer clairement"
+        ]
+      },
+      "why": "« oublier tout à fait » ne tenait pas dans la phrase (« difficile de démêler ») ; traduction : deslindar est l'équivalent exact"
+    },
+    {
+      "id": "v-noueux",
+      "action": "fix",
+      "set": {
+        "options": [
+          "maigre et couvert de rides",
+          "gonflé et rouge de fatigue",
+          "long et souple comme une liane",
+          "aux jointures saillantes et dures"
+        ],
+        "answers": [
+          "aux jointures saillantes et dures"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-culbuter",
+      "action": "fix",
+      "set": {
+        "options": [
+          "frôler de près en passant au grand galop",
+          "écarter d'un revers de la main",
+          "soulever et porter à bout de bras",
+          "renverser brusquement, faire tomber"
+        ],
+        "answers": [
+          "renverser brusquement, faire tomber"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-bourrade",
+      "action": "fix",
+      "set": {
+        "options": [
+          "gifle sonore appliquée du revers de la main",
+          "poussée brusque du poing ou du coude",
+          "réprimande criée à tue-tête devant tous",
+          "coup de pied au derrière, donné par jeu"
+        ],
+        "synonym": "coup de coude",
+        "answers": [
+          "poussée brusque du poing ou du coude"
+        ]
+      },
+      "why": "rééquilibrage des longueurs ; synonyme changé car « poussée » entre dans la réponse"
+    },
+    {
+      "id": "v-magot",
+      "action": "fix",
+      "set": {
+        "options": [
+          "petite rente touchée chaque année",
+          "prêt obtenu pour s'établir",
+          "somme d'argent amassée et mise de côté",
+          "gain inespéré fait d'un coup au jeu"
+        ],
+        "answers": [
+          "somme d'argent amassée et mise de côté"
+        ]
+      },
+      "why": "contexte unique (vingt sous accumulés en quatre ou cinq ans) : dette, salaire d'une semaine, héritage s'éliminaient seuls ; distracteurs rapprochés"
+    },
+    {
+      "id": "v-alouette",
+      "action": "fix",
+      "set": {
+        "options": [
+          "petit oiseau brun des champs, qui monte à pic",
+          "oiseau migrateur qui niche sous les toits",
+          "oiseau nocturne des bois au cri plaintif",
+          "petit oiseau gris des haies, très farouche"
+        ],
+        "answers": [
+          "petit oiseau brun des champs, qui monte à pic"
+        ]
+      },
+      "why": "« en trillant » doublonnait « chantaient » de la phrase ; longueurs rééquilibrées"
+    },
+    {
+      "id": "v-depens",
+      "action": "fix",
+      "set": {
+        "options": [
+          "à la place de, au nom de",
+          "à l'imitation de",
+          "aux frais ou au détriment de",
+          "en l'honneur de, au profit de"
+        ],
+        "synonym": "aux crochets de",
+        "answers": [
+          "aux frais ou au détriment de"
+        ]
+      },
+      "why": "le synonyme répétait la bonne réponse ; longueurs rééquilibrées"
+    },
+    {
+      "id": "v-treteau",
+      "action": "fix",
+      "set": {
+        "level": "C1"
+      },
+      "why": "mot courant des classiques, C2 trop haut"
+    },
+    {
+      "id": "v-bagne",
+      "action": "fix",
+      "set": {
+        "translation": "galés, trabalhos forçados"
+      },
+      "why": "« presídio » est trop général"
+    },
+    {
+      "id": "v-commere",
+      "action": "fix",
+      "set": {
+        "options": [
+          "marchande ambulante qui crie ses légumes aux halles",
+          "femme bavarde qui colporte les nouvelles",
+          "vieille femme pieuse et dévote, toujours à l'église",
+          "jeune femme coquette et frivole"
+        ],
+        "answers": [
+          "femme bavarde qui colporte les nouvelles"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-sucrerie",
+      "action": "fix",
+      "set": {
+        "options": [
+          "distillerie où l'on fait l'eau-de-vie de grain",
+          "usine qui extrait le jus de betterave et le cristallise",
+          "minoterie où l'on moud le grain en farine",
+          "brasserie où l'on brasse le malt et le houblon"
+        ],
+        "answers": [
+          "usine qui extrait le jus de betterave et le cristallise"
+        ]
+      },
+      "why": "sens choisi correct (usine, pas friandise : « réduit le nombre de leurs ouvriers ») ; « saccharose » remplacé par une formule naturelle"
+    },
+    {
+      "id": "v-petrin",
+      "action": "fix",
+      "set": {
+        "options": [
+          "querelle bruyante entre voisins du même coron",
+          "dette impayée chez le boutiquier",
+          "fatigue extrême qui abat le corps",
+          "situation difficile dont on se tire mal"
+        ],
+        "synonym": "mauvais pas",
+        "answers": [
+          "situation difficile dont on se tire mal"
+        ]
+      },
+      "why": "« sans issue » exagérait (on « sort du pétrin ») ; « impasse » n'est pas un synonyme de registre ; distracteurs trop courts"
+    },
+    {
+      "id": "v-renfoncement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "saillie de pierre qui avance au-dessus du vide",
+          "partie en retrait creusée dans un mur",
+          "lucarne étroite percée dans l'épaisseur du mur",
+          "tournant étroit d'un escalier"
+        ],
+        "level": "C1",
+        "answers": [
+          "partie en retrait creusée dans un mur"
+        ]
+      },
+      "why": "« large marche » ne tenait pas (palier dans une marche) ; C2 trop haut"
+    },
+    {
+      "id": "v-cossu",
+      "action": "fix",
+      "set": {
+        "options": [
+          "fier, hautain et méprisant",
+          "gros, gras et bien nourri",
+          "qui vit dans une aisance solide",
+          "rude et mal dégrossi"
+        ],
+        "answers": [
+          "qui vit dans une aisance solide"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-agreer",
+      "action": "fix",
+      "set": {
+        "level": "C1"
+      },
+      "why": "C2 trop haut"
+    },
+    {
+      "id": "v-trapu",
+      "action": "fix",
+      "set": {
+        "options": [
+          "court et large, d'aspect très robuste",
+          "grand et maigre, aux longs membres",
+          "gras et mou, sans vigueur",
+          "petit et fluet, d'aspect fragile"
+        ],
+        "answers": [
+          "court et large, d'aspect très robuste"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-paillasse",
+      "action": "fix",
+      "set": {
+        "options": [
+          "couverture de laine épaisse et rêche",
+          "sac rembourré d'herbes sèches servant de matelas",
+          "lit de camp pliant monté sur des sangles",
+          "gros coussin garni de plumes d'oie"
+        ],
+        "answers": [
+          "sac rembourré d'herbes sèches servant de matelas"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-rebrousser",
+      "action": "fix",
+      "set": {
+        "options": [
+          "faire un détour",
+          "revenir sur ses pas",
+          "s'arrêter net",
+          "presser le pas"
+        ],
+        "answers": [
+          "revenir sur ses pas"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-engourdissement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "état de torpeur où les sens et l'esprit sont ralentis",
+          "vive agitation de l'esprit qui empêche de dormir",
+          "accès de fièvre accompagné de frissons violents",
+          "profond accablement causé par un grand chagrin"
+        ],
+        "answers": [
+          "état de torpeur où les sens et l'esprit sont ralentis"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-suffisance",
+      "action": "fix",
+      "set": {
+        "options": [
+          "quantité qui suffit aux besoins",
+          "modestie un peu affectée",
+          "bienveillance un peu paternelle",
+          "vanité de qui se croit supérieur"
+        ],
+        "answers": [
+          "vanité de qui se croit supérieur"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-navre",
+      "action": "fix",
+      "set": {
+        "options": [
+          "plein de rancune",
+          "inquiet et plein de crainte",
+          "profondément affligé, désolé",
+          "indifférent, sans émotion"
+        ],
+        "answers": [
+          "profondément affligé, désolé"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-foudroyer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "condamner aux flammes de l'enfer",
+          "frapper d'une paralysie soudaine",
+          "tuer net, comme frappé par le feu du ciel",
+          "chasser hors de l'Église"
+        ],
+        "answers": [
+          "tuer net, comme frappé par le feu du ciel"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-chaire",
+      "action": "fix",
+      "set": {
+        "options": [
+          "siège à haut dossier réservé au maître d'école",
+          "pupitre incliné où l'on pose les livres de chant",
+          "banc de punition",
+          "estrade surélevée d'où parle un prêtre ou un maître"
+        ],
+        "answers": [
+          "estrade surélevée d'où parle un prêtre ou un maître"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-voltiger",
+      "action": "fix",
+      "set": {
+        "options": [
+          "planer sans battre des ailes",
+          "tourner en rond à grande vitesse",
+          "se poser sans bruit",
+          "voler çà et là par petits mouvements"
+        ],
+        "answers": [
+          "voler çà et là par petits mouvements"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-fantasque",
+      "action": "fix",
+      "set": {
+        "options": [
+          "plein d'une imagination féconde",
+          "d'une timidité maladive",
+          "très avare",
+          "sujet à des humeurs bizarres et changeantes"
+        ],
+        "answers": [
+          "sujet à des humeurs bizarres et changeantes"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-demonter",
+      "action": "fix",
+      "set": {
+        "options": [
+          "couvrir de bleus à force de coups",
+          "faire sortir un os de son articulation",
+          "briser net en plusieurs morceaux",
+          "engourdir par la tension"
+        ],
+        "answers": [
+          "faire sortir un os de son articulation"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-plaintif",
+      "action": "fix",
+      "set": {
+        "options": [
+          "rude et menaçant, plein de colère",
+          "joyeux et chantant comme un refrain",
+          "qui sonne comme un gémissement",
+          "sourd et monotone, sans relief"
+        ],
+        "answers": [
+          "qui sonne comme un gémissement"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    },
+    {
+      "id": "v-delabre",
+      "action": "fix",
+      "set": {
+        "options": [
+          "qui tombe en ruine, très abîmé",
+          "sale et couvert de boue",
+          "trop étroit et inconfortable",
+          "peint de couleurs criardes"
+        ],
+        "answers": [
+          "qui tombe en ruine, très abîmé"
+        ]
+      },
+      "why": "rééquilibrage des longueurs sur l'ensemble du lot (la bonne réponse ne doit pas se reconnaître à sa taille)"
+    }
+  ]
+}

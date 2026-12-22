@@ -1,0 +1,216 @@
+{"changes": [
+  {"id": "v-arrabbiarsi", "action": "fix", "set": {
+    "options": ["andare in collera", "spaventarsi", "sentirsi in colpa", "preoccuparsi"], "answers": ["andare in collera"],
+    "explanation": "Arrabbiarsi = perdere la pazienza, diventare furioso. Viene da «rabbia», parente del portoghese «raiva»: «Non arrabbiarti» = «Não fique bravo»."}},
+  {"id": "v-tramite", "action": "fix", "set": {
+    "options": ["al posto di", "per mezzo di", "insieme a", "senza"], "answers": ["per mezzo di"],
+    "explanation": "Tramite = per mezzo di, attraverso qualcuno o qualcosa: «tramite un amico», «tramite un sito». Non pensare al portoghese «trâmite» (la pratica burocratica): in italiano è quasi sempre una preposizione."}},
+  {"id": "v-ebbene", "action": "fix", "set": {
+    "options": ["per fortuna", "di nuovo", "allora", "purtroppo"], "answers": ["allora"], "pos": "cong."}},
+  {"id": "v-argento", "action": "fix", "set": {
+    "topic": "natura",
+    "options": ["medaglia del primo posto", "medaglia del secondo posto", "medaglia del terzo posto", "premio in denaro"], "answers": ["medaglia del secondo posto"],
+    "explanation": "Argento = il metallo prezioso bianco, «prata»; nello sport è la medaglia del secondo posto. L'oro è il primo, il bronzo il terzo.",
+    "translation": "prata; medalha de prata"}},
+  {"id": "v-geloso", "action": "fix", "set": {
+    "options": ["che teme i rivali", "che ha molto zelo", "che è molto timido", "che è molto severo"], "answers": ["che teme i rivali"],
+    "explanation": "Geloso = che soffre di gelosia, che ha paura di perdere la persona amata: «ciumento». Non è «zeloso» (in italiano «zelante») e non c'entra col «gelo»."}},
+  {"id": "v-colloquio", "action": "fix", "set": {
+    "options": ["incontro per essere assunti", "primo giorno in ufficio", "corso di formazione", "turno straordinario"], "answers": ["incontro per essere assunti"],
+    "explanation": "Colloquio = incontro formale per parlare con qualcuno; «colloquio di lavoro» = entrevista de emprego. Il portoghese «colóquio» fa pensare a un convegno, ma in italiano è quasi sempre l'incontro a due.",
+    "translation": "entrevista (de emprego); conversa formal"}},
+  {"id": "v-cognome", "action": "fix", "set": {
+    "explanation": "Cognome = il nome di famiglia: «sobrenome». Attenzione: «soprannome» in italiano è l'apelido, e il «cognome» portoghese (epiteto) qui non c'entra."}},
+  {"id": "v-zuppa", "action": "drop", "why": "transparente (sopa): «zuppa di verdure» se entende sem italiano"},
+  {"id": "v-panino", "action": "drop", "why": "transparente: «panino col prosciutto» = pão com presunto, palavra conhecida no Brasil"},
+  {"id": "v-cartello", "action": "fix", "set": {
+    "options": ["pannello con un avviso", "biglietto d'ingresso", "cancello del parco", "muro di cinta"], "answers": ["pannello con un avviso"],
+    "explanation": "Cartello = pannello con una scritta o un avviso: «placa», «cartaz». Esiste anche il «cartello» di imprese o di narcotrafficanti (cartel), ma per strada è quasi sempre il cartello con l'avviso."}},
+  {"id": "v-riprendere", "action": "fix", "set": {
+    "options": ["ricominciare", "interrompere", "spostare", "chiudere"], "answers": ["ricominciare"],
+    "explanation": "Riprendere = ricominciare dopo una pausa; anche prendere di nuovo, o filmare («riprendere una scena»). Non è «repreender»: quello in italiano è «rimproverare»."}},
+  {"id": "v-dopotutto", "action": "fix", "set": {
+    "options": ["per fortuna", "in fin dei conti", "forse", "purtroppo"], "answers": ["in fin dei conti"]}},
+  {"id": "v-arrestare", "action": "drop", "why": "transparente na frase (polícia + assalto; inglês «arrested»)"},
+  {"id": "v-augurare", "action": "fix", "set": {
+    "options": ["desiderare", "promettere", "regalare", "pagare"], "answers": ["desiderare"],
+    "explanation": "Augurare = desiderare una cosa buona per qualcuno: «Ti auguro buon viaggio» = «Desejo boa viagem». Il portoghese «augurar» esiste ma è raro. Per compleanni e feste si dice «Tanti auguri!»."}},
+  {"id": "v-gabbia", "action": "fix", "set": {
+    "explanation": "Gabbia = struttura di sbarre per tenere animali, soprattutto uccelli: «gaiola». Anche in senso figurato: «sentirsi in gabbia»."}},
+  {"id": "v-appunto", "action": "fix", "set": {
+    "options": ["esatto", "non ricordo", "per niente", "scusa"], "answers": ["esatto"]}},
+  {"id": "v-gioiello", "action": "fix", "set": {
+    "options": ["vecchia fotografia", "lettera d'amore", "ornamento prezioso", "diario segreto"], "answers": ["ornamento prezioso"],
+    "explanation": "Gioiello = oggetto prezioso da indossare, come anello, collana o orecchini: «joia». Il negozio è la «gioielleria»."}},
+  {"id": "v-fiato", "action": "fix", "set": {
+    "options": ["voce", "passo", "battito", "respiro"], "answers": ["respiro"],
+    "explanation": "Fiato = il respiro, l'aria che entra ed esce dai polmoni: «fôlego». «Avere il fiato corto» = ficar ofegante; «senza fiato» = sem fôlego, anche per la sorpresa."}},
+  {"id": "v-sabbia", "action": "fix", "set": {
+    "options": ["granelli fini e chiari", "sassi levigati", "erba del prato", "scogli bassi"], "answers": ["granelli fini e chiari"]}},
+  {"id": "v-volentieri", "action": "fix", "set": {
+    "options": ["subito", "più tardi", "con piacere", "un po'"], "answers": ["con piacere"]}},
+  {"id": "v-pasto", "action": "fix", "set": {
+    "options": ["pranzo o cena", "prato per animali", "riposino pomeridiano", "giro in centro"], "answers": ["pranzo o cena"],
+    "explanation": "Pasto = ognuna delle volte in cui si mangia (colazione, pranzo, cena): «refeição». Falso amico: il pasto per gli animali in italiano è «pascolo»."}},
+  {"id": "v-nozze", "action": "fix", "set": {
+    "options": ["festa di matrimonio", "festa di compleanno", "festa di laurea", "festa di battesimo"], "answers": ["festa di matrimonio"],
+    "explanation": "Nozze = il matrimonio, la cerimonia e la festa; si usa sempre al plurale. «Viaggio di nozze» = lua de mel."}},
+  {"id": "v-picchiare", "action": "fix", "set": {
+    "options": ["derubare", "colpire", "insultare", "inseguire"], "answers": ["colpire"]}},
+  {"id": "v-aula", "action": "drop", "why": "transparente na frase: «estão em aula» já dá o sentido ao brasileiro"},
+  {"id": "v-burro", "action": "fix", "set": {
+    "options": ["asino", "miele", "ricotta", "grasso del latte"], "answers": ["grasso del latte"],
+    "explanation": "Burro = manteiga, il grasso del latte. Falso amico: l'animale che in portoghese è «burro» in italiano è «asino»."}},
+  {"id": "v-addirittura", "action": "fix", "set": {
+    "options": ["soltanto", "di nuovo", "perfino", "circa"], "answers": ["perfino"],
+    "explanation": "Addirittura = perfino; sottolinea che una cosa è sorprendente o esagerata: «Ha speso addirittura mille euro» = «Chegou a gastar mil euros». Da solo, «Addirittura!» = «Nossa, tudo isso?»."}},
+  {"id": "v-sinistro", "action": "fix", "set": {
+    "options": ["dal lato del cuore", "dal lato opposto al cuore", "in salita", "in discesa"], "answers": ["dal lato del cuore"],
+    "explanation": "Sinistro/sinistra = esquerdo, esquerda: «a sinistra» = à esquerda; il contrario è «destra». Come in portoghese, «sinistro» vuol dire anche minaccioso, e «un sinistro» è un incidente per l'assicurazione."}},
+  {"id": "v-sposo", "action": "drop", "why": "transparente (esposo): «lo sposo aspetta la sposa» se entende sem italiano"},
+  {"id": "v-pesca", "action": "fix", "set": {
+    "options": ["frutto dalla buccia vellutata", "frutto dalla buccia liscia", "frutto dalla buccia rugosa", "frutto dalla buccia spinosa"], "answers": ["frutto dalla buccia vellutata"],
+    "explanation": "Pesca = il frutto, «pêssego» (plurale «pesche»). Attenzione: «la pesca» è anche l'attività di pescare, come in portoghese; decide il contesto.",
+    "translation": "pêssego; pesca"}},
+  {"id": "v-minacciare", "action": "fix", "set": {
+    "options": ["intimidire", "pregare", "confidare", "spiegare"], "answers": ["intimidire"]}},
+  {"id": "v-tassa", "action": "drop", "why": "transparente na frase (taxa de dez euros)"},
+  {"id": "v-branco", "action": "fix", "set": {
+    "options": ["gruppo di animali", "coppia di animali", "animale isolato", "animale bianco"], "answers": ["gruppo di animali"],
+    "explanation": "Branco = gruppo di animali (lupi, cani, pecore): «bando», «matilha». Falso amico: il colore che in portoghese è «branco» in italiano è «bianco»."}},
+  {"id": "v-disagio", "action": "fix", "set": {
+    "options": ["imbarazzo", "noia", "paura", "allegria"], "answers": ["imbarazzo"],
+    "explanation": "Disagio = sensazione di fastidio o imbarazzo. «Sentirsi a disagio» = não se sentir à vontade; il contrario è «a proprio agio». Non c'entra col «deságio» della finanza."}},
+  {"id": "v-spostare", "action": "fix", "set": {
+    "options": ["cambiare di posto", "portare a lavare", "chiudere a chiave", "mettere in moto"], "answers": ["cambiare di posto"],
+    "explanation": "Spostare = mettere in un altro posto: «Sposta la macchina» = «Tire o carro daí». Si spostano anche gli appuntamenti (= rimandarli); «spostarsi» = muoversi."}},
+  {"id": "v-fatica", "action": "fix", "set": {
+    "options": ["trovare difficile", "avere paura di", "smettere di", "dimenticare di"], "answers": ["trovare difficile"],
+    "explanation": "Fatica = sforzo, stanchezza (il portoghese «fadiga»). «Fare fatica a» + verbo = avere difficoltà: «Faccio fatica a respirare» = «Tenho dificuldade para respirar»."}},
+  {"id": "v-cancellare", "action": "drop", "why": "transparente na frase: «cancelei por engano todas as fotos» o brasileiro entende"},
+  {"id": "v-scimmia", "action": "fix", "set": {
+    "options": ["felino selvatico", "primate agile", "pappagallo colorato", "orso bruno"], "answers": ["primate agile"],
+    "explanation": "Scimmia = macaco. Viene dal latino «simia», come il portoghese «símio», ma nella lingua di tutti i giorni il brasiliano dice «macaco»."}},
+  {"id": "v-topo", "action": "fix", "set": {
+    "options": ["uccellino", "scarafaggio", "lucertola", "roditore"], "answers": ["roditore"],
+    "explanation": "Topo = rato. Falso amico: il «topo» portoghese (la parte più alta) in italiano è «cima»."}},
+  {"id": "v-sete", "action": "fix", "set": {
+    "explanation": "Sete = bisogno di bere: «sede». Attenzione: in portoghese «sete» è il numero 7, che in italiano è «sette»."}},
+  {"id": "v-ruota", "action": "drop", "why": "transparente (roda)"},
+  {"id": "v-allenamento", "action": "fix", "set": {
+    "topic": "corpo",
+    "options": ["preparazione sportiva", "partita ufficiale", "gara di corsa", "lezione di danza"], "answers": ["preparazione sportiva"],
+    "explanation": "Allenamento = l'esercizio che si fa per prepararsi a uno sport: «treino». Chi lo guida è l'«allenatore»."}},
+  {"id": "v-sodo", "action": "fix", "set": {
+    "pos": "avv.",
+    "options": ["di malavoglia", "con calma", "di nascosto", "con impegno"], "answers": ["con impegno"],
+    "translation": "duro (trabalhar duro); firme; (ovo) cozido"}},
+  {"id": "v-buca", "action": "fix", "set": {
+    "options": ["buco nell'asfalto", "macchia d'olio", "dosso artificiale", "tombino aperto"], "answers": ["buco nell'asfalto"]}},
+  {"id": "v-riportare", "action": "fix", "set": {
+    "options": ["portare indietro", "fare una copia", "spedire per posta", "buttare via"], "answers": ["portare indietro"],
+    "explanation": "Riportare = portare di nuovo indietro, restituire. Nei giornali vuol dire anche «riferire» («Il giornale riporta che…»), come il portoghese «reportar»."}},
+  {"id": "v-spezzare", "action": "fix", "set": {
+    "options": ["scaldare", "bagnare", "rompere", "imburrare"], "answers": ["rompere"]}},
+  {"id": "v-lunedi", "action": "fix", "set": {
+    "options": ["giorno dopo la domenica", "giorno prima della domenica", "giorno dopo il martedì", "giorno dopo il venerdì"], "answers": ["giorno dopo la domenica"],
+    "explanation": "Lunedì = segunda-feira, il primo giorno della settimana (viene da «luna»). «Il lunedì», con l'articolo, vuol dire tutti i lunedì."}},
+  {"id": "v-cacciare", "action": "fix", "set": {
+    "options": ["mandare via", "chiamare", "fotografare", "salutare"], "answers": ["mandare via"]}},
+  {"id": "v-gomma", "action": "fix", "set": {
+    "options": ["motore", "freno", "pneumatico", "serbatoio"], "answers": ["pneumatico"],
+    "translation": "pneu; borracha; chiclete"}},
+  {"id": "v-reato", "action": "fix", "set": {
+    "options": ["violazione della legge", "processo in tribunale", "condanna del giudice", "multa da pagare"], "answers": ["violazione della legge"],
+    "explanation": "Reato = crimine, azione punita dalla legge. Non è il «réu» portoghese: la persona accusata in italiano è l'«imputato»."}},
+  {"id": "v-investire", "action": "fix", "set": {
+    "options": ["travolgere", "soccorrere", "sorpassare", "seguire"], "answers": ["travolgere"]}},
+  {"id": "v-patente", "action": "fix", "set": {
+    "options": ["assicurazione dell'auto", "documento d'identità", "documento per guidare", "prenotazione scritta"], "answers": ["documento per guidare"],
+    "explanation": "Patente = la carteira de motorista. Falso amico: non è la «patente» militare né il brevetto di un'invenzione (in italiano «grado» e «brevetto»)."}},
+  {"id": "v-anniversario", "action": "drop", "why": "transparente na frase: «nosso aniversário» + jantar à luz de velas já é o sentido em português"},
+  {"id": "v-nuotare", "action": "drop", "why": "transparente (nadar) com «il mare è calmo»; a explicação ainda dizia que não tem parente"},
+  {"id": "v-schermo", "action": "fix", "set": {
+    "options": ["parte che mostra le immagini", "parte che scatta le foto", "custodia che lo protegge", "tasto che lo accende"], "answers": ["parte che mostra le immagini"]}},
+  {"id": "v-sostegno", "action": "fix", "set": {
+    "options": ["appoggio", "pazienza", "regalo", "ospitalità"], "answers": ["appoggio"],
+    "explanation": "Sostegno = appoggio, aiuto morale o concreto: «apoio». Il portoghese «sustento» fa pensare ai soldi per vivere; in italiano è soprattutto l'appoggio.",
+    "translation": "apoio; suporte"}},
+  {"id": "v-tacere", "action": "fix", "set": {
+    "options": ["restare in silenzio", "alzarsi in piedi", "applaudire", "mettersi a gridare"], "answers": ["restare in silenzio"]}},
+  {"id": "v-cappotto", "action": "fix", "set": {
+    "options": ["soprabito lungo", "cappello di lana", "maglione spesso", "paio di stivali"], "answers": ["soprabito lungo"],
+    "explanation": "Cappotto = soprabito lungo e pesante per l'inverno: «sobretudo», «casaco». Non è la capota dell'auto, che in italiano è «capote» o «cappotta»."}},
+  {"id": "v-evviva", "action": "drop", "why": "transparente (viva!) com «abbiamo vinto»"},
+  {"id": "v-cassaforte", "action": "drop", "why": "transparente (caixa-forte)"},
+  {"id": "v-targa", "action": "fix", "set": {
+    "options": ["piastra con il numero", "marca e modello", "colore della carrozzeria", "nome del proprietario"], "answers": ["piastra con il numero"],
+    "explanation": "Targa = la piastra con numeri e lettere dell'auto: «placa». È anche la placca sul muro o un premio («Targa d'oro»)."}},
+  {"id": "v-lana", "action": "drop", "why": "transparente (lã) em «sciarpa di pura lana»"},
+  {"id": "v-atteggiamento", "action": "fix", "set": {
+    "options": ["modo di comportarsi", "modo di vestirsi", "accento regionale", "senso dell'umorismo"], "answers": ["modo di comportarsi"]}},
+  {"id": "v-eccome", "action": "fix", "set": {
+    "pos": "avv.",
+    "options": ["moltissimo", "per niente", "non lo so", "così così"], "answers": ["moltissimo"]}},
+  {"id": "v-stipendio", "action": "fix", "set": {
+    "options": ["paga mensile", "bolletta della luce", "rata del mutuo", "rimborso delle tasse"], "answers": ["paga mensile"]}},
+  {"id": "v-spegnere", "action": "fix", "set": {
+    "options": ["far smettere di funzionare", "far cominciare a funzionare", "rendere più debole", "rendere più forte"], "answers": ["far smettere di funzionare"]}},
+  {"id": "v-sbirro", "action": "fix", "set": {
+    "options": ["poliziotto", "ladro", "vicino di casa", "testimone"], "answers": ["poliziotto"],
+    "translation": "tira; polícia (gíria)"}},
+  {"id": "v-botte", "action": "drop", "why": "frase pouco natural («finire alle botte»; o idiomático é «finire a botte»); e o lema seria «botta» — «la botte» (barril) é outra palavra"},
+  {"id": "v-suono", "action": "drop", "why": "transparente (som) em «Hai sentito quel suono?»"},
+  {"id": "v-pregare", "action": "fix", "set": {
+    "options": ["supplicare", "ordinare", "consigliare", "avvertire"], "answers": ["supplicare"],
+    "explanation": "Pregare = chiedere con insistenza («Ti prego» = «Por favor, te peço») e anche rezar. Falso amico: non è il portoghese «pregar», che in italiano è «predicare». «Prego» è anche «de nada»."}},
+  {"id": "v-coniglio", "action": "drop", "why": "transparente na frase (mágico tirando do chapéu = coelho)"},
+  {"id": "v-movente", "action": "fix", "set": {
+    "options": ["motivo del delitto", "arma del delitto", "autore del delitto", "luogo del delitto"], "answers": ["motivo del delitto"],
+    "explanation": "Movente = il motivo che spinge a commettere un crimine (o «móvel do crime»). Si usa nelle indagini e nei gialli."}},
+  {"id": "v-spendere", "action": "fix", "set": {
+    "options": ["usare denaro", "risparmiare", "guadagnare", "prestare"], "answers": ["usare denaro"],
+    "explanation": "Spendere = usare soldi per comprare o pagare: «gastar». Il contrario è «risparmiare»."}},
+  {"id": "v-unghia", "action": "fix", "set": {
+    "options": ["parte dura del dito", "ciocca di capelli", "osso del polso", "dente davanti"], "answers": ["parte dura del dito"]}},
+  {"id": "v-cantina", "action": "fix", "set": {
+    "options": ["locale sotterraneo", "stanza degli ospiti", "terrazza sul tetto", "stanza con la tv"], "answers": ["locale sotterraneo"],
+    "explanation": "Cantina = locale sotto la casa dove si tengono il vino e le cose vecchie: «adega», «porão». Non è la cantina brasiliana della scuola, che in italiano è la «mensa»."}},
+  {"id": "v-fallimento", "action": "fix", "set": {
+    "options": ["chiusura per debiti", "vendita a un concorrente", "morte del fondatore", "trasferimento all'estero"], "answers": ["chiusura per debiti"],
+    "explanation": "Fallimento = la falência di un'azienda che non paga più i debiti; in senso figurato, un fiasco. Non è il «falecimento» (la morte)."}},
+  {"id": "v-curare", "action": "drop", "why": "transparente na frase: «curou a ferida» já dá o sentido"},
+  {"id": "v-mollare", "action": "fix", "set": {
+    "options": ["arrendersi", "accelerare", "voltarsi", "rallentare"], "answers": ["arrendersi"],
+    "translation": "desistir; largar; soltar"}},
+  {"id": "v-altrove", "action": "fix", "set": {
+    "options": ["in un altro posto", "più tardi", "qui accanto", "all'aperto"], "answers": ["in un altro posto"],
+    "explanation": "Altrove = in un altro luogo, da un'altra parte: «em outro lugar»."}},
+  {"id": "v-assomigliare", "action": "drop", "why": "transparente (assemelhar-se) em «assomiglia molto a suo nonno»"},
+  {"id": "v-cauzione", "action": "fix", "set": {
+    "options": ["somma in garanzia", "multa definitiva", "risarcimento alla vittima", "spese del processo"], "answers": ["somma in garanzia"]}},
+  {"id": "v-ostaggio", "action": "fix", "set": {
+    "options": ["persona sequestrata", "complice dei banditi", "poliziotto in borghese", "testimone oculare"], "answers": ["persona sequestrata"]}},
+  {"id": "v-asta", "action": "fix", "set": {
+    "options": ["gara di offerte", "galleria d'arte", "fiera internazionale", "trattativa privata"], "answers": ["gara di offerte"]}},
+  {"id": "v-cortile", "action": "fix", "set": {
+    "options": ["piano più alto", "spazio scoperto interno", "terrazza sul tetto", "garage sotterraneo"], "answers": ["spazio scoperto interno"]}},
+  {"id": "v-mestiere", "action": "fix", "set": {
+    "options": ["lavoro", "passatempo", "sogno", "talento"], "answers": ["lavoro"],
+    "explanation": "Mestiere = il lavoro che uno fa, soprattutto un lavoro pratico imparato con l'esperienza: «ofício», «profissão»."}},
+  {"id": "v-sebbene", "action": "fix", "set": {
+    "options": ["anche se", "purché", "prima che", "affinché"], "answers": ["anche se"]}},
+  {"id": "v-rintracciare", "action": "fix", "set": {
+    "options": ["localizzare", "sequestrare", "distruggere", "riparare"], "answers": ["localizzare"]}},
+  {"id": "v-stivale", "action": "fix", "set": {
+    "explanation": "Stivale = scarpa alta che copre la caviglia o la gamba: «bota». Per la sua forma, l'Italia è chiamata «lo Stivale»."}},
+  {"id": "v-grilletto", "action": "fix", "set": {
+    "options": ["leva per sparare", "sicura dell'arma", "caricatore dell'arma", "calcio dell'arma"], "answers": ["leva per sparare"]}},
+  {"id": "v-giallo", "action": "fix", "set": {
+    "options": ["romanzo poliziesco", "romanzo d'amore", "romanzo storico", "guida turistica"], "answers": ["romanzo poliziesco"],
+    "translation": "romance policial; amarelo"}},
+  {"id": "v-invitare", "action": "drop", "why": "transparente (convidar; inglês «invite») em «Ti invito a cena»"},
+  {"id": "v-cotto", "action": "fix", "set": {
+    "options": ["cucinata abbastanza", "ancora cruda", "troppo salata", "già fredda"], "answers": ["cucinata abbastanza"],
+    "translation": "cozido; no ponto; (gíria) apaixonado"}}
+]}

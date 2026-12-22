@@ -1,0 +1,382 @@
+{
+  "changes": [
+    {
+      "id": "v-fermoir",
+      "action": "fix",
+      "set": {
+        "options": [
+          "Coin de métal qui protège les angles",
+          "Poignée servant à transporter une malle",
+          "Plaque de cuivre gravée au nom du propriétaire",
+          "Attache métallique qui tient une boîte close"
+        ],
+        "answers": [
+          "Attache métallique qui tient une boîte close"
+        ]
+      },
+      "why": "a resposta trazia «fermée», eco direto de fermoir"
+    },
+    {
+      "id": "v-gargote",
+      "action": "fix",
+      "set": {
+        "translation": "espelunca, pé-sujo"
+      },
+      "why": "«tasca» é português europeu; no Brasil o natural é espelunca/pé-sujo"
+    },
+    {
+      "id": "v-potiche",
+      "action": "drop",
+      "why": "«potiche» é palavra corrente no Brasil (potiche de porcelana); transparente"
+    },
+    {
+      "id": "v-moire",
+      "action": "fix",
+      "set": {
+        "translation": "reflexo ondeado, furta-cor"
+      },
+      "why": "«chamalote» é o tecido e é obscuro; nas duas frases o sentido é o reflexo. Palavra mantida: sem acento e no plural, «moires» não remete de imediato ao moiré"
+    },
+    {
+      "id": "v-cordeliere",
+      "action": "drop",
+      "why": "cordel/cordão entrega a palavra, e a frase já diz que é a ceinture; a certa é a única opção com cordão"
+    },
+    {
+      "id": "v-frisure",
+      "action": "drop",
+      "why": "transparente (cabelo frisado, friser) e a certa repetia «frisés»"
+    },
+    {
+      "id": "v-hermine",
+      "action": "drop",
+      "why": "hermine/arminho (e ermine, em inglês): um brasileiro culto adivinha"
+    },
+    {
+      "id": "v-archet",
+      "action": "drop",
+      "why": "archet → arco (de violino): transparente, e a palavra é comum"
+    },
+    {
+      "id": "v-pressoir",
+      "action": "drop",
+      "why": "press- → prensa; a certa ainda dizia «presse»"
+    },
+    {
+      "id": "v-primevere",
+      "action": "drop",
+      "why": "primevère → primavera; a certa diz «fleurit au printemps» e a frase fala de abril"
+    },
+    {
+      "id": "v-fluxion",
+      "action": "fix",
+      "set": {
+        "options": [
+          "Congestion inflammatoire d'un organe",
+          "Toux sèche et tenace qui dure des semaines",
+          "Crise d'étouffement d'origine nerveuse",
+          "Douleur aiguë et passagère au côté"
+        ],
+        "answers": [
+          "Congestion inflammatoire d'un organe"
+        ]
+      },
+      "why": "a certa dizia «afflux» (eco de fluxion), e «rhume de cerveau»/«fièvre légère» não cabiam em «fluxion de poitrine» que se teme ou de que se é curado"
+    },
+    {
+      "id": "v-hebetement",
+      "action": "fix",
+      "set": {
+        "translation": "torpor, entorpecimento"
+      },
+      "why": "«abobamento» não é português natural"
+    },
+    {
+      "id": "v-epouvantement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "Moquerie cruelle et pleine de mépris",
+          "Remords lourd qui accable la conscience",
+          "Grande terreur ; apparition qui glace d'effroi",
+          "Silence profond et pesant"
+        ],
+        "answers": [
+          "Grande terreur ; apparition qui glace d'effroi"
+        ]
+      },
+      "why": "a certa continha «épouvante», que denunciava a resposta"
+    },
+    {
+      "id": "v-cautele",
+      "action": "drop",
+      "why": "cautèle → cautela/cauteloso; a certa começa por «Prudence», então o português leva direto à resposta (o «faux ami» da explicação não se sustenta)"
+    },
+    {
+      "id": "v-sommite",
+      "action": "drop",
+      "why": "cognato direto de «sumidade», de uso corrente"
+    },
+    {
+      "id": "v-stalle",
+      "action": "fix",
+      "set": {
+        "options": [
+          "Siège de bois à haut dossier, dans le chœur",
+          "Petite chapelle latérale de l'église",
+          "Tribune en hauteur où se tiennent les chantres",
+          "Loge grillagée d'où l'on suit l'office"
+        ],
+        "answers": [
+          "Siège de bois à haut dossier, dans le chœur"
+        ],
+        "explanation": "Chacun des sièges de bois à haut dossier disposés des deux côtés du chœur d'une église, ordinairement occupés par le clergé et les chantres ; aussi, compartiment d'une écurie réservé à un cheval."
+      },
+      "why": "na 1ª frase quem se senta na stalle são Charles e o pai Rouault (enterro de Emma), então «réservé au clergé» contradiz o livro; «grille» e «pupitre» não cabiam em «assis dans une ...» e entregavam a resposta"
+    },
+    {
+      "id": "v-arriere",
+      "action": "fix",
+      "set": {
+        "options": [
+          "reste d’une somme due, encore à toucher",
+          "intérêt versé d’avance par le notaire",
+          "part d’héritage réservée aux enfants",
+          "acompte payé à la signature d’une vente"
+        ],
+        "answers": [
+          "reste d’une somme due, encore à toucher"
+        ],
+        "translation": "saldo restante, o que falta receber"
+      },
+      "why": "na 2ª frase o arriéré vai ser recebido «dans six mois»: não é «échéance passée», é o saldo restante; «saldo em atraso» também não serve"
+    },
+    {
+      "id": "v-perruquier",
+      "action": "drop",
+      "why": "perruque → peruca (peruqueiro): transparente, e a certa é a única opção sobre cabelo"
+    },
+    {
+      "id": "v-pincettes",
+      "action": "drop",
+      "why": "pincettes → pinça; a certa ainda dizia «pince»"
+    },
+    {
+      "id": "v-patere",
+      "action": "fix",
+      "set": {
+        "translation": "prendedor de cortina, gancho de parede"
+      },
+      "why": "no Brasil «abraçadeira de cortina» costuma ser a faixa de tecido, não a peça fixa na parede"
+    },
+    {
+      "id": "v-charretier",
+      "action": "drop",
+      "why": "charrette → charretier é transparente, e a certa repetia «charrette»"
+    },
+    {
+      "id": "v-chaumiere",
+      "action": "fix",
+      "set": {
+        "translation": "choupana, casa de sapê"
+      },
+      "why": "«casebre» é pejorativo; a chaumière é neutra"
+    },
+    {
+      "id": "v-ciboire",
+      "action": "drop",
+      "why": "cognato «cibório», e a 1ª frase («retira du saint ciboire la blanche hostie») já dá a definição"
+    },
+    {
+      "id": "v-lambris",
+      "action": "drop",
+      "why": "«lambri» é palavra corrente no Brasil"
+    },
+    {
+      "id": "v-epandre",
+      "action": "drop",
+      "why": "é- = es-: épandre → expandir/espalhar; a certa ainda dizia «répandre»"
+    },
+    {
+      "id": "v-evaser",
+      "action": "drop",
+      "why": "«evasê» (saia evasê) é corrente no Brasil; transparente"
+    },
+    {
+      "id": "v-mirer",
+      "action": "drop",
+      "why": "mirar-se (no espelho) e miroir entregam o sentido de refletir"
+    },
+    {
+      "id": "v-laminoir",
+      "action": "drop",
+      "why": "laminoir → laminador/laminar: transparente"
+    },
+    {
+      "id": "v-radouber",
+      "action": "fix",
+      "set": {
+        "translation": "consertar o casco (de barco)"
+      },
+      "why": "a tradução vaga perdia o essencial (o casco)"
+    },
+    {
+      "id": "v-liard",
+      "action": "fix",
+      "set": {
+        "options": [
+          "ancienne monnaie valant un quart de sou",
+          "petit bonbon de sucre d’orge",
+          "jeton de jeu sans valeur",
+          "jeton de cuivre servant au péage des ponts"
+        ],
+        "answers": [
+          "ancienne monnaie valant un quart de sou"
+        ]
+      },
+      "why": "«pièce d’or de grande valeur» se eliminava sozinha: ninguém pede duas moedas de ouro de troco de um sou"
+    },
+    {
+      "id": "v-aboucher",
+      "action": "fix",
+      "set": {
+        "translation": "entrar em contato com, tratar com"
+      },
+      "why": "«entender-se com» é chegar a acordo ou dar-se bem; aqui é ir falar com Langlois"
+    },
+    {
+      "id": "v-mante",
+      "action": "drop",
+      "why": "mante → manto; a certa ainda dizia «manteau»"
+    },
+    {
+      "id": "v-causette",
+      "action": "drop",
+      "why": "duplica v-causerie (mesma família e mesma definição)"
+    },
+    {
+      "id": "v-effeuiller",
+      "action": "drop",
+      "why": "feuille/folha → desfolhar; transparente para quem fala português (e o «bem-me-quer» é universal)"
+    },
+    {
+      "id": "v-jabot",
+      "action": "drop",
+      "why": "«jabô» é termo corrente de moda no Brasil"
+    },
+    {
+      "id": "v-eraille",
+      "action": "fix",
+      "set": {
+        "options": [
+          "(œil) très enfoncé dans l’orbite",
+          "(œil) vif et brillant de malice",
+          "(œil) qui louche légèrement de côté",
+          "(œil) au blanc strié de filets rouges"
+        ],
+        "answers": [
+          "(œil) au blanc strié de filets rouges"
+        ],
+        "synonym": "injecté de sang"
+      },
+      "why": "os filetes vermelhos ficam no branco do olho, não nas «paupières veinées»; «injecté», sozinho, não é sinônimo"
+    },
+    {
+      "id": "v-elancement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "pratique minutieuse des dévotions",
+          "doute qui ronge la foi",
+          "transport ardent de l’âme vers Dieu",
+          "lecture assidue des vies de saints"
+        ],
+        "answers": [
+          "transport ardent de l’âme vers Dieu"
+        ]
+      },
+      "why": "a certa dizia «élan» (eco da palavra) e era a única positiva ao lado de «volupté perdue»; os distratores negativos se eliminavam"
+    },
+    {
+      "id": "v-japper",
+      "action": "drop",
+      "why": "duplica v-jappement (lote-1); além disso a tradução «ganir» está errada (ganir é gemer)"
+    },
+    {
+      "id": "v-expedient",
+      "action": "drop",
+      "why": "«expediente» (recurso, artifício) é o mesmo sentido em português culto"
+    },
+    {
+      "id": "v-torsade",
+      "action": "drop",
+      "why": "tors- → torção, torcer; a própria frase explica («ils s’enroulaient en une masse lourde»)"
+    },
+    {
+      "id": "v-gazouillement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "cri aigu et perçant d’un oiseau effrayé",
+          "chant léger et doux des petits oiseaux",
+          "battement d’ailes rapide et léger",
+          "roucoulement grave et sourd du pigeon"
+        ],
+        "answers": [
+          "chant léger et doux des petits oiseaux"
+        ]
+      },
+      "why": "a frase diz «gazouillements d’oiseau»; a certa era a única ligada a pássaros"
+    },
+    {
+      "id": "v-sapinette",
+      "action": "fix",
+      "set": {
+        "translation": "abeto pequeno, pinheirinho"
+      },
+      "why": "«espruce» não é português natural do Brasil"
+    },
+    {
+      "id": "v-delacer",
+      "action": "drop",
+      "why": "lacer → laçar, laço; transparente, e a certa repetia «laçage»"
+    },
+    {
+      "id": "v-dard",
+      "action": "drop",
+      "why": "dard → dardo, ponta; a certa é a única opção pontuda"
+    },
+    {
+      "id": "v-ecritoire",
+      "action": "fix",
+      "set": {
+        "options": [
+          "registre où le clerc copie les actes",
+          "tiroir secret au fond d’un bureau",
+          "sacoche de cuir pour les dossiers",
+          "petit coffret où l’on range encre et plumes"
+        ],
+        "answers": [
+          "petit coffret où l’on range encre et plumes"
+        ]
+      },
+      "why": "a certa dizia «écrire», eco de écritoire"
+    },
+    {
+      "id": "v-pelletee",
+      "action": "fix",
+      "set": {
+        "options": [
+          "poignée de fleurs jetée sur la tombe",
+          "charge de terre soulevée et jetée en une fois",
+          "jet d’eau bénite sur le cercueil",
+          "coup de pioche donné dans le sol"
+        ],
+        "answers": [
+          "charge de terre soulevée et jetée en une fois"
+        ]
+      },
+      "why": "a certa dizia «pelle» (eco de pelletée) e «bêche» (que já está na frase)"
+    }
+  ]
+}

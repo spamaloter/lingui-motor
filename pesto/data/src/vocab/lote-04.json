@@ -1,0 +1,2734 @@
+{
+ "questions": [
+  {
+   "id": "v-tetto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 1950,
+   "word": "tetto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Con questa pioggia il tetto perde acqua in due punti.",
+     "form": "tetto"
+    }
+   ],
+   "options": [
+    "parete esterna",
+    "copertura della casa",
+    "pavimento della stanza",
+    "finestra grande"
+   ],
+   "answers": [
+    "copertura della casa"
+   ],
+   "explanation": "Il tetto è la parte alta che copre una casa. In portoghese è «telhado»; «teto» (soffitto) è un altro senso.",
+   "translation": "telhado; teto"
+  },
+  {
+   "id": "v-sposare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1967,
+   "word": "sposare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Marco vuole sposare Giulia a giugno, in chiesa.",
+     "form": "sposare"
+    }
+   ],
+   "options": [
+    "unirsi in matrimonio",
+    "lasciare per sempre",
+    "aiutare nel lavoro",
+    "presentare ai genitori"
+   ],
+   "answers": [
+    "unirsi in matrimonio"
+   ],
+   "explanation": "Sposare = unirsi in matrimonio con qualcuno. Non ha parenti in portoghese: «sposa» = noiva.",
+   "translation": "casar com"
+  },
+  {
+   "id": "v-societa",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 1974,
+   "word": "società",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Lavoro per una società che vende software in tutta Europa.",
+     "form": "società"
+    }
+   ],
+   "options": [
+    "club sportivo",
+    "scuola privata",
+    "ufficio pubblico",
+    "azienda commerciale"
+   ],
+   "answers": [
+    "azienda commerciale"
+   ],
+   "explanation": "Società = impresa, azienda («società per azioni» = sociedade anônima). Vuol dire anche la società umana in generale.",
+   "translation": "empresa; sociedade"
+  },
+  {
+   "id": "v-scendere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 1979,
+   "word": "scendere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Scendi pure, io ti aspetto qui in macchina davanti al portone.",
+     "form": "Scendi"
+    }
+   ],
+   "options": [
+    "salire in casa",
+    "entrare dentro",
+    "andare verso il basso",
+    "correre via"
+   ],
+   "answers": [
+    "andare verso il basso"
+   ],
+   "explanation": "Scendere = andare giù, uscire da un veicolo o da un piano alto. Non ha parenti in portoghese.",
+   "translation": "descer"
+  },
+  {
+   "id": "v-bicchiere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 1991,
+   "word": "bicchiere",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Cameriere, un bicchiere d'acqua frizzante, per favore.",
+     "form": "bicchiere"
+    }
+   ],
+   "options": [
+    "piatto per la pasta",
+    "contenitore per bere",
+    "bottiglia di vetro",
+    "tovagliolo di carta"
+   ],
+   "answers": [
+    "contenitore per bere"
+   ],
+   "explanation": "Il bicchiere è il copo per bere acqua, vino, succo. La tazza è per le bevande calde.",
+   "translation": "copo"
+  },
+  {
+   "id": "v-vuoto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 1994,
+   "word": "vuoto",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Il frigo è vuoto: andiamo a fare la spesa?",
+     "form": "vuoto"
+    }
+   ],
+   "options": [
+    "senza niente dentro",
+    "spento",
+    "sporco",
+    "troppo piccolo"
+   ],
+   "answers": [
+    "senza niente dentro"
+   ],
+   "explanation": "Vuoto = che non contiene niente. Contrario di pieno. Non ha parenti in portoghese.",
+   "translation": "vazio"
+  },
+  {
+   "id": "v-azienda",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 1998,
+   "word": "azienda",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Questa azienda produce scarpe da trent'anni e le esporta in tutto il mondo.",
+     "form": "azienda"
+    }
+   ],
+   "options": [
+    "fabbrica abbandonata",
+    "scuola professionale",
+    "negozio di quartiere",
+    "impresa commerciale"
+   ],
+   "answers": [
+    "impresa commerciale"
+   ],
+   "explanation": "Azienda = impresa, la parola più comune per «empresa». Non ha parenti in portoghese.",
+   "translation": "empresa"
+  },
+  {
+   "id": "v-pollo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 2000,
+   "word": "pollo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Per cena faccio il pollo al forno con le patate.",
+     "form": "pollo"
+    }
+   ],
+   "options": [
+    "carne rossa di manzo",
+    "pesce di mare",
+    "carne bianca di cortile",
+    "carne di maiale"
+   ],
+   "answers": [
+    "carne bianca di cortile"
+   ],
+   "explanation": "Il pollo è la carne (e l'animale) che in portoghese si chiama «frango».",
+   "translation": "frango"
+  },
+  {
+   "id": "v-spiaggia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 2001,
+   "word": "spiaggia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "D'estate passiamo ogni giorno in spiaggia, dalle nove alle cinque.",
+     "form": "spiaggia"
+    }
+   ],
+   "options": [
+    "montagna con neve",
+    "riva del mare con sabbia",
+    "centro storico",
+    "piscina dell'hotel"
+   ],
+   "answers": [
+    "riva del mare con sabbia"
+   ],
+   "explanation": "La spiaggia è il posto sul mare dove si prende il sole. Non ha parenti in portoghese: «praia».",
+   "translation": "praia"
+  },
+  {
+   "id": "v-mezzo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 2012,
+   "word": "mezzo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ci vediamo alle tre e mezzo davanti alla stazione.",
+     "form": "mezzo"
+    }
+   ],
+   "options": [
+    "metà",
+    "un quarto",
+    "tre minuti",
+    "un'ora"
+   ],
+   "answers": [
+    "metà"
+   ],
+   "explanation": "Mezzo = metà: «le tre e mezzo» sono le 3:30. Vuol dire anche mezzo di trasporto («mezzi pubblici»).",
+   "translation": "meio; metade"
+  },
+  {
+   "id": "v-innamorato",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 2013,
+   "word": "innamorato",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Luca è innamorato di una ragazza di Napoli, si vede da come sorride.",
+     "form": "innamorato"
+    }
+   ],
+   "options": [
+    "stanco di lei",
+    "amico di lei",
+    "geloso di lei",
+    "preso d'amore"
+   ],
+   "answers": [
+    "preso d'amore"
+   ],
+   "explanation": "Innamorato = che prova amore per qualcuno. Si dice «innamorarsi di»: «mi sono innamorato di te».",
+   "translation": "apaixonado"
+  },
+  {
+   "id": "v-doccia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2014,
+   "word": "doccia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Faccio una doccia veloce e arrivo, dammi dieci minuti.",
+     "form": "doccia"
+    }
+   ],
+   "options": [
+    "bagno nella vasca",
+    "pulizia dei denti",
+    "getto d'acqua per lavarsi",
+    "massaggio al viso"
+   ],
+   "answers": [
+    "getto d'acqua per lavarsi"
+   ],
+   "explanation": "La doccia è il chuveiro, ma anche il bagno fatto sotto l'acqua. Non ha parenti in portoghese.",
+   "translation": "ducha; chuveiro"
+  },
+  {
+   "id": "v-gara",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 2022,
+   "word": "gara",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "La gara di domani sarà trasmessa in diretta alle otto.",
+     "form": "gara"
+    }
+   ],
+   "options": [
+    "cerimonia ufficiale",
+    "competizione sportiva",
+    "viaggio organizzato",
+    "conferenza stampa"
+   ],
+   "answers": [
+    "competizione sportiva"
+   ],
+   "explanation": "Gara = competizione, corsa, partita a cui si partecipa per vincere. Anche «gara d'appalto» = licitação.",
+   "translation": "competição; corrida"
+  },
+  {
+   "id": "v-viso",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 2028,
+   "word": "viso",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ti sei sporcato il viso di cioccolato: vieni, ti pulisco.",
+     "form": "viso"
+    }
+   ],
+   "options": [
+    "faccia",
+    "mano",
+    "collo",
+    "orecchio"
+   ],
+   "answers": [
+    "faccia"
+   ],
+   "explanation": "Viso = faccia. In portoghese «viso» esiste ma è letterario: in italiano è la parola di tutti i giorni.",
+   "translation": "rosto; cara"
+  },
+  {
+   "id": "v-quartiere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 2040,
+   "word": "quartiere",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Abitiamo in un quartiere tranquillo, vicino al parco e alla scuola.",
+     "form": "quartiere"
+    }
+   ],
+   "options": [
+    "palazzo di appartamenti",
+    "paese di campagna",
+    "strada principale",
+    "zona di una città"
+   ],
+   "answers": [
+    "zona di una città"
+   ],
+   "explanation": "Quartiere = una parte della città, «bairro». Non ha parenti in portoghese.",
+   "translation": "bairro"
+  },
+  {
+   "id": "v-cappello",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 2047,
+   "word": "cappello",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mettiti il cappello, fa un sole terribile oggi.",
+     "form": "cappello"
+    }
+   ],
+   "options": [
+    "cosa che si mette ai piedi",
+    "cosa che si mette sul collo",
+    "cosa che si mette in testa",
+    "cosa che si mette sugli occhi"
+   ],
+   "answers": [
+    "cosa che si mette in testa"
+   ],
+   "explanation": "Il cappello si porta sulla testa. Non ha parenti in portoghese: «chapéu».",
+   "translation": "chapéu"
+  },
+  {
+   "id": "v-intendere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2051,
+   "word": "intendere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Scusa, cosa intendi con «non mi va»? Non vuoi venire?",
+     "form": "intendi"
+    }
+   ],
+   "options": [
+    "sentire con le orecchie",
+    "voler dire",
+    "dimenticare",
+    "rifiutare"
+   ],
+   "answers": [
+    "voler dire"
+   ],
+   "explanation": "Intendere = voler dire, e anche capire («ci siamo intesi»). Con un infinito vuol dire «avere intenzione di».",
+   "translation": "querer dizer; entender; pretender"
+  },
+  {
+   "id": "v-tagliare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2054,
+   "word": "tagliare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Taglia il pane, per favore, e mettilo sul tavolo.",
+     "form": "Taglia"
+    }
+   ],
+   "options": [
+    "dividere con un coltello",
+    "mangiare piano",
+    "coprire con un panno",
+    "mettere nel forno"
+   ],
+   "answers": [
+    "dividere con un coltello"
+   ],
+   "explanation": "Tagliare = dividere o accorciare con un coltello o le forbici. «Taglio» = corte.",
+   "translation": "cortar"
+  },
+  {
+   "id": "v-biglietto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 2064,
+   "word": "biglietto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Scusi, dove posso comprare il biglietto per il treno di Firenze?",
+     "form": "biglietto"
+    }
+   ],
+   "options": [
+    "tessera di identità",
+    "orario dei treni",
+    "prenotazione dell'hotel",
+    "foglietto per viaggiare"
+   ],
+   "answers": [
+    "foglietto per viaggiare"
+   ],
+   "explanation": "Il biglietto dà il diritto di viaggiare o di entrare (treno, cinema, museo). Vuol dire anche bilhete, cartão.",
+   "translation": "bilhete; passagem; ingresso"
+  },
+  {
+   "id": "v-insegnante",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 2074,
+   "word": "insegnante",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "L'insegnante di matematica ci ha dato troppi compiti per domani.",
+     "form": "insegnante"
+    }
+   ],
+   "options": [
+    "chi studia all'università",
+    "chi dirige la scuola",
+    "chi insegna a scuola",
+    "chi pulisce le aule"
+   ],
+   "answers": [
+    "chi insegna a scuola"
+   ],
+   "explanation": "Insegnante = professore o maestro, uomo o donna. Viene dal verbo «insegnare».",
+   "translation": "professor(a)"
+  },
+  {
+   "id": "v-spaventare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2078,
+   "word": "spaventare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Smettila di urlare così: spaventi i bambini!",
+     "form": "spaventi"
+    }
+   ],
+   "options": [
+    "far arrabbiare",
+    "far venire paura",
+    "far ridere",
+    "far dormire"
+   ],
+   "answers": [
+    "far venire paura"
+   ],
+   "explanation": "Spaventare = far paura a qualcuno. «Spaventarsi» = avere paura.",
+   "translation": "assustar"
+  },
+  {
+   "id": "v-coinvolgere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2081,
+   "word": "coinvolgere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Non voglio coinvolgere i miei genitori in questa storia.",
+     "form": "coinvolgere"
+    }
+   ],
+   "options": [
+    "far partecipare a qualcosa",
+    "informare in anticipo",
+    "pagare per l'aiuto",
+    "allontanare da casa"
+   ],
+   "answers": [
+    "far partecipare a qualcosa"
+   ],
+   "explanation": "Coinvolgere = fare entrare qualcuno in una situazione. Si usa anche per le emozioni: «un film coinvolgente».",
+   "translation": "envolver"
+  },
+  {
+   "id": "v-figo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 2083,
+   "word": "figo",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Che figo questo posto! Non sapevo che ci fosse una terrazza.",
+     "form": "figo"
+    }
+   ],
+   "options": [
+    "strano, bizzarro",
+    "vecchio, antico",
+    "caro, costoso",
+    "bello, alla moda"
+   ],
+   "answers": [
+    "bello, alla moda"
+   ],
+   "explanation": "Figo = bello, alla moda, fantastico (colloquiale, tra amici). Attenzione: «figa» ha un altro senso, volgare.",
+   "translation": "legal; bacana"
+  },
+  {
+   "id": "v-padrone",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 2101,
+   "word": "padrone",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il padrone del ristorante ci ha offerto un caffè alla fine.",
+     "form": "padrone"
+    }
+   ],
+   "options": [
+    "chi serve ai tavoli",
+    "chi cucina i piatti",
+    "chi possiede il locale",
+    "chi passa a controllare"
+   ],
+   "answers": [
+    "chi possiede il locale"
+   ],
+   "explanation": "Padrone = proprietario, chi comanda. Si dice «padrone di casa» per chi possiede o ospita.",
+   "translation": "dono; patrão"
+  },
+  {
+   "id": "v-vendetta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 2114,
+   "word": "vendetta",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Dopo quello che gli hanno fatto, vuole solo vendetta.",
+     "form": "vendetta"
+    }
+   ],
+   "options": [
+    "perdono per un torto",
+    "rivalsa per un torto",
+    "giustizia da un giudice",
+    "scuse in pubblico"
+   ],
+   "answers": [
+    "rivalsa per un torto"
+   ],
+   "explanation": "Vendetta = fare del male a qualcuno per vendicarsi di un torto. «Vendicarsi» = vingar-se.",
+   "translation": "vingança"
+  },
+  {
+   "id": "v-ruolo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 2125,
+   "word": "ruolo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Nel film ha il ruolo del cattivo, e lo fa benissimo.",
+     "form": "ruolo"
+    }
+   ],
+   "options": [
+    "parte che si interpreta",
+    "titolo del film",
+    "regista del film",
+    "costume di scena"
+   ],
+   "answers": [
+    "parte che si interpreta"
+   ],
+   "explanation": "Ruolo = parte, funzione di qualcuno (in un film, al lavoro, in famiglia).",
+   "translation": "papel; função"
+  },
+  {
+   "id": "v-mattino",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 2128,
+   "word": "mattino",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Parto domani mattino presto, alle cinque, per evitare il traffico.",
+     "form": "mattino"
+    }
+   ],
+   "options": [
+    "ore dopo pranzo",
+    "ore della sera",
+    "metà della notte",
+    "prime ore del giorno"
+   ],
+   "answers": [
+    "prime ore del giorno"
+   ],
+   "explanation": "Mattino (o «mattina») = la parte del giorno dall'alba a mezzogiorno. Non ha parenti in portoghese.",
+   "translation": "manhã"
+  },
+  {
+   "id": "v-ospite",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 2132,
+   "word": "ospite",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Stasera abbiamo un ospite: prepara la camera per lo zio.",
+     "form": "ospite"
+    }
+   ],
+   "options": [
+    "chi abita sempre qui",
+    "chi lavora in casa",
+    "chi viene in visita",
+    "chi paga l'affitto"
+   ],
+   "answers": [
+    "chi viene in visita"
+   ],
+   "explanation": "Ospite = chi è ospitato, ma anche chi ospita. «Ospitare» = receber alguém em casa.",
+   "translation": "convidado; hóspede"
+  },
+  {
+   "id": "v-dritto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 2148,
+   "word": "dritto",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Va' sempre dritto fino al semaforo, poi la farmacia è a destra.",
+     "form": "dritto"
+    }
+   ],
+   "options": [
+    "verso sinistra",
+    "senza girare",
+    "tornando indietro",
+    "in salita"
+   ],
+   "answers": [
+    "senza girare"
+   ],
+   "explanation": "Dritto = in linea retta: «sempre dritto» = siga em frente. Non ha parenti in portoghese.",
+   "translation": "reto; direto"
+  },
+  {
+   "id": "v-migliaia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 2161,
+   "word": "migliaia",
+   "pos": "s. f. pl.",
+   "contexts": [
+    {
+     "text": "Migliaia di turisti arrivano a Roma ogni giorno d'estate.",
+     "form": "Migliaia"
+    }
+   ],
+   "options": [
+    "più di mille, tantissimi",
+    "pochi, una decina",
+    "circa cento",
+    "un milione preciso"
+   ],
+   "answers": [
+    "più di mille, tantissimi"
+   ],
+   "explanation": "Migliaia = molte volte mille. È il plurale di «migliaio»: «due migliaia», «migliaia di persone».",
+   "translation": "milhares"
+  },
+  {
+   "id": "v-domattina",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 2167,
+   "word": "domattina",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Domattina ho la sveglia alle sei: stasera vado a letto presto.",
+     "form": "Domattina"
+    }
+   ],
+   "options": [
+    "stamattina presto",
+    "ieri mattina",
+    "domani sera",
+    "domani mattina"
+   ],
+   "answers": [
+    "domani mattina"
+   ],
+   "explanation": "Domattina = domani mattina, tutto in una parola. Non ha parenti in portoghese.",
+   "translation": "amanhã de manhã"
+  },
+  {
+   "id": "v-vacanza",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 2170,
+   "word": "vacanza",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Siamo in vacanza a Napoli fino a domenica prossima.",
+     "form": "vacanza"
+    }
+   ],
+   "options": [
+    "posto libero in un albergo",
+    "viaggio di lavoro",
+    "periodo di riposo dal lavoro",
+    "periodo di malattia"
+   ],
+   "answers": [
+    "periodo di riposo dal lavoro"
+   ],
+   "explanation": "Vacanza = periodo di riposo, férias (spesso al plurale: «le vacanze»). Non è il portoghese «vacância», che in italiano è «posto vacante».",
+   "translation": "férias"
+  },
+  {
+   "id": "v-accadere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2183,
+   "word": "accadere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Che cosa è accaduto? Ho sentito un botto dalla strada.",
+     "form": "accaduto"
+    }
+   ],
+   "options": [
+    "scomparire",
+    "succedere",
+    "cadere",
+    "scoppiare"
+   ],
+   "answers": [
+    "succedere"
+   ],
+   "explanation": "Accadere = succedere, capitare. Si usa soprattutto per fatti importanti o di cronaca.",
+   "translation": "acontecer"
+  },
+  {
+   "id": "v-cugino",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 2193,
+   "word": "cugino",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mio cugino vive a Torino: dormiamo da lui il fine settimana.",
+     "form": "cugino"
+    }
+   ],
+   "options": [
+    "figlio di uno zio",
+    "fratello di mia madre",
+    "marito di mia sorella",
+    "amico di famiglia"
+   ],
+   "answers": [
+    "figlio di uno zio"
+   ],
+   "explanation": "Cugino = il figlio di uno zio o di una zia. Non ha parenti in portoghese: «primo».",
+   "translation": "primo (parente)"
+  },
+  {
+   "id": "v-trappola",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2203,
+   "word": "trappola",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Attento, è una trappola: ti fanno una proposta troppo bella per essere vera.",
+     "form": "trappola"
+    }
+   ],
+   "options": [
+    "occasione unica",
+    "errore di calcolo",
+    "buona notizia",
+    "inganno preparato"
+   ],
+   "answers": [
+    "inganno preparato"
+   ],
+   "explanation": "Trappola = inganno o strumento per catturare animali (e persone). Non ha parenti in portoghese.",
+   "translation": "armadilha"
+  },
+  {
+   "id": "v-giacca",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 2210,
+   "word": "giacca",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Prendi la giacca, la sera qui fa fresco.",
+     "form": "giacca"
+    }
+   ],
+   "options": [
+    "calzatura da montagna",
+    "borsa per il viaggio",
+    "capo che si indossa sopra",
+    "cappello pesante"
+   ],
+   "answers": [
+    "capo che si indossa sopra"
+   ],
+   "explanation": "La giacca si indossa sopra la camicia o la maglia: può essere elegante o sportiva.",
+   "translation": "paletó; jaqueta"
+  },
+  {
+   "id": "v-pugno",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 2219,
+   "word": "pugno",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Gli ha dato un pugno in faccia e poi è scappato.",
+     "form": "pugno"
+    }
+   ],
+   "options": [
+    "calcio con il piede",
+    "colpo con la mano chiusa",
+    "spinta con la spalla",
+    "schiaffo a mano aperta"
+   ],
+   "answers": [
+    "colpo con la mano chiusa"
+   ],
+   "explanation": "Pugno = la mano chiusa, e il colpo dato con essa.",
+   "translation": "soco; punho"
+  },
+  {
+   "id": "v-fastidio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 2233,
+   "word": "fastidio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ti dà fastidio se apro la finestra? Fa un caldo terribile.",
+     "form": "fastidio"
+    }
+   ],
+   "options": [
+    "disturbo, noia",
+    "piacere",
+    "paura",
+    "vergogna"
+   ],
+   "answers": [
+    "disturbo, noia"
+   ],
+   "explanation": "Fastidio = disturbo, cosa che infastidisce. «Dare fastidio» = incomodar.",
+   "translation": "incômodo; aborrecimento"
+  },
+  {
+   "id": "v-battuta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 2239,
+   "word": "battuta",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Hai sentito la battuta di Paolo? Mi ha fatto ridere per un'ora.",
+     "form": "battuta"
+    }
+   ],
+   "options": [
+    "colpo dato forte",
+    "sconfitta in gara",
+    "pausa dal lavoro",
+    "frase spiritosa"
+   ],
+   "answers": [
+    "frase spiritosa"
+   ],
+   "explanation": "Battuta = frase divertente, piada. Vuol dire anche la fala di un attore. Non è «batida» in portoghese.",
+   "translation": "piada; fala; tirada"
+  },
+  {
+   "id": "v-dappertutto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 2240,
+   "word": "dappertutto",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Ho cercato le chiavi dappertutto, in casa e in macchina.",
+     "form": "dappertutto"
+    }
+   ],
+   "options": [
+    "in nessun posto",
+    "vicino alla porta",
+    "in ogni posto",
+    "senza fretta"
+   ],
+   "answers": [
+    "in ogni posto"
+   ],
+   "explanation": "Dappertutto = in ogni luogo. Non ha parenti in portoghese.",
+   "translation": "por toda parte"
+  },
+  {
+   "id": "v-finora",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 2247,
+   "word": "finora",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Finora non abbiamo avuto nessun problema con la prenotazione.",
+     "form": "Finora"
+    }
+   ],
+   "options": [
+    "fra poco",
+    "fino a adesso",
+    "come sempre",
+    "da ieri sera"
+   ],
+   "answers": [
+    "fino a adesso"
+   ],
+   "explanation": "Finora = fino ad ora, fino a questo momento.",
+   "translation": "até agora"
+  },
+  {
+   "id": "v-lupo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 2249,
+   "word": "lupo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "In questa zona dell'Appennino vivono ancora i lupi.",
+     "form": "lupi"
+    }
+   ],
+   "options": [
+    "animale selvatico simile al cane",
+    "grande uccello di montagna",
+    "piccolo animale di fiume",
+    "insetto dei boschi"
+   ],
+   "answers": [
+    "animale selvatico simile al cane"
+   ],
+   "explanation": "Il lupo vive nei boschi e nelle montagne. Non ha parenti in portoghese: «lobo».",
+   "translation": "lobo"
+  },
+  {
+   "id": "v-assieme",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 2269,
+   "word": "assieme",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Partiamo assieme, così dividiamo la benzina.",
+     "form": "assieme"
+    }
+   ],
+   "options": [
+    "uno dopo l'altro",
+    "in anticipo",
+    "a turno",
+    "in compagnia"
+   ],
+   "answers": [
+    "in compagnia"
+   ],
+   "explanation": "Assieme = insieme. È più comune nel nord Italia.",
+   "translation": "juntos"
+  },
+  {
+   "id": "v-sedere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 2288,
+   "word": "sedere",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Sono scivolato sul ghiaccio e sono caduto sul sedere.",
+     "form": "sedere"
+    }
+   ],
+   "options": [
+    "il ginocchio",
+    "il gomito",
+    "il didietro",
+    "la schiena"
+   ],
+   "answers": [
+    "il didietro"
+   ],
+   "explanation": "Sedere come nome = il didietro, il bumbum. Come verbo (sedere) vuol dire sentar-se.",
+   "translation": "bumbum"
+  },
+  {
+   "id": "v-puzza",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2297,
+   "word": "puzza",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Che puzza! Qualcosa nel frigo è andato a male.",
+     "form": "puzza"
+    }
+   ],
+   "options": [
+    "forte rumore",
+    "cattivo odore",
+    "troppo freddo",
+    "sapore dolce"
+   ],
+   "answers": [
+    "cattivo odore"
+   ],
+   "explanation": "Puzza = cattivo odore. Il verbo è «puzzare». Non ha parenti in portoghese.",
+   "translation": "fedor; mau cheiro"
+  },
+  {
+   "id": "v-gola",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 2301,
+   "word": "gola",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Ho mal di gola da due giorni e non riesco quasi a parlare.",
+     "form": "gola"
+    }
+   ],
+   "options": [
+    "interno del collo",
+    "voglia di mangiare",
+    "interno del naso",
+    "parte alta del petto"
+   ],
+   "answers": [
+    "interno del collo"
+   ],
+   "explanation": "Gola = garganta. Non è il portoghese «gula»: quel senso in italiano si dice «ingordigia» o «golosità».",
+   "translation": "garganta"
+  },
+  {
+   "id": "v-fumo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2302,
+   "word": "fumo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Dalla cucina esce un sacco di fumo: guarda il forno!",
+     "form": "fumo"
+    }
+   ],
+   "options": [
+    "odore forte di cibo",
+    "calore di una fiamma",
+    "rumore di pentole",
+    "nuvola che esce dal fuoco"
+   ],
+   "answers": [
+    "nuvola che esce dal fuoco"
+   ],
+   "explanation": "Fumo = fumaça. È anche il fumo di sigaretta, e il verbo è «fumare».",
+   "translation": "fumaça"
+  },
+  {
+   "id": "v-raggiungere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2305,
+   "word": "raggiungere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Se parti ora, ci raggiungi alla stazione prima delle otto.",
+     "form": "raggiungi"
+    }
+   ],
+   "options": [
+    "andare via senza di noi",
+    "chiamarci al telefono",
+    "arrivare dove siamo",
+    "aspettarci a casa"
+   ],
+   "answers": [
+    "arrivare dove siamo"
+   ],
+   "explanation": "Raggiungere = arrivare a un posto o a una persona. Si usa anche per un obiettivo: «raggiungere uno scopo».",
+   "translation": "alcançar; chegar a"
+  },
+  {
+   "id": "v-polvere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2317,
+   "word": "polvere",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "C'è tanta polvere sui mobili: è una settimana che non pulisco.",
+     "form": "polvere"
+    }
+   ],
+   "options": [
+    "acqua sporca sul pavimento",
+    "sporco secco e leggero",
+    "macchie di unto",
+    "fango attaccato alle scarpe"
+   ],
+   "answers": [
+    "sporco secco e leggero"
+   ],
+   "explanation": "Polvere = pó, poeira. Con «da sparo» vuol dire pólvora.",
+   "translation": "pó; poeira"
+  },
+  {
+   "id": "v-gioia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 2319,
+   "word": "gioia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Che gioia rivederti dopo tanti anni, mi sei mancata!",
+     "form": "gioia"
+    }
+   ],
+   "options": [
+    "grande felicità",
+    "gioiello prezioso",
+    "grande sorpresa",
+    "gran fatica"
+   ],
+   "answers": [
+    "grande felicità"
+   ],
+   "explanation": "Gioia = alegria, felicità. Non è «joia» (gioiello) in portoghese.",
+   "translation": "alegria"
+  },
+  {
+   "id": "v-orecchio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 2324,
+   "word": "orecchio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mi fa male un orecchio da ieri: forse è un'infezione.",
+     "form": "orecchio"
+    }
+   ],
+   "options": [
+    "organo per annusare",
+    "organo per vedere",
+    "organo per parlare",
+    "organo per sentire"
+   ],
+   "answers": [
+    "organo per sentire"
+   ],
+   "explanation": "Orecchio = ouvido o orelha. Il plurale è «orecchie» (o «orecchi»).",
+   "translation": "ouvido; orelha"
+  },
+  {
+   "id": "v-svegliarsi",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2333,
+   "word": "svegliarsi",
+   "pos": "v. pron.",
+   "contexts": [
+    {
+     "text": "Mi sveglio sempre alle sei, anche la domenica, senza sveglia.",
+     "form": "sveglio"
+    }
+   ],
+   "options": [
+    "andare a letto",
+    "lavarsi la faccia",
+    "smettere di dormire",
+    "fare colazione"
+   ],
+   "answers": [
+    "smettere di dormire"
+   ],
+   "explanation": "Svegliarsi = smettere di dormire. «Svegliati!» = Acorda! «Sveglia» è anche il despertador.",
+   "translation": "acordar"
+  },
+  {
+   "id": "v-scherzo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 2335,
+   "word": "scherzo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Dai, non prendertela, era solo uno scherzo!",
+     "form": "scherzo"
+    }
+   ],
+   "options": [
+    "offesa grave",
+    "cosa detta per ridere",
+    "errore grave",
+    "consiglio serio"
+   ],
+   "answers": [
+    "cosa detta per ridere"
+   ],
+   "explanation": "Scherzo = brincadeira. «Scherzare» = fare battute o brincar. «Scherzi a parte» = brincadeira à parte.",
+   "translation": "brincadeira; piada"
+  },
+  {
+   "id": "v-trucco",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 2336,
+   "word": "trucco",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Sono pronta tra dieci minuti: devo ancora mettermi il trucco.",
+     "form": "trucco"
+    }
+   ],
+   "options": [
+    "cosmetici per il viso",
+    "inganno ingegnoso",
+    "scarpe per la sera",
+    "gioielli da portare"
+   ],
+   "answers": [
+    "cosmetici per il viso"
+   ],
+   "explanation": "Trucco = maquiagem, ma anche truque, espediente. «Truccarsi» = maquiar-se.",
+   "translation": "maquiagem; truque"
+  },
+  {
+   "id": "v-urlare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2345,
+   "word": "urlare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Non serve urlare, ti sento benissimo!",
+     "form": "urlare"
+    }
+   ],
+   "options": [
+    "piangere",
+    "cantare",
+    "borbottare",
+    "gridare"
+   ],
+   "answers": [
+    "gridare"
+   ],
+   "explanation": "Urlare = gridare forte. «Urla» = gritos.",
+   "translation": "gritar"
+  },
+  {
+   "id": "v-raccontare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2360,
+   "word": "raccontare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Ci racconti cosa è successo? Vogliamo sapere tutto.",
+     "form": "racconti"
+    }
+   ],
+   "options": [
+    "fare un conto",
+    "scrivere un testo",
+    "dire una storia",
+    "spiegare una regola"
+   ],
+   "answers": [
+    "dire una storia"
+   ],
+   "explanation": "Raccontare = narrare, dire una storia a qualcuno. Per i numeri si usa «contare».",
+   "translation": "contar; narrar"
+  },
+  {
+   "id": "v-licenziare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 2382,
+   "word": "licenziare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "L'azienda ha licenziato trenta operai, e domani c'è uno sciopero.",
+     "form": "licenziato"
+    }
+   ],
+   "options": [
+    "dare un diploma a",
+    "mandare via dal lavoro",
+    "promuovere a capo",
+    "pagare con ritardo"
+   ],
+   "answers": [
+    "mandare via dal lavoro"
+   ],
+   "explanation": "Licenziare = demitir. Non è il portoghese «licenciar» (dare un permesso).",
+   "translation": "demitir"
+  },
+  {
+   "id": "v-capitare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2391,
+   "word": "capitare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Mi è capitato di perdere il passaporto proprio in aeroporto.",
+     "form": "capitato"
+    }
+   ],
+   "options": [
+    "succedere per caso",
+    "decidere con calma",
+    "dimenticare apposta",
+    "riuscire bene"
+   ],
+   "answers": [
+    "succedere per caso"
+   ],
+   "explanation": "Capitare = succedere per caso, anche arrivare in un posto senza averlo previsto.",
+   "translation": "acontecer; calhar"
+  },
+  {
+   "id": "v-scala",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2402,
+   "word": "scala",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Prendiamo le scale: l'ascensore è fuori servizio da stamattina.",
+     "form": "scale"
+    }
+   ],
+   "options": [
+    "stanze del piano",
+    "corridoi lunghi",
+    "balconi esterni",
+    "gradini per salire"
+   ],
+   "answers": [
+    "gradini per salire"
+   ],
+   "explanation": "Scala (spesso al plurale «scale») = escada. Non è «escala» (scalo, tappa).",
+   "translation": "escada"
+  },
+  {
+   "id": "v-attorno",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 2403,
+   "word": "attorno",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "C'era una grande piazza e tanti bar attorno.",
+     "form": "attorno"
+    }
+   ],
+   "options": [
+    "lontano, fuori città",
+    "sotto terra",
+    "intorno, ai lati",
+    "dietro l'angolo"
+   ],
+   "answers": [
+    "intorno, ai lati"
+   ],
+   "explanation": "Attorno = intorno. Si dice anche «attorno a» + nome.",
+   "translation": "ao redor"
+  },
+  {
+   "id": "v-divano",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2417,
+   "word": "divano",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Siediti sul divano, ti porto subito un caffè.",
+     "form": "divano"
+    }
+   ],
+   "options": [
+    "armadio per i vestiti",
+    "sedile lungo e morbido",
+    "tavolino basso",
+    "sedia da giardino"
+   ],
+   "answers": [
+    "sedile lungo e morbido"
+   ],
+   "explanation": "Il divano è il sofá. Non ha parenti in portoghese.",
+   "translation": "sofá"
+  },
+  {
+   "id": "v-neppure",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 2423,
+   "word": "neppure",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Non ho neppure un euro: ho lasciato il portafoglio a casa.",
+     "form": "neppure"
+    }
+   ],
+   "options": [
+    "nemmeno",
+    "almeno",
+    "soltanto",
+    "ancora"
+   ],
+   "answers": [
+    "nemmeno"
+   ],
+   "explanation": "Neppure = nemmeno, neanche. Si usa con «non».",
+   "translation": "nem sequer; nem"
+  },
+  {
+   "id": "v-pavimento",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2430,
+   "word": "pavimento",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il pavimento del bagno è freddo: metti le ciabatte.",
+     "form": "pavimento"
+    }
+   ],
+   "options": [
+    "piano dell'edificio",
+    "soffitto della stanza",
+    "muro del bagno",
+    "piano su cui si cammina"
+   ],
+   "answers": [
+    "piano su cui si cammina"
+   ],
+   "explanation": "Pavimento = il piso di una stanza, dove si cammina. Non è l'andar di un palazzo (quello è «piano»).",
+   "translation": "piso; chão"
+  },
+  {
+   "id": "v-togliere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2431,
+   "word": "togliere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Togliti le scarpe prima di entrare, per favore.",
+     "form": "Togliti"
+    }
+   ],
+   "options": [
+    "mettere ai piedi",
+    "pulire con cura",
+    "levare di dosso",
+    "allacciare bene"
+   ],
+   "answers": [
+    "levare di dosso"
+   ],
+   "explanation": "Togliere = levare, tirare via. «Togliti le scarpe» = tira os sapatos.",
+   "translation": "tirar; remover"
+  },
+  {
+   "id": "v-prestito",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 2441,
+   "word": "prestito",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Ho chiesto un prestito in banca per comprare la macchina.",
+     "form": "prestito"
+    }
+   ],
+   "options": [
+    "pagamento immediato",
+    "soldi dati da restituire",
+    "regalo di nozze",
+    "sconto sul prezzo"
+   ],
+   "answers": [
+    "soldi dati da restituire"
+   ],
+   "explanation": "Prestito = empréstimo. «Prestare» = emprestar.",
+   "translation": "empréstimo"
+  },
+  {
+   "id": "v-chissa",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 2444,
+   "word": "chissà",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Chissà se domani farà bel tempo: vorrei andare al mare.",
+     "form": "Chissà"
+    }
+   ],
+   "options": [
+    "chi lo sa, magari",
+    "per fortuna",
+    "di sicuro",
+    "per caso"
+   ],
+   "answers": [
+    "chi lo sa, magari"
+   ],
+   "explanation": "Chissà = chi sa, non si sa: esprime dubbio o desiderio.",
+   "translation": "quem sabe; sabe-se lá"
+  },
+  {
+   "id": "v-lavorare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 2447,
+   "word": "lavorare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Mio fratello lavora in un ristorante di Milano da tre anni.",
+     "form": "lavora"
+    }
+   ],
+   "options": [
+    "stare in vacanza",
+    "studiare a scuola",
+    "cercare un impiego",
+    "fare un'attività per vivere"
+   ],
+   "answers": [
+    "fare un'attività per vivere"
+   ],
+   "explanation": "Lavorare = trabalhar. Il nome «lavoro» = trabalho.",
+   "translation": "trabalhar"
+  },
+  {
+   "id": "v-posta",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 2452,
+   "word": "posta",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Passo alla posta a spedire questo pacco: ti serve qualcosa?",
+     "form": "posta"
+    }
+   ],
+   "options": [
+    "negozio di alimentari",
+    "banca di quartiere",
+    "ufficio per spedire pacchi",
+    "stazione dei treni"
+   ],
+   "answers": [
+    "ufficio per spedire pacchi"
+   ],
+   "explanation": "La posta è il correio (ufficio postale e lettere). «Posta» è anche ciò che si gioca, la aposta.",
+   "translation": "correio; aposta"
+  },
+  {
+   "id": "v-ingresso",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "viaggio",
+   "rank": 2456,
+   "word": "ingresso",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "L'ingresso è gratuito per i bambini sotto i dieci anni.",
+     "form": "ingresso"
+    }
+   ],
+   "options": [
+    "uscita di emergenza",
+    "accesso, entrata",
+    "orario di chiusura",
+    "prezzo del parcheggio"
+   ],
+   "answers": [
+    "accesso, entrata"
+   ],
+   "explanation": "Ingresso = entrata. Anche il biglietto per un museo o un teatro.",
+   "translation": "entrada"
+  },
+  {
+   "id": "v-piatto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 2464,
+   "word": "piatto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mi porta un piatto di pasta e un po' di pane, grazie?",
+     "form": "piatto"
+    }
+   ],
+   "options": [
+    "recipiente per servire il cibo",
+    "tazza per le bevande",
+    "posata per mangiare",
+    "tovaglia sul tavolo"
+   ],
+   "answers": [
+    "recipiente per servire il cibo"
+   ],
+   "explanation": "Piatto = prato, ma anche il cibo servito: «un piatto di pasta».",
+   "translation": "prato"
+  },
+  {
+   "id": "v-folle",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 2465,
+   "word": "folle",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Sei folle a guidare con questa nebbia: fermiamoci qui!",
+     "form": "folle"
+    }
+   ],
+   "options": [
+    "molto stanco",
+    "molto sveglio",
+    "molto gentile",
+    "matto, fuori di testa"
+   ],
+   "answers": [
+    "matto, fuori di testa"
+   ],
+   "explanation": "Folle = pazzo, senza buon senso. «Follia» = loucura.",
+   "translation": "louco; maluco"
+  },
+  {
+   "id": "v-tuttavia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 2468,
+   "word": "tuttavia",
+   "pos": "cong.",
+   "contexts": [
+    {
+     "text": "Era stanco; tuttavia ha voluto guidare fino a casa.",
+     "form": "tuttavia"
+    }
+   ],
+   "options": [
+    "perciò, quindi",
+    "inoltre",
+    "però, nonostante ciò",
+    "soprattutto"
+   ],
+   "answers": [
+    "però, nonostante ciò"
+   ],
+   "explanation": "Tuttavia = però, comunque: introduce un contrasto.",
+   "translation": "no entanto; contudo"
+  },
+  {
+   "id": "v-bugia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 2477,
+   "word": "bugia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Non dire bugie: lo so che hai rotto tu il vaso.",
+     "form": "bugie"
+    }
+   ],
+   "options": [
+    "scusa sincera",
+    "cosa non vera detta apposta",
+    "promessa seria",
+    "storia lunga"
+   ],
+   "answers": [
+    "cosa non vera detta apposta"
+   ],
+   "explanation": "Bugia = mentira. «Dire una bugia» = mentir.",
+   "translation": "mentira"
+  },
+  {
+   "id": "v-frattempo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tempo",
+   "rank": 2482,
+   "word": "frattempo",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Tu prenota il tavolo; nel frattempo io cerco parcheggio.",
+     "form": "frattempo"
+    }
+   ],
+   "options": [
+    "nello stesso tempo",
+    "alla fine",
+    "il giorno dopo",
+    "prima di tutto"
+   ],
+   "answers": [
+    "nello stesso tempo"
+   ],
+   "explanation": "«Nel frattempo» = enquanto isso, intanto.",
+   "translation": "enquanto isso"
+  },
+  {
+   "id": "v-calcio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2487,
+   "word": "calcio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Mio zio guarda il calcio tutte le domeniche, con la sciarpa della Roma.",
+     "form": "calcio"
+    }
+   ],
+   "options": [
+    "gioco con la racchetta",
+    "gioco di carte",
+    "corsa di cavalli",
+    "sport con un pallone"
+   ],
+   "answers": [
+    "sport con un pallone"
+   ],
+   "explanation": "Calcio = futebol. Vuol dire anche chute e, in chimica, cálcio.",
+   "translation": "futebol; chute"
+  },
+  {
+   "id": "v-pioggia",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 2500,
+   "word": "pioggia",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Con questa pioggia non esco: resto a casa a guardare un film.",
+     "form": "pioggia"
+    }
+   ],
+   "options": [
+    "vento molto forte",
+    "neve sulle strade",
+    "acqua che cade dal cielo",
+    "nebbia fitta"
+   ],
+   "answers": [
+    "acqua che cade dal cielo"
+   ],
+   "explanation": "Pioggia = chuva. Il verbo è «piovere».",
+   "translation": "chuva"
+  },
+  {
+   "id": "v-occhiali",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 2502,
+   "word": "occhiali",
+   "pos": "s. m. pl.",
+   "contexts": [
+    {
+     "text": "Non trovo gli occhiali: senza non riesco a leggere il menu.",
+     "form": "occhiali"
+    }
+   ],
+   "options": [
+    "guanti per il freddo",
+    "lenti per vedere meglio",
+    "strumento per scrivere",
+    "orologio da polso"
+   ],
+   "answers": [
+    "lenti per vedere meglio"
+   ],
+   "explanation": "Occhiali = óculos. È sempre plurale, anche per un solo paio.",
+   "translation": "óculos"
+  },
+  {
+   "id": "v-uccello",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "natura",
+   "rank": 2508,
+   "word": "uccello",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Sul balcone c'è un uccello che canta ogni mattina all'alba.",
+     "form": "uccello"
+    }
+   ],
+   "options": [
+    "animale con ali e piume",
+    "animale che vive nel mare",
+    "insetto che vola",
+    "piccolo gatto"
+   ],
+   "answers": [
+    "animale con ali e piume"
+   ],
+   "explanation": "Uccello = pássaro, ave. Non ha parenti in portoghese.",
+   "translation": "pássaro; ave"
+  },
+  {
+   "id": "v-maiale",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 2510,
+   "word": "maiale",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Il maiale arrosto è il piatto tipico di questa zona.",
+     "form": "maiale"
+    }
+   ],
+   "options": [
+    "animale da cui viene il latte",
+    "animale da cui viene la lana",
+    "animale da cui vengono le uova",
+    "animale da cui viene il prosciutto"
+   ],
+   "answers": [
+    "animale da cui viene il prosciutto"
+   ],
+   "explanation": "Maiale = porco, anche la sua carne.",
+   "translation": "porco"
+  },
+  {
+   "id": "v-parcheggio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "citta",
+   "rank": 2512,
+   "word": "parcheggio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Non c'è parcheggio vicino al museo: lasciamo la macchina più lontano.",
+     "form": "parcheggio"
+    }
+   ],
+   "options": [
+    "strada per le biciclette",
+    "fermata dell'autobus",
+    "posto dove lasciare l'auto",
+    "uscita dell'autostrada"
+   ],
+   "answers": [
+    "posto dove lasciare l'auto"
+   ],
+   "explanation": "Parcheggio = estacionamento. Il verbo è «parcheggiare».",
+   "translation": "estacionamento"
+  },
+  {
+   "id": "v-formaggio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 2523,
+   "word": "formaggio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Vorrei un panino con prosciutto e formaggio, senza maionese.",
+     "form": "formaggio"
+    }
+   ],
+   "options": [
+    "alimento fatto con le uova",
+    "alimento fatto con il latte",
+    "alimento fatto con la farina",
+    "alimento fatto con il pomodoro"
+   ],
+   "answers": [
+    "alimento fatto con il latte"
+   ],
+   "explanation": "Formaggio = queijo. Non ha parenti in portoghese.",
+   "translation": "queijo"
+  },
+  {
+   "id": "v-assumere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 2526,
+   "word": "assumere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Il negozio vuole assumere due commessi per le feste.",
+     "form": "assumere"
+    }
+   ],
+   "options": [
+    "prendere a lavorare",
+    "mandare via",
+    "formare gratis",
+    "pagare in anticipo"
+   ],
+   "answers": [
+    "prendere a lavorare"
+   ],
+   "explanation": "Assumere = contratar. Vale anche per responsabilità: «assumere un impegno». Non è il portoghese «supor».",
+   "translation": "contratar; assumir"
+  },
+  {
+   "id": "v-spazzatura",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2532,
+   "word": "spazzatura",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Porta giù la spazzatura prima di uscire, il camion passa alle sette.",
+     "form": "spazzatura"
+    }
+   ],
+   "options": [
+    "vestiti da lavare",
+    "piatti da asciugare",
+    "pacchi da spedire",
+    "rifiuti da buttare"
+   ],
+   "answers": [
+    "rifiuti da buttare"
+   ],
+   "explanation": "Spazzatura = lixo. Si chiama anche «immondizia».",
+   "translation": "lixo"
+  },
+  {
+   "id": "v-tazza",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 2539,
+   "word": "tazza",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Vuoi un'altra tazza di tè? Ne ho appena fatto un po'.",
+     "form": "tazza"
+    }
+   ],
+   "options": [
+    "bottiglia per l'acqua",
+    "piatto per il dolce",
+    "recipiente per bevande calde",
+    "pentola per il brodo"
+   ],
+   "answers": [
+    "recipiente per bevande calde"
+   ],
+   "explanation": "Tazza = xícara o caneca. Non ha parenti in portoghese.",
+   "translation": "xícara; caneca"
+  },
+  {
+   "id": "v-volto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "corpo",
+   "rank": 2541,
+   "word": "volto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Aveva un volto stanco, e gli occhi rossi per il sonno.",
+     "form": "volto"
+    }
+   ],
+   "options": [
+    "voce",
+    "faccia",
+    "andatura",
+    "mano"
+   ],
+   "answers": [
+    "faccia"
+   ],
+   "explanation": "Volto = faccia, rosto. In portoghese «volto» è il verbo voltar: attenzione al falso amico.",
+   "translation": "rosto"
+  },
+  {
+   "id": "v-mucchio",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2545,
+   "word": "mucchio",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "C'è un mucchio di vestiti da stirare sulla sedia.",
+     "form": "mucchio"
+    }
+   ],
+   "options": [
+    "pila disordinata",
+    "fila ordinata",
+    "scatola chiusa",
+    "piccola quantità"
+   ],
+   "answers": [
+    "pila disordinata"
+   ],
+   "explanation": "Mucchio = monte, pilha. «Un mucchio di» = muitos, tanto.",
+   "translation": "monte; pilha"
+  },
+  {
+   "id": "v-puntata",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2550,
+   "word": "puntata",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Stasera c'è l'ultima puntata della serie: la guardiamo insieme?",
+     "form": "puntata"
+    }
+   ],
+   "options": [
+    "stagione intera",
+    "trailer del film",
+    "pubblicità",
+    "episodio di una serie"
+   ],
+   "answers": [
+    "episodio di una serie"
+   ],
+   "explanation": "Puntata = episodio di un programma o di una serie TV. Può anche significare una breve visita («una puntata a Roma»).",
+   "translation": "episódio; esticada"
+  },
+  {
+   "id": "v-tavola",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 2565,
+   "word": "tavola",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "A tavola! La cena è pronta, venite prima che si raffreddi.",
+     "form": "tavola"
+    }
+   ],
+   "options": [
+    "asse di legno",
+    "sedia per sedersi",
+    "mensa, tavolo per mangiare",
+    "cucina di casa"
+   ],
+   "answers": [
+    "mensa, tavolo per mangiare"
+   ],
+   "explanation": "Tavola = mesa dove si mangia: «a tavola!» = vamos comer! Anche tábua di legno.",
+   "translation": "mesa; tábua"
+  },
+  {
+   "id": "v-pensione",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 2570,
+   "word": "pensione",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Mia nonna vive con una piccola pensione, ma non si lamenta mai.",
+     "form": "pensione"
+    }
+   ],
+   "options": [
+    "piccolo albergo familiare",
+    "reddito dopo la fine del lavoro",
+    "stipendio da giovane",
+    "borsa di studio"
+   ],
+   "answers": [
+    "reddito dopo la fine del lavoro"
+   ],
+   "explanation": "Pensione = aposentadoria. Può essere anche un piccolo albergo («pensão»).",
+   "translation": "aposentadoria; pensão"
+  },
+  {
+   "id": "v-sorveglianza",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "notizie",
+   "rank": 2573,
+   "word": "sorveglianza",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Il museo ha rafforzato la sorveglianza dopo il furto di sabato.",
+     "form": "sorveglianza"
+    }
+   ],
+   "options": [
+    "controllo con guardie e telecamere",
+    "orario di apertura",
+    "costo del biglietto",
+    "pulizia delle sale"
+   ],
+   "answers": [
+    "controllo con guardie e telecamere"
+   ],
+   "explanation": "Sorveglianza = controllo di un luogo o di una persona. Vigilância.",
+   "translation": "vigilância"
+  },
+  {
+   "id": "v-costringere",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2575,
+   "word": "costringere",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Nessuno può costringerti a firmare quel contratto.",
+     "form": "costringerti"
+    }
+   ],
+   "options": [
+    "consigliare",
+    "autorizzare",
+    "aiutare",
+    "obbligare, forzare"
+   ],
+   "answers": [
+    "obbligare, forzare"
+   ],
+   "explanation": "Costringere = obbligare qualcuno a fare qualcosa.",
+   "translation": "obrigar; forçar"
+  },
+  {
+   "id": "v-affitto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2584,
+   "word": "affitto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Pago seicento euro di affitto al mese per un monolocale.",
+     "form": "affitto"
+    }
+   ],
+   "options": [
+    "tassa sulla casa",
+    "rata del mutuo",
+    "pagamento mensile per abitare",
+    "spese del condominio"
+   ],
+   "answers": [
+    "pagamento mensile per abitare"
+   ],
+   "explanation": "Affitto = aluguel. «Affittare» = alugar.",
+   "translation": "aluguel"
+  },
+  {
+   "id": "v-bugiardo",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 2588,
+   "word": "bugiardo",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Non fidarti di lui: è un bugiardo e promette sempre cose che non fa.",
+     "form": "bugiardo"
+    }
+   ],
+   "options": [
+    "che parla troppo",
+    "che non dice la verità",
+    "che non ha soldi",
+    "che è molto timido"
+   ],
+   "answers": [
+    "che non dice la verità"
+   ],
+   "explanation": "Bugiardo = chi dice bugie, mentiroso.",
+   "translation": "mentiroso"
+  },
+  {
+   "id": "v-dono",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "animo",
+   "rank": 2594,
+   "word": "dono",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Questo orologio è un dono di mia nonna per i miei diciotto anni.",
+     "form": "dono"
+    }
+   ],
+   "options": [
+    "regalo",
+    "proprietario",
+    "eredità",
+    "premio sportivo"
+   ],
+   "answers": [
+    "regalo"
+   ],
+   "explanation": "Dono = regalo, presente. Non è «dono» (patrão) del portoghese.",
+   "translation": "presente; dom"
+  },
+  {
+   "id": "v-strega",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "persone",
+   "rank": 2602,
+   "word": "strega",
+   "pos": "s. f.",
+   "contexts": [
+    {
+     "text": "Nella fiaba la strega vive nel bosco e prepara pozioni.",
+     "form": "strega"
+    }
+   ],
+   "options": [
+    "regina del regno",
+    "principessa addormentata",
+    "fata gentile",
+    "donna con poteri magici"
+   ],
+   "answers": [
+    "donna con poteri magici"
+   ],
+   "explanation": "Strega = bruxa. Non ha parenti in portoghese.",
+   "translation": "bruxa"
+  },
+  {
+   "id": "v-coso",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 2604,
+   "word": "coso",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Passami quel coso lì, no, quello accanto al telefono.",
+     "form": "coso"
+    }
+   ],
+   "options": [
+    "persona antipatica",
+    "tipo di computer",
+    "oggetto senza nome preciso",
+    "posto lontano"
+   ],
+   "answers": [
+    "oggetto senza nome preciso"
+   ],
+   "explanation": "Coso = coisa, treco, quando non ricordi il nome. Colloquiale.",
+   "translation": "coisa; trem; treco"
+  },
+  {
+   "id": "v-impegnato",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 2611,
+   "word": "impegnato",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Scusa, domani sono impegnato tutto il giorno: ci sentiamo giovedì?",
+     "form": "impegnato"
+    }
+   ],
+   "options": [
+    "in ritardo",
+    "occupato in altri impegni",
+    "malato",
+    "contento"
+   ],
+   "answers": [
+    "occupato in altri impegni"
+   ],
+   "explanation": "Impegnato = occupato, che ha cose da fare. «Impegno» = compromisso.",
+   "translation": "ocupado; comprometido"
+  },
+  {
+   "id": "v-gelato",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "tavola",
+   "rank": 2620,
+   "word": "gelato",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "Dopo cena andiamo a prendere un gelato in piazza?",
+     "form": "gelato"
+    }
+   ],
+   "options": [
+    "dolce freddo e cremoso",
+    "torta calda al forno",
+    "bibita con ghiaccio",
+    "frutta fresca a pezzi"
+   ],
+   "answers": [
+    "dolce freddo e cremoso"
+   ],
+   "explanation": "Gelato = sorvete. Come aggettivo vuol dire anche congelado.",
+   "translation": "sorvete"
+  },
+  {
+   "id": "v-perfino",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "parlato",
+   "rank": 2621,
+   "word": "perfino",
+   "pos": "avv.",
+   "contexts": [
+    {
+     "text": "Era così stanco che si è addormentato perfino in piedi.",
+     "form": "perfino"
+    }
+   ],
+   "options": [
+    "soltanto",
+    "appena",
+    "quasi",
+    "addirittura, anche"
+   ],
+   "answers": [
+    "addirittura, anche"
+   ],
+   "explanation": "Perfino = addirittura, até. Sinonimo di «persino».",
+   "translation": "até (mesmo)"
+  },
+  {
+   "id": "v-festeggiare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2645,
+   "word": "festeggiare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Dobbiamo festeggiare! Stasera offro io la cena a tutti.",
+     "form": "festeggiare"
+    }
+   ],
+   "options": [
+    "preparare un viaggio",
+    "rimandare a domani",
+    "celebrare con una festa",
+    "ringraziare per iscritto"
+   ],
+   "answers": [
+    "celebrare con una festa"
+   ],
+   "explanation": "Festeggiare = celebrare, fare festa.",
+   "translation": "comemorar"
+  },
+  {
+   "id": "v-indovinare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "azioni",
+   "rank": 2646,
+   "word": "indovinare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Prova a indovinare cosa ti ho comprato per il compleanno!",
+     "form": "indovinare"
+    }
+   ],
+   "options": [
+    "chiedere un consiglio",
+    "dire giusto senza sapere",
+    "aprire il pacco",
+    "scegliere con calma"
+   ],
+   "answers": [
+    "dire giusto senza sapere"
+   ],
+   "explanation": "Indovinare = adivinhar. «Indovinello» = adivinha.",
+   "translation": "adivinhar"
+  },
+  {
+   "id": "v-attaccare",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2648,
+   "word": "attaccare",
+   "pos": "v.",
+   "contexts": [
+    {
+     "text": "Attacca il quadro al muro con un chiodo, qui sopra il divano.",
+     "form": "Attacca"
+    }
+   ],
+   "options": [
+    "fissare, appendere",
+    "togliere dal muro",
+    "pulire con un panno",
+    "colpire per primo"
+   ],
+   "answers": [
+    "fissare, appendere"
+   ],
+   "explanation": "Attaccare = fissare, appendere; ma anche iniziare un attacco. Non vuol dire solo «atacar».",
+   "translation": "atacar; grudar; pendurar"
+  },
+  {
+   "id": "v-sporco",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2651,
+   "word": "sporco",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Le mani sono sporche di fango: lavale prima di mangiare.",
+     "form": "sporche"
+    }
+   ],
+   "options": [
+    "bagnato",
+    "rotto",
+    "freddo",
+    "non pulito"
+   ],
+   "answers": [
+    "non pulito"
+   ],
+   "explanation": "Sporco = sujo. Il contrario è «pulito».",
+   "translation": "sujo"
+  },
+  {
+   "id": "v-pulito",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "casa",
+   "rank": 2265,
+   "word": "pulito",
+   "pos": "agg.",
+   "contexts": [
+    {
+     "text": "Hai le scarpe pulite? Allora puoi entrare in casa.",
+     "form": "pulite"
+    }
+   ],
+   "options": [
+    "educato e gentile",
+    "bagnato di pioggia",
+    "senza sporco",
+    "vecchio e rotto"
+   ],
+   "answers": [
+    "senza sporco"
+   ],
+   "explanation": "Pulito = limpo. Non è «polido» (educato).",
+   "translation": "limpo"
+  },
+  {
+   "id": "v-voto",
+   "track": "vocab",
+   "type": "sens",
+   "topic": "lavoro",
+   "rank": 2655,
+   "word": "voto",
+   "pos": "s. m.",
+   "contexts": [
+    {
+     "text": "A scuola ho preso un bel voto in storia: otto e mezzo.",
+     "form": "voto"
+    }
+   ],
+   "options": [
+    "premio per il migliore",
+    "valutazione data a scuola",
+    "scelta in un'elezione",
+    "promessa solenne"
+   ],
+   "answers": [
+    "valutazione data a scuola"
+   ],
+   "explanation": "Voto = nota (scolastica). Anche voto in un'elezione.",
+   "translation": "nota; voto"
+  }
+ ]
+}

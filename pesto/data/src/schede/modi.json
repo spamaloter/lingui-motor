@@ -1,0 +1,335 @@
+{
+  "futuro-forme": {
+    "quando": "Il futuro serve per parlare di quello che succederà: domani, l'anno prossimo, tra un mese.",
+    "forma": "Si prende l'infinito senza la -e finale e si aggiunge -ò, -ai, -à, -emo, -ete, -anno. Nei verbi in -are la -a- diventa -e-: parlare → parlerò. -care/-gare: cercherò, pagherò. -ciare/-giare perdono la i: mangerò, comincerò. Irregolari: sarò, avrò, andrò, verrò, vorrò, potrò, dovrò, vedrò, berrò, rimarrò, terrò.",
+    "esempi": [
+      "Domani parlerò con il direttore.",
+      "Pagherò io la cena.",
+      "L'estate prossima andremo in Sardegna.",
+      "I miei genitori verranno a Natale."
+    ],
+    "trappole": [
+      "In portoghese si dice «falarei», con la a: in italiano è parlerò, con la e.",
+      "Molti verbi hanno un futuro corto: andrò (non anderò), verrò (non venirò), berrò (non beverò)."
+    ]
+  },
+  "futuro-uso": {
+    "quando": "Per il futuro l'italiano usa il futuro (partirò) oppure, nel parlato, il presente con un'indicazione di tempo (domani parto). «Andare a + infinito» non indica il futuro: indica solo un movimento.",
+    "forma": "",
+    "esempi": [
+      "Domani parto per Milano.",
+      "Secondo il meteo, stasera pioverà.",
+      "Vado a mangiare = vado in un posto per mangiare.",
+      "L'anno prossimo il governo aumenterà le tasse."
+    ],
+    "trappole": [
+      "In portoghese «vai chover», «vou viajar» sono futuri. In italiano «va a piovere» è sbagliato: si dice «pioverà» o «piove».",
+      "Il presente per il futuro (domani parto) è normalissimo in italiano: non è un errore."
+    ]
+  },
+  "futuro-ipotesi": {
+    "quando": "Il futuro serve anche per fare un'ipotesi sul presente, quando non siamo sicuri. «Sarà a casa» = probabilmente è a casa.",
+    "forma": "Si usano soprattutto essere e avere: sarà, saranno, avrà.",
+    "esempi": [
+      "Non risponde: sarà in riunione.",
+      "Il nuovo vicino avrà trent'anni.",
+      "Saranno le otto.",
+      "Sarà vero?"
+    ],
+    "trappole": [
+      "In portoghese si dice «deve estar», «deve ter». In italiano basta il futuro: sarà, avrà.",
+      "Con le ore il verbo è plurale: saranno le otto (ma sarà l'una)."
+    ]
+  },
+  "futuro-anteriore": {
+    "quando": "Il futuro anteriore indica un'azione futura che finisce prima di un'altra azione futura. Si usa spesso dopo quando, appena, dopo che.",
+    "forma": "Futuro di essere o avere + participio: avrò finito, sarò arrivato/a. Con essere il participio concorda: sarete tornati.",
+    "esempi": [
+      "Quando avrò finito il lavoro, verrò a cena.",
+      "Appena sarò arrivata in albergo, ti chiamerò.",
+      "Dopo che avrete mangiato, usciremo."
+    ],
+    "trappole": [
+      "In portoghese «quando eu tiver terminado» usa sempre «ter». In italiano i verbi di movimento (arrivare, tornare, partire) vogliono essere: sarò arrivato.",
+      "Non esiste in italiano il «futuro do subjuntivo»: «quando chegar» si dice «quando arriverò» o «quando sarò arrivato»."
+    ],
+    "vedi": "futuro-forme"
+  },
+  "condizionale-cortesia": {
+    "quando": "Il condizionale rende una richiesta più gentile: al bar, in albergo, al telefono. Si usa anche per dire un desiderio.",
+    "forma": "Infinito senza -e + -ei, -esti, -ebbe, -emmo, -este, -ebbero. Verbi in -are: -a- → -e- (parlerei). Irregolari come il futuro: vorrei, potrei, dovrei, sarei, avrei, andrei, verrei.",
+    "esempi": [
+      "Vorrei un caffè, per favore.",
+      "Potrebbe chiamarmi un taxi?",
+      "Mi daresti una mano?",
+      "Mi piacerebbe vedere Napoli."
+    ],
+    "trappole": [
+      "«Gostaria de» si dice «vorrei» (vorrei un caffè) o «mi piacerebbe» (mi piacerebbe vedere Napoli). Con «piacere» il verbo concorda con la cosa che piace: mi piacerebbero due giorni al mare.",
+      "Volere, potere, dovere perdono la vocale: vorrei, potrei, dovrei (non volerei, poterei)."
+    ]
+  },
+  "condizionale-consiglio": {
+    "quando": "Per dare un consiglio si usa il condizionale, soprattutto di dovere (dovresti), oppure «al tuo posto» + condizionale, oppure «faresti meglio a».",
+    "forma": "Io -ei, tu -esti, lui -ebbe: io comprerei, tu dovresti, lui farebbe.",
+    "esempi": [
+      "Dovresti dormire di più.",
+      "Al tuo posto non comprerei quella macchina.",
+      "Fareste meglio a prenotare."
+    ],
+    "trappole": [
+      "Attenzione alla prima persona: io comprerei (-ei), non «comprerebbi».",
+      "«Dovresti» è un consiglio; «dovevi» è un rimprovero sul passato."
+    ],
+    "vedi": "condizionale-cortesia"
+  },
+  "condizionale-passato": {
+    "quando": "Quando raccontiamo al passato un'azione che doveva succedere dopo, l'italiano usa il condizionale passato: «ha detto che sarebbe venuto».",
+    "forma": "Condizionale di essere o avere + participio: avrebbe riparato, sarebbe venuto/a.",
+    "esempi": [
+      "Luca ha detto che sarebbe venuto alle otto.",
+      "Mi avevi promesso che mi avresti chiamato.",
+      "Sapevo che avrebbe piovuto."
+    ],
+    "trappole": [
+      "In portoghese si dice «disse que viria» (condizionale semplice). In italiano «ha detto che verrebbe» è sbagliato: si dice «sarebbe venuto».",
+      "Anche se l'azione forse non è ancora successa, la forma sicura è il condizionale passato. Nel parlato, se l'azione è ancora nel futuro, si sente anche «ha detto che verrà»."
+    ],
+    "vedi": "concordanza-posteriore"
+  },
+  "condizionale-notizia": {
+    "quando": "Nei giornali e al telegiornale il condizionale indica una notizia non confermata: il giornalista riporta una voce, ma non la garantisce.",
+    "forma": "Presente: sarebbe, avrebbe. Passato: avrebbe detto, sarebbe entrato.",
+    "esempi": [
+      "Il ministro avrebbe già firmato il decreto.",
+      "Secondo la polizia, il ladro sarebbe entrato dalla finestra.",
+      "Secondo alcuni testimoni, i rapinatori sarebbero fuggiti su un'auto bianca."
+    ],
+    "trappole": [
+      "In portoghese si dice sempre «teria»: «teria entrado», «teriam fugido». In italiano i verbi di movimento vogliono essere: sarebbe entrato, sarebbero fuggiti (non «avrebbe entrato»).",
+      "Non è un'ipotesi con «se»: è un modo per dire «si dice che»."
+    ],
+    "vedi": "condizionale-passato"
+  },
+  "congiuntivo-presente-opinione": {
+    "quando": "Dopo i verbi di opinione (penso che, credo che, mi sembra che, ho l'impressione che, dubito che) si usa il congiuntivo.",
+    "forma": "-are: -i, -i, -i, -iamo, -iate, -ino (parli). -ere/-ire: -a, -a, -a, -iamo, -iate, -ano (prenda, senta). -isc-: capisca.",
+    "esempi": [
+      "Credo che il museo sia chiuso.",
+      "Penso che Laura lavori in farmacia.",
+      "Mi sembra che abbia ragione.",
+      "Non credo che il treno arrivi in orario."
+    ],
+    "trappole": [
+      "In portoghese si dice «acho que é» (indicativo). In italiano: credo che sia.",
+      "Con le cose sicure si usa l'indicativo: so che è, sono sicuro che è."
+    ],
+    "vedi": "congiuntivo-presente-volonta"
+  },
+  "congiuntivo-presente-volonta": {
+    "quando": "Si usa il congiuntivo dopo i verbi di volontà e di speranza (voglio che, spero che, preferisco che) e dopo le espressioni impersonali (è importante che, è necessario che, bisogna che, è meglio che).",
+    "forma": "Al singolare le tre persone sono uguali: che io, tu, lui parli. Per chiarire si usa il pronome: che tu parli.",
+    "esempi": [
+      "Spero che il direttore parli inglese.",
+      "È importante che arriviate presto.",
+      "Bisogna che tutti mostrino il passaporto.",
+      "Preferisco che i bambini non guardino la TV."
+    ],
+    "trappole": [
+      "Il portoghese «que ele fale» ha la -e; l'italiano ha la -i: che lui parli.",
+      "Se il soggetto è lo stesso si usa l'infinito: voglio partire (non «voglio che io parta»)."
+    ],
+    "vedi": "congiuntivo-presente-opinione"
+  },
+  "congiuntivo-presente-congiunzioni": {
+    "quando": "Alcune congiunzioni vogliono sempre il congiuntivo: benché, sebbene, nonostante (= anche se), affinché (= per), prima che, a meno che (non), purché.",
+    "forma": "",
+    "esempi": [
+      "Benché sia caro, il ristorante è sempre pieno.",
+      "Ti lascio le chiavi affinché tu possa entrare.",
+      "Devo finire prima che arrivi il capo.",
+      "Andiamo al mare, a meno che non piova."
+    ],
+    "trappole": [
+      "Prima che + congiuntivo solo se i soggetti sono diversi. Con lo stesso soggetto: prima di + infinito (finisco prima di uscire). «Prima di arrivare il capo», come il portoghese «antes de o chefe chegar», è sbagliato.",
+      "Dopo «a meno che» si mette quasi sempre «non», ma la frase non diventa negativa.",
+      "«Anche se» vuole l'indicativo: anche se è caro (in portoghese «mesmo que seja», con il congiuntivo). «Benché» vuole il congiuntivo: benché sia caro."
+    ]
+  },
+  "congiuntivo-presente-irregolari": {
+    "quando": "Molti verbi frequenti hanno un congiuntivo presente irregolare. Sono da imparare a memoria, perché si usano sempre.",
+    "forma": "essere → sia; avere → abbia; andare → vada; fare → faccia; potere → possa; dovere → debba; volere → voglia; sapere → sappia; venire → venga; dire → dica; uscire → esca; stare → stia; dare → dia.",
+    "esempi": [
+      "Spero che tu faccia buon viaggio.",
+      "Vuole che io vada dal dentista.",
+      "Non penso che sappia la verità.",
+      "Dubito che esca stasera."
+    ],
+    "trappole": [
+      "«Vadi», «facci», «dichi» si sentono, ma sono errori: vada, faccia, dica.",
+      "Uscire cambia la vocale: esca, non «usca»."
+    ],
+    "vedi": "congiuntivo-presente-opinione"
+  },
+  "congiuntivo-imperfetto-forme": {
+    "quando": "Il congiuntivo imperfetto si usa quando il verbo principale è al passato o al condizionale, e dopo «se» nelle ipotesi.",
+    "forma": "Base dell'imperfetto + -ssi, -ssi, -sse, -ssimo, -ste, -ssero: parlassi, prendessi, partissi. Irregolari: essere → fossi; stare → stessi; dare → dessi; fare → facessi; dire → dicessi; bere → bevessi.",
+    "esempi": [
+      "Pensavo che tu stessi a Torino.",
+      "Volevo che mi desse un tavolo.",
+      "Voleva che facessimo gli esercizi.",
+      "Mi sembrava strano che non dicessi niente."
+    ],
+    "trappole": [
+      "Stare e dare hanno la e: stessi, dessi (non «stassi», «dassi»).",
+      "«Io» e «tu» hanno la stessa forma (che io fossi, che tu fossi); «lui» ha -sse (che lui fosse)."
+    ],
+    "vedi": "congiuntivo-imperfetto-concordanza"
+  },
+  "congiuntivo-imperfetto-concordanza": {
+    "quando": "Se il verbo principale è al passato (pensavo, credevo, mi sembrava, volevo) o al condizionale (vorrei, preferirei), nella frase con «che» si usa il congiuntivo imperfetto.",
+    "forma": "",
+    "esempi": [
+      "Pensavo che il museo fosse aperto.",
+      "Mi sembrava che Marco fosse stanco.",
+      "Vorrei che il governo facesse di più.",
+      "Speravo che tu potessi venire."
+    ],
+    "trappole": [
+      "In portoghese «pensei que era» usa l'indicativo. In italiano: pensavo che fosse.",
+      "Dopo «vorrei che» non si usa il congiuntivo presente: vorrei che tu venissi (non «venga»)."
+    ],
+    "vedi": "concordanza-contemporanea"
+  },
+  "congiuntivo-imperfetto-passato": {
+    "quando": "Il congiuntivo passato si usa con il verbo principale al presente (penso, spero, mi dispiace) quando l'azione è già successa.",
+    "forma": "Congiuntivo presente di essere o avere + participio: che sia uscito, che abbia perso. I verbi di movimento e i riflessivi vogliono essere.",
+    "esempi": [
+      "Penso che sia già uscito.",
+      "Spero che vi siate divertiti.",
+      "Mi dispiace che tu abbia perso il volo."
+    ],
+    "trappole": [
+      "«Abbi» è solo l'imperativo (abbi pazienza!). Il congiuntivo è sempre «abbia».",
+      "Uscire, partire, arrivare vogliono essere: che sia uscito (non «abbia uscito»)."
+    ],
+    "vedi": "concordanza-anteriore"
+  },
+  "congiuntivo-imperfetto-sefossi": {
+    "quando": "«Se fossi in te» + condizionale serve per dare un consiglio. «Magari» + congiuntivo imperfetto esprime un desiderio forte.",
+    "forma": "Se fossi in te + condizionale; magari + congiuntivo imperfetto.",
+    "esempi": [
+      "Se fossi in te, prenderei il treno.",
+      "Se fossi in lei, chiederei un rimborso.",
+      "Magari fosse vero!",
+      "Magari avessi più tempo!"
+    ],
+    "trappole": [
+      "«Se eu fosse você» = «se fossi in te», con «in». La forma standard è sempre con «in».",
+      "«Magari» da solo vuol dire anche «forse» (magari vengo); con il congiuntivo imperfetto è un desiderio (= quem dera)."
+    ],
+    "vedi": "periodo-ipotetico-possibile"
+  },
+  "periodo-ipotetico-reale": {
+    "quando": "Quando l'ipotesi è reale o molto probabile, si usa l'indicativo nelle due parti: presente + presente, oppure futuro + futuro.",
+    "forma": "Se + presente → presente/imperativo; se + futuro → futuro.",
+    "esempi": [
+      "Se piove, restiamo a casa.",
+      "Se hai bisogno, chiamami.",
+      "Se arriverete presto, troverete posto.",
+      "Se finisco presto, passo da te."
+    ],
+    "trappole": [
+      "Il portoghese «se chover» usa il futuro do subjuntivo, che in italiano non esiste. Non si dice «se piova»: si dice «se piove».",
+      "Il congiuntivo dopo «se» c'è solo nelle ipotesi possibili o irreali (se piovesse)."
+    ],
+    "vedi": "periodo-ipotetico-possibile"
+  },
+  "periodo-ipotetico-possibile": {
+    "quando": "Quando l'ipotesi è possibile ma poco probabile, o immaginaria nel presente: se + congiuntivo imperfetto, e poi condizionale.",
+    "forma": "Se + congiuntivo imperfetto (avessi, fossi, potessi) → condizionale presente (farei, andrei).",
+    "esempi": [
+      "Se avessi tempo, verrei.",
+      "Se il biglietto costasse meno, andrei a Venezia.",
+      "Se vincessi alla lotteria, smetterei di lavorare."
+    ],
+    "trappole": [
+      "Dopo «se» non si mette mai il condizionale: «se avrei» è un errore (lo fanno anche molti italiani).",
+      "In portoghese «se eu tivesse, eu faria»: la struttura è la stessa, ma attenzione alle forme (avessi, non avrei)."
+    ],
+    "vedi": "periodo-ipotetico-irreale"
+  },
+  "periodo-ipotetico-irreale": {
+    "quando": "Per un'ipotesi sul passato che non si è realizzata: se + congiuntivo trapassato, e poi condizionale passato.",
+    "forma": "Se + avessi/fossi + participio → avrei/sarei + participio. Verbi di movimento e riflessivi vogliono essere: se fossi partito, sarei arrivato.",
+    "esempi": [
+      "Se avessi saputo, sarei venuta.",
+      "Se avessimo preso il treno delle sette, saremmo arrivati in tempo.",
+      "Se la polizia fosse intervenuta prima, il ladro non sarebbe scappato."
+    ],
+    "trappole": [
+      "In portoghese «teria chegado» usa sempre «ter». In italiano arrivare, venire, partire vogliono essere: sarei arrivato (non «avrei arrivato»).",
+      "Con essere il participio concorda: sarei venuta (lei), saremmo arrivati (noi)."
+    ],
+    "vedi": "periodo-ipotetico-parlato"
+  },
+  "periodo-ipotetico-parlato": {
+    "quando": "Nel parlato di tutti i giorni molti italiani usano l'imperfetto nelle due parti per un'ipotesi sul passato: «se lo sapevo, venivo». È da riconoscere; nello scritto si usa la forma standard.",
+    "forma": "Se + imperfetto → imperfetto. Equivale a: se + congiuntivo trapassato → condizionale passato.",
+    "esempi": [
+      "Se lo sapevo, venivo. (= Se l'avessi saputo, sarei venuto.)",
+      "Se partivamo prima, non perdevamo il treno.",
+      "Se c'eri tu, ci divertivamo di più."
+    ],
+    "trappole": [
+      "Non è un'abitudine nel passato: «se lo sapevo, venivo» parla di una cosa che non è successa.",
+      "Va bene in una conversazione informale, non in un'email di lavoro o in un tema."
+    ],
+    "vedi": "periodo-ipotetico-irreale"
+  },
+  "concordanza-contemporanea": {
+    "quando": "Quando le due azioni succedono nello stesso momento: con il verbo principale al presente si usa il congiuntivo presente; con il principale al passato o al condizionale, il congiuntivo imperfetto.",
+    "forma": "Presente → che sia. Passato → che fosse. Condizionale (vorrei, vorrebbe) → che fosse.",
+    "esempi": [
+      "Sembra che il governo voglia cambiare la legge.",
+      "Gli investigatori ritenevano che il testimone dicesse la verità.",
+      "Il ministro ha negato che ci fosse un accordo.",
+      "Vorrebbe che i cittadini partecipassero di più."
+    ],
+    "trappole": [
+      "Dopo il condizionale non va il congiuntivo presente: «vorrebbe che partecipino» è sbagliato.",
+      "Nei giornali questi verbi sono frequenti: ritenere, negare, temere, sospettare + congiuntivo."
+    ],
+    "vedi": "congiuntivo-imperfetto-concordanza"
+  },
+  "concordanza-posteriore": {
+    "quando": "Quando, dal punto di vista del passato, l'azione deve ancora succedere, si usa il condizionale passato. È tipico del discorso riportato nelle notizie.",
+    "forma": "Principale al passato + avrebbe/sarebbe + participio. Dopo verbi come immaginare, sperare va bene anche il congiuntivo imperfetto.",
+    "esempi": [
+      "Il meteo aveva previsto che avrebbe piovuto.",
+      "Il premier aveva assicurato che le tasse non sarebbero aumentate.",
+      "A marzo il portavoce ha annunciato che il premier avrebbe incontrato i sindacati la settimana successiva.",
+      "Nessuno immaginava che sarebbe diventata un successo."
+    ],
+    "trappole": [
+      "Il portoghese «choveria», «aumentariam» porta al condizionale semplice. In italiano ci vuole il condizionale passato: avrebbe piovuto.",
+      "Nel discorso riportato «domani» diventa «il giorno dopo» e «la settimana prossima» diventa «la settimana successiva»."
+    ],
+    "vedi": "condizionale-passato"
+  },
+  "concordanza-anteriore": {
+    "quando": "Quando l'azione della frase con «che» è successa prima: con il principale al presente si usa il congiuntivo passato; con il principale al passato, il congiuntivo trapassato.",
+    "forma": "Presente → che abbia fatto / sia partito. Passato → che avesse fatto / fosse partito.",
+    "esempi": [
+      "Penso che Luca abbia già prenotato.",
+      "Pensavo che Luca avesse già prenotato.",
+      "Temevo che il treno fosse partito.",
+      "La polizia sospettava che i ladri fossero entrati dal tetto."
+    ],
+    "trappole": [
+      "Il portoghese «pensei que tinha partido» usa l'indicativo. In italiano: pensavo che fosse partito.",
+      "Nel trapassato i verbi di movimento vogliono essere: fosse partito, fossero entrati."
+    ],
+    "vedi": "congiuntivo-imperfetto-passato"
+  }
+}

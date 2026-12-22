@@ -1,0 +1,1121 @@
+{
+ "changes": [
+  {
+   "id": "v-penible",
+   "action": "drop",
+   "why": "basique : tout B2 connaît « pénible »"
+  },
+  {
+   "id": "v-sapin",
+   "action": "drop",
+   "why": "basique (sapin de Noël), connu de tout B2"
+  },
+  {
+   "id": "v-berger",
+   "action": "drop",
+   "why": "basique (berger allemand), connu de tout B2"
+  },
+  {
+   "id": "v-abimer",
+   "action": "drop",
+   "why": "basique au sens « endommager », le seul présent dans la phrase ; distracteurs faibles"
+  },
+  {
+   "id": "v-tonnerre",
+   "action": "drop",
+   "why": "basique, connu de tout B2"
+  },
+  {
+   "id": "v-tourbillon",
+   "action": "drop",
+   "why": "transparent : « turbilhão » a le même sens en portugais"
+  },
+  {
+   "id": "v-berceau",
+   "action": "drop",
+   "why": "basique et transparent (berço)"
+  },
+  {
+   "id": "v-eclaircir",
+   "action": "drop",
+   "why": "transparent (esclarecer) ; la réponse répétait en plus « clair »"
+  },
+  {
+   "id": "v-estrade",
+   "action": "drop",
+   "why": "transparent : « estrado » a le même sens en portugais"
+  },
+  {
+   "id": "v-bruyamment",
+   "action": "drop",
+   "why": "basique (bruit, bruyant) ; se devine sans contexte"
+  },
+  {
+   "id": "v-tombant",
+   "action": "drop",
+   "why": "transparent : « à la nuit tombante » = « ao cair da noite », même image ; se devine par « tomber »"
+  },
+  {
+   "id": "v-persienne",
+   "action": "drop",
+   "why": "transparent : « persiana » a le même sens en portugais"
+  },
+  {
+   "id": "v-bonhomme",
+   "action": "fix",
+   "set": {
+    "translation": "o velho, o velhote"
+   },
+   "why": "« o bom homem » ne rend pas le sens familier de « vieux »"
+  },
+  {
+   "id": "v-vanter",
+   "action": "fix",
+   "set": {
+    "translation": "elogiar, exaltar"
+   },
+   "why": "« gabar » sonne vieilli/ambigu en PT-BR"
+  },
+  {
+   "id": "v-fouetter",
+   "action": "fix",
+   "set": {
+    "options": [
+     "cingler à coups de lanière",
+     "retenir en tirant sur les rênes",
+     "atteler à une voiture",
+     "encourager de la voix"
+    ],
+    "answers": [
+     "cingler à coups de lanière"
+    ]
+   },
+   "why": "la bonne réponse répétait le radical (fouet)"
+  },
+  {
+   "id": "v-chevelure",
+   "action": "fix",
+   "set": {
+    "options": [
+     "mèche de cheveux coupée en souvenir",
+     "coiffure élaborée faite de nattes",
+     "poils qui couvrent les joues et le menton",
+     "l'ensemble des poils de la tête"
+    ],
+    "answers": [
+     "l'ensemble des poils de la tête"
+    ]
+   },
+   "why": "la bonne réponse répétait le radical (cheveux)"
+  },
+  {
+   "id": "v-sitot",
+   "action": "fix",
+   "set": {
+    "options": [
+     "bien que, quoique",
+     "tant que, aussi longtemps que",
+     "dès que, au moment même où",
+     "avant que, en attendant que"
+    ],
+    "answers": [
+     "dès que, au moment même où"
+    ]
+   },
+   "why": "« aussitôt » contient le mot testé"
+  },
+  {
+   "id": "v-clocher",
+   "action": "fix",
+   "set": {
+    "options": [
+     "toit pointu d'une maison bourgeoise",
+     "porche couvert d'une église",
+     "tour élevée qui surmonte une église",
+     "partie de l'église où se trouve l'autel"
+    ],
+    "answers": [
+     "tour élevée qui surmonte une église"
+    ]
+   },
+   "why": "la bonne réponse répétait le radical (cloche) ; distracteur trop long"
+  },
+  {
+   "id": "v-consigne",
+   "action": "fix",
+   "set": {
+    "options": [
+     "mot de passe secret des gardes",
+     "ordre formel donné à une sentinelle",
+     "punition infligée à un soldat qui a fauté",
+     "rapport écrit remis à un supérieur"
+    ],
+    "answers": [
+     "ordre formel donné à une sentinelle"
+    ]
+   },
+   "why": "la réponse reprenait « précise » de la phrase 2 (« La consigne est précise »)"
+  },
+  {
+   "id": "v-desserrer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "serrer encore plus fort",
+     "ouvrir, relâcher (dents, mâchoires)",
+     "essuyer rapidement d'un revers de la main",
+     "mordre jusqu'au sang"
+    ],
+    "answers": [
+     "ouvrir, relâcher (dents, mâchoires)"
+    ]
+   },
+   "why": "la bonne réponse répétait le radical (serré)"
+  },
+  {
+   "id": "v-s-adosser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "se cacher derrière",
+     "se pencher en avant vers",
+     "s'asseoir au pied de",
+     "s'appuyer en arrière contre"
+    ],
+    "answers": [
+     "s'appuyer en arrière contre"
+    ]
+   },
+   "why": "la bonne réponse répétait le radical (dos)"
+  },
+  {
+   "id": "v-se-rejouir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "se plaindre amèrement de son sort",
+     "se moquer ouvertement de quelqu'un",
+     "éprouver du plaisir, du contentement",
+     "s'inquiéter vivement d'une chose imprévue"
+    ],
+    "answers": [
+     "éprouver du plaisir, du contentement"
+    ]
+   },
+   "why": "« joie » est de la famille de réjouir"
+  },
+  {
+   "id": "v-boucher",
+   "action": "fix",
+   "set": {
+    "options": [
+     "élargir peu à peu une fente ou une fissure",
+     "explorer un à un tous les recoins de",
+     "fermer une ouverture en la remplissant",
+     "souligner pour attirer l'attention sur"
+    ],
+    "answers": [
+     "fermer une ouverture en la remplissant"
+    ]
+   },
+   "why": "deux distracteurs ne collaient pas à la phrase (s'éliminaient seuls)"
+  },
+  {
+   "id": "v-egorger",
+   "action": "fix",
+   "set": {
+    "options": [
+     "étrangler en serrant le cou",
+     "frapper à mort à coups de bâton",
+     "poignarder par derrière, en traître",
+     "tuer en ouvrant le cou au couteau"
+    ],
+    "answers": [
+     "tuer en ouvrant le cou au couteau"
+    ]
+   },
+   "why": "la bonne réponse répétait le radical (gorge)"
+  },
+  {
+   "id": "v-enivrer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "plonger dans une lourde torpeur",
+     "étourdir de bruit et de paroles",
+     "griser, exalter jusqu'au vertige",
+     "pousser à la dépense, ruiner"
+    ],
+    "answers": [
+     "griser, exalter jusqu'au vertige"
+    ]
+   },
+   "why": "la bonne réponse répétait le radical (ivre)"
+  },
+  {
+   "id": "v-defoncer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "faire trembler sans le briser",
+     "crever d'une poussée",
+     "rayer, couvrir d'éraflures",
+     "renverser d'un coup brusque"
+    ],
+    "answers": [
+     "crever d'une poussée"
+    ]
+   },
+   "why": "« enfoncer » a le même radical que défoncer"
+  },
+  {
+   "id": "v-tresser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "nouer solidement ensemble",
+     "entrelacer plusieurs mèches",
+     "enrouler autour d'un axe",
+     "coudre bout à bout"
+    ],
+    "answers": [
+     "entrelacer plusieurs mèches"
+    ]
+   },
+   "why": "la réponse reprenait « nattes » de la phrase"
+  },
+  {
+   "id": "v-piteux",
+   "action": "fix",
+   "set": {
+    "options": [
+     "pieux, d'une dévotion sincère",
+     "penaud, triste et confus",
+     "méfiant, soupçonneux",
+     "arrogant, plein de morgue"
+    ],
+    "answers": [
+     "penaud, triste et confus"
+    ]
+   },
+   "why": "« pitié » est le radical de piteux"
+  },
+  {
+   "id": "v-huissier",
+   "action": "fix",
+   "set": {
+    "options": [
+     "officier qui fait exécuter les jugements",
+     "employé de ministère qui annonce les visiteurs",
+     "notaire qui rédige les contrats",
+     "usurier qui prête sur gages"
+    ],
+    "answers": [
+     "officier qui fait exécuter les jugements"
+    ]
+   },
+   "why": "la réponse reprenait « saisie » de la phrase ; rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-cure",
+   "action": "fix",
+   "set": {
+    "options": [
+     "traitement médical suivi",
+     "paroisse confiée à un prêtre",
+     "petite rente versée par l'Église",
+     "poste de maître d'école"
+    ],
+    "answers": [
+     "paroisse confiée à un prêtre"
+    ]
+   },
+   "why": "« curé » est le radical de cure"
+  },
+  {
+   "id": "v-relayer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "s'arrêter une nuit à l'auberge",
+     "payer le droit de passage",
+     "faire demi-tour sur la route",
+     "changer de monture pour repartir"
+    ],
+    "answers": [
+     "changer de monture pour repartir"
+    ]
+   },
+   "why": "la réponse reprenait « frais » et « poste » de la phrase 2"
+  },
+  {
+   "id": "v-geindre",
+   "action": "fix",
+   "set": {
+    "options": [
+     "pleurer à chaudes larmes",
+     "délirer, parler sans aucune suite",
+     "gémir, se plaindre doucement",
+     "jurer, proférer des injures grossières"
+    ],
+    "answers": [
+     "gémir, se plaindre doucement"
+    ]
+   },
+   "why": "la réponse reprenait « faiblement » des phrases 2 et 3 ; rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-boulette",
+   "action": "fix",
+   "set": {
+    "options": [
+     "petit bout déchiré",
+     "petite pelote ronde",
+     "mince copeau enroulé",
+     "tache, éclaboussure"
+    ],
+    "answers": [
+     "petite pelote ronde"
+    ]
+   },
+   "why": "« boule » est le radical de boulette"
+  },
+  {
+   "id": "v-pecheur",
+   "action": "fix",
+   "set": {
+    "options": [
+     "personne qui pêche du poisson",
+     "personne qui offense Dieu, fait le mal",
+     "mendiant qui vit des aumônes reçues",
+     "moine qui fait pénitence"
+    ],
+    "answers": [
+     "personne qui offense Dieu, fait le mal"
+    ]
+   },
+   "why": "« péché » est le radical de pécheur"
+  },
+  {
+   "id": "v-basse-cour",
+   "action": "fix",
+   "set": {
+    "options": [
+     "partie de ferme pour poulets et lapins",
+     "étable où l'on loge vaches et bœufs",
+     "potager clos derrière la maison",
+     "cuisine basse des domestiques"
+    ],
+    "answers": [
+     "partie de ferme pour poulets et lapins"
+    ]
+   },
+   "why": "la réponse reprenait « cour » (radical) et « volaille » (phrase 2)"
+  },
+  {
+   "id": "v-ecrin",
+   "action": "fix",
+   "set": {
+    "options": [
+     "bourse de cuir fermée",
+     "tiroir secret d'un meuble",
+     "coussin de velours brodé",
+     "petite boîte à joyaux"
+    ],
+    "answers": [
+     "petite boîte à joyaux"
+    ]
+   },
+   "why": "la réponse reprenait « bijoux » de la phrase 1"
+  },
+  {
+   "id": "v-redingote",
+   "action": "fix",
+   "set": {
+    "options": [
+     "veste d'homme ajustée, à basques",
+     "ample manteau sans manches",
+     "blouse de toile des paysans",
+     "gilet court orné de boutons dorés"
+    ],
+    "answers": [
+     "veste d'homme ajustée, à basques"
+    ]
+   },
+   "why": "la réponse reprenait « longue » de la phrase 1"
+  },
+  {
+   "id": "v-finesse",
+   "action": "fix",
+   "set": {
+    "options": [
+     "politesse délicate, gentillesse",
+     "subtilité, habileté rusée",
+     "réserve prudente, discrétion",
+     "ironie mordante, moquerie"
+    ],
+    "answers": [
+     "subtilité, habileté rusée"
+    ]
+   },
+   "why": "la réponse reprenait « esprit » (phrase 2 : « la finesse de son esprit »)"
+  },
+  {
+   "id": "v-engraisser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "mener paître au pré",
+     "soigner les maladies de",
+     "faire grossir en nourrissant bien",
+     "élever, faire naître et grandir"
+    ],
+    "answers": [
+     "faire grossir en nourrissant bien"
+    ]
+   },
+   "why": "« gras » est le radical d'engraisser"
+  },
+  {
+   "id": "v-attendrissement",
+   "action": "fix",
+   "set": {
+    "options": [
+     "émotion douce qui touche le cœur",
+     "pitié teintée d'un léger mépris amusé",
+     "abattement, lassitude profonde",
+     "gêne, embarras d'un timide"
+    ],
+    "answers": [
+     "émotion douce qui touche le cœur"
+    ]
+   },
+   "why": "« tendre » est le radical d'attendrissement"
+  },
+  {
+   "id": "v-emoi",
+   "action": "fix",
+   "set": {
+    "options": [
+     "joie paisible, sereine et profonde",
+     "vive agitation, grand trouble",
+     "tristesse lourde et accablante",
+     "colère sourde et contenue"
+    ],
+    "answers": [
+     "vive agitation, grand trouble"
+    ]
+   },
+   "why": "« émotion » est de la même famille qu'émoi"
+  },
+  {
+   "id": "v-charnu",
+   "action": "fix",
+   "set": {
+    "options": [
+     "rouge vif, très coloré",
+     "fin et délicatement dessiné",
+     "épais, plein et dodu",
+     "sec, gercé par le froid"
+    ],
+    "answers": [
+     "épais, plein et dodu"
+    ]
+   },
+   "why": "« chair » est le radical de charnu"
+  },
+  {
+   "id": "v-cense",
+   "action": "fix",
+   "set": {
+    "options": [
+     "supposé, considéré comme",
+     "décidé, résolu à l'avance à",
+     "capable, en état de",
+     "soupçonné, accusé à tort de"
+    ],
+    "answers": [
+     "supposé, considéré comme"
+    ],
+    "translation": "suposto, tido como"
+   },
+   "why": "adjectif : « supostamente » est un advérbio ; rééquilibrage des longueurs (position de taille de la bonne réponse) ; « obligé, contraint de » pouvait presque servir dans la phrase 1"
+  },
+  {
+   "id": "v-devise",
+   "action": "fix",
+   "set": {
+    "options": [
+     "mot d'ordre convenu en secret",
+     "emblème peint sur un blason",
+     "courte formule qui résume un idéal",
+     "somme d'argent en monnaie étrangère"
+    ],
+    "answers": [
+     "courte formule qui résume un idéal"
+    ]
+   },
+   "why": "réponse trop longue (longueur)"
+  },
+  {
+   "id": "v-chambranle",
+   "action": "fix",
+   "set": {
+    "options": [
+     "plaque de fonte au fond du foyer",
+     "grille posée devant le feu",
+     "encadrement d'une baie ou d'un foyer",
+     "rebord de pierre du seuil"
+    ],
+    "answers": [
+     "encadrement d'une baie ou d'un foyer"
+    ]
+   },
+   "why": "réponse reprenait « cheminées » de la phrase 1 ; longueur"
+  },
+  {
+   "id": "v-s-appreter",
+   "action": "fix",
+   "set": {
+    "options": [
+     "refuser de faire quelque chose",
+     "se préparer à faire quelque chose",
+     "hésiter avant d'agir",
+     "s'exercer en vue d'une épreuve"
+    ],
+    "answers": [
+     "se préparer à faire quelque chose"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-sanglot",
+   "action": "fix",
+   "set": {
+    "options": [
+     "cri aigu poussé sous l'effet de la peur",
+     "soupir long poussé par lassitude",
+     "gémissement sourd d'un malade",
+     "spasme de la respiration quand on pleure"
+    ],
+    "answers": [
+     "spasme de la respiration quand on pleure"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-quelconque",
+   "action": "fix",
+   "set": {
+    "options": [
+     "n'importe lequel, quel qu'il soit",
+     "clairement défini, précis",
+     "réel, effectivement constaté",
+     "exceptionnel, hors du commun"
+    ],
+    "answers": [
+     "n'importe lequel, quel qu'il soit"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-cueillir",
+   "action": "fix",
+   "set": {
+    "options": [
+     "planter des fleurs ou des arbres fruitiers",
+     "détacher des fruits ou des fleurs de leur tige",
+     "arroser et soigner les plantes d'un potager",
+     "trier des fruits dans une corbeille"
+    ],
+    "answers": [
+     "détacher des fruits ou des fleurs de leur tige"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-menager",
+   "action": "fix",
+   "set": {
+    "options": [
+     "surveiller en secret les faits et gestes",
+     "éviter soigneusement de rencontrer",
+     "traiter avec égards pour ne pas indisposer",
+     "dénoncer publiquement les fautes"
+    ],
+    "answers": [
+     "traiter avec égards pour ne pas indisposer"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-rabattre",
+   "action": "fix",
+   "set": {
+    "options": [
+     "soulever brusquement vers le haut",
+     "disperser dans tous les sens",
+     "faire retomber, ramener vers le bas",
+     "secouer vivement pour nettoyer"
+    ],
+    "answers": [
+     "faire retomber, ramener vers le bas"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-reverie",
+   "action": "fix",
+   "set": {
+    "options": [
+     "état où l'esprit vagabonde sans but précis",
+     "sommeil léger et agité de cauchemars",
+     "réflexion attentive et méthodique",
+     "souvenir précis d'un événement passé"
+    ],
+    "answers": [
+     "état où l'esprit vagabonde sans but précis"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-detresse",
+   "action": "fix",
+   "set": {
+    "options": [
+     "colère sourde et rentrée",
+     "lassitude causée par l'ennui",
+     "méfiance envers son entourage",
+     "sentiment d'abandon et d'angoisse profonde"
+    ],
+    "answers": [
+     "sentiment d'abandon et d'angoisse profonde"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-fumier",
+   "action": "fix",
+   "set": {
+    "options": [
+     "mélange de paille et d'excréments d'animaux",
+     "tas de bois coupé pour l'hiver",
+     "fosse où l'on jette les ordures ménagères",
+     "grange où l'on entasse le foin"
+    ],
+    "answers": [
+     "mélange de paille et d'excréments d'animaux"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-pelle",
+   "action": "fix",
+   "set": {
+    "options": [
+     "outil à dents de fer pour ratisser la terre",
+     "grosse pince de fer pour saisir les braises",
+     "outil plat à manche pour ramasser ou creuser",
+     "lame courbe à manche pour couper l'herbe"
+    ],
+    "answers": [
+     "outil plat à manche pour ramasser ou creuser"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-maille",
+   "action": "fix",
+   "set": {
+    "options": [
+     "rayure tissée dans une étoffe",
+     "bouton cousu sur le devant",
+     "couture qui assemble deux pièces",
+     "chacune des boucles de laine entrelacées"
+    ],
+    "answers": [
+     "chacune des boucles de laine entrelacées"
+    ]
+   },
+   "why": "la réponse reprenait « tricot » de la phrase"
+  },
+  {
+   "id": "v-s-embrouiller",
+   "action": "fix",
+   "set": {
+    "options": [
+     "se décourager et tout abandonner",
+     "s'irriter, perdre patience",
+     "perdre le fil, s'emmêler",
+     "s'ennuyer, trouver le temps long"
+    ],
+    "answers": [
+     "perdre le fil, s'emmêler"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-saule",
+   "action": "fix",
+   "set": {
+    "options": [
+     "arbre des rives aux rameaux souples",
+     "arbre au tronc blanc et à l'écorce lisse",
+     "grand arbre élancé qui borde les routes",
+     "arbuste épineux qui pousse dans les haies"
+    ],
+    "answers": [
+     "arbre des rives aux rameaux souples"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-chaton",
+   "action": "fix",
+   "set": {
+    "options": [
+     "inscription gravée dans l'anneau",
+     "cercle d'or nu de la bague",
+     "petite chaîne qui retient la bague",
+     "partie où la pierre est sertie"
+    ],
+    "answers": [
+     "partie où la pierre est sertie"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-tonnelle",
+   "action": "fix",
+   "set": {
+    "options": [
+     "abri de treillis fleuri",
+     "pavillon de pierre dans un parc",
+     "allée bordée de tilleuls",
+     "serre vitrée pour les fleurs"
+    ],
+    "answers": [
+     "abri de treillis fleuri"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-bidet",
+   "action": "fix",
+   "set": {
+    "options": [
+     "petit cheval de poste",
+     "grand cheval de bataille",
+     "mule qui porte les bagages",
+     "âne docile de meunier"
+    ],
+    "answers": [
+     "petit cheval de poste"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (la bonne réponse ne doit pas se trahir par sa taille)"
+  },
+  {
+   "id": "v-alentour",
+   "action": "fix",
+   "set": {
+    "options": [
+     "au loin, jusque sur l'horizon",
+     "tout autour, aux environs",
+     "derrière soi, dans son dos",
+     "en contrebas, plus bas"
+    ],
+    "answers": [
+     "tout autour, aux environs"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-broyer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "déchirer en mille petits lambeaux",
+     "froisser légèrement entre ses doigts",
+     "jeter au loin avec mépris",
+     "écraser, réduire en miettes"
+    ],
+    "answers": [
+     "écraser, réduire en miettes"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-negligemment",
+   "action": "fix",
+   "set": {
+    "options": [
+     "d'un air détaché, indifférent",
+     "à voix basse, en confidence",
+     "avec une politesse très appuyée",
+     "par mégarde, sans le faire exprès"
+    ],
+    "answers": [
+     "d'un air détaché, indifférent"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-friser",
+   "action": "fix",
+   "set": {
+    "options": [
+     "combattre, s'opposer fermement à",
+     "imiter, singer",
+     "dépasser de très loin, outrepasser",
+     "frôler, être tout près de"
+    ],
+    "answers": [
+     "frôler, être tout près de"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-rayonnement",
+   "action": "fix",
+   "set": {
+    "options": [
+     "chaleur lourde et presque étouffante",
+     "éclat lumineux qui se répand",
+     "odeur âcre d'une fumée",
+     "crépitement sec d'une flamme vive"
+    ],
+    "answers": [
+     "éclat lumineux qui se répand"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-s-enteter",
+   "action": "fix",
+   "set": {
+    "options": [
+     "s'énerver, perdre tout son calme",
+     "s'obstiner, refuser de céder",
+     "s'enivrer, perdre complètement la tête",
+     "se ruiner peu à peu"
+    ],
+    "answers": [
+     "s'obstiner, refuser de céder"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-pourpre",
+   "action": "fix",
+   "set": {
+    "options": [
+     "d'un mauve pâle et très doux",
+     "d'un rouge foncé et intense",
+     "d'un brun terne et comme sali",
+     "d'un blanc éclatant"
+    ],
+    "answers": [
+     "d'un rouge foncé et intense"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-libraire",
+   "action": "fix",
+   "set": {
+    "options": [
+     "marchand qui vend des livres",
+     "gardien d'une bibliothèque publique",
+     "ouvrier qui imprime les livres",
+     "artisan qui relie les livres"
+    ],
+    "answers": [
+     "marchand qui vend des livres"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-ecuyer",
+   "action": "fix",
+   "set": {
+    "options": [
+     "aumônier attaché à une grande maison",
+     "gentilhomme au service d'un grand",
+     "laquais chargé du service de la table",
+     "garde armé d'une prison"
+    ],
+    "answers": [
+     "gentilhomme au service d'un grand"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-greffier",
+   "action": "fix",
+   "set": {
+    "options": [
+     "geôlier qui garde les détenus en prison",
+     "avocat qui plaide pour la défense",
+     "juge qui prononce la peine",
+     "commis aux écritures de justice"
+    ],
+    "answers": [
+     "commis aux écritures de justice"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-positivement",
+   "action": "fix",
+   "set": {
+    "options": [
+     "avec optimisme, en bien",
+     "avec beaucoup de douceur et de politesse",
+     "sans doute, très probablement",
+     "formellement, sans ambiguïté"
+    ],
+    "answers": [
+     "formellement, sans ambiguïté"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-effare",
+   "action": "fix",
+   "set": {
+    "options": [
+     "essoufflé par la course",
+     "rouge de colère",
+     "égaré, saisi d'effroi",
+     "ébloui, saisi d'admiration"
+    ],
+    "answers": [
+     "égaré, saisi d'effroi"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-etoffe",
+   "action": "fix",
+   "set": {
+    "options": [
+     "fil de laine prêt à être tissé",
+     "tissu dont on fait vêtements et tentures",
+     "ruban de soie servant d'ornement aux robes",
+     "peau de bête tannée destinée à l'habillement"
+    ],
+    "answers": [
+     "tissu dont on fait vêtements et tentures"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-sursaut",
+   "action": "fix",
+   "set": {
+    "options": [
+     "état de profonde somnolence",
+     "mouvement brusque causé par une surprise",
+     "cri étouffé que l'on pousse en plein sommeil",
+     "sentiment de lassitude et de lourdeur au réveil"
+    ],
+    "answers": [
+     "mouvement brusque causé par une surprise"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-guise",
+   "action": "fix",
+   "set": {
+    "options": [
+     "avec la plus grande discrétion",
+     "selon sa volonté, comme il lui plaît",
+     "sous la contrainte, tout à fait malgré lui",
+     "en suivant docilement les conseils d'autrui"
+    ],
+    "answers": [
+     "selon sa volonté, comme il lui plaît"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-surplus",
+   "action": "fix",
+   "set": {
+    "options": [
+     "ce qui reste en plus d'une somme",
+     "intérêt payé pour un prêt",
+     "avance versée au marchand avant l'achat",
+     "réduction accordée sur le prix d'un achat"
+    ],
+    "answers": [
+     "ce qui reste en plus d'une somme"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-criniere",
+   "action": "fix",
+   "set": {
+    "options": [
+     "selle légère pour monter en amazone",
+     "courroie de cuir qui tient le mors",
+     "longs poils du cou du cheval",
+     "toison laineuse du mouton"
+    ],
+    "answers": [
+     "longs poils du cou du cheval"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  },
+  {
+   "id": "v-tinter",
+   "action": "fix",
+   "set": {
+    "options": [
+     "grincer de façon aiguë et désagréable",
+     "produire un son clair et léger",
+     "tomber lourdement",
+     "briller par moments, scintiller"
+    ],
+    "answers": [
+     "produire un son clair et léger"
+    ]
+   },
+   "why": "rééquilibrage des longueurs (position de taille de la bonne réponse)"
+  }
+ ]
+}

@@ -1,0 +1,854 @@
+{
+ "lang": "it",
+ "topics": [
+  {
+   "id": "preposizioni-articolate",
+   "label": "Le preposizioni articolate"
+  },
+  {
+   "id": "preposizioni-uso",
+   "label": "Quale preposizione?"
+  },
+  {
+   "id": "partitivo",
+   "label": "Il partitivo e le quantità"
+  }
+ ],
+ "questions": [
+  {
+   "id": "preposizioni-articolate-01",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Ho il numero di telefono ___ zio di Paolo.",
+   "options": [
+    "del",
+    "dello",
+    "dell'",
+    "di lo"
+   ],
+   "answers": [
+    "dello"
+   ],
+   "explanation": "Zio comincia con z, quindi l'articolo è lo (lo zio). Di + lo = dello. In portoghese si dice «do tio», ma in italiano del va solo con il."
+  },
+  {
+   "id": "preposizioni-articolate-02",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Il treno per Firenze parte ___ (da) binario 6.",
+   "answers": [
+    "dal"
+   ],
+   "explanation": "Si dice il binario, quindi da + il = dal. La preposizione e l'articolo diventano una parola sola."
+  },
+  {
+   "id": "preposizioni-articolate-03",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Le chiavi sono ___ (su) scaffale, accanto ai libri.",
+   "answers": [
+    "sullo"
+   ],
+   "explanation": "Scaffale comincia con s + consonante: lo scaffale. Su + lo = sullo, non «sul»."
+  },
+  {
+   "id": "preposizioni-articolate-04",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Ho lasciato l'ombrello ___ armadio dell'ingresso.",
+   "options": [
+    "nel",
+    "nello",
+    "nell'",
+    "in l'"
+   ],
+   "answers": [
+    "nell'"
+   ],
+   "explanation": "Armadio comincia con una vocale: l'armadio. In + l' = nell'. La forma «in l'» non esiste."
+  },
+  {
+   "id": "preposizioni-articolate-05",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Questo è il regalo ___ studenti per la professoressa.",
+   "options": [
+    "dei",
+    "degli",
+    "delle",
+    "di gli"
+   ],
+   "answers": [
+    "degli"
+   ],
+   "explanation": "Studenti comincia con s + consonante: gli studenti. Di + gli = degli. «Dei» va con i (i ragazzi → dei ragazzi)."
+  },
+  {
+   "id": "preposizioni-articolate-06",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Ho parlato ai zii di Marta al telefono.",
+   "options": [
+    "Ho parlato",
+    "ai zii",
+    "al telefono"
+   ],
+   "answers": [
+    "ai zii"
+   ],
+   "explanation": "Si dice gli zii (z), quindi a + gli = agli: «Ho parlato agli zii di Marta»."
+  },
+  {
+   "id": "preposizioni-articolate-07",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Il museo è aperto ___ (da) nove alle diciotto.",
+   "answers": [
+    "dalle"
+   ],
+   "explanation": "Con le ore si usa l'articolo: le nove. Da + le = dalle. In portoghese «das nove», in italiano dalle nove alle diciotto."
+  },
+  {
+   "id": "preposizioni-articolate-08",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "transforma",
+   "prompt": "Ho letto i messaggi dell'amico di Luca.",
+   "answers": [
+    "Ho letto i messaggi degli amici di Luca"
+   ],
+   "instruction": "Volgi al plurale le parole «dell'amico».",
+   "explanation": "L'amico al plurale è gli amici (davanti a vocale si usa gli). Di + gli = degli: «i messaggi degli amici»."
+  },
+  {
+   "id": "preposizioni-articolate-09",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Domani vado ___ psicologo.",
+   "options": [
+    "dal",
+    "dallo",
+    "dall'",
+    "da il"
+   ],
+   "answers": [
+    "dallo"
+   ],
+   "explanation": "Psicologo comincia con ps: lo psicologo, quindi da + lo = dallo. Con una persona si usa da: vado dal medico, dallo psicologo."
+  },
+  {
+   "id": "preposizioni-articolate-10",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Ho trovato questa foto ___ (in) zaino di Chiara.",
+   "answers": [
+    "nello"
+   ],
+   "explanation": "Zaino comincia con z: lo zaino. In + lo = nello."
+  },
+  {
+   "id": "preposizioni-articolate-11",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Grazie ___ aiuto!",
+   "options": [
+    "per l'",
+    "pel",
+    "pell'"
+   ],
+   "answers": [
+    "per l'"
+   ],
+   "explanation": "Per non si unisce all'articolo: per il, per l', per la. In portoghese «pelo, pela» sono una parola; in italiano no. Pel è una forma vecchia."
+  },
+  {
+   "id": "preposizioni-articolate-12",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Bologna è famosa ___ (per) sua cucina.",
+   "answers": [
+    "per la"
+   ],
+   "explanation": "In portoghese «famosa pela sua cozinha», in una parola sola. In italiano per resta separato dall'articolo: per la sua cucina."
+  },
+  {
+   "id": "preposizioni-articolate-13",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Stasera esco ___ amici di Giulia.",
+   "options": [
+    "con gli",
+    "cogli",
+    "con i",
+    "coi"
+   ],
+   "answers": [
+    "con gli"
+   ],
+   "explanation": "Amici comincia con vocale: gli amici. Con + gli resta separato: con gli amici. «Con i» e «coi» vanno solo con i (con i ragazzi)."
+  },
+  {
+   "id": "preposizioni-articolate-14",
+   "topic": "preposizioni-articolate",
+   "level": "B1",
+   "type": "transforma",
+   "prompt": "Ho lasciato un messaggio pei ragazzi.",
+   "answers": [
+    "Ho lasciato un messaggio per i ragazzi"
+   ],
+   "instruction": "Riscrivi la frase con la forma di oggi.",
+   "explanation": "Pei è una forma vecchia, oggi si scrive per i: «un messaggio per i ragazzi»."
+  },
+  {
+   "id": "preposizioni-articolate-15",
+   "topic": "preposizioni-articolate",
+   "level": "A1",
+   "type": "escolha",
+   "prompt": "Mia cugina vive ___ Germania da due anni.",
+   "options": [
+    "in",
+    "nella",
+    "a",
+    "alla"
+   ],
+   "answers": [
+    "in"
+   ],
+   "explanation": "Con il nome di un paese, da solo, si usa in senza articolo: in Germania, in Italia. In portoghese «na Alemanha», in italiano non si dice «nella Germania»."
+  },
+  {
+   "id": "preposizioni-articolate-16",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Quest'estate andiamo ___ Stati Uniti.",
+   "options": [
+    "in",
+    "negli",
+    "nei",
+    "agli"
+   ],
+   "answers": [
+    "negli"
+   ],
+   "explanation": "Con i paesi al plurale si usa l'articolo: gli Stati Uniti, quindi in + gli = negli Stati Uniti."
+  },
+  {
+   "id": "preposizioni-articolate-17",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Ho comprato questo vino nella Toscana, vicino a Siena.",
+   "options": [
+    "Ho comprato",
+    "nella Toscana",
+    "vicino a Siena"
+   ],
+   "answers": [
+    "nella Toscana"
+   ],
+   "explanation": "Con il nome di una regione, da solo, si usa in senza articolo: «in Toscana». In portoghese si dice «na Toscana»."
+  },
+  {
+   "id": "preposizioni-articolate-19",
+   "topic": "preposizioni-articolate",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Mio padre è nato nel Brasile, ma vive a Milano.",
+   "options": [
+    "Mio padre",
+    "nel Brasile",
+    "a Milano"
+   ],
+   "answers": [
+    "nel Brasile"
+   ],
+   "explanation": "In portoghese «no Brasil», ma in italiano il paese da solo non vuole articolo: «è nato in Brasile»."
+  },
+  {
+   "id": "preposizioni-articolate-20",
+   "topic": "preposizioni-articolate",
+   "level": "B1",
+   "type": "transforma",
+   "prompt": "Ho viaggiato molto in Italia.",
+   "answers": [
+    "Ho viaggiato molto nell'Italia del Sud",
+    "Ho viaggiato molto nell’Italia del Sud"
+   ],
+   "instruction": "Aggiungi «del Sud» dopo «Italia».",
+   "explanation": "Quando il nome del paese ha un'altra parola che lo precisa (del Sud), torna l'articolo: in Italia, ma nell'Italia del Sud."
+  },
+  {
+   "id": "preposizioni-uso-01",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Hai qualcosa ___ bere? Ho una sete terribile.",
+   "options": [
+    "da",
+    "per",
+    "di",
+    "a"
+   ],
+   "answers": [
+    "da"
+   ],
+   "explanation": "Qualcosa da + infinito vuol dire «qualcosa che si può o si deve fare». In portoghese «algo para beber», in italiano qualcosa da bere."
+  },
+  {
+   "id": "preposizioni-uso-02",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Ho una macchina ___ vendere: ti interessa?",
+   "answers": [
+    "da"
+   ],
+   "explanation": "Una macchina da vendere = una macchina che devo vendere. Nome + da + infinito, non «per vendere»."
+  },
+  {
+   "id": "preposizioni-uso-03",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Stasera non ho niente per fare, usciamo?",
+   "options": [
+    "non ho niente",
+    "per fare",
+    "usciamo"
+   ],
+   "answers": [
+    "per fare"
+   ],
+   "explanation": "Dopo niente, qualcosa, molto ecc. si usa da + infinito: «non ho niente da fare». «Per fare» è il portoghese «para fazer»."
+  },
+  {
+   "id": "preposizioni-uso-04",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "transforma",
+   "prompt": "Ho molti libri che devo leggere.",
+   "answers": [
+    "Ho molti libri da leggere"
+   ],
+   "instruction": "Riscrivi con «da» + infinito.",
+   "explanation": "«Libri che devo leggere» diventa «libri da leggere»: da + infinito indica una cosa da fare."
+  },
+  {
+   "id": "preposizioni-uso-05",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Abito a Bologna ___ tre anni e mi trovo benissimo.",
+   "answers": [
+    "da"
+   ],
+   "explanation": "Abito ancora a Bologna: l'azione continua oggi, quindi presente + da + tempo. In portoghese «moro há três anos», ma in italiano non si dice «ha tre anni»: si usa da."
+  },
+  {
+   "id": "preposizioni-uso-06",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "___ l'autobus da mezz'ora, ma non è ancora arrivato.",
+   "options": [
+    "Aspetto",
+    "Ho aspettato",
+    "Aspettavo"
+   ],
+   "answers": [
+    "Aspetto"
+   ],
+   "explanation": "Sto ancora aspettando: con da + tempo, per un'azione che continua, si usa il presente (o sto aspettando), non il passato prossimo."
+  },
+  {
+   "id": "preposizioni-uso-07",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Ho studiato italiano da due anni e ancora non capisco i film.",
+   "options": [
+    "Ho studiato",
+    "da due anni",
+    "non capisco"
+   ],
+   "answers": [
+    "Ho studiato"
+   ],
+   "explanation": "Studio ancora: l'azione non è finita. Con da + tempo si usa il presente: «Studio italiano da due anni»."
+  },
+  {
+   "id": "preposizioni-uso-08",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Conosco Marco ___ quando eravamo bambini.",
+   "answers": [
+    "da",
+    "fin da",
+    "sin da"
+   ],
+   "explanation": "«Da quando» (o «fin da quando») = desde quando, per un'azione che comincia nel passato e continua. Anche qui il verbo è al presente: conosco."
+  },
+  {
+   "id": "preposizioni-uso-09",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "transforma",
+   "prompt": "Sono due settimane che non vedo Laura.",
+   "answers": [
+    "Non vedo Laura da due settimane",
+    "Da due settimane non vedo Laura"
+   ],
+   "instruction": "Riscrivi la frase con «da».",
+   "explanation": "«Sono due settimane che...» = presente + da + tempo: «Non vedo Laura da due settimane»."
+  },
+  {
+   "id": "preposizioni-uso-10",
+   "topic": "preposizioni-uso",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Il treno parte ___ dieci minuti, sbrigati!",
+   "options": [
+    "fra",
+    "da",
+    "fa",
+    "per"
+   ],
+   "answers": [
+    "fra"
+   ],
+   "explanation": "Per il futuro si usa fra (o tra) + tempo: fra dieci minuti = daqui a dez minutos. «Da dieci minuti» vuol dire che è già cominciato."
+  },
+  {
+   "id": "preposizioni-uso-11",
+   "topic": "preposizioni-uso",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Ho visto Paola in centro due ore ___.",
+   "options": [
+    "fa",
+    "da",
+    "ha",
+    "fra"
+   ],
+   "answers": [
+    "fa"
+   ],
+   "explanation": "Per il passato si dice tempo + fa, alla fine: due ore fa. In portoghese «há duas horas», ma in italiano non si usa ha."
+  },
+  {
+   "id": "preposizioni-uso-12",
+   "topic": "preposizioni-uso",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Il dottore arriva ___ un quarto d'ora. Si accomodi pure.",
+   "answers": [
+    "fra",
+    "tra",
+    "entro"
+   ],
+   "explanation": "Il dottore arriverà nel futuro: fra (o tra) un quarto d'ora. Fra e tra hanno lo stesso significato. Va bene anche entro (= prima che passi un quarto d'ora)."
+  },
+  {
+   "id": "preposizioni-uso-13",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "erro",
+   "prompt": "Ci vediamo da un'ora davanti al museo.",
+   "options": [
+    "Ci vediamo",
+    "da un'ora",
+    "davanti al museo"
+   ],
+   "answers": [
+    "da un'ora"
+   ],
+   "explanation": "Per il futuro si dice «fra un'ora» (daqui a uma hora). «Da un'ora» vuol dire da sessanta minuti fino a ora."
+  },
+  {
+   "id": "preposizioni-uso-14",
+   "topic": "preposizioni-uso",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Domani parto: vado ___ vacanza in Sicilia.",
+   "options": [
+    "in",
+    "di",
+    "a",
+    "per"
+   ],
+   "answers": [
+    "in"
+   ],
+   "explanation": "Si dice andare / essere in vacanza. In portoghese «de férias», ma in italiano non si usa di."
+  },
+  {
+   "id": "preposizioni-uso-15",
+   "topic": "preposizioni-uso",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Torno ___ casa a piedi, sono solo dieci minuti.",
+   "options": [
+    "a",
+    "alla",
+    "nella",
+    "per"
+   ],
+   "answers": [
+    "a"
+   ],
+   "explanation": "Per la propria casa si dice a casa, senza articolo: vado a casa, torno a casa, sono a casa."
+  },
+  {
+   "id": "preposizioni-uso-16",
+   "topic": "preposizioni-uso",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Scusi, la farmacia? — Vada dritto e poi giri ___ destra.",
+   "answers": [
+    "a"
+   ],
+   "explanation": "Si dice a destra e a sinistra, senza articolo. In portoghese «à direita», ma non si dice «alla destra»."
+  },
+  {
+   "id": "preposizioni-uso-17",
+   "topic": "preposizioni-uso",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Mio figlio è ancora alla scuola, torna alle quattro.",
+   "options": [
+    "è ancora",
+    "alla scuola",
+    "alle quattro"
+   ],
+   "answers": [
+    "alla scuola"
+   ],
+   "explanation": "Si dice a scuola, senza articolo: «è ancora a scuola». Come a casa, a teatro, a letto."
+  },
+  {
+   "id": "preposizioni-uso-18",
+   "topic": "preposizioni-uso",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Lavoro ___ ufficio dalle nove alle sei.",
+   "answers": [
+    "in"
+   ],
+   "explanation": "Si dice in ufficio, senza articolo, come in banca, in farmacia, in cucina. In portoghese «no escritório», ma non si dice «nell'ufficio»."
+  },
+  {
+   "id": "preposizioni-uso-19",
+   "topic": "preposizioni-uso",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Sabato vado al centro a fare spese, vieni?",
+   "options": [
+    "Sabato",
+    "al centro",
+    "a fare spese"
+   ],
+   "answers": [
+    "al centro"
+   ],
+   "explanation": "Il centro della città: si dice in centro, senza articolo. «Vado in centro», non «al centro»."
+  },
+  {
+   "id": "preposizioni-uso-20",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Non mi piace guidare ___ notte, preferisco partire la mattina presto.",
+   "options": [
+    "di",
+    "a",
+    "in",
+    "per"
+   ],
+   "answers": [
+    "di"
+   ],
+   "explanation": "Per i momenti del giorno si dice di notte, di sera, di mattina (o la notte, la sera). In portoghese «à noite», ma in italiano non si dice «a notte»."
+  },
+  {
+   "id": "preposizioni-uso-21",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "escolha",
+   "prompt": "Penso sempre ___ mia nonna quando faccio il ragù.",
+   "options": [
+    "a",
+    "in",
+    "di",
+    "con"
+   ],
+   "answers": [
+    "a"
+   ],
+   "explanation": "Pensare a qualcuno o a qualcosa = pensar em. In italiano non si dice «pensare in»."
+  },
+  {
+   "id": "preposizioni-uso-22",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "lacuna",
+   "prompt": "Quest'estate pensiamo ___ andare in Puglia in macchina.",
+   "answers": [
+    "di"
+   ],
+   "explanation": "Pensare di + infinito = avere l'idea di fare una cosa. In portoghese «pensamos em ir», in italiano pensiamo di andare."
+  },
+  {
+   "id": "preposizioni-uso-23",
+   "topic": "preposizioni-uso",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Mia madre viene di Palermo, mio padre è di Genova.",
+   "options": [
+    "Mia madre",
+    "viene di Palermo",
+    "è di Genova"
+   ],
+   "answers": [
+    "viene di Palermo"
+   ],
+   "explanation": "Con essere si usa di (sono di Genova), ma con venire si usa da: «viene da Palermo». In portoghese «vem de», ma in italiano no."
+  },
+  {
+   "id": "preposizioni-uso-24",
+   "topic": "preposizioni-uso",
+   "level": "B1",
+   "type": "transforma",
+   "prompt": "Abbiamo intenzione di cambiare casa.",
+   "answers": [
+    "Pensiamo di cambiare casa",
+    "Stiamo pensando di cambiare casa",
+    "Pensavamo di cambiare casa"
+   ],
+   "instruction": "Riscrivi con il verbo «pensare».",
+   "explanation": "Avere intenzione di fare una cosa = pensare di + infinito: «Pensiamo di cambiare casa»."
+  },
+  {
+   "id": "partitivo-01",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Al mercato ho preso ___ albicocche buonissime.",
+   "options": [
+    "delle",
+    "degli",
+    "dei",
+    "di"
+   ],
+   "answers": [
+    "delle"
+   ],
+   "explanation": "Albicocca è femminile (in portoghese «o damasco» è maschile): le albicocche, quindi di + le = delle. Qui il partitivo vuol dire «alcune»."
+  },
+  {
+   "id": "partitivo-02",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Stasera vengono a cena ___ (di) amici di Luca.",
+   "answers": [
+    "degli"
+   ],
+   "explanation": "Gli amici (vocale) → di + gli = degli. «Degli amici» = alcuni amici, in portoghese «uns amigos»."
+  },
+  {
+   "id": "partitivo-03",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "lacuna",
+   "prompt": "Vuoi ___ (di) zucchero nel caffè?",
+   "answers": [
+    "dello"
+   ],
+   "explanation": "Zucchero comincia con z: lo zucchero, quindi di + lo = dello. Con una cosa che non si conta, il partitivo vuol dire «un po' di»."
+  },
+  {
+   "id": "partitivo-04",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Ho comprato dei spinaci e del pane per stasera.",
+   "options": [
+    "dei spinaci",
+    "del pane",
+    "per stasera"
+   ],
+   "answers": [
+    "dei spinaci"
+   ],
+   "explanation": "Si dice gli spinaci (s + consonante), quindi il partitivo è degli: «degli spinaci»."
+  },
+  {
+   "id": "partitivo-05",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "transforma",
+   "prompt": "Ho visto alcuni studenti davanti al museo.",
+   "answers": [
+    "Ho visto degli studenti davanti al museo"
+   ],
+   "instruction": "Sostituisci «alcuni» con il partitivo (di + articolo).",
+   "explanation": "Gli studenti → di + gli = degli. «Degli studenti» ha lo stesso senso di «alcuni studenti»."
+  },
+  {
+   "id": "partitivo-06",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Resto a Venezia ancora ___, poi vado a Trieste.",
+   "options": [
+    "qualche giorno",
+    "qualche giorni",
+    "qualchi giorni",
+    "alcuno giorno"
+   ],
+   "answers": [
+    "qualche giorno"
+   ],
+   "explanation": "Qualche vuole sempre il nome al singolare, anche se il senso è plurale: qualche giorno = alguns dias."
+  },
+  {
+   "id": "partitivo-07",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Ho ancora qualche domande per il medico.",
+   "options": [
+    "Ho ancora",
+    "qualche domande",
+    "per il medico"
+   ],
+   "answers": [
+    "qualche domande"
+   ],
+   "explanation": "Dopo qualche il nome è singolare: «qualche domanda». Oppure, al plurale: «alcune domande»."
+  },
+  {
+   "id": "partitivo-08",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Mi dai un ___ d'acqua, per favore?",
+   "options": [
+    "po'",
+    "pò",
+    "po"
+   ],
+   "answers": [
+    "po'"
+   ],
+   "explanation": "Un po' di = um pouco de. Po' si scrive con l'apostrofo, non con l'accento: è «poco» senza la fine."
+  },
+  {
+   "id": "partitivo-09",
+   "topic": "partitivo",
+   "level": "B1",
+   "type": "transforma",
+   "prompt": "Ci sono alcune ragazze nuove nel corso.",
+   "answers": [
+    "C'è qualche ragazza nuova nel corso",
+    "C’è qualche ragazza nuova nel corso"
+   ],
+   "instruction": "Riscrivi con «qualche» (attenzione al verbo).",
+   "explanation": "Con qualche tutto va al singolare: il nome, l'aggettivo e il verbo. «C'è qualche ragazza nuova»."
+  },
+  {
+   "id": "partitivo-10",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Sul balcone ci sono ___ fiori bellissimi.",
+   "options": [
+    "alcuni",
+    "alcune",
+    "qualche"
+   ],
+   "answers": [
+    "alcuni"
+   ],
+   "explanation": "In italiano il fiore è maschile (in portoghese «a flor»): alcuni fiori. «Qualche» vorrebbe il singolare (qualche fiore)."
+  },
+  {
+   "id": "partitivo-11",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "transforma",
+   "prompt": "In frigo c'è del latte.",
+   "answers": [
+    "In frigo non c'è latte",
+    "In frigo non c’è latte",
+    "In frigo non c'è il latte",
+    "In frigo non c’è il latte"
+   ],
+   "instruction": "Volgi alla forma negativa.",
+   "explanation": "Nella frase negativa il partitivo di solito sparisce: «non c'è latte» (nel parlato anche «non c'è il latte»). Non si dice, come in francese, «non c'è di latte»."
+  },
+  {
+   "id": "partitivo-12",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Non ho ___ dubbio: il ristorante è questo.",
+   "options": [
+    "nessun",
+    "nessuna",
+    "nessuno",
+    "nessun'"
+   ],
+   "answers": [
+    "nessun"
+   ],
+   "explanation": "In italiano il dubbio è maschile (in portoghese «nenhuma dúvida»). Davanti a un nome maschile nessuno perde la -o, come uno → un: nessun dubbio."
+  },
+  {
+   "id": "partitivo-13",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "erro",
+   "prompt": "Non ci sono dei biglietti per il concerto di stasera.",
+   "options": [
+    "Non ci sono",
+    "dei biglietti",
+    "di stasera"
+   ],
+   "answers": [
+    "dei biglietti"
+   ],
+   "explanation": "Nella frase negativa non si usa il partitivo: «Non ci sono biglietti»."
+  },
+  {
+   "id": "partitivo-14",
+   "topic": "partitivo",
+   "level": "A2",
+   "type": "escolha",
+   "prompt": "Non c'è ___ treno per Siena dopo mezzanotte.",
+   "options": [
+    "nessun",
+    "nessuno",
+    "del"
+   ],
+   "answers": [
+    "nessun"
+   ],
+   "explanation": "Per dire «nemmeno uno» si usa nessun / nessuna + nome singolare. Davanti al nome nessuno perde la -o, come uno → un: nessun treno."
+  }
+ ]
+}

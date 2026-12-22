@@ -1,0 +1,217 @@
+{"changes": [
+  {"id": "v-tetto", "action": "drop", "why": "transparente: «il tetto perde acqua» = o teto está pingando"},
+  {"id": "v-sposare", "action": "drop", "why": "transparente: sposare ~ esposa/desposar, e a frase («in chiesa, a giugno») entrega"},
+  {"id": "v-societa", "action": "drop", "why": "transparente: «lavoro per una società che vende software» = sociedade/empresa, dá para entender"},
+  {"id": "v-scendere", "action": "fix", "set": {
+    "explanation": "Scendere = andare giù (dalle scale) o uscire da un veicolo: «scendo alla prossima» = desço no próximo ponto. Somiglia a «descender», ma è la parola di tutti i giorni per descer.",
+    "options": ["uscire dall'auto", "andare a pagare", "fare una telefonata", "prendere un caffè"],
+    "answers": ["uscire dall'auto"]}},
+  {"id": "v-bicchiere", "action": "fix", "set": {
+    "explanation": "Bicchiere = copo, di vetro o di plastica. Per le bevande calde si usa la «tazza».",
+    "options": ["bottiglia da un litro", "recipiente per bere", "caraffa da tavola", "lattina piccola"],
+    "answers": ["recipiente per bere"]}},
+  {"id": "v-vuoto", "action": "fix", "set": {
+    "explanation": "Vuoto = senza niente dentro, il contrario di «pieno».",
+    "options": ["senza niente dentro", "rotto da ieri", "pieno di cose vecchie", "spento da ore"],
+    "answers": ["senza niente dentro"]}},
+  {"id": "v-azienda", "action": "fix", "set": {
+    "explanation": "Azienda = impresa, ditta: la parola più comune per «empresa». Attenzione: non è la «fazenda» brasiliana (quella è «azienda agricola» o «tenuta»).",
+    "options": ["impresa commerciale", "famiglia di artigiani", "città di provincia", "fattoria di campagna"],
+    "answers": ["impresa commerciale"]}},
+  {"id": "v-pollo", "action": "fix", "set": {
+    "options": ["volatile da cortile", "agnello da latte", "coniglio di campagna", "pesce di mare"],
+    "answers": ["volatile da cortile"]}},
+  {"id": "v-spiaggia", "action": "fix", "set": {
+    "explanation": "Spiaggia = praia, la riva di sabbia o di sassi del mare o di un lago.",
+    "options": ["riva sabbiosa", "montagna innevata", "centro storico", "piscina dell'hotel"],
+    "answers": ["riva sabbiosa"]}},
+  {"id": "v-mezzo", "action": "drop", "why": "transparente: «alle tre e mezzo» = às três e meia"},
+  {"id": "v-innamorato", "action": "drop", "why": "transparente: innamorato ~ enamorado/namorado"},
+  {"id": "v-doccia", "action": "drop", "why": "transparente: doccia ~ ducha, e «faccio una doccia veloce» entrega"},
+  {"id": "v-gara", "action": "fix", "set": {
+    "options": ["cerimonia di premiazione", "competizione sportiva", "conferenza stampa", "sfilata di moda"],
+    "answers": ["competizione sportiva"]}},
+  {"id": "v-viso", "action": "fix", "set": {
+    "explanation": "Viso = faccia, rosto: è la parola di tutti i giorni («volto» è più formale). Il portoghese «viso» (aspetto, indizio) non c'entra."}},
+  {"id": "v-quartiere", "action": "fix", "set": {
+    "explanation": "Quartiere = una zona della città, bairro. Attenzione: non è il «quarteirão» (quello in italiano è «isolato»).",
+    "options": ["palazzo di appartamenti", "isolato tra quattro vie", "paese di campagna", "zona di una città"],
+    "answers": ["zona di una città"]}},
+  {"id": "v-cappello", "action": "fix", "set": {
+    "explanation": "Cappello = chapéu. Attenzione: non c'entra con «capelli» (cabelos)."}},
+  {"id": "v-intendere", "action": "fix", "set": {
+    "explanation": "Intendere = voler dire: «cosa intendi?» = o que você quer dizer? Vuol dire anche capire («ci siamo intesi») e, con un infinito, avere intenzione di («intendo partire»).",
+    "options": ["voler dire", "sentire", "rispondere", "chiedere"],
+    "answers": ["voler dire"]}},
+  {"id": "v-tagliare", "action": "fix", "set": {
+    "options": ["dividere a fette", "scaldare nel forno", "coprire con un panno", "comprare dal fornaio"],
+    "answers": ["dividere a fette"]}},
+  {"id": "v-biglietto", "action": "drop", "why": "transparente: «il biglietto per il treno» = o bilhete do trem"},
+  {"id": "v-insegnante", "action": "drop", "why": "transparente: insegnante ~ ensinar, e «di matematica… compiti» entrega"},
+  {"id": "v-spaventare", "action": "fix", "set": {
+    "explanation": "Spaventare = far paura, assustar. Somiglia a «espantar», ma vuol dire solo assustar: lo stupore è «stupire», e «mandare via» è «scacciare».",
+    "options": ["far arrabbiare", "far paura", "far piangere", "far ridere"],
+    "answers": ["far paura"]}},
+  {"id": "v-coinvolgere", "action": "drop", "why": "transparente: coinvolgere ~ envolver («coinvolgere i miei genitori in questa storia»)"},
+  {"id": "v-vendetta", "action": "drop", "why": "transparente: palavra conhecida no Brasil, e a frase («dopo quello che gli hanno fatto») entrega"},
+  {"id": "v-ruolo", "action": "fix", "set": {
+    "options": ["parte da recitare", "costume da indossare", "trucco di scena", "faccia da attore"],
+    "answers": ["parte da recitare"]}},
+  {"id": "v-mattino", "action": "drop", "why": "frase não soa italiana: diz-se «domani mattina» (ou «domattina», que já está no lote), não «domani mattino»"},
+  {"id": "v-dritto", "action": "fix", "set": {
+    "explanation": "Dritto = in linea retta, senza girare: «sempre dritto» = sempre em frente. Attenzione: non vuol dire «a destra» (direita).",
+    "options": ["verso destra", "senza girare", "tornando indietro", "in salita"],
+    "answers": ["senza girare"]}},
+  {"id": "v-migliaia", "action": "drop", "why": "transparente: migliaia ~ milhares («migliaia di turisti»)"},
+  {"id": "v-domattina", "action": "fix", "set": {
+    "explanation": "Domattina = domani mattina, in una parola sola. Allo stesso modo: stamattina, stasera, stanotte."}},
+  {"id": "v-vacanza", "action": "fix", "set": {
+    "options": ["giorni di riposo", "viaggio di lavoro", "attesa di un posto", "visita dai parenti"],
+    "answers": ["giorni di riposo"]}},
+  {"id": "v-cugino", "action": "fix", "set": {
+    "explanation": "Cugino = primo, il figlio di uno zio o di una zia. Attenzione: in italiano «primo» è solo il numero (primeiro)."}},
+  {"id": "v-trappola", "action": "fix", "set": {
+    "topic": "persone",
+    "explanation": "Trappola = armadilha: lo strumento per catturare animali e, in senso figurato, un inganno preparato per qualcuno."}},
+  {"id": "v-giacca", "action": "fix", "set": {
+    "options": ["capo da mettere sopra", "sciarpa intorno al collo", "ombrello pieghevole", "cappello di lana"],
+    "answers": ["capo da mettere sopra"],
+    "translation": "jaqueta; casaco; paletó"}},
+  {"id": "v-pugno", "action": "fix", "set": {
+    "options": ["colpo a mano chiusa", "schiaffo a mano aperta", "calcio con il piede", "spinta con le mani"],
+    "answers": ["colpo a mano chiusa"]}},
+  {"id": "v-fastidio", "action": "fix", "set": {
+    "options": ["disturbo", "piacere", "freddo", "pensiero"],
+    "answers": ["disturbo"]}},
+  {"id": "v-dappertutto", "action": "fix", "set": {
+    "explanation": "Dappertutto = in ogni posto, ovunque: por toda parte."}},
+  {"id": "v-finora", "action": "fix", "set": {
+    "options": ["fino a ora", "di solito", "per fortuna", "da ieri sera"],
+    "answers": ["fino a ora"]}},
+  {"id": "v-lupo", "action": "drop", "why": "transparente: lupo ~ lobo («vivono ancora i lupi» nos Apeninos)"},
+  {"id": "v-puzza", "action": "fix", "set": {
+    "explanation": "Puzza = cattivo odore, fedor. Il verbo è «puzzare»: «qui puzza di fumo»."}},
+  {"id": "v-fumo", "action": "fix", "set": {
+    "explanation": "Fumo = fumaça, anche quella della sigaretta («vietato fumare»). Attenzione: il «fumo» portoghese (tabacco) in italiano è «tabacco».",
+    "options": ["vapore della pentola", "odore di bruciato", "nuvola dal fuoco", "acqua dal lavandino"],
+    "answers": ["nuvola dal fuoco"]}},
+  {"id": "v-svegliarsi", "action": "fix", "set": {
+    "options": ["smettere di dormire", "andare a dormire", "uscire per correre", "fare colazione al bar"],
+    "answers": ["smettere di dormire"]}},
+  {"id": "v-scherzo", "action": "fix", "set": {
+    "options": ["cosa per ridere", "offesa personale", "consiglio da amico", "errore di distrazione"],
+    "answers": ["cosa per ridere"]}},
+  {"id": "v-trucco", "action": "fix", "set": {
+    "options": ["cosmetici sul viso", "vestito da sera", "orecchini di perle", "profumo francese"],
+    "answers": ["cosmetici sul viso"]}},
+  {"id": "v-licenziare", "action": "fix", "set": {
+    "options": ["concedere un permesso", "mandare via", "promuovere", "assumere"],
+    "answers": ["mandare via"]}},
+  {"id": "v-scala", "action": "fix", "set": {
+    "options": ["gradini per salire", "corridoi di servizio", "uscite di sicurezza", "stanze del piano"],
+    "answers": ["gradini per salire"]}},
+  {"id": "v-attorno", "action": "drop", "why": "transparente: attorno ~ em torno («tanti bar attorno»)"},
+  {"id": "v-divano", "action": "drop", "why": "transparente: divano ~ divã, e «siediti sul divano» entrega"},
+  {"id": "v-pavimento", "action": "fix", "set": {
+    "explanation": "Pavimento = il piso, la superficie dove si cammina dentro casa. Non è l'«andar» di un palazzo (quello è «piano») né l'asfalto della strada.",
+    "options": ["piano del palazzo", "parte dove si cammina", "soffitto della stanza", "parete piastrellata"],
+    "answers": ["parte dove si cammina"]}},
+  {"id": "v-prestito", "action": "fix", "set": {
+    "options": ["soldi da restituire", "conto corrente nuovo", "carta di credito", "consulenza finanziaria"],
+    "answers": ["soldi da restituire"]}},
+  {"id": "v-chissa", "action": "fix", "set": {
+    "options": ["mi chiedo", "dimmi", "controlla", "ricordami"],
+    "answers": ["mi chiedo"]}},
+  {"id": "v-lavorare", "action": "drop", "why": "a frase entrega («lavora in un ristorante di Milano da tre anni» = trabalha)"},
+  {"id": "v-posta", "action": "fix", "set": {
+    "explanation": "La posta = correio: l'ufficio postale e le lettere («posta elettronica» = e-mail). «La posta in gioco» = o que está em jogo.",
+    "options": ["negozio di alimentari", "banca di quartiere", "ufficio dei pacchi", "stazione dei treni"],
+    "answers": ["ufficio dei pacchi"],
+    "translation": "correio"}},
+  {"id": "v-ingresso", "action": "drop", "why": "transparente: «l'ingresso è gratuito» = o ingresso é grátis"},
+  {"id": "v-piatto", "action": "drop", "why": "transparente: «un piatto di pasta» = um prato de massa"},
+  {"id": "v-folle", "action": "fix", "set": {
+    "options": ["matto", "coraggioso", "bravo", "fortunato"],
+    "answers": ["matto"]}},
+  {"id": "v-tuttavia", "action": "drop", "why": "transparente: tuttavia ~ todavia"},
+  {"id": "v-bugia", "action": "fix", "set": {
+    "options": ["cose false", "parolacce", "cattiverie", "bestemmie"],
+    "answers": ["cose false"]}},
+  {"id": "v-frattempo", "action": "fix", "set": {
+    "options": ["intanto", "alla fine", "subito dopo", "prima di tutto"],
+    "answers": ["intanto"]}},
+  {"id": "v-calcio", "action": "fix", "set": {
+    "topic": "notizie"}},
+  {"id": "v-pioggia", "action": "fix", "set": {
+    "options": ["vento molto forte", "neve sulle strade", "acqua dal cielo", "nebbia fitta"],
+    "answers": ["acqua dal cielo"]}},
+  {"id": "v-occhiali", "action": "drop", "why": "transparente: occhiali ~ óculos, e «senza non riesco a leggere» entrega"},
+  {"id": "v-uccello", "action": "fix", "set": {
+    "explanation": "Uccello = pássaro, ave: ogni animale con ali e piume. «Uccellino» = passarinho.",
+    "options": ["animale con le piume", "insetto che ronza", "cicala estiva", "grillo del giardino"],
+    "answers": ["animale con le piume"]}},
+  {"id": "v-maiale", "action": "fix", "set": {
+    "explanation": "Maiale = porco, l'animale e la sua carne. «Porco» in italiano si usa soprattutto come insulto o imprecazione.",
+    "options": ["animale da cui viene la lana", "animale da cui vengono le uova", "animale da cui viene il latte", "animale da cui viene il salame"],
+    "answers": ["animale da cui viene il salame"]}},
+  {"id": "v-parcheggio", "action": "drop", "why": "a frase entrega («lasciamo la macchina più lontano»), além de parking"},
+  {"id": "v-formaggio", "action": "fix", "set": {
+    "explanation": "Formaggio = queijo. «Formaggio grattugiato» = queijo ralado."}},
+  {"id": "v-assumere", "action": "fix", "set": {
+    "explanation": "Assumere = dare un lavoro a qualcuno, contratar («è stato assunto» = foi contratado). Come in portoghese, vale anche per una responsabilità: «assumere un impegno».",
+    "options": ["dare lavoro a", "mandare via", "formare gratis", "pagare in anticipo"],
+    "answers": ["dare lavoro a"]}},
+  {"id": "v-tazza", "action": "fix", "set": {
+    "explanation": "Tazza = xícara o caneca, per tè, caffè, latte. Non è la «taça» da vino (quella è il «calice»).",
+    "options": ["recipiente col manico", "calice da vino rosso", "bottiglia termica grande", "teiera di ceramica"],
+    "answers": ["recipiente col manico"]}},
+  {"id": "v-mucchio", "action": "fix", "set": {
+    "explanation": "Mucchio = monte, pilha di cose. «Un mucchio di» = um monte de, muitos."}},
+  {"id": "v-puntata", "action": "fix", "set": {
+    "options": ["episodio", "stagione", "replica", "anteprima"],
+    "answers": ["episodio"]}},
+  {"id": "v-tavola", "action": "fix", "set": {
+    "explanation": "Tavola = il tavolo dove si mangia: «A tavola!» = a comida está na mesa! Vuol dire anche tábua, asse di legno.",
+    "options": ["tavolo da pranzo", "asse di legno", "cucina di casa", "porta di casa"],
+    "answers": ["tavolo da pranzo"]}},
+  {"id": "v-pensione", "action": "fix", "set": {
+    "explanation": "Pensione = aposentadoria («andare in pensione» = aposentar-se). È anche la pensão, piccolo albergo.",
+    "options": ["assegno di vecchiaia", "stipendio part-time", "eredità del marito", "borsa di studio"],
+    "answers": ["assegno di vecchiaia"]}},
+  {"id": "v-sorveglianza", "action": "fix", "set": {
+    "explanation": "Sorveglianza = vigilância: il controllo di un posto o di una persona («telecamere di sorveglianza»).",
+    "options": ["controllo delle guardie", "assicurazione sulle opere", "chiusura delle porte", "illuminazione notturna"],
+    "answers": ["controllo delle guardie"]}},
+  {"id": "v-costringere", "action": "fix", "set": {
+    "explanation": "Costringere = obbligare, forzare qualcuno a fare qualcosa. Attenzione: non è «constranger» nel senso di mettere in imbarazzo (quello è «imbarazzare»).",
+    "options": ["mettere in imbarazzo", "obbligare", "consigliare", "autorizzare"],
+    "answers": ["obbligare"]}},
+  {"id": "v-affitto", "action": "fix", "set": {
+    "options": ["rata del mutuo in banca", "tassa comunale sui rifiuti", "spese di condominio", "quota al padrone di casa"],
+    "answers": ["quota al padrone di casa"]}},
+  {"id": "v-bugiardo", "action": "fix", "set": {
+    "options": ["uno che mente", "uno che ruba", "uno che sparla", "uno che si vanta"],
+    "answers": ["uno che mente"]}},
+  {"id": "v-dono", "action": "fix", "set": {
+    "explanation": "Dono = regalo, presente (e anche dom: «il dono della parola»). Il «dono» portoghese, chi possiede, in italiano è «padrone» o «proprietario»."}},
+  {"id": "v-strega", "action": "fix", "set": {
+    "explanation": "Strega = bruxa. Si usa anche come insulto per una donna cattiva."}},
+  {"id": "v-coso", "action": "drop", "why": "transparente: «passami quel coso lì» = passa aquela coisa"},
+  {"id": "v-impegnato", "action": "fix", "set": {
+    "explanation": "Impegnato = occupato, che ha cose da fare. «Impegno» = compromisso. Non è proprio «empenhado»: «sono impegnato» vuol dire che non ho tempo.",
+    "options": ["occupato", "in viaggio", "in ferie", "malato"],
+    "answers": ["occupato"]}},
+  {"id": "v-gelato", "action": "drop", "why": "transparente: gelato é conhecido no Brasil, e «prendere un gelato in piazza» entrega"},
+  {"id": "v-perfino", "action": "fix", "set": {
+    "options": ["addirittura", "praticamente", "soltanto", "quasi"],
+    "answers": ["addirittura"]}},
+  {"id": "v-festeggiare", "action": "drop", "why": "transparente: festeggiare ~ festejar"},
+  {"id": "v-indovinare", "action": "drop", "why": "transparente: indovinare ~ adivinhar, e «cosa ti ho comprato per il compleanno» entrega"},
+  {"id": "v-sporco", "action": "fix", "set": {
+    "options": ["non pulito", "tutto bagnato", "molto freddo", "un po' graffiato"],
+    "answers": ["non pulito"]}},
+  {"id": "v-voto", "action": "fix", "set": {
+    "explanation": "A scuola il voto è la nota (in Italia di solito da 1 a 10). Vuol dire anche il voto in un'elezione.",
+    "options": ["valutazione", "premio", "scelta elettorale", "attestato"],
+    "answers": ["valutazione"]}}
+]}

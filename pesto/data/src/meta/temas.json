@@ -1,0 +1,394 @@
+{
+  "_nota": "Plano dos temas de gramática: família, nível, meta de questões e o que cobrir. Os redatores usam isto; o app usa groups.json e os topics de cada arquivo.",
+  "familias": [
+    {
+      "id": "basi-1",
+      "label": "Le basi (1)",
+      "topics": [
+        {
+          "id": "articoli",
+          "label": "Gli articoli",
+          "level": "A1",
+          "n": 20,
+          "cobrir": "il/lo/l'/la/i/gli/le; un/uno/una/un'; lo e gli davanti a s+cons., z, gn, ps, x, y; l' e gli davanti a vocale; un' só no feminino"
+        },
+        {
+          "id": "genere-plurale",
+          "label": "Genere e plurale",
+          "level": "A1",
+          "n": 18,
+          "cobrir": "-o/-i, -a/-e, -e/-i; nomi in -ista, -ca/-che, -co/-chi/-ci, -go/-ghi; invariabili (il caffè/i caffè, la città, il film, il bar, la foto, la moto, la radio); plurali irregolari (l'uomo/gli uomini, il dito/le dita, l'uovo/le uova, il braccio/le braccia); gênero diferente do português: il fiore (a flor), il colore (a cor), il dolore (a dor), il ponte (a ponte), il viaggio (a viagem), la fine (o fim) — confira cada par antes de usar"
+        },
+        {
+          "id": "essere-avere",
+          "label": "Essere, avere, c'è e ci sono",
+          "level": "A1",
+          "n": 16,
+          "cobrir": "presente de essere e avere; c'è/ci sono × è/sono; avere fame/sete/freddo/caldo/sonno/ragione/fretta/bisogno (português usa 'estar com'); avere X anni; ecco"
+        },
+        {
+          "id": "presente-regolari",
+          "label": "Il presente: verbi regolari",
+          "level": "A1",
+          "n": 18,
+          "cobrir": "-are/-ere/-ire; -ire com -isc- (capisco, finisco, preferisco) × sem (dormo, parto, apro); -care/-gare (cerchi, paghiamo); -ciare/-giare (mangi, cominci); acento na 3ª plural (pàrlano, scrìvono — só na explicação)"
+        },
+        {
+          "id": "presente-irregolari",
+          "label": "Il presente: verbi irregolari",
+          "level": "A1",
+          "n": 22,
+          "cobrir": "andare, fare, venire, dire, stare, dare, bere, uscire, potere, volere, dovere, sapere, tenere, rimanere, salire, scegliere; sapere × conoscere; potere × sapere (so nuotare)"
+        },
+        {
+          "id": "preposizioni-semplici",
+          "label": "Le preposizioni semplici",
+          "level": "A1",
+          "n": 20,
+          "cobrir": "di, a, da, in, con, su, per, tra/fra; a + città × in + paese/regione (vado a Roma, vado in Italia); da = da casa de alguém (vado da Marco, dal medico) e origem; in treno, in macchina, a piedi; fra due giorni (= daqui a); primeiras articuladas frequentes (al, nel, dal) sem tabela completa"
+        }
+      ]
+    },
+    {
+      "id": "basi-2",
+      "label": "Le basi (2)",
+      "topics": [
+        {
+          "id": "possessivi",
+          "label": "I possessivi",
+          "level": "A1",
+          "n": 16,
+          "cobrir": "il mio/la mia/i miei/le mie; artigo obrigatório (la mia casa) × sem artigo com parente no singular não alterado (mia madre, ma la mia mamma, le mie sorelle, la mia sorellina); loro sempre com artigo (la loro madre); il suo = dele/dela/do senhor"
+        },
+        {
+          "id": "pronomi-soggetto-riflessivi",
+          "label": "Pronomi soggetto e verbi riflessivi",
+          "level": "A1",
+          "n": 14,
+          "cobrir": "io/tu/lui/lei/Lei; sujeito geralmente omitido; Lei de cortesia com verbo na 3ª pessoa; mi chiamo, ti alzi, si sveglia, ci vestiamo; riflessivo onde o português não usa (mi sveglio, mi siedo, ci divertiamo) e vice-versa"
+        },
+        {
+          "id": "interrogativi",
+          "label": "Le domande",
+          "level": "A1",
+          "n": 12,
+          "cobrir": "chi, che cosa/cosa/che, dove, quando, come, perché, quanto/quanta/quanti/quante, quale/qual è (sem apóstrofo); com'è, dov'è; ordem da pergunta"
+        },
+        {
+          "id": "negazione",
+          "label": "La negazione",
+          "level": "A1",
+          "n": 12,
+          "cobrir": "non + verbo; dupla negação non… mai/niente/nessuno/neanche/più (non ho visto nessuno; non vado più); nessuno antes do verbo sem non (nessuno è venuto); mica (parlato) só reconhecer"
+        },
+        {
+          "id": "numeri-ore",
+          "label": "Numeri, ore e date",
+          "level": "A1",
+          "n": 12,
+          "cobrir": "ventuno/ventotto (queda de vogal), cento, mille/duemila; che ore sono? sono le tre / è l'una / è mezzogiorno; alle otto; il 5 maggio (sem 'de'), il primo maggio; nel 2026"
+        },
+        {
+          "id": "piacere",
+          "label": "Mi piace, mi piacciono",
+          "level": "A1",
+          "n": 14,
+          "cobrir": "mi piace + singular/infinitivo, mi piacciono + plural; a me piace; ti/gli/le/ci/vi/gli piace; non mi piace; mi è piaciuto/piaciuta/piaciuti; outros verbos iguais: mi serve, mi manca, mi sembra"
+        },
+        {
+          "id": "passato-prossimo-base",
+          "label": "Il primo passato: passato prossimo",
+          "level": "A2",
+          "n": 16,
+          "cobrir": "avere + participio (ho mangiato); essere com movimento/estado (sono andato/a); concordância com essere; participi irregolari frequentes (fatto, detto, visto, preso, messo, scritto, letto, aperto, chiuso, venuto, stato, nato, morto)"
+        }
+      ]
+    },
+    {
+      "id": "preposizioni",
+      "label": "Articoli e preposizioni",
+      "topics": [
+        {
+          "id": "preposizioni-articolate",
+          "label": "Le preposizioni articolate",
+          "level": "A2",
+          "n": 20,
+          "cobrir": "tabela completa (del, dello, dell', della, dei, degli, delle; al…; dal…; nel…; sul…); con e per não se juntam no uso atual; nella mia borsa × in Italia (sem artigo com país simples) × negli Stati Uniti"
+        },
+        {
+          "id": "preposizioni-uso",
+          "label": "Quale preposizione?",
+          "level": "B1",
+          "n": 24,
+          "cobrir": "da + infinito (qualcosa da bere, una casa da vendere); da = desde (abito qui da tre anni, presente!); fra/tra × fa (fra un'ora, un'ora fa); in vacanza, in centro, a casa, a scuola, in ufficio; di mattina, di sera; pensare a × pensare di; essere di (sono di Napoli); andare in bagno; a destra/sinistra"
+        },
+        {
+          "id": "partitivo",
+          "label": "Il partitivo e le quantità",
+          "level": "A2",
+          "n": 14,
+          "cobrir": "del pane, dei biscotti, delle mele, degli amici = um pouco de / uns; un po' di; qualche + singular (qualche giorno); alcuni/alcune; nenhum partitivo na negação (non ho pane)"
+        }
+      ]
+    },
+    {
+      "id": "pronomi",
+      "label": "I pronomi",
+      "topics": [
+        {
+          "id": "pronomi-diretti-indiretti",
+          "label": "Pronomi diretti e indiretti",
+          "level": "A2",
+          "n": 22,
+          "cobrir": "lo/la/li/le × gli/le; posição antes do verbo conjugado (lo vedo) e colado no infinito (voglio vederlo / lo voglio vedere); gli = a lui (e no parlato a loro); concordância do particípio com lo/la/li/le (l'ho vista, li ho comprati); Le de cortesia; português falado põe o pronome depois ou usa 'ele' como objeto — aqui não"
+        },
+        {
+          "id": "pronomi-combinati",
+          "label": "Pronomi combinati",
+          "level": "B1",
+          "n": 18,
+          "cobrir": "me lo, te la, glielo/gliela/glieli (para lui, lei, Lei e loro), ce lo, ve li; se ne; glielo dico; dammelo, diglielo; posição com infinito e dovere/potere"
+        },
+        {
+          "id": "ci-ne",
+          "label": "Ci e ne",
+          "level": "B1",
+          "n": 22,
+          "cobrir": "ci de lugar (ci vado domani); ci com pensare/credere/riuscire (ci penso io, non ci credo); ne de quantidade (ne voglio due, quanti ne hai? non ne ho), ne = di questo (che ne pensi?); ce n'è / ce ne sono; ne con passato e concordância (ne ho mangiati tre); averci (parlato: c'ho) só reconhecer"
+        },
+        {
+          "id": "relativi",
+          "label": "I pronomi relativi",
+          "level": "B1",
+          "n": 16,
+          "cobrir": "che (sujeito e objeto, nunca depois de preposição); cui depois de preposição (la ragazza con cui esco, il motivo per cui); il cui (cujo); quello che/ciò che; chi = quem (chi dorme non piglia pesci); il quale em registro formal/notícia"
+        },
+        {
+          "id": "si-impersonale",
+          "label": "Il si impersonale e passivante",
+          "level": "B2",
+          "n": 14,
+          "cobrir": "si mangia bene; si vendono case (concordância com o plural); ci si diverte / ci si vede; si è + aggettivo plurale (si è stanchi); placas e avisos (si prega di non fumare; vietato)"
+        }
+      ]
+    },
+    {
+      "id": "passato",
+      "label": "I tempi del passato",
+      "topics": [
+        {
+          "id": "ausiliare",
+          "label": "Essere o avere?",
+          "level": "A2",
+          "n": 20,
+          "cobrir": "essere: movimento, mudança de estado, riflessivi, piacere, costare, durare, succedere, bastare, sembrare; verbos com os dois (ho salito le scale / sono salito; ha cominciato il film × il film è cominciato; ho passato × sono passato); modali com o auxiliar do infinito (sono dovuto partire / ho dovuto mangiare)"
+        },
+        {
+          "id": "participio-accordo",
+          "label": "L'accordo del participio",
+          "level": "B1",
+          "n": 14,
+          "cobrir": "com essere concorda com o sujeito (Maria è partita, ci siamo divertiti); com avere não concorda, exceto com lo/la/li/le/ne antes (le ho viste; ne ho comprate due); riflessivi: si è lavata le mani"
+        },
+        {
+          "id": "imperfetto-prossimo",
+          "label": "Imperfetto o passato prossimo?",
+          "level": "B1",
+          "n": 22,
+          "cobrir": "imperfetto: descrição, hábito, ação em curso interrompida (mentre leggevo, è suonato il telefono); passato prossimo: fato concluído; stavo + gerundio; o pretérito perfeito do português (comi, fui) corresponde em geral ao passato prossimo na fala (ho mangiato, sono andato), não ao passato remoto"
+        },
+        {
+          "id": "trapassato",
+          "label": "Il trapassato prossimo",
+          "level": "B1",
+          "n": 10,
+          "cobrir": "avevo/ero + participio = 'tinha feito'; anteriorità; già, prima, quando sono arrivato era già partito"
+        },
+        {
+          "id": "passato-remoto",
+          "label": "Il passato remoto (per leggere)",
+          "level": "B2",
+          "n": 14,
+          "cobrir": "reconhecimento e formas: fu, ebbe, disse, fece, venne, nacque, morì, vide, scrisse, prese; uso em narrativa e biografia; no Sul também na fala; distinguir de presente/imperfetto em trechos literários"
+        }
+      ]
+    },
+    {
+      "id": "modi",
+      "label": "Futuro, condizionale, congiuntivo",
+      "topics": [
+        {
+          "id": "futuro",
+          "label": "Il futuro",
+          "level": "A2",
+          "n": 14,
+          "cobrir": "formas (parlerò, sarò, avrò, andrò, verrò, vorrò, berrò); presente com valor de futuro (domani parto); futuro de suposição (sarà vero? avrà trent'anni); futuro anteriore em quando avrò finito"
+        },
+        {
+          "id": "condizionale",
+          "label": "Il condizionale",
+          "level": "B1",
+          "n": 14,
+          "cobrir": "vorrei, potresti, dovrebbe; pedido educado (mi darebbe…?); conselho; condizionale passato para futuro no passado (ha detto che sarebbe venuto — português usa 'viria'); notícia: 'il ministro avrebbe detto' = suposto/não confirmado"
+        },
+        {
+          "id": "congiuntivo-presente",
+          "label": "Il congiuntivo presente",
+          "level": "B1",
+          "n": 20,
+          "cobrir": "depois de penso/credo/spero/voglio/mi sembra che; è importante/necessario che; benché, affinché, prima che, a meno che; formas irregulares (sia, abbia, vada, faccia, possa, debba, voglia, sappia, venga, dica, esca); credo che sia × português 'acho que é' (indicativo)"
+        },
+        {
+          "id": "congiuntivo-imperfetto",
+          "label": "Congiuntivo imperfetto e passato",
+          "level": "B2",
+          "n": 14,
+          "cobrir": "fossi, avessi, andassi, facessi, dicessi, stessi, dessi; concordância com verbo principal no passado/condicional (pensavo che fosse; vorrei che tu venissi); congiuntivo passato (penso che sia partito); se fossi in te"
+        },
+        {
+          "id": "periodo-ipotetico",
+          "label": "Il periodo ipotetico",
+          "level": "B2",
+          "n": 16,
+          "cobrir": "realidade (se piove, resto a casa); possibilidade (se avessi tempo, verrei); irrealidade passada (se avessi saputo, sarei venuto); parlato: se lo sapevo, venivo (reconhecer); português 'se eu tivesse' = se avessi"
+        },
+        {
+          "id": "concordanza",
+          "label": "La concordanza dei tempi",
+          "level": "C1",
+          "n": 12,
+          "cobrir": "principal no presente × passado × condicional; posterioridade no passado (sapevo che sarebbe arrivato); anterioridade (credevo che fosse già partito); discurso jornalístico"
+        }
+      ]
+    },
+    {
+      "id": "verbo",
+      "label": "Il verbo nella frase",
+      "topics": [
+        {
+          "id": "imperativo",
+          "label": "L'imperativo con i pronomi",
+          "level": "A2",
+          "n": 18,
+          "cobrir": "tu/noi/voi (parla, parliamo, parlate); negativo do tu = non + infinito (non parlare!); Lei (parli, venga, scusi, senta); irregulares curtos com pronome dobrando consoante (dimmi, fammi, dammelo, vacci, stammi bene); pronome colado × antes no Lei (me lo dica)"
+        },
+        {
+          "id": "stare-gerundio",
+          "label": "Stare + gerundio, stare per",
+          "level": "A2",
+          "n": 12,
+          "cobrir": "sto mangiando (só ação em curso, menos que no português); stavo uscendo; stare per = estar prestes a; gerundio de fare/dire/bere (facendo, dicendo, bevendo); português 'estou morando aqui' → abito qui"
+        },
+        {
+          "id": "verbi-pronominali",
+          "label": "Verbi pronominali",
+          "level": "B2",
+          "n": 16,
+          "cobrir": "andarsene (me ne vado), farcela (ce la faccio), cavarsela, prendersela, fregarsene (registro), metterci e volerci (ci vogliono due ore; ci metto dieci minuti), smetterla, avercela con qualcuno"
+        },
+        {
+          "id": "discorso-indiretto",
+          "label": "Il discorso indiretto",
+          "level": "B2",
+          "n": 12,
+          "cobrir": "mudança de pessoa, tempo e marcadores (domani → il giorno dopo; qui → lì); ha detto che sarebbe venuto; perguntas indiretas (mi ha chiesto se/dove); imperativo → di + infinito (mi ha detto di aspettare); notícia: secondo X, X ha dichiarato che"
+        }
+      ]
+    },
+    {
+      "id": "frase",
+      "label": "Frasi, connettivi e registro",
+      "topics": [
+        {
+          "id": "connettivi",
+          "label": "I connettivi",
+          "level": "B1",
+          "n": 18,
+          "cobrir": "però, invece, anzi (= pelo contrário, ou melhor), eppure, comunque, quindi/perciò, siccome (no início), mentre, appena, finché (non), magari (= talvez / tomara), mica, allora, cioè, insomma, infatti (≠ 'de fato' só: confirma o que se disse)"
+        },
+        {
+          "id": "infinito-gerundio",
+          "label": "Infinito e gerundio nella frase",
+          "level": "B2",
+          "n": 12,
+          "cobrir": "prima di + infinito; dopo aver/essere + participio; senza + infinito; gerundio de modo e causa (sbagliando s'impara; essendo tardi…); a + infinito com verbos de movimento (vado a comprare) × di (cerco di capire)"
+        },
+        {
+          "id": "registro-parlato",
+          "label": "Come si parla davvero",
+          "level": "C1",
+          "n": 14,
+          "cobrir": "dislocação (il caffè lo prendo dopo; di soldi non ne ho); che polivalente (vieni che ti spiego) reconhecer; ma dai, figurati, boh, magari, mica, ecco; ellissi; tu × Lei em situações; diferenças regionais leves (reconhecer)"
+        }
+      ]
+    },
+    {
+      "id": "trappole",
+      "label": "Parole e trappole",
+      "topics": [
+        {
+          "id": "accenti-doppie",
+          "label": "Doppie e accenti",
+          "level": "A2",
+          "n": 14,
+          "cobrir": "caro/carro, nono/nonno, pala/palla, sete/sette, capello/cappello, papa/pappa; e/è, da/dà, la/là, si/sì, ne/né, li/lì; perché (agudo), città, più, può; po' (apóstrofo); qual è sem apóstrofo"
+        },
+        {
+          "id": "comparativi",
+          "label": "Comparativi e superlativi",
+          "level": "A2",
+          "n": 12,
+          "cobrir": "più… di × più… che (più alto di te; più bello che utile); meno; tanto quanto/così come; migliore/peggiore × meglio/peggio; il più grande; -issimo; maggiore/minore (fratello maggiore)"
+        },
+        {
+          "id": "alterati",
+          "label": "Diminutivi e accrescitivi",
+          "level": "B1",
+          "n": 10,
+          "cobrir": "-ino, -etto, -one, -accio, -uccio; falsos alterados (il mulino, il bottone, il burrone ≠ alterados); un attimino, un pochino; ragazzaccio; o tom (carinho, desprezo)"
+        }
+      ]
+    },
+    {
+      "id": "avanzato",
+      "label": "Italiano avanzato",
+      "topics": [
+        {
+          "id": "passivo",
+          "label": "Il passivo con venire e andare",
+          "level": "C1",
+          "n": 12,
+          "cobrir": "essere × venire + participio (la legge viene approvata = processo); andare + participio = dovere (il biglietto va convalidato; va detto che…); si passivante × passivo; agente con da; notícia e avisos"
+        },
+        {
+          "id": "congiuntivo-relative",
+          "label": "Il congiuntivo nelle relative e dopo gli indefiniti",
+          "level": "C1",
+          "n": 12,
+          "cobrir": "cerco una casa che abbia… × ho trovato una casa che ha…; il più bello che io abbia mai visto; chiunque, qualunque, dovunque, comunque + congiuntivo (comunque vada); l'unico che sappia"
+        },
+        {
+          "id": "connettivi-formali",
+          "label": "Connettivi del registro formale",
+          "level": "C1",
+          "n": 14,
+          "cobrir": "qualora, purché, a patto che, nonostante, malgrado, sebbene (com congiuntivo); pertanto, dunque, bensì (≠ ma), laddove, eppure, tuttavia, ovvero (= cioè, não ou), nel caso in cui; jornal e documentos"
+        },
+        {
+          "id": "forme-implicite",
+          "label": "Participio, gerundio e infinito al posto della frase",
+          "level": "C1",
+          "n": 12,
+          "cobrir": "participio assoluto (finita la cena, siamo usciti; arrivati a Roma…); gerundio composto (avendo perso il treno…); essendo + participio; infinito sostantivato (il mangiare); trasformar em frase explícita e vice-versa"
+        },
+        {
+          "id": "frase-marcata",
+          "label": "Mettere in rilievo: frasi scisse e ordine marcato",
+          "level": "C1",
+          "n": 10,
+          "cobrir": "è lui che ha chiamato / è stato lui a chiamare; è qui che…; quello che mi serve è…; c'è chi dice che…; anteposição com pronome; uso em fala e notícia"
+        }
+      ]
+    }
+  ]
+}

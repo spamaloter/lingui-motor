@@ -1,0 +1,11 @@
+[
+ {"label": "Les temps du passé", "topics": ["pc-imparfait", "pqp", "passe-simple", "concordance"]},
+ {"label": "Subjonctif et hypothèses", "topics": ["subjonctif", "si"]},
+ {"label": "Les pronoms", "topics": ["pronoms", "y-en", "relatifs"]},
+ {"label": "Les accords", "topics": ["accord-pp", "accords", "adjectifs"]},
+ {"label": "Les prépositions", "topics": ["prep-verbes", "prep-lieux", "prep-noms"]},
+ {"label": "Articles et négation", "topics": ["articles", "negation", "ne-litteraire"]},
+ {"label": "Voix et formes du verbe", "topics": ["passif", "gerondif"]},
+ {"label": "Construire la phrase", "topics": ["indirect", "inversion", "mise-en-relief", "connecteurs", "nominalisation"]},
+ {"label": "Pièges pour lusophones", "topics": ["pt-pieges"]}
+]

@@ -1,0 +1,569 @@
+{
+ "texts": [
+  {
+   "id": "t-collodi-pinocchio-pezzo-di-legno",
+   "level": "B1",
+   "kind": "letteratura",
+   "title": "Collodi, Le avventure di Pinocchio: il pezzo di legno che parla",
+   "own": false,
+   "source": {
+    "author": "Carlo Collodi",
+    "work": "Le avventure di Pinocchio, cap. I",
+    "year": "1883",
+    "license": "Pubblico dominio",
+    "url": "https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_1"
+   },
+   "body": "— C’era una volta....\n— Un re! — diranno subito i miei piccoli lettori.\n— No, ragazzi, avete sbagliato. C’era una volta un pezzo di legno.\nNon era un legno di lusso, ma un semplice pezzo da catasta, di quelli che d’inverno si mettono nelle stufe e nei caminetti per accendere il fuoco e per riscaldare le stanze.\nNon so come andasse, ma il fatto gli è che un bel giorno questo pezzo di legno capitò nella bottega di un vecchio falegname, il quale aveva nome mastr’Antonio, se non che tutti lo chiamavano maestro Ciliegia, per via della punta del suo naso, che era sempre lustra e paonazza, come una ciliegia matura.\nAppena maestro Ciliegia ebbe visto quel pezzo di legno, si rallegrò tutto; e dandosi una fregatina di mani per la contentezza, borbottò a mezza voce:\n— Questo legno è capitato a tempo; voglio servirmene per fare una gamba di tavolino. —\nDetto fatto, prese subito l’ascia arrotata per cominciare a levargli la scorza e a digrossarlo; ma quando fu lì per lasciare andare la prima asciata, rimase col braccio sospeso in aria, perchè sentì una vocina sottile sottile, che disse raccomandandosi:\n— Non mi picchiar tanto forte! —\nFiguratevi come rimase quel buon vecchio di maestro Ciliegia!",
+   "questions": [
+    {
+     "id": "t-collodi-pinocchio-pezzo-di-legno-1",
+     "prompt": "Perché il narratore comincia con «C’era una volta....» e poi dice «avete sbagliato»?",
+     "options": [
+      "Gioca con l’inizio tipico delle fiabe",
+      "Si è dimenticato come va la storia",
+      "Vuole raccontare la vita di un re di una volta"
+     ],
+     "answers": [
+      "Gioca con l’inizio tipico delle fiabe"
+     ],
+     "explanation": "I piccoli lettori si aspettano «Un re!», come in tutte le fiabe, e invece il protagonista è «un pezzo di legno»."
+    },
+    {
+     "id": "t-collodi-pinocchio-pezzo-di-legno-2",
+     "prompt": "Da dove viene, con ogni probabilità, la vocina?",
+     "options": [
+      "Da un bambino nascosto nella bottega",
+      "Dal pezzo di legno",
+      "Da un vicino che passa per strada"
+     ],
+     "answers": [
+      "Dal pezzo di legno"
+     ],
+     "explanation": "La vocina dice «Non mi picchiar tanto forte!» proprio quando l’ascia sta per colpire il legno."
+    },
+    {
+     "id": "t-collodi-pinocchio-pezzo-di-legno-3",
+     "prompt": "«Questo pezzo di legno capitò nella bottega» vuol dire che il legno…",
+     "options": [
+      "ci arrivò per caso",
+      "ci fu ordinato apposta",
+      "ci restò per molti anni"
+     ],
+     "answers": [
+      "ci arrivò per caso"
+     ],
+     "explanation": "«Capitò» è il passato remoto di «capitare», cioè arrivare in un posto per caso, senza un piano (infatti «Non so come andasse»)."
+    }
+   ]
+  },
+  {
+   "id": "t-de-amicis-cuore-litigio",
+   "level": "B1",
+   "kind": "letteratura",
+   "title": "De Amicis, Cuore: Enrico litiga con il compagno Coretti",
+   "own": false,
+   "source": {
+    "author": "Edmondo De Amicis",
+    "work": "Cuore, «Litigio»",
+    "year": "1886",
+    "license": "Pubblico dominio",
+    "url": "https://it.wikisource.org/wiki/Cuore_(1889)/Marzo/Litigio"
+   },
+   "body": "Eppure, no, non fu per invidia ch’egli abbia avuto il premio ed io no, che mi bisticciai con Coretti questa mattina. Non fu per invidia. Ma ebbi torto. Il maestro l’aveva messo accanto a me, io scrivevo sul mio quaderno di calligrafia: egli mi urtò col gomito e mi fece fare uno sgorbio […]. Io m’arrabbiai e gli dissi una parolaccia. Egli mi rispose sorridendo: — Non l’ho fatto apposta. — Avrei dovuto credergli perchè lo conosco; ma mi spiacque che sorridesse, e pensai: — Oh! adesso che ha avuto il premio, sarà montato in superbia! — e poco dopo, per vendicarmi, gli diedi un urtone che gli fece sciupare la pagina.\n[…]\nQuando fui solo nella strada, vidi ch’egli mi seguitava. […] Egli s’avvicinò, io alzai la riga. — No, Enrico, — disse egli, col suo buon sorriso, facendo in là la riga con la mano, — torniamo amici come prima. — Io rimasi stupito un momento, […] e mi trovai tra le sue braccia.\n[…]\nMa quando arrivai a casa e raccontai tutto a mio padre, credendo di fargli piacere, egli si rabbruscò e disse: — Dovevi esser tu il primo a tendergli la mano, poichè avevi torto. — Poi soggiunse: — Non dovevi alzar la riga sopra un compagno migliore di te, sopra il figliuolo d’un soldato! — E strappatami la riga di mano, la fece in due pezzi e la sbatté nel muro.",
+   "questions": [
+    {
+     "id": "t-de-amicis-cuore-litigio-1",
+     "prompt": "Che cosa rimprovera il padre a Enrico?",
+     "options": [
+      "Di non aver fatto lui il primo passo",
+      "Di aver fatto pace con un compagno povero",
+      "Di essere tornato a casa tardi",
+      "Di non aver vinto il premio"
+     ],
+     "answers": [
+      "Di non aver fatto lui il primo passo"
+     ],
+     "explanation": "Enrico racconta tutto «credendo di fargli piacere», ma il padre risponde: «Dovevi esser tu il primo a tendergli la mano, poichè avevi torto»."
+    },
+    {
+     "id": "t-de-amicis-cuore-litigio-2",
+     "prompt": "Enrico ripete due volte «Non fu per invidia». Il lettore gli crede?",
+     "options": [
+      "No: è proprio il premio di Coretti a irritarlo",
+      "Sì: litiga solo perché Coretti l’ha urtato",
+      "Sì: Enrico non sapeva niente del premio"
+     ],
+     "answers": [
+      "No: è proprio il premio di Coretti a irritarlo"
+     ],
+     "explanation": "Enrico stesso pensa «adesso che ha avuto il premio, sarà montato in superbia!»: chi insiste tanto a dire «non fu per invidia» si sta giustificando."
+    },
+    {
+     "id": "t-de-amicis-cuore-litigio-3",
+     "prompt": "Il padre «si rabbruscò»: vuol dire che…",
+     "options": [
+      "si mise a ridere di gusto",
+      "si commosse fino alle lacrime",
+      "si fece scuro in viso"
+     ],
+     "answers": [
+      "si fece scuro in viso"
+     ],
+     "explanation": "«Rabbruscarsi» è una parola antica e toscana: diventare scuro in volto, come il cielo prima del temporale."
+    }
+   ]
+  },
+  {
+   "id": "t-serao-ventre-di-napoli-lotto",
+   "level": "B2",
+   "kind": "letteratura",
+   "title": "Matilde Serao, Il ventre di Napoli: il lotto",
+   "own": false,
+   "source": {
+    "author": "Matilde Serao",
+    "work": "Il ventre di Napoli, cap. V «Il lotto»",
+    "year": "1884",
+    "license": "Pubblico dominio",
+    "url": "https://it.wikisource.org/wiki/Il_ventre_di_Napoli/V"
+   },
+   "body": "Ebbene, provvidenzialmente, per un lato, il popolo napoletano rifà ogni settimana il suo grande sogno di felicità, vive per sei giorni in una speranza crescente, invadente, che si allarga, si allarga, esce dai confini della vita reale: per sei giorni il popolo napoletano sogna il suo grande sogno, dove sono tutte le cose di cui è privato, una casa pulita, dell’aria salubre e fresca, un bel raggio di sole caldo per terra, un letto bianco e alto, un comò lucido, i maccheroni e la carne ogni giorno, e il litro di vino e la culla pel bimbo e la biancheria per la moglie e il cappello nuovo per il marito.\nTutte queste cose che la vita reale non gli può dare, che non gli darà mai, esso le ha, nella sua immaginazione, dalla domenica al sabato seguente; e ne parla e ne è sicuro, e i progetti si sviluppano, diventano quasi quasi una realtà, e per essi marito e moglie litigano si abbracciano.\nAlle quattro del pomeriggio, nel sabato, la delusione è profonda, la desolazione non ha limiti: ma alla domenica mattina la fantasia rimbalza, rinfrancata, il sogno settimanale ricomincia.\n[…]\nMa tutte le serve, le venditrici, le operaie e gli operai, le ragazze e gl’impiegati non possono muoversi di dove sono. E allora un monello parte, va al più vicino posto del lotto e prende i numeri: tutti aspettano. Le persone più franche si fanno sulla porta e alle finestre: le vergognose restano dentro, tendendo l’orecchio. Il ragazzo torna correndo, affannato, si pianta alla bocca del vicolo e grida i numeri con voce stentorea:\n— Vintiquattro!\n— Sissantanove!\n— Quarantaroie!\n— Otto!\n— Sittantacinche!\nSilenzio universale: tutti impallidiscono.\n[…]\nIl popolo napoletano, che è sobrio, non si corrompe per l’acquavite, non muore di delirium tremens; esso si corrompe e muore pel lotto. Il lotto è l’acquavite di Napoli.",
+   "questions": [
+    {
+     "id": "t-serao-ventre-di-napoli-lotto-1",
+     "prompt": "Che cosa pensa l’autrice del lotto?",
+     "options": [
+      "Che è un gioco innocuo e allegro",
+      "Che consola i poveri ma li rovina",
+      "Che è un modo onesto di arricchirsi",
+      "Che interessa solo ai ricchi"
+     ],
+     "answers": [
+      "Che consola i poveri ma li rovina"
+     ],
+     "explanation": "Il lotto è il «grande sogno di felicità» della settimana, ma anche «l’acquavite di Napoli»: consola e corrompe, come l’alcol."
+    },
+    {
+     "id": "t-serao-ventre-di-napoli-lotto-2",
+     "prompt": "Perché, quando il ragazzo grida i numeri, «tutti impallidiscono»?",
+     "options": [
+      "Perché il ragazzo è caduto correndo",
+      "Perché stanno per sapere se hanno vinto",
+      "Perché temono che arrivi la polizia nel vicolo"
+     ],
+     "answers": [
+      "Perché stanno per sapere se hanno vinto"
+     ],
+     "explanation": "È il sabato alle quattro, quando escono i numeri, e per quasi tutti «la delusione è profonda»."
+    },
+    {
+     "id": "t-serao-ventre-di-napoli-lotto-3",
+     "prompt": "Il ragazzo grida i numeri in napoletano. «Quarantaroie» è…",
+     "options": [
+      "quarantotto",
+      "quarantadue",
+      "quarantatré"
+     ],
+     "answers": [
+      "quarantadue"
+     ],
+     "explanation": "«Roie» è il napoletano «doje», cioè due, con la d che diventa r (come in «Maronna» per «Madonna»); così «Vintiquattro» è ventiquattro e «Sittantacinche» settantacinque."
+    }
+   ]
+  },
+  {
+   "id": "t-pirandello-la-giara",
+   "level": "B2",
+   "kind": "racconto",
+   "title": "Pirandello, La giara: il conciabrocche zi’ Dima è rimasto chiuso nella giara di don Lollò",
+   "own": false,
+   "source": {
+    "author": "Luigi Pirandello",
+    "work": "La giara (Novelle per un anno)",
+    "year": "1909",
+    "license": "Pubblico dominio",
+    "url": "https://it.wikisource.org/wiki/La_giara_(Novella,_1928)"
+   },
+   "body": "— Ah! Ci stai bene?\n— Benone. Al fresco, — rispose quello. — Meglio che a casa mia.\n— Piacere. Intanto ti avverto che questa giara mi costò quattr’onze, nuova. Quanto credi che possa costare adesso?\n— Con me qua dentro? — domandò Zi’ Dima.\nI villani risero.\n— Silenzio! — gridò lo Zirafa. — Delle due l’una: o il tuo mastice serve a qualche cosa, o non serve a nulla: se non serve a nulla, tu sei un imbroglione; se serve a qualche cosa, la giara, così com’è, deve avere il suo prezzo. Che prezzo? Stimala tu. —\nZi’ Dima rimase un pezzo a riflettere, poi disse:\n— Rispondo. Se lei me l’avesse fatta conciare col mastice solo, com’io volevo, io, prima di tutto, non mi troverei qua dentro, e la giara avrebbe su per giù lo stesso prezzo di prima. Così sconciata con questi puntacci, che ho dovuto darle per forza di qua dentro, che prezzo potrà avere? Un terzo di quanto valeva, sì e no.\n— Un terzo? — domandò lo Zirafa. — Un’onza e trentatrè?\n— Meno sì, più no.\n— Ebbene, — disse don Lollò. — Passi la tua parola, e dammi un’onza e trentatrè.\n[…]\n— Rompo la giara per farti uscire, — rispose don Lollò, — e tu, dice l’avvocato, me la paghi per quanto l’hai stimata: un’onza e trentatrè.\n— Io, pagare? — […] Vossignoria scherza! Qua dentro ci faccio i vermi. —\n[…]\nA una cert’ora don Lollò, andato a dormire, fu svegliato da un baccano d’inferno. S’affacciò a un balcone della cascina e vide su l’aja, sotto la luna, tanti diavoli: i contadini ubriachi che, presisi per mano, ballavano attorno alla giara. Zi’ Dima, là dentro, cantava a squarciagola.\nQuesta volta non potè più reggere, don Lollò: si precipitò come un toro infuriato e, prima che quelli avessero tempo di pararlo, con uno spintone mandò a rotolare la giara giù per la costa. Rotolando, accompagnata dalle risa degli ubriachi, la giara andò a spaccarsi contro un olivo.\nE la vinse Zi’ Dima.",
+   "questions": [
+    {
+     "id": "t-pirandello-la-giara-1",
+     "prompt": "Perché, alla fine, «la vinse Zi’ Dima»?",
+     "options": [
+      "Perché la giara la rompe don Lollò",
+      "Perché l’avvocato gli dà ragione",
+      "Perché riceve un’onza e trentatrè",
+      "Perché il suo mastice non tiene"
+     ],
+     "answers": [
+      "Perché la giara la rompe don Lollò"
+     ],
+     "explanation": "Don Lollò, furioso, «mandò a rotolare la giara»: così zi’ Dima esce libero senza dover pagare niente."
+    },
+    {
+     "id": "t-pirandello-la-giara-2",
+     "prompt": "Secondo zi’ Dima, perché la giara ora vale solo un terzo?",
+     "options": [
+      "Perché è ancora spaccata",
+      "Per i punti voluti da don Lollò",
+      "Perché è troppo vecchia"
+     ],
+     "answers": [
+      "Per i punti voluti da don Lollò"
+     ],
+     "explanation": "«Se lei me l’avesse fatta conciare col mastice solo…»: sono i «puntacci» chiesti da don Lollò ad averla sconciata."
+    },
+    {
+     "id": "t-pirandello-la-giara-3",
+     "prompt": "«Qua dentro ci faccio i vermi» vuol dire…",
+     "options": [
+      "Qui resto finché muoio",
+      "Qui dentro è pieno di insetti e di vermi",
+      "Qui dentro lavoro meglio"
+     ],
+     "answers": [
+      "Qui resto finché muoio"
+     ],
+     "explanation": "«Farci i vermi» è un modo popolare per dire restare in un posto fino a morirci: zi’ Dima risponde così a «me la paghi»."
+    }
+   ]
+  },
+  {
+   "id": "t-pirandello-la-patente",
+   "level": "B2",
+   "kind": "racconto",
+   "title": "Pirandello, La patente: Chiàrchiaro, che tutti credono uno jettatore, davanti al giudice",
+   "own": false,
+   "source": {
+    "author": "Luigi Pirandello",
+    "work": "La patente (Novelle per un anno)",
+    "year": "1911",
+    "license": "Pubblico dominio",
+    "url": "https://it.wikisource.org/wiki/La_patente_(novella)"
+   },
+   "body": "— Ma perché io voglio, signor giudice, un riconoscimento ufficiale della mia potenza, non capisce ancora? Voglio che sia ufficialmente riconosciuta questa mia potenza spaventosa, ma che è ormai l’unico mio capitale!\n[…]\nIl giudice D’Andrea si curvò, si prese la testa tra le mani, commosso, e ripeté:\n— Povero caro Chiàrchiaro mio, povero caro Chiàrchiaro mio, bel capitale! E che te ne fai? che te ne fai?\n— Che me ne faccio? — rimbeccò pronto il Chiàrchiaro. — Lei, padrone mio, per esercitare codesta professione di giudice, anche cosí male come la esercita, mi dica un po’, non ha dovuto prender la laurea?\n— La laurea, sí.\n— Ebbene, voglio anch’io la mia patente, signor giudice! La patente di jettatore. Col bollo. Con tanto di bollo legale! Jettatore patentato dal regio tribunale.\n— E poi?\n— E poi? Me lo metto come titolo nei biglietti da visita. Signor giudice, mi hanno assassinato. Lavoravo. Mi hanno fatto cacciar via dal banco dov’ero scritturale, con la scusa che, essendoci io, nessuno piú veniva a far debiti e pegni; […] Signor giudice, non mi resta altro che di mettermi a fare la professione del jettatore! […] Ma per fortuna ci credono gli altri, sa? Tutti, tutti ci credono! E ci son tante case da giuoco in questo paese! Basterà che io mi presenti; non ci sarà bisogno di dir nulla. Mi pagheranno per farmi andar via!",
+   "questions": [
+    {
+     "id": "t-pirandello-la-patente-1",
+     "prompt": "Come pensa di guadagnarsi da vivere Chiàrchiaro?",
+     "options": [
+      "Facendo causa a chi lo offende",
+      "Tornando a lavorare al banco",
+      "Facendosi pagare per andarsene",
+      "Vendendo biglietti da visita"
+     ],
+     "answers": [
+      "Facendosi pagare per andarsene"
+     ],
+     "explanation": "Tutti credono che porti sfortuna, quindi gli basta presentarsi nelle «case da giuoco»: «Mi pagheranno per farmi andar via!»."
+    },
+    {
+     "id": "t-pirandello-la-patente-2",
+     "prompt": "Quando il giudice dice «bel capitale!», è…",
+     "options": [
+      "sincero: pensa che Chiàrchiaro diventerà ricco",
+      "amaro: quella fama è una disgrazia",
+      "offeso: vuole cacciarlo via"
+     ],
+     "answers": [
+      "amaro: quella fama è una disgrazia"
+     ],
+     "explanation": "Il giudice è «commosso» e lo chiama «povero caro Chiàrchiaro mio»: «bel capitale!» è detto con pietà e ironia."
+    },
+    {
+     "id": "t-pirandello-la-patente-3",
+     "prompt": "Nel testo, «patente» vuol dire…",
+     "options": [
+      "un grado dell’esercito",
+      "un certificato ufficiale",
+      "la licenza di guida"
+     ],
+     "answers": [
+      "un certificato ufficiale"
+     ],
+     "explanation": "La «patente di jettatore» è un documento ufficiale «col bollo», come la laurea del giudice: oggi in italiano «patente» è soprattutto quella di guida, e non è mai il grado militare del portoghese «patente»."
+    }
+   ]
+  },
+  {
+   "id": "t-verga-rosso-malpelo",
+   "level": "B2",
+   "kind": "racconto",
+   "title": "Verga, Rosso Malpelo: il ragazzo della cava di sabbia",
+   "own": false,
+   "source": {
+    "author": "Giovanni Verga",
+    "work": "Rosso Malpelo (Vita dei campi)",
+    "year": "1880",
+    "license": "Pubblico dominio",
+    "url": "https://it.wikisource.org/wiki/Vita_dei_campi_(1881)/Rosso_Malpelo"
+   },
+   "body": "Malpelo si chiamava così perchè aveva i capelli rossi; ed aveva i capelli rossi perchè era un ragazzo malizioso e cattivo, che prometteva di riescire un fior di birbone. Sicchè tutti alla cava della rena rossa lo chiamavano Malpelo; e persino sua madre, col sentirgli dir sempre a quel modo, aveva quasi dimenticato il suo nome di battesimo.\nDel resto, ella lo vedeva soltanto il sabato sera, quando tornava a casa con quei pochi soldi della settimana; e siccome era malpelo c’era anche a temere che ne sottraesse un paio, di quei soldi; nel dubbio, per non sbagliare, la sorella maggiore gli faceva la ricevuta a scapaccioni.\nPerò il padrone della cava aveva confermato che i soldi erano tanti e non più; e in coscienza erano anche troppi per Malpelo, un monellaccio che nessuno avrebbe voluto vederselo davanti, e che tutti schivavano come un can rognoso, e lo accarezzavano coi piedi, allorchè se lo trovavano a tiro.\nEgli era davvero un brutto ceffo, torvo, ringhioso, e selvatico. Al mezzogiorno, mentre tutti gli altri operai della cava si mangiavano in crocchio la loro minestra, e facevano un po’ di ricreazione, egli andava a rincantucciarsi col suo corbello fra le gambe, per rosicchiarsi quel suo pane di otto giorni, come fanno le bestie sue pari; e ciascuno gli diceva la sua motteggiandolo, e gli tiravan dei sassi, finchè il soprastante lo rimandava al lavoro con una pedata. Ei c’ingrassava, fra i calci e si lasciava caricare meglio dell’asino grigio, senza osar di lagnarsi.",
+   "questions": [
+    {
+     "id": "t-verga-rosso-malpelo-1",
+     "prompt": "Che cosa c’è di strano nella prima frase?",
+     "options": [
+      "I capelli rossi «provano» la cattiveria",
+      "Il narratore descrive una malattia",
+      "La madre gli dà quel soprannome per affetto"
+     ],
+     "answers": [
+      "I capelli rossi «provano» la cattiveria"
+     ],
+     "explanation": "«Aveva i capelli rossi perchè era un ragazzo malizioso e cattivo»: il narratore ripete il pregiudizio della gente come se fosse una cosa logica."
+    },
+    {
+     "id": "t-verga-rosso-malpelo-2",
+     "prompt": "Perché la sorella lo prende a scapaccioni il sabato sera?",
+     "options": [
+      "Perché ha perso la paga della settimana",
+      "Per paura che si sia tenuto dei soldi",
+      "Perché torna tardi dalla cava"
+     ],
+     "answers": [
+      "Per paura che si sia tenuto dei soldi"
+     ],
+     "explanation": "«C’era anche a temere che ne sottraesse un paio, di quei soldi; nel dubbio»: lo picchia senza nessuna prova."
+    },
+    {
+     "id": "t-verga-rosso-malpelo-3",
+     "prompt": "«Lo accarezzavano coi piedi» vuol dire che…",
+     "options": [
+      "lo salutavano da lontano",
+      "lo prendevano a calci",
+      "giocavano con lui"
+     ],
+     "answers": [
+      "lo prendevano a calci"
+     ],
+     "explanation": "È ironico: «accarezzare coi piedi» vuol dire dare calci, come a un «can rognoso» (e la «rena» della cava è la sabbia)."
+    }
+   ]
+  },
+  {
+   "id": "t-pirandello-il-treno-ha-fischiato",
+   "level": "C1",
+   "kind": "racconto",
+   "title": "Pirandello, Il treno ha fischiato: il contabile Belluca e il suo capoufficio",
+   "own": false,
+   "source": {
+    "author": "Luigi Pirandello",
+    "work": "Il treno ha fischiato (Novelle per un anno)",
+    "year": "1914",
+    "license": "Pubblico dominio",
+    "url": "https://it.wikisource.org/wiki/Il_treno_ha_fischiato"
+   },
+   "body": "La sera, il capo-ufficio, entrando nella stanza di lui, esaminati i registri, le carte:\n— E come mai? Che hai combinato tutt’oggi?\nBelluca lo aveva guardato sorridente, quasi con un’aria d’impudenza, aprendo le mani.\n— Niente, — aveva risposto Belluca, sempre con quel sorriso tra d’impudenza e d’imbecillità su le labbra. — Il treno, signor Cavaliere.\n— Il treno? Che treno?\n— Ha fischiato.\n— Ma che diavolo dici?\n— Stanotte, signor Cavaliere. Ha fischiato. L’ho sentito fischiare...\n— Il treno?\n— Sissignore. E se sapesse dove sono arrivato! In Siberia... oppure oppure... nelle foreste del Congo... Si fa in un attimo, signor Cavaliere!\n[…]\nRideva dei medici e degli infermieri e di tutti i suoi colleghi, che lo credevano impazzito.\n— Magari! — diceva. — Magari!\nSignori, Belluca, s’era dimenticato da tanti e tanti anni — ma proprio dimenticato — che il mondo esisteva.\n[…]\nSarebbe andato, appena ricomposto del tutto, a chiedere scusa al capo-ufficio, e avrebbe ripreso come prima la sua computisteria. Soltanto il capo-ufficio ormai non doveva pretender troppo da lui, come per il passato: doveva concedergli che di tanto in tanto, tra una partita e l’altra da registrare, egli facesse una capatina, sí, in Siberia... oppure oppure... nelle foreste del Congo:\n— Si fa in un attimo, signor Cavaliere mio. Ora che il treno ha fischiato...",
+   "questions": [
+    {
+     "id": "t-pirandello-il-treno-ha-fischiato-1",
+     "prompt": "Secondo il narratore, Belluca è impazzito?",
+     "options": [
+      "Sì, per una febbre cerebrale",
+      "No, finge per non dover più lavorare",
+      "No, si è ricordato che il mondo esiste"
+     ],
+     "answers": [
+      "No, si è ricordato che il mondo esiste"
+     ],
+     "explanation": "Belluca «s’era dimenticato da tanti e tanti anni... che il mondo esisteva», e il fischio del treno glielo ha ricordato."
+    },
+    {
+     "id": "t-pirandello-il-treno-ha-fischiato-2",
+     "prompt": "Che cosa intende Belluca quando dice che un viaggio in Siberia «si fa in un attimo»?",
+     "options": [
+      "Che ci va con l’immaginazione",
+      "Che i treni sono velocissimi",
+      "Che vuole licenziarsi e partire"
+     ],
+     "answers": [
+      "Che ci va con l’immaginazione"
+     ],
+     "explanation": "Chiede soltanto «una capatina» in Siberia «tra una partita e l’altra da registrare»: è un viaggio della fantasia, poi torna ai conti."
+    },
+    {
+     "id": "t-pirandello-il-treno-ha-fischiato-3",
+     "prompt": "A chi lo crede pazzo, Belluca risponde «Magari!». Vuol dire…",
+     "options": [
+      "«Forse sì, forse no»",
+      "«Fosse vero!»",
+      "«Neanche per sogno!»"
+     ],
+     "answers": [
+      "«Fosse vero!»"
+     ],
+     "explanation": "«Magari!» da solo esprime un desiderio, come il portoghese «quem dera!»: per Belluca essere pazzo sarebbe quasi una fortuna."
+    }
+   ]
+  },
+  {
+   "id": "t-svevo-zeno-ultima-sigaretta",
+   "level": "C1",
+   "kind": "letteratura",
+   "title": "Svevo, La coscienza di Zeno: l’ultima sigaretta",
+   "own": false,
+   "source": {
+    "author": "Italo Svevo",
+    "work": "La coscienza di Zeno, cap. «Il fumo»",
+    "year": "1923",
+    "license": "Pubblico dominio",
+    "url": "https://it.wikisource.org/wiki/La_coscienza_di_Zeno/Il_fumo"
+   },
+   "body": "Quando il dottore mi lasciò, mio padre (mia madre era morta da molti anni) con tanto di sigaro in bocca restò ancora per qualche tempo a farmi compagnia. Andandosene, dopo di aver passata dolcemente la sua mano sulla mia fronte scottante, mi disse:\n— Non fumare, veh!\nMi colse un’inquietudine enorme. Pensai: «Giacché mi fa male non fumerò mai piú, ma prima voglio farlo per l’ultima volta». Accesi una sigaretta e mi sentii subito liberato dall’inquietudine ad onta che la febbre forse aumentasse e che ad ogni tirata sentissi alle tonsille un bruciore come se fossero state toccate da un tizzone ardente. Finii tutta la sigaretta con l’accuratezza con cui si compie un voto. E, sempre soffrendo orribilmente, ne fumai molte altre durante la malattia. Mio padre andava e veniva col suo sigaro in bocca dicendomi:\n— Bravo! Ancora qualche giorno di astensione dal fumo e sei guarito!\nBastava questa frase per farmi desiderare ch’egli se ne andasse presto, presto, per permettermi di correre alla mia sigaretta. Fingevo anche di dormire per indurlo ad allontanarsi prima.\nQuella malattia mi procurò il secondo dei miei disturbi: lo sforzo di liberarmi dal primo. Le mie giornate finirono coll’essere piene di sigarette e di propositi di non fumare piú e, per dire subito tutto, di tempo in tempo sono ancora tali. La ridda delle ultime sigarette, formatasi a vent’anni, si muove tuttavia. Meno violento è il proposito e la mia debolezza trova nel mio vecchio animo maggior indulgenza. Da vecchi si sorride della vita e di ogni suo contenuto. Posso anzi dire, che da qualche tempo io fumo molte sigarette... che non sono le ultime.",
+   "questions": [
+    {
+     "id": "t-svevo-zeno-ultima-sigaretta-1",
+     "prompt": "Perché il «Bravo!» del padre fa sorridere il lettore?",
+     "options": [
+      "Perché Zeno sta fumando di nascosto",
+      "Perché Zeno è già guarito",
+      "Perché il padre sa tutto e scherza"
+     ],
+     "answers": [
+      "Perché Zeno sta fumando di nascosto"
+     ],
+     "explanation": "Il padre loda l’«astensione dal fumo», ma Zeno ne fuma «molte altre», e il padre stesso parla «col suo sigaro in bocca»."
+    },
+    {
+     "id": "t-svevo-zeno-ultima-sigaretta-2",
+     "prompt": "Che cosa vuol dire «fumo molte sigarette... che non sono le ultime»?",
+     "options": [
+      "Che ormai fuma molto meno di quando era giovane",
+      "Che non si illude più di smettere",
+      "Che ha smesso di fumare"
+     ],
+     "answers": [
+      "Che non si illude più di smettere"
+     ],
+     "explanation": "Da giovane ogni sigaretta doveva essere «l’ultima»; ora «il proposito» è «meno violento» e lui si perdona con «indulgenza»."
+    },
+    {
+     "id": "t-svevo-zeno-ultima-sigaretta-3",
+     "prompt": "«Ad onta che la febbre forse aumentasse» vuol dire…",
+     "options": [
+      "nonostante la febbre",
+      "per vergogna della febbre",
+      "finché la febbre saliva"
+     ],
+     "answers": [
+      "nonostante la febbre"
+     ],
+     "explanation": "«Onta» vuol dire vergogna, ma «ad onta che» è un modo antico di dire «nonostante che»: Zeno fuma anche se la febbre forse sale."
+    }
+   ]
+  },
+  {
+   "id": "t-marinetti-manifesto-futurismo",
+   "level": "C1",
+   "kind": "letteratura",
+   "title": "Marinetti, Manifesto del futurismo",
+   "own": false,
+   "source": {
+    "author": "Filippo Tommaso Marinetti",
+    "work": "Fondazione e Manifesto del futurismo",
+    "year": "1909",
+    "license": "Pubblico dominio",
+    "url": "https://it.wikisource.org/wiki/I_Manifesti_del_futurismo/Fondazione_e_Manifesto_del_futurismo"
+   },
+   "body": "1. Noi vogliamo cantare l’amor del pericolo, l’abitudine all’energia e alla temerità.\n2. Il coraggio, l’audacia, la ribellione, saranno elementi essenziali della nostra poesia.\n3. La letteratura esaltò fino ad oggi l’immobilità pensosa, l’estasi e il sonno. Noi vogliamo esaltare il movimento aggressivo, l’insonnia febbrile, il passo di corsa, il salto mortale, lo schiaffo ed il pugno.\n4. Noi affermiamo che la magnificenza del mondo si è arricchita di una bellezza nuova: la bellezza della velocità. Un automobile da corsa col suo cofano adorno di grossi tubi simili a serpenti dall’alito esplosivo.... un automobile ruggente, che sembra correre sulla mitraglia, è più bello della Vittoria di Samotracia.\n[…]\n9. Noi vogliamo glorificare la guerra — sola igiene del mondo — il militarismo, il patriottismo, il gesto distruttore dei libertarî, le belle idee per cui si muore e il disprezzo della donna.\n10. Noi vogliamo distruggere i musei, le biblioteche, le accademie d’ogni specie, e combattere contro il moralismo, il femminismo e contro ogni viltà opportunistica o utilitaria.\n[…]\nGià per troppo tempo l’Italia è stata un mercato di rigattieri. Noi vogliamo liberarla dagl’innumerevoli musei che la coprono tutta di cimiteri innumerevoli.\nMusei: cimiteri!... Identici, veramente, per la sinistra promiscuità di tanti corpi che non si conoscono.\n[…]\nI più anziani fra noi, hanno trent’anni: ci rimane dunque almeno un decennio, per compier l’opera nostra. Quando avremo quarant’anni, altri uomini più giovani e più validi di noi, ci gettino pure nel cestino, come manoscritti inutili. — Noi lo desideriamo!",
+   "questions": [
+    {
+     "id": "t-marinetti-manifesto-futurismo-1",
+     "prompt": "Qual è il tono del manifesto?",
+     "options": [
+      "Provocatorio: vuole scandalizzare",
+      "Nostalgico: rimpiange l’arte antica",
+      "Prudente: propone piccole riforme",
+      "Scherzoso: prende in giro i futuristi"
+     ],
+     "answers": [
+      "Provocatorio: vuole scandalizzare"
+     ],
+     "explanation": "Dire che «un automobile» da corsa è «più bello della Vittoria di Samotracia» (nel 1909 la parola era maschile), chiamare la guerra «sola igiene del mondo», voler «distruggere i musei»: ogni frase è fatta per scandalizzare."
+    },
+    {
+     "id": "t-marinetti-manifesto-futurismo-2",
+     "prompt": "Che cosa dicono i futuristi di sé stessi a quarant’anni?",
+     "options": [
+      "Che saranno ricordati e famosi per sempre",
+      "Che andranno buttati via anche loro",
+      "Che smetteranno di scrivere per stanchezza"
+     ],
+     "answers": [
+      "Che andranno buttati via anche loro"
+     ],
+     "explanation": "«Altri uomini più giovani […] ci gettino pure nel cestino, come manoscritti inutili. — Noi lo desideriamo!»"
+    },
+    {
+     "id": "t-marinetti-manifesto-futurismo-3",
+     "prompt": "«L’Italia è stata un mercato di rigattieri»: i rigattieri sono…",
+     "options": [
+      "venditori di frutta e verdura",
+      "venditori di roba vecchia e usata",
+      "operai che costruiscono strade"
+     ],
+     "answers": [
+      "venditori di roba vecchia e usata"
+     ],
+     "explanation": "Il rigattiere compra e vende oggetti vecchi e usati: per Marinetti l’Italia vive solo del suo passato, dei suoi «musei»."
+    }
+   ]
+  },
+  {
+   "id": "t-verga-la-roba",
+   "level": "C1",
+   "kind": "racconto",
+   "title": "Verga, La roba: Mazzarò, contadino diventato ricchissimo, invecchia",
+   "own": false,
+   "source": {
+    "author": "Giovanni Verga",
+    "work": "La roba (Novelle rusticane)",
+    "year": "1883",
+    "license": "Pubblico dominio",
+    "url": "https://it.wikisource.org/wiki/Novelle_rusticane/La_roba"
+   },
+   "body": "Del resto a lui non gliene importava del denaro; diceva che non era roba, e appena metteva insieme una certa somma, comprava subito un pezzo di terra; perchè voleva arrivare ad avere della terra quanta ne ha il re, ed esser meglio del re, chè il re non può ne venderla, nè dire ch’è sua.\nDi una cosa sola gli doleva, che cominciasse a farsi vecchio, e la terra doveva lasciarla là dov’era. Questa è una ingiustizia di Dio, che dopo di essersi logorata la vita ad acquistare della roba, quando arrivate ad averla, che ne vorreste ancora, dovete lasciarla! E stava delle ore seduto sul corbello, col mento nelle mani, a guardare le sue vigne che gli verdeggiavano sotto gli occhi, e i campi che ondeggiavano di spighe come un mare, e gli oliveti che velavano la montagna come una nebbia, e se un ragazzo seminudo gli passava dinanzi, curvo sotto il peso come un asino stanco, gli lanciava il suo bastone fra le gambe, per invidia, e borbottava: — Guardate chi ha i giorni lunghi! costui che non ha niente!\nSicché quando gli dissero che era tempo di lasciare la sua roba, per pensare all’anima, uscì nel cortile come un pazzo, barcollando, e andava ammazzando a colpi di bastone le sue anitre e i suoi tacchini, e strillava: — Roba mia, vientene con me!",
+   "questions": [
+    {
+     "id": "t-verga-la-roba-1",
+     "prompt": "Perché alla fine Mazzarò ammazza le anitre e i tacchini?",
+     "options": [
+      "Perché ha fame e non vuole spendere",
+      "Perché non vuole lasciare la sua roba",
+      "Perché vuole venderli al mercato del paese"
+     ],
+     "answers": [
+      "Perché non vuole lasciare la sua roba"
+     ],
+     "explanation": "Gli dicono che «era tempo di lasciare la sua roba» e lui grida «Roba mia, vientene con me!»: vorrebbe portarla con sé nella morte."
+    },
+    {
+     "id": "t-verga-la-roba-2",
+     "prompt": "Perché Mazzarò lancia il bastone tra le gambe del ragazzo?",
+     "options": [
+      "Perché il ragazzo gli ha rubato qualcosa",
+      "Perché lo invidia: è giovane",
+      "Perché lavora troppo piano"
+     ],
+     "answers": [
+      "Perché lo invidia: è giovane"
+     ],
+     "explanation": "«Guardate chi ha i giorni lunghi! costui che non ha niente!»: il ragazzo è povero, ma ha davanti tanti anni che Mazzarò non ha più."
+    },
+    {
+     "id": "t-verga-la-roba-3",
+     "prompt": "In questo testo, «la roba» è…",
+     "options": [
+      "i suoi beni, soprattutto la terra",
+      "i vestiti e la biancheria di casa",
+      "la merce rubata"
+     ],
+     "answers": [
+      "i suoi beni, soprattutto la terra"
+     ],
+     "explanation": "«La roba» sono i beni, soprattutto la terra (non la «roupa» del portoghese): infatti il denaro, per Mazzarò, «non era roba»."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,874 @@
+{
+  "lang": "it",
+  "topics": [
+    {
+      "id": "imperativo",
+      "label": "L'imperativo con i pronomi"
+    },
+    {
+      "id": "stare-gerundio",
+      "label": "Stare + gerundio, stare per"
+    },
+    {
+      "id": "verbi-pronominali",
+      "label": "Verbi pronominali"
+    },
+    {
+      "id": "discorso-indiretto",
+      "label": "Il discorso indiretto"
+    }
+  ],
+  "questions": [
+    {
+      "id": "imperativo-01",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Marco, ___ il treno delle otto: è più veloce!",
+      "options": [
+        "prendi",
+        "prende",
+        "prenda",
+        "prendere"
+      ],
+      "answers": [
+        "prendi"
+      ],
+      "explanation": "Con tu, i verbi in -ere e -ire finiscono in -i: prendi, senti, scrivi. In portoghese i verbi in -er fanno «bebe!», «escreve!», ma in italiano *prende* vuol dire «lui prende»."
+    },
+    {
+      "id": "imperativo-02",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Se hai freddo, ___ (chiudere, tu) la finestra.",
+      "answers": [
+        "chiudi"
+      ],
+      "explanation": "Imperativo di tu di un verbo in -ere: *chiudi*. *Chiude* è la forma di lui/lei."
+    },
+    {
+      "id": "imperativo-03",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Ragazzi, ___ piano: il bambino dorme!",
+      "options": [
+        "parlate",
+        "parlano",
+        "parli"
+      ],
+      "answers": [
+        "parlate"
+      ],
+      "explanation": "Con voi l'imperativo è uguale al presente: parlate, venite, scrivete. *Parlano* è «loro parlano»; *parli* è per una persona sola, con Lei."
+    },
+    {
+      "id": "imperativo-04",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "transforma",
+      "instruction": "Trasforma in un ordine con tu.",
+      "prompt": "Devi scrivere a tua madre stasera.",
+      "answers": [
+        "Scrivi a tua madre stasera",
+        "Stasera scrivi a tua madre",
+        "Scrivi stasera a tua madre"
+      ],
+      "explanation": "Imperativo di tu di scrivere: *scrivi* (non *scrive*, che è «lui scrive»)."
+    },
+    {
+      "id": "imperativo-05",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Luca, non ___ niente a nessuno: è una sorpresa!",
+      "options": [
+        "dire",
+        "dici",
+        "di'",
+        "dica"
+      ],
+      "answers": [
+        "dire"
+      ],
+      "explanation": "Con tu, l'imperativo negativo è non + infinito: non dire, non andare. In portoghese «não diga», ma in italiano *non dica* è con Lei."
+    },
+    {
+      "id": "imperativo-06",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Non ___ (preoccuparsi, tu), ti chiamo appena arrivo.",
+      "answers": [
+        "preoccuparti",
+        "ti preoccupare"
+      ],
+      "explanation": "Negativo con tu: non + infinito. Il pronome può andare attaccato (non preoccuparti) o prima (non ti preoccupare): vanno bene tutte e due."
+    },
+    {
+      "id": "imperativo-07",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "Giulia, ti prego, non mangi quella torta: è per il compleanno di tua sorella!",
+      "options": [
+        "non mangi",
+        "quella torta",
+        "di tua sorella"
+      ],
+      "answers": [
+        "non mangi"
+      ],
+      "explanation": "Con tu, il negativo è non + infinito: *non mangiare*. *Non mangi* è con Lei, oppure è il presente («tu non mangi»)."
+    },
+    {
+      "id": "imperativo-08",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "transforma",
+      "instruction": "Volgi al negativo.",
+      "prompt": "Chiama Marco stasera.",
+      "answers": [
+        "Non chiamare Marco stasera",
+        "Stasera non chiamare Marco"
+      ],
+      "explanation": "Negativo di tu: non + infinito: *non chiamare*."
+    },
+    {
+      "id": "imperativo-09",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Ragazzi, non ___ così forte: siamo in biblioteca!",
+      "options": [
+        "parlate",
+        "parlare",
+        "parlano"
+      ],
+      "answers": [
+        "parlate"
+      ],
+      "explanation": "Non + infinito vale solo per tu. Con voi il negativo è non + la forma normale: *non parlate*."
+    },
+    {
+      "id": "imperativo-10",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Buongiorno, signora, ___ pure: il dottore arriva subito.",
+      "options": [
+        "si accomodi",
+        "si accomoda",
+        "accomodati"
+      ],
+      "answers": [
+        "si accomodi"
+      ],
+      "explanation": "Con Lei, i verbi in -are finiscono in -i: si accomodi, aspetti, scusi. *Si accomoda* è il presente; *accomodati* è con tu."
+    },
+    {
+      "id": "imperativo-11",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Mi ___ (scusare, Lei), sa dov'è la fermata del tram?",
+      "answers": [
+        "scusi"
+      ],
+      "explanation": "Con Lei: *mi scusi* (verbo in -are → -i). *Scusa* è con tu. In portoghese «desculpe», ma in italiano la -e non c'è."
+    },
+    {
+      "id": "imperativo-12",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "Signor Rossi, venghi pure nel mio ufficio, la stavamo aspettando.",
+      "options": [
+        "venghi pure",
+        "nel mio ufficio",
+        "la stavamo aspettando"
+      ],
+      "answers": [
+        "venghi pure"
+      ],
+      "explanation": "L'imperativo di venire con Lei è *venga* (vengo → venga). *Venghi* si sente spesso, ma è un errore."
+    },
+    {
+      "id": "imperativo-13",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "transforma",
+      "instruction": "Passa dal tu al Lei.",
+      "prompt": "Senti, scusa, il bagno dov'è?",
+      "answers": [
+        "Senta, scusi, il bagno dov'è"
+      ],
+      "explanation": "Con Lei: sentire → *senta* (verbi in -ire: -a), scusare → *scusi* (verbi in -are: -i). Le vocali sono il contrario del presente (lui sente, lui scusa)."
+    },
+    {
+      "id": "imperativo-14",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Se vedi Paolo, ___ che lo aspetto al bar.",
+      "options": [
+        "digli",
+        "diggli",
+        "dirgli",
+        "gli di'"
+      ],
+      "answers": [
+        "digli"
+      ],
+      "explanation": "Con tu il pronome si attacca all'imperativo. Dopo di', fa', da', va', sta' la consonante raddoppia (dimmi, dillo), ma con *gli* no: *digli*."
+    },
+    {
+      "id": "imperativo-15",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Non ho capito: ___ (dire + mi, tu) di nuovo l'indirizzo, per favore.",
+      "answers": [
+        "dimmi"
+      ],
+      "explanation": "di' + mi = *dimmi*: dopo l'imperativo corto di dire la consonante del pronome raddoppia. Così anche fammi, dammi, stammi bene."
+    },
+    {
+      "id": "imperativo-16",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Signora, ha il passaporto? ___, per favore: lo devo controllare.",
+      "options": [
+        "Me lo dia",
+        "Mi lo dia",
+        "Dammelo",
+        "Me lo dai"
+      ],
+      "answers": [
+        "Me lo dia"
+      ],
+      "explanation": "Con Lei il pronome va prima del verbo: *me lo dia*, mi dica. Davanti a lo, *mi* diventa *me*. *Dammelo* è con tu."
+    },
+    {
+      "id": "imperativo-17",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "Se vuoi vedere la mostra, vaci subito: finisce domenica.",
+      "options": [
+        "vaci subito",
+        "vuoi vedere",
+        "finisce domenica"
+      ],
+      "answers": [
+        "vaci subito"
+      ],
+      "explanation": "va' + ci = *vacci*: la consonante raddoppia, come in dimmi e fammi."
+    },
+    {
+      "id": "imperativo-18",
+      "topic": "imperativo",
+      "level": "A2",
+      "type": "transforma",
+      "instruction": "Sostituisci «il libro» e «a me» con i pronomi.",
+      "prompt": "Dai il libro a me, per favore.",
+      "answers": [
+        "Dammelo, per favore",
+        "Per favore, dammelo"
+      ],
+      "explanation": "da' + me + lo = *dammelo*: una parola sola, con la m doppia. *Mi* diventa *me* davanti a lo."
+    },
+    {
+      "id": "stare-gerundio-01",
+      "topic": "stare-gerundio",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Non posso rispondere adesso, sto ___ (fare) la doccia.",
+      "answers": [
+        "facendo"
+      ],
+      "explanation": "Il gerundio di fare è *facendo* (dal latino facere). Così anche dire → dicendo, bere → bevendo."
+    },
+    {
+      "id": "stare-gerundio-02",
+      "topic": "stare-gerundio",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Aspetta un momento, sto ___ il menù per i miei amici americani.",
+      "options": [
+        "traducendo",
+        "tradurendo",
+        "traduendo",
+        "traduciando"
+      ],
+      "answers": [
+        "traducendo"
+      ],
+      "explanation": "Tradurre viene dalla forma antica «traducere»: il gerundio è *traducendo*. Così anche produrre → producendo, condurre → conducendo."
+    },
+    {
+      "id": "stare-gerundio-03",
+      "topic": "stare-gerundio",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "Quando mi hai chiamato, ___ (stare, io) uscendo di casa.",
+      "answers": [
+        "stavo"
+      ],
+      "explanation": "Azione in corso nel passato: imperfetto di stare + gerundio. Io *stavo*; *stava* è lui/lei."
+    },
+    {
+      "id": "stare-gerundio-04",
+      "topic": "stare-gerundio",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "Aspetta un attimo, Marta sta bevando un caffè e poi arriva.",
+      "options": [
+        "sta bevando",
+        "Aspetta un attimo",
+        "e poi arriva"
+      ],
+      "answers": [
+        "sta bevando"
+      ],
+      "explanation": "Bere fa *bevendo* (come se fosse «bevere»): sta bevendo. Il gerundio in -ando è solo per i verbi in -are."
+    },
+    {
+      "id": "stare-gerundio-05",
+      "topic": "stare-gerundio",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "___ a Bologna da tre anni e mi trovo benissimo.",
+      "options": [
+        "Abito",
+        "Sto abitando",
+        "Sono abitando"
+      ],
+      "answers": [
+        "Abito"
+      ],
+      "explanation": "Stare + gerundio è solo per un'azione in corso in questo momento. Per dove vivi, il lavoro e le abitudini si usa il presente. In portoghese «estou morando aqui», in italiano *abito qui*."
+    },
+    {
+      "id": "stare-gerundio-06",
+      "topic": "stare-gerundio",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "Di solito il sabato mattina sto andando in piscina con mia sorella.",
+      "options": [
+        "sto andando",
+        "il sabato mattina",
+        "con mia sorella"
+      ],
+      "answers": [
+        "sto andando"
+      ],
+      "explanation": "Per le abitudini (di solito, ogni sabato) si usa il presente: *vado* in piscina. Stare + gerundio è solo per quello che succede in quel momento."
+    },
+    {
+      "id": "stare-gerundio-07",
+      "topic": "stare-gerundio",
+      "level": "A2",
+      "type": "transforma",
+      "instruction": "Riscrivi con il presente, come direbbe un italiano.",
+      "prompt": "Sto studiando italiano da sei mesi.",
+      "answers": [
+        "Studio italiano da sei mesi",
+        "Da sei mesi studio italiano"
+      ],
+      "explanation": "Per una situazione che dura da tempo (da sei mesi, da un anno) l'italiano preferisce il presente semplice: *studio* italiano da sei mesi."
+    },
+    {
+      "id": "stare-gerundio-08",
+      "topic": "stare-gerundio",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "— Che lavoro fai? — ___ in un ristorante del centro.",
+      "options": [
+        "Lavoro",
+        "Sto lavorando",
+        "Sono lavorando"
+      ],
+      "answers": [
+        "Lavoro"
+      ],
+      "explanation": "Per parlare del proprio lavoro si usa il presente: *lavoro* in un ristorante. *Sto lavorando* vorrebbe dire «proprio adesso»."
+    },
+    {
+      "id": "stare-gerundio-09",
+      "topic": "stare-gerundio",
+      "level": "A2",
+      "type": "escolha",
+      "prompt": "Corri, il treno ___ partire!",
+      "options": [
+        "sta per",
+        "sta a",
+        "sta di",
+        "è per"
+      ],
+      "answers": [
+        "sta per"
+      ],
+      "explanation": "Stare per + infinito = una cosa che succede tra un attimo (in portoghese «está prestes a»). *Sta a partire* non è italiano: è come si dice in Portogallo."
+    },
+    {
+      "id": "stare-gerundio-10",
+      "topic": "stare-gerundio",
+      "level": "A2",
+      "type": "transforma",
+      "instruction": "Riscrivi con stare per.",
+      "prompt": "Il film comincia tra un attimo.",
+      "answers": [
+        "Il film sta per cominciare",
+        "Il film sta per iniziare"
+      ],
+      "explanation": "Stare per + infinito: il film *sta per cominciare*. Il verbo dopo per resta all'infinito."
+    },
+    {
+      "id": "stare-gerundio-11",
+      "topic": "stare-gerundio",
+      "level": "A2",
+      "type": "lacuna",
+      "prompt": "— Pronto, Giulia? Sono Marco. — Che coincidenza! ___ (stare, io) per chiamarti proprio adesso.",
+      "answers": [
+        "stavo"
+      ],
+      "explanation": "In portoghese «eu ia te ligar agora mesmo», in italiano *stavo per* chiamarti: imperfetto di stare + per + infinito."
+    },
+    {
+      "id": "stare-gerundio-12",
+      "topic": "stare-gerundio",
+      "level": "A2",
+      "type": "erro",
+      "prompt": "Aspettami, sto per arrivando: sono quasi sotto casa tua.",
+      "options": [
+        "sto per arrivando",
+        "Aspettami",
+        "sotto casa tua"
+      ],
+      "answers": [
+        "sto per arrivando"
+      ],
+      "explanation": "Dopo stare per ci vuole l'infinito: *sto per arrivare*. Oppure, senza per: *sto arrivando*."
+    },
+    {
+      "id": "verbi-pronominali-01",
+      "topic": "verbi-pronominali",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "È tardi, io ___. Ci vediamo domani!",
+      "options": [
+        "me ne vado",
+        "mi vado",
+        "ne vado",
+        "mi ne vado"
+      ],
+      "answers": [
+        "me ne vado"
+      ],
+      "explanation": "Andarsene = andare via: me ne vado, te ne vai, se ne va. Davanti a ne, *mi* diventa *me*. In portoghese «vou embora», in spagnolo «me voy»: in italiano *mi vado* non esiste, serve ne."
+    },
+    {
+      "id": "verbi-pronominali-02",
+      "topic": "verbi-pronominali",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Ieri sera Paolo ___ (andarsene, passato prossimo) senza salutare nessuno.",
+      "answers": [
+        "se n'è andato",
+        "se ne è andato"
+      ],
+      "explanation": "Passato prossimo di andarsene, con essere: *se n'è andato*. Il participio concorda con il soggetto: Anna se n'è andata."
+    },
+    {
+      "id": "verbi-pronominali-03",
+      "topic": "verbi-pronominali",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Quando hanno cominciato a litigare, ci ne siamo andati.",
+      "options": [
+        "ci ne siamo andati",
+        "hanno cominciato",
+        "a litigare"
+      ],
+      "answers": [
+        "ci ne siamo andati"
+      ],
+      "explanation": "Davanti a ne, ci diventa ce: *ce ne siamo andati*. Lo stesso per mi → me, ti → te, si → se."
+    },
+    {
+      "id": "verbi-pronominali-04",
+      "topic": "verbi-pronominali",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Gli ho detto che era pericoloso, ma lui ___ ed è partito lo stesso.",
+      "options": [
+        "se n'è fregato",
+        "si è fregato",
+        "ne ha fregato",
+        "se l'è fregata"
+      ],
+      "answers": [
+        "se n'è fregato"
+      ],
+      "explanation": "Fregarsene = non dare importanza a qualcosa (parlato, un po' forte): me ne frego, *se n'è fregato*. *Si è fregato* vuol dire «si è fatto un danno da solo»."
+    },
+    {
+      "id": "verbi-pronominali-05",
+      "topic": "verbi-pronominali",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Volgi all'imperativo con tu.",
+      "prompt": "Te ne vai subito.",
+      "answers": [
+        "Vattene subito"
+      ],
+      "explanation": "Imperativo di andarsene con tu: va' + te + ne = *vattene*, una parola sola con la t doppia."
+    },
+    {
+      "id": "verbi-pronominali-06",
+      "topic": "verbi-pronominali",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Sono stanchissima, non ___ più: mi fermo qui.",
+      "options": [
+        "ce la faccio",
+        "la faccio",
+        "ci faccio",
+        "me la faccio"
+      ],
+      "answers": [
+        "ce la faccio"
+      ],
+      "explanation": "Farcela = riuscire a fare una cosa difficile: *ce la faccio*, non ce la faccio più. Ce la non cambia mai; cambia solo il verbo."
+    },
+    {
+      "id": "verbi-pronominali-07",
+      "topic": "verbi-pronominali",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "Era difficile, ma alla fine ___ (farcela, noi, passato prossimo)!",
+      "answers": [
+        "ce l'abbiamo fatta",
+        "ce la abbiamo fatta"
+      ],
+      "explanation": "Passato prossimo di farcela: *ce l'abbiamo fatta*. Il participio finisce in -a perché concorda con la: fatta, non fatto."
+    },
+    {
+      "id": "verbi-pronominali-08",
+      "topic": "verbi-pronominali",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Il mio italiano non è perfetto, ma ___: al ristorante capisco quasi tutto.",
+      "options": [
+        "me la cavo",
+        "mi cavo",
+        "ce la cavo",
+        "me ne cavo"
+      ],
+      "answers": [
+        "me la cavo"
+      ],
+      "explanation": "Cavarsela = riuscire abbastanza bene in una situazione (in portoghese «eu me viro»): *me la cavo*, te la cavi. Il pronome è la, non ne."
+    },
+    {
+      "id": "verbi-pronominali-09",
+      "topic": "verbi-pronominali",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Ho visto che te la sei preso per la battuta di Marco.",
+      "options": [
+        "te la sei preso",
+        "Ho visto",
+        "per la battuta"
+      ],
+      "answers": [
+        "te la sei preso"
+      ],
+      "explanation": "Prendersela = offendersi. Il participio concorda con la: te la sei *presa*, anche se parli con un uomo."
+    },
+    {
+      "id": "verbi-pronominali-10",
+      "topic": "verbi-pronominali",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Non mi saluta più: secondo me Giorgio ___ con me.",
+      "options": [
+        "ce l'ha",
+        "l'ha",
+        "ci ha",
+        "se la ha"
+      ],
+      "answers": [
+        "ce l'ha"
+      ],
+      "explanation": "Avercela con qualcuno = essere arrabbiato con lui (in portoghese «estar com raiva de alguém»): ce l'ho con te, *ce l'ha* con me."
+    },
+    {
+      "id": "verbi-pronominali-11",
+      "topic": "verbi-pronominali",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "___ (smetterla, voi) di urlare, i vicini dormono!",
+      "answers": [
+        "smettetela"
+      ],
+      "explanation": "Smetterla (di) = smettere di fare una cosa che dà fastidio. Imperativo: smettila (tu), *smettetela* (voi); la si attacca alla fine."
+    },
+    {
+      "id": "verbi-pronominali-12",
+      "topic": "verbi-pronominali",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Da Roma a Firenze, in treno, ___ un'ora e mezza.",
+      "options": [
+        "ci vuole",
+        "ci vogliono",
+        "si vuole"
+      ],
+      "answers": [
+        "ci vuole"
+      ],
+      "explanation": "Volerci = essere necessario. Il verbo concorda con quello che serve: *ci vuole* un'ora e mezza (singolare), ci vogliono due ore (plurale)."
+    },
+    {
+      "id": "verbi-pronominali-13",
+      "topic": "verbi-pronominali",
+      "level": "B1",
+      "type": "lacuna",
+      "prompt": "Per fare il tiramisù ___ (volerci) quattro uova.",
+      "answers": [
+        "ci vogliono"
+      ],
+      "explanation": "Quattro uova è plurale: *ci vogliono*. Con una cosa sola: ci vuole un uovo."
+    },
+    {
+      "id": "verbi-pronominali-14",
+      "topic": "verbi-pronominali",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Di solito io ___ venti minuti per arrivare in ufficio.",
+      "options": [
+        "ci metto",
+        "ci vogliono",
+        "mi metto",
+        "ci voglio"
+      ],
+      "answers": [
+        "ci metto"
+      ],
+      "explanation": "Metterci = il tempo che una persona usa per fare qualcosa. Il soggetto è la persona: io *ci metto*, tu ci metti. Con volerci il soggetto è il tempo."
+    },
+    {
+      "id": "verbi-pronominali-15",
+      "topic": "verbi-pronominali",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Ieri ci sono voluto tre ore per tornare a casa per colpa del traffico.",
+      "options": [
+        "ci sono voluto",
+        "tre ore",
+        "per colpa del traffico"
+      ],
+      "answers": [
+        "ci sono voluto"
+      ],
+      "explanation": "Con volerci il soggetto è il tempo: *ci sono volute tre ore* (femminile plurale, come ore). Con la persona: *ci ho messo tre ore*."
+    },
+    {
+      "id": "verbi-pronominali-16",
+      "topic": "verbi-pronominali",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Riscrivi con metterci (soggetto: io).",
+      "prompt": "Mi servono dieci minuti per prepararmi.",
+      "answers": [
+        "Ci metto dieci minuti per prepararmi",
+        "Ci metto dieci minuti a prepararmi",
+        "Io ci metto dieci minuti per prepararmi",
+        "Io ci metto dieci minuti a prepararmi"
+      ],
+      "explanation": "Con metterci il soggetto è la persona: (io) *ci metto* dieci minuti. Dopo si può usare per o a + infinito."
+    },
+    {
+      "id": "discorso-indiretto-01",
+      "topic": "discorso-indiretto",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Marta mi ha detto che ___ alla festa, ma poi non si è vista.",
+      "options": [
+        "sarebbe venuta",
+        "verrebbe",
+        "verrà",
+        "venisse"
+      ],
+      "answers": [
+        "sarebbe venuta"
+      ],
+      "explanation": "Un futuro visto dal passato si dice con il condizionale passato: *sarebbe venuta*. In portoghese «disse que viria», ma in italiano *verrebbe* qui è sbagliato."
+    },
+    {
+      "id": "discorso-indiretto-02",
+      "topic": "discorso-indiretto",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "L'anno scorso il sindaco aveva promesso che la nuova linea della metro ___ (essere) pronta entro l'estate.",
+      "answers": [
+        "sarebbe stata"
+      ],
+      "explanation": "Promessa nel passato su un fatto futuro: condizionale passato, *sarebbe stata*. Non *sarebbe* (condizionale semplice), come il portoghese «seria»."
+    },
+    {
+      "id": "discorso-indiretto-03",
+      "topic": "discorso-indiretto",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Al telefono Anna mi ha detto che arriverebbe alle otto, ma è arrivata alle dieci.",
+      "options": [
+        "arriverebbe",
+        "Al telefono",
+        "è arrivata alle dieci"
+      ],
+      "answers": [
+        "arriverebbe"
+      ],
+      "explanation": "Futuro nel passato: *sarebbe arrivata*. Il condizionale semplice (arriverebbe) qui non va, anche se in portoghese si dice «chegaria»."
+    },
+    {
+      "id": "discorso-indiretto-04",
+      "topic": "discorso-indiretto",
+      "level": "B2",
+      "type": "lacuna",
+      "prompt": "A settembre i miei genitori mi hanno scritto che ___ (tornare) dal Brasile per Natale.",
+      "answers": [
+        "sarebbero tornati",
+        "tornavano"
+      ],
+      "explanation": "Futuro visto dal passato: condizionale passato, *sarebbero tornati* (con essere, perché tornare è un verbo di movimento; -i perché il soggetto è loro). Nel parlato si sente anche l'imperfetto: tornavano."
+    },
+    {
+      "id": "discorso-indiretto-05",
+      "topic": "discorso-indiretto",
+      "level": "B1",
+      "type": "escolha",
+      "prompt": "Il medico mi ha detto ___ riposare per qualche giorno.",
+      "options": [
+        "di",
+        "per",
+        "che",
+        "a"
+      ],
+      "answers": [
+        "di"
+      ],
+      "explanation": "Un ordine o un consiglio riferito: dire *di* + infinito. In portoghese «disse para descansar», in italiano mi ha detto di riposare."
+    },
+    {
+      "id": "discorso-indiretto-06",
+      "topic": "discorso-indiretto",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Volgi al discorso indiretto: lo racconti il giorno dopo, a casa. Comincia con «La guida ci ha detto».",
+      "prompt": "La guida: «Aspettate qui!»",
+      "answers": [
+        "La guida ci ha detto di aspettare lì",
+        "La guida ci ha detto di aspettare là"
+      ],
+      "explanation": "L'imperativo diventa di + infinito (*di aspettare*), e qui diventa *lì*, perché chi racconta non è più in quel posto."
+    },
+    {
+      "id": "discorso-indiretto-07",
+      "topic": "discorso-indiretto",
+      "level": "B1",
+      "type": "erro",
+      "prompt": "Il capotreno ci ha detto per scendere alla prossima fermata.",
+      "options": [
+        "per scendere",
+        "Il capotreno",
+        "alla prossima fermata"
+      ],
+      "answers": [
+        "per scendere"
+      ],
+      "explanation": "Dire + ordine = dire di + infinito: ci ha detto *di scendere*. *Per* viene dal portoghese «disse para»."
+    },
+    {
+      "id": "discorso-indiretto-08",
+      "topic": "discorso-indiretto",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Volgi al discorso indiretto. Comincia con «Ieri Marco mi ha chiesto».",
+      "prompt": "Marco: «Hai già mangiato?»",
+      "answers": [
+        "Ieri Marco mi ha chiesto se avevo già mangiato",
+        "Ieri Marco mi ha chiesto se avessi già mangiato"
+      ],
+      "explanation": "Domanda sì/no → *se*. Il passato prossimo (hai mangiato) diventa trapassato (*avevo mangiato*); in un registro più formale anche il congiuntivo (avessi mangiato)."
+    },
+    {
+      "id": "discorso-indiretto-09",
+      "topic": "discorso-indiretto",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "Marco a Laura: «Ti aspetto davanti al cinema.» → Marco ha detto a Laura che ___ aspettava davanti al cinema.",
+      "options": [
+        "la",
+        "le",
+        "ti",
+        "gli"
+      ],
+      "answers": [
+        "la"
+      ],
+      "explanation": "*Ti* diventa *la* perché adesso si parla di Laura. Aspettare vuole il complemento diretto (aspettare qualcuno): la aspettava, non le."
+    },
+    {
+      "id": "discorso-indiretto-10",
+      "topic": "discorso-indiretto",
+      "level": "B2",
+      "type": "transforma",
+      "instruction": "Volgi al discorso indiretto. Comincia con «Ieri Sara mi ha detto che».",
+      "prompt": "Sara: «Oggi sono a casa.»",
+      "answers": [
+        "Ieri Sara mi ha detto che quel giorno era a casa",
+        "Ieri Sara mi ha detto che era a casa quel giorno"
+      ],
+      "explanation": "Oggi → *quel giorno*; il presente (sono) → imperfetto (*era*). Il riferimento è il giorno in cui Sara ha parlato."
+    },
+    {
+      "id": "discorso-indiretto-11",
+      "topic": "discorso-indiretto",
+      "level": "B2",
+      "type": "erro",
+      "prompt": "Due settimane fa Carlo mi ha detto che sarebbe partito domani, ma è ancora qui.",
+      "options": [
+        "domani",
+        "sarebbe partito",
+        "è ancora qui"
+      ],
+      "answers": [
+        "domani"
+      ],
+      "explanation": "Il riferimento è il giorno in cui Carlo ha parlato, due settimane fa: si dice *il giorno dopo* (o *l'indomani*), non domani."
+    },
+    {
+      "id": "discorso-indiretto-12",
+      "topic": "discorso-indiretto",
+      "level": "B2",
+      "type": "escolha",
+      "prompt": "___ a quanto riferiscono i testimoni, l'auto andava a più di cento all'ora.",
+      "options": [
+        "Stando",
+        "Secondo",
+        "Restando",
+        "Dato"
+      ],
+      "answers": [
+        "Stando"
+      ],
+      "explanation": "Nelle notizie: *stando a quanto* + verbo, oppure *secondo quanto* (senza a). *Secondo a quanto* è sbagliato."
+    }
+  ]
+}

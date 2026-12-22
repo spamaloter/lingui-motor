@@ -1,0 +1,171 @@
+{
+ "connettivi-contrasto": {
+  "quando": "Servono a mettere due idee in contrasto. «Però» = «ma». «Invece» confronta due persone o due cose diverse. «Eppure» = «e nonostante questo». «Comunque» = «in ogni caso».",
+  "forma": "però, eppure, comunque: all'inizio della seconda frase, dopo la virgola. invece: anche in mezzo («Luca invece…»). invece di + nome o infinito = «em vez de».",
+  "esempi": [
+   "La camera è piccola, però è pulita.",
+   "Io bevo vino, mia sorella invece beve solo acqua.",
+   "Ha piovuto tutto il giorno, eppure ci siamo divertiti.",
+   "Non so se vengo. Comunque ti scrivo stasera."
+  ],
+  "trappole": [
+   "«Perciò» sembra «porém», ma vuol dire «per questo». «Porém» in italiano è «però».",
+   "«Comunque» non è «como»: si dice «Come si dice…?», non «Comunque si dice…?».",
+   "«Invece» si scrive attaccato: «invece di uscire» = «em vez de sair»."
+  ],
+  "vedi": "connettivi-causa"
+ },
+ "connettivi-causa": {
+  "quando": "Per dire il motivo (siccome, perché) e la conseguenza (quindi, perciò, allora). «Infatti» conferma quello che è stato detto prima.",
+  "forma": "Siccome + causa, conseguenza (siccome di solito va all'inizio). Causa, quindi/perciò + conseguenza. Conseguenza + perché + causa.",
+  "esempi": [
+   "Siccome era tardi, abbiamo preso un taxi.",
+   "Era tardi, quindi abbiamo preso un taxi.",
+   "Abbiamo preso un taxi perché era tardi.",
+   "Il meteo diceva pioggia, e infatti piove."
+  ],
+  "trappole": [
+   "«Como chovia» non è «come pioveva»: in italiano si dice «siccome pioveva». Dopo la frase principale è più naturale «perché»: «Sono rimasta a casa perché pioveva».",
+   "«Infatti» non è «na verdade»: conferma, non corregge. Per dire il contrario si usa «invece» o «in realtà».",
+   "«Allora» = «então», non «agora» (= «adesso», «ora»)."
+  ],
+  "vedi": "connettivi-contrasto"
+ },
+ "connettivi-tempo": {
+  "quando": "«Appena» = «assim que»: una cosa subito dopo l'altra. «Mentre» = «enquanto»: due cose nello stesso momento. «Finché non» = «até que».",
+  "forma": "appena + verbo («Ti chiamo appena arrivo»). Ausiliare + appena + participio = «acabar de» («è appena uscito»). finché non + verbo: il «non» non nega.",
+  "esempi": [
+   "Appena arrivo a Milano ti chiamo.",
+   "Ho appena finito di lavorare.",
+   "Mentre cucinavo, ascoltavo la radio.",
+   "Aspetto qui finché non torni."
+  ],
+  "trappole": [
+   "«Appena» non è «apenas»: «apenas» in italiano è «solo».",
+   "«Acabei de chegar» = «sono appena arrivato»: niente verbo come «finire».",
+   "Nel «finché non» il «non» non cambia il senso: «finché non smette» = «até parar»."
+  ]
+ },
+ "connettivi-precisare": {
+  "quando": "Parole per correggere, spiegare meglio o chiudere un discorso. Si sentono di continuo nel parlato e alla radio.",
+  "forma": "anzi = «pelo contrário», «aliás». cioè = «ou seja». insomma = «enfim», «resumindo». magari! = «quem dera!»; magari + frase = «talvez».",
+  "esempi": [
+   "Non sono stanca, anzi: andiamo a ballare!",
+   "Parto dopodomani, cioè venerdì.",
+   "Insomma, com'è andata la vacanza?",
+   "— Ti piacerebbe vivere a Roma? — Magari!"
+  ],
+  "trappole": [
+   "«Anzi» non vuol dire «antes» (= «prima»).",
+   "«Insomma» non c'entra con il sonno: vuol dire «enfim».",
+   "«Magari!» da solo è un desiderio («quem dera»), non un dubbio."
+  ],
+  "vedi": "connettivi-contrasto"
+ },
+ "infinito-gerundio-prima-dopo": {
+  "quando": "Quando il soggetto è lo stesso nelle due parti della frase, dopo «prima di», «dopo» e «senza» si usa l'infinito.",
+  "forma": "prima di + infinito. dopo + aver/essere + participio. senza + infinito. Il pronome si attacca alla fine dell'infinito («prima di sederti»). Se il soggetto cambia: prima che / senza che + congiuntivo.",
+  "esempi": [
+   "Prima di partire, controlla il passaporto.",
+   "Dopo aver mangiato, abbiamo fatto una passeggiata.",
+   "Dopo essere arrivate, le ragazze sono andate in spiaggia.",
+   "È uscito senza salutare nessuno."
+  ],
+  "trappole": [
+   "In portoghese «depois de pagar»; in italiano «dopo aver pagato», con aver + participio, non «dopo pagare». Nel parlato si sente anche «dopo mangiato», ma è un'espressione fissa.",
+   "Con «essere» il participio concorda: «dopo essere arrivata» (Giulia).",
+   "«Sem eles saberem» in italiano è «senza che lo sappiano»: l'infinito con la persona non esiste."
+  ],
+  "vedi": "infinito-gerundio-modo"
+ },
+ "infinito-gerundio-modo": {
+  "quando": "Il gerundio dice come si fa una cosa («sbagliando s'impara») o perché succede («essendo tardi, siamo tornati»). Il soggetto del gerundio è lo stesso della frase principale.",
+  "forma": "-are → -ando (parlando). -ere e -ire → -endo (leggendo, dormendo, uscendo). Essere → essendo, avere → avendo. Irregolari: fare → facendo, dire → dicendo, bere → bevendo.",
+  "esempi": [
+   "Sbagliando s'impara.",
+   "Ho imparato l'italiano guardando le serie.",
+   "Essendo tardi, abbiamo preso un taxi.",
+   "Non avendo la macchina, vado al lavoro in bici."
+  ],
+  "trappole": [
+   "I verbi in -ire fanno -endo, non -indo: «dormendo», non «dormindo».",
+   "«Sendo» non esiste: si dice «essendo».",
+   "Se il soggetto cambia, niente gerundio: «Mentre uscivamo, ha cominciato a piovere»."
+  ],
+  "vedi": "infinito-gerundio-prima-dopo"
+ },
+ "infinito-gerundio-a-di": {
+  "quando": "Molti verbi si legano all'infinito con una preposizione. Dopo i verbi di movimento (andare, venire, uscire) si usa «a». Dopo molti altri verbi (cercare, decidere, finire, smettere) si usa «di».",
+  "forma": "andare / venire / uscire + a + infinito. Anche: provare a, aiutare a, cominciare a. Con di: cercare di, decidere di, finire di, smettere di, pensare di.",
+  "esempi": [
+   "Vado a comprare il pane.",
+   "Stasera usciamo a mangiare una pizza.",
+   "Cerco di capire, ma parli troppo veloce.",
+   "Abbiamo deciso di restare un'altra settimana."
+  ],
+  "trappole": [
+   "In portoghese «vou comprar» non ha preposizione; in italiano sì: «vado a comprare».",
+   "«Cercare di» e «provare a» vogliono dire tutti e due «tentar», ma con preposizioni diverse.",
+   "«Venire a trovare qualcuno» = «visitar»: «Vieni a trovarmi!»."
+  ]
+ },
+ "registro-parlato-dislocazione": {
+  "quando": "Nel parlato si mette spesso all'inizio la cosa di cui si parla. Allora serve anche il pronome prima del verbo: «Il caffè lo prendo dopo».",
+  "forma": "oggetto all'inizio + lo / la / li / le + verbo. Con «di» + nome (una quantità): ne. Al passato prossimo il participio concorda con lo / la / li / le.",
+  "esempi": [
+   "Il caffè lo prendo dopo.",
+   "La pizza la ordiniamo noi.",
+   "I biglietti li ho già comprati.",
+   "Di soldi non ne ho."
+  ],
+  "trappole": [
+   "In portoghese «o café eu tomo depois» non ha pronome; in italiano il pronome serve.",
+   "Il participio concorda: «le chiavi le ho lasciate», non «le chiavi le ho lasciato»."
+  ]
+ },
+ "registro-parlato-segnali": {
+  "quando": "Piccole parole del parlato che danno il tono alla frase: servono a reagire, a rispondere, a rinforzare.",
+  "forma": "figurati = «imagina», «de nada». ma dai! = «não acredito!». boh = «sei lá». mica rinforza il «non» («non è mica facile»). ecco + pronome: eccolo, eccola, eccomi.",
+  "esempi": [
+   "— Grazie! — Figurati!",
+   "— Mi sposo! — Ma dai!",
+   "— Dov'è Luca? — Boh, non l'ho visto.",
+   "Non sono mica scemo."
+  ],
+  "trappole": [
+   "«Boh» è molto informale: con chi non conosci, «Non lo so».",
+   "Con «ecco» il pronome si attacca: «eccolo», non «ecco lo».",
+   "Dopo il verbo «mica» vuole il «non»: «non è mica vero». All'inizio può stare da sola: «Mica è vero!»."
+  ]
+ },
+ "registro-parlato-tu-lei": {
+  "quando": "«Tu» con amici, famiglia, ragazzi, spesso con i colleghi. «Lei» con chi non conosci: in negozio, in albergo, con una persona più grande. Il «Lei» usa il verbo alla terza persona.",
+  "forma": "tu: puoi, sai, scusa, senti. Lei: può, sa, scusi, senta.",
+  "esempi": [
+   "Scusi, sa dov'è la stazione?",
+   "Marco, mi passi il sale?",
+   "Senta, posso pagare con la carta?",
+   "Scusa, puoi ripetere?"
+  ],
+  "trappole": [
+   "Il «você» brasiliano usa la terza persona, come il «Lei»: con un amico non si dice «mi può…», ma «mi puoi…».",
+   "Anche «scusa / scusi» e «senti / senta» cambiano tra tu e Lei."
+  ]
+ },
+ "registro-parlato-risposte": {
+  "quando": "Nelle risposte brevi l'italiano non lascia il verbo da solo come il portoghese («sei», «acho que sim», «tenho»).",
+  "forma": "lo so / non lo so. penso di sì / credo di no / spero di sì. ce l'ho / non ce l'ho (con «avere» e una cosa).",
+  "esempi": [
+   "— Sai che Anna si sposa? — Sì, lo so.",
+   "— Domani piove? — Spero di no.",
+   "— Hai l'ombrello? — Sì, ce l'ho.",
+   "— È aperto il museo? — Credo di sì."
+  ],
+  "trappole": [
+   "«Acho que sim» = «penso di sì», non «penso che sì».",
+   "«Sei» = «lo so», con il pronome.",
+   "«Tenho» come risposta = «ce l'ho», non solo «ho»."
+  ],
+  "vedi": "registro-parlato-dislocazione"
+ }
+}

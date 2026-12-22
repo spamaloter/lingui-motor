@@ -1,0 +1,289 @@
+{"changes": [
+  {"id": "v-bimbo", "action": "fix", "set": {
+    "options": ["bambino piccolo", "cane di casa", "fratello maggiore", "compagno di scuola"],
+    "answers": ["bambino piccolo"],
+    "explanation": "Bimbo = bambino, soprattutto piccolo (al femminile bimba). È una parola affettuosa del parlato."}},
+  {"id": "v-truffa", "action": "fix", "set": {
+    "options": ["furto con scasso", "inganno per rubare soldi", "rapina a mano armata", "aggressione in strada"],
+    "answers": ["inganno per rubare soldi"]}},
+  {"id": "v-cacchio", "action": "fix", "set": {
+    "options": ["accidenti!", "aspetta!", "scusa!", "senti!"],
+    "answers": ["accidenti!"],
+    "explanation": "Cacchio! è un'esclamazione di fastidio o sorpresa, come «accidenti!». È la versione attenuata di una parolaccia: va bene con gli amici, non in ufficio."}},
+  {"id": "v-noia", "action": "fix", "set": {
+    "options": ["senso di disgusto", "paura improvvisa", "rabbia forte", "mancanza di interesse"],
+    "answers": ["mancanza di interesse"],
+    "explanation": "La noia è quello che senti quando niente ti interessa: «che noia!» = que tédio!, que chato!. Attenzione: non è il «nojo» portoghese, che in italiano è «schifo»."}},
+  {"id": "v-sfigato", "action": "fix", "set": {
+    "options": ["ragazzo ricco e viziato", "ragazzo goffo e perdente", "ragazzo molto basso", "studente troppo bravo"],
+    "answers": ["ragazzo goffo e perdente"],
+    "explanation": "Sfigato = chi è sfortunato, impacciato, poco popolare: un perdente. Parola del parlato, molto usata dai giovani, con tono di scherno.",
+    "translation": "azarado; perdedor; mané"}},
+  {"id": "v-guarire", "action": "fix", "set": {
+    "options": ["tornare in salute", "perdere qualche chilo", "dormire meglio", "smettere di fumare"],
+    "answers": ["tornare in salute"],
+    "explanation": "Guarire = tornare in salute dopo una malattia o una ferita: «sono guarito» = sarei, fiquei bom."}},
+  {"id": "v-legare", "action": "fix", "set": {
+    "options": ["lavare col tubo", "chiamare a voce alta", "attaccare con una corda", "far sedere a terra"],
+    "answers": ["attaccare con una corda"],
+    "explanation": "Legare = fermare o unire con una corda, una catena, un nodo. Non è il «ligar» portoghese: telefonare è «chiamare», accendere è «accendere».",
+    "translation": "amarrar; prender; unir"}},
+  {"id": "v-guaio", "action": "fix", "set": {
+    "options": ["uno scherzo", "un brutto problema", "una sorpresa", "un dispetto"],
+    "answers": ["un brutto problema"],
+    "topic": "parlato"}},
+  {"id": "v-elenco", "action": "drop", "why": "transparente: em português «elenco» também é lista, rol (elencar); a explicação dizia o contrário"},
+  {"id": "v-baffo", "action": "fix", "set": {
+    "options": ["peli sopra il labbro", "peli del mento", "capelli lunghi", "sopracciglia folte"],
+    "answers": ["peli sopra il labbro"],
+    "explanation": "I baffi sono i peli sopra il labbro: si usa quasi sempre al plurale. «Ridere sotto i baffi» = rir disfarçadamente."}},
+  {"id": "v-salotto", "action": "fix", "set": {
+    "options": ["stanza con i divani", "stanza per dormire", "stanza per cucinare", "stanza per lavarsi"],
+    "answers": ["stanza con i divani"]}},
+  {"id": "v-bucato", "action": "fix", "set": {
+    "options": ["i panni lavati", "il telo sulla macchina", "la tovaglia in giardino", "il tappeto in terrazza"],
+    "answers": ["i panni lavati"]}},
+  {"id": "v-ago", "action": "fix", "set": {
+    "options": ["piccolo ferro appuntito", "paio di forbici", "ditale di metallo", "pezzo di stoffa"],
+    "answers": ["piccolo ferro appuntito"]}},
+  {"id": "v-riempire", "action": "fix", "set": {
+    "options": ["rendere pieno", "svuotare tutto", "lavare bene", "alzare in alto"],
+    "answers": ["rendere pieno"]}},
+  {"id": "v-fagiolo", "action": "drop", "why": "frase entrega (arroz com feijão no Brasil) e fagioli ~ feijão; a explicação ainda tinha «brasileiri»"},
+  {"id": "v-soggiorno", "action": "fix", "set": {
+    "options": ["permanenza in un posto", "viaggio di ritorno", "fine settimana", "riposo notturno"],
+    "answers": ["permanenza in un posto"]}},
+  {"id": "v-giocattolo", "action": "fix", "set": {
+    "options": ["oggetto per divertirsi", "libro illustrato", "vestito elegante", "dolce di Natale"],
+    "answers": ["oggetto per divertirsi"],
+    "explanation": "Il giocattolo è l'oggetto con cui giocano i bambini: viene da «giocare» (jogar), come «gioco» = jogo."}},
+  {"id": "v-soldo", "action": "fix", "set": {
+    "options": ["denaro", "buoni regalo", "biglietti del tram", "punti fedeltà"],
+    "answers": ["denaro"],
+    "topic": "lavoro",
+    "translation": "dinheiro (soldi); tostão"}},
+  {"id": "v-poiche", "action": "fix", "set": {
+    "answers": ["perché"],
+    "translation": "já que; visto que; porque"}},
+  {"id": "v-biancheria", "action": "fix", "set": {
+    "options": ["indumenti intimi", "scarpe comode", "giacche pesanti", "pantaloni corti"],
+    "answers": ["indumenti intimi"],
+    "explanation": "La biancheria è la roba intima (mutande, calzini) o di casa (lenzuola, asciugamani): «biancheria da letto». Viene da «bianco», ma non vuol dire roba bianca."}},
+  {"id": "v-mensa", "action": "fix", "set": {
+    "options": ["refettorio per studenti", "negozio di alimentari", "trattoria qui vicino", "bar del campus"],
+    "answers": ["refettorio per studenti"],
+    "translation": "refeitório; bandejão"}},
+  {"id": "v-marchio", "action": "fix", "set": {
+    "answers": ["il segno della ditta"],
+    "explanation": "Il marchio è il nome o il segno di una ditta sul prodotto: a marca. «Marchio registrato» = marca registrada."}},
+  {"id": "v-sfuggire", "action": "drop", "why": "transparente na frase: «mi sfugge» ~ me foge, e «sulla punta della lingua» = na ponta da língua"},
+  {"id": "v-vietato", "action": "drop", "why": "transparente: vietato ~ vetado, e a frase é de placa (é vetado fumar)"},
+  {"id": "v-svolta", "action": "fix", "set": {
+    "options": ["punto in cui si gira", "fermata del bus", "uscita della metro", "piazza con fontana"],
+    "answers": ["punto in cui si gira"],
+    "translation": "virada; entrada (numa rua); guinada"}},
+  {"id": "v-premere", "action": "fix", "set": {
+    "options": ["spingere col dito", "cercare con gli occhi", "tirare forte", "lasciare stare"],
+    "answers": ["spingere col dito"],
+    "explanation": "Premere = spingere con il dito un tasto, un pulsante, un campanello: apertar. «Premi il tasto verde» = aperte o botão verde."}},
+  {"id": "v-copertina", "action": "fix", "set": {
+    "options": ["parte esterna del libro", "prima pagina interna", "fascetta di carta", "custodia di plastica"],
+    "answers": ["parte esterna del libro"]}},
+  {"id": "v-quaggiu", "action": "fix", "set": {
+    "options": ["qui in basso", "lassù in alto", "qui fuori", "qui al sole"],
+    "answers": ["qui in basso"]}},
+  {"id": "v-nido", "action": "drop", "why": "transparente: nido ~ ninho, e a frase do passarinho entrega"},
+  {"id": "v-condoglianze", "action": "drop", "why": "transparente: condoglianze ~ condolências (a explicação só citava «pêsames»)"},
+  {"id": "v-prestare", "action": "drop", "why": "transparente na frase (prestare ~ emprestar, «domani te li ridò»); o falso amigo da explicação é falso: em italiano também se diz prestare attenzione/aiuto"},
+  {"id": "v-portafogli", "action": "fix", "set": {
+    "options": ["custodia per i soldi", "zaino da viaggio", "marsupio in vita", "borsa da spiaggia"],
+    "answers": ["custodia per i soldi"],
+    "explanation": "Il portafogli (o portafoglio) è dove tieni soldi, carte e documenti: a carteira. Attenzione: la «cartella» italiana è la pasta o la mochila della scuola."}},
+  {"id": "v-fuggire", "action": "drop", "why": "transparente (fuggire ~ fugir)"},
+  {"id": "v-obitorio", "action": "drop", "why": "transparente na frase (óbito, corpo, autópsia); a explicação negava a ligação com «obituário»"},
+  {"id": "v-trascinare", "action": "fix", "set": {
+    "options": ["tirare per terra", "spingere avanti", "sollevare in due", "portare in spalla"],
+    "answers": ["tirare per terra"]}},
+  {"id": "v-carrozza", "action": "fix", "set": {
+    "options": ["vagone del treno", "carretto per bagagli", "binario della stazione", "fila di sedili"],
+    "answers": ["vagone del treno"],
+    "explanation": "In treno la carrozza è il vagone: «carrozza 7, posto 42». Non è la «carroça» portoghese, che in italiano è «carretto». Esiste anche la carrozza a cavalli (carruagem).",
+    "translation": "vagão; carruagem"}},
+  {"id": "v-pulsante", "action": "fix", "set": {
+    "topic": "casa",
+    "explanation": "Il pulsante è il tasto che si preme: dell'ascensore, del citofono, del telecomando. Il botão della camicia invece è il «bottone»."}},
+  {"id": "v-coperta", "action": "drop", "why": "transparente: coperta ~ coberta (no Brasil, «pega uma coberta»)"},
+  {"id": "v-girare", "action": "drop", "why": "transparente (gira à direita no semáforo)"},
+  {"id": "v-autunno", "action": "drop", "why": "transparente (autunno ~ outono); a explicação dizia que não se parece com nada"},
+  {"id": "v-riparo", "action": "fix", "set": {
+    "options": ["un posto per proteggersi", "un posto per sedersi", "un posto per mangiare", "un posto per dormire"],
+    "answers": ["un posto per proteggersi"],
+    "explanation": "Il riparo è un posto che ti protegge da pioggia, vento o pericoli: «cercare riparo» = procurar abrigo. Il verbo «riparare» vuol dire proteggere, ma anche aggiustare (consertar)."}},
+  {"id": "v-divisa", "action": "fix", "set": {
+    "options": ["uniforme da lavoro", "tuta da ginnastica", "giacca a vento", "cappotto invernale"],
+    "answers": ["uniforme da lavoro"],
+    "topic": "lavoro",
+    "explanation": "La divisa è l'uniforme di polizia, esercito, scuole, ristoranti. Non è la «divisa» portoghese tra due stati: quella è il «confine». In economia, «divise» = valute estere."}},
+  {"id": "v-sconfiggere", "action": "fix", "set": {
+    "options": ["battere", "perdere contro", "affrontare", "pareggiare con"],
+    "answers": ["battere"]}},
+  {"id": "v-ovvero", "action": "fix", "set": {
+    "options": ["cioè", "invece", "oppure", "purtroppo"],
+    "answers": ["cioè"],
+    "explanation": "Ovvero = cioè, ossia: dice la stessa cosa con altre parole. Nei testi di legge può voler dire anche «oppure».",
+    "translation": "ou seja; isto é"}},
+  {"id": "v-maestro", "action": "fix", "set": {
+    "options": ["insegnante elementare", "allenatore di calcio", "direttore d'orchestra", "pediatra di famiglia"],
+    "answers": ["insegnante elementare"],
+    "explanation": "Il maestro (la maestra) è l'insegnante della scuola elementare. Come in portoghese, è anche il direttore d'orchestra o un grande artista; l'insegnante delle medie e del liceo è il «professore»."}},
+  {"id": "v-strappare", "action": "fix", "set": {
+    "options": ["rotto con le mani", "tagliato con le forbici", "bruciato nel camino", "passato nel tritadocumenti"],
+    "answers": ["rotto con le mani"]}},
+  {"id": "v-suonare", "action": "fix", "set": {
+    "options": ["far squillare", "cercare con gli occhi", "lasciare stare", "non toccare"],
+    "answers": ["far squillare"],
+    "explanation": "Suonare = far suonare uno strumento, un campanello, un clacson: em português, «tocar». Attenzione: l'italiano «toccare» è solo pôr a mão."}},
+  {"id": "v-alquanto", "action": "fix", "set": {
+    "options": ["piuttosto", "per niente", "poco", "non tanto"],
+    "answers": ["piuttosto"],
+    "explanation": "Alquanto = abbastanza, piuttosto. È una parola un po' formale o letteraria: nel parlato si dice «piuttosto» o «parecchio»."}},
+  {"id": "v-manco", "action": "fix", "set": {
+    "answers": ["nemmeno"],
+    "explanation": "Manco, nel parlato (soprattutto al Centro-Sud), = nemmeno, neanche: «manco per sogno!» = nem em sonho!. Non c'entra con il portoghese «manco» (zoppo)."}},
+  {"id": "v-fiamma", "action": "fix", "set": {
+    "options": ["fuoco del fornello", "coperchio della pentola", "manico della padella", "luce della cappa"],
+    "answers": ["fuoco del fornello"]}},
+  {"id": "v-riga", "action": "fix", "set": {
+    "options": ["linea", "colonna", "pagina", "casella"],
+    "answers": ["linea"],
+    "explanation": "La riga è una linea: di un testo, di un modulo, di una tabella. È anche il righello (régua) e la riga dei capelli (risca); «a righe» = listrado.",
+    "translation": "linha; régua; risca"}},
+  {"id": "v-botta", "action": "fix", "set": {
+    "answers": ["colpo forte"],
+    "explanation": "La botta è un colpo forte o il livido che ne resta: «prendere una botta» = levar uma pancada. Non è la «bota» portoghese, che in italiano è «stivale»."}},
+  {"id": "v-puntare", "action": "drop", "why": "transparente na frase (punta il dito = aponta o dedo)"},
+  {"id": "v-avvicinare", "action": "fix", "set": {
+    "options": ["spostare accanto", "girare verso", "alzare di più", "tirare via"],
+    "answers": ["spostare accanto"]}},
+  {"id": "v-goccia", "action": "fix", "set": {
+    "options": ["piccola quantità d'acqua", "chicco di grandine", "foglia secca caduta", "soffio di vento freddo"],
+    "answers": ["piccola quantità d'acqua"]}},
+  {"id": "v-foglia", "action": "drop", "why": "transparente na frase (foglie ~ folhas, o vento e a árvore)"},
+  {"id": "v-ciascuno", "action": "fix", "set": {
+    "options": ["ognuno", "qualcuno", "nessuno", "chiunque"],
+    "answers": ["ognuno"]}},
+  {"id": "v-vernice", "action": "fix", "set": {
+    "options": ["pittura colorata", "colla forte", "cera lucida", "stucco bianco"],
+    "answers": ["pittura colorata"],
+    "explanation": "La vernice è la pittura che si stende su muri, legno, ferro: «vernice fresca» = tinta fresca. Non è solo il verniz trasparente: di solito è la tinta."}},
+  {"id": "v-paraggi", "action": "fix", "set": {
+    "answers": ["nei dintorni"]}},
+  {"id": "v-foglio", "action": "drop", "why": "transparente na frase (un foglio e una penna = uma folha e uma caneta)"},
+  {"id": "v-arresto", "action": "fix", "set": {
+    "options": ["voto di sfiducia", "fermo della polizia", "morte improvvisa", "condanna in tribunale"],
+    "answers": ["fermo della polizia"]}},
+  {"id": "v-tosto", "action": "fix", "set": {
+    "options": ["duro e deciso", "molto simpatico", "molto ricco", "un po' strano"],
+    "answers": ["duro e deciso"],
+    "explanation": "Tosto, nel parlato, = duro, forte, deciso: uno che non si fa mettere sotto. Un esame tosto è difficile. «Avere la faccia tosta» = ter cara de pau.",
+    "translation": "durão; fera; difícil (prova)"}},
+  {"id": "v-candela", "action": "fix", "set": {
+    "options": ["lume di cera", "torcia a pile", "lampada a olio", "fiammifero"],
+    "answers": ["lume di cera"],
+    "explanation": "La candela è la vela di cera. Attenzione: in italiano la «vela» è solo quella della barca. Anche nel motore c'è la candela (vela de ignição)."}},
+  {"id": "v-bistecca", "action": "drop", "why": "transparente (bisteca, comum no Brasil)"},
+  {"id": "v-scaduto", "action": "fix", "set": {
+    "options": ["oltre la data limite", "fuori dal frigo", "già aperto", "pieno di muffa"],
+    "answers": ["oltre la data limite"],
+    "translation": "vencido; fora da validade"}},
+  {"id": "v-erede", "action": "drop", "why": "transparente na frase (erede ~ herdeiro/hereditário, depois da morte do pai)"},
+  {"id": "v-ritenere", "action": "fix", "set": {
+    "explanation": "Ritenere = pensare, considerare: «ritengo che…» = acho que. È un po' formale. Non è il «reter» portoghese, che in italiano è «trattenere»."}},
+  {"id": "v-scomparire", "action": "fix", "set": {
+    "answers": ["sparire"]}},
+  {"id": "v-compiere", "action": "fix", "set": {
+    "options": ["raggiungere", "dimostrare", "dichiarare", "contare"],
+    "answers": ["raggiungere"],
+    "explanation": "«Compiere gli anni» = arrivare a un'età: «compio trent'anni» = faço trinta anos. Compiere vuol dire anche fare, eseguire: «compiere un dovere».",
+    "translation": "fazer (anos); completar; cumprir"}},
+  {"id": "v-svenire", "action": "fix", "set": {
+    "answers": ["perdere i sensi"]}},
+  {"id": "v-dimissioni", "action": "drop", "why": "transparente na frase (apresentou a demissão)"},
+  {"id": "v-mento", "action": "fix", "set": {
+    "options": ["parte sotto la bocca", "lato del viso", "parte davanti al collo", "pelle sopra il labbro"],
+    "answers": ["parte sotto la bocca"],
+    "explanation": "Il mento è la parte bassa del viso, sotto la bocca: o queixo. Attenzione: «mento» è anche «io mento», da mentire."}},
+  {"id": "v-scacchi", "action": "fix", "set": {
+    "options": ["gioco con re e torri", "gioco di carte", "gioco delle bocce", "gioco della dama"],
+    "answers": ["gioco con re e torri"]}},
+  {"id": "v-calzino", "action": "fix", "set": {
+    "options": ["calza corta", "guanto di lana", "pantaloncino corto", "slip di cotone"],
+    "answers": ["calza corta"],
+    "explanation": "Il calzino è la meia corta. Attenzione: la «calza» italiana è la meia (più lunga, o da donna), non la calça, che è «pantaloni»."}},
+  {"id": "v-somigliare", "action": "fix", "set": {
+    "options": ["essere simile", "obbedire", "voler bene", "dare fastidio"],
+    "answers": ["essere simile"],
+    "explanation": "Somigliare a qualcuno = essere simile a lui: «somigli a tua madre» = você se parece com sua mãe. Si dice anche «assomigliare»."}},
+  {"id": "v-innanzitutto", "action": "fix", "set": {
+    "answers": ["prima di tutto"]}},
+  {"id": "v-bollente", "action": "fix", "set": {
+    "options": ["caldissimo", "appena versato", "troppo pieno", "ancora nella moka"],
+    "answers": ["caldissimo"]}},
+  {"id": "v-aggiustare", "action": "drop", "why": "transparente na frase (aggiustato ~ ajustou a bicicleta)"},
+  {"id": "v-nebbia", "action": "drop", "why": "transparente (nebbia ~ neblina, e a frase da estrada entrega); a opção certa repetia «fitta» da frase"},
+  {"id": "v-metropolitana", "action": "drop", "why": "transparente (metropolitana ~ metrô/metropolitano)"},
+  {"id": "v-rimandare", "action": "fix", "set": {
+    "options": ["spostare più avanti", "annullare del tutto", "fare senza di lui", "fare online"],
+    "answers": ["spostare più avanti"]}},
+  {"id": "v-grano", "action": "fix", "set": {
+    "options": ["cereale per il pane", "legume secco", "fiore giallo", "erba per le mucche"],
+    "answers": ["cereale per il pane"],
+    "explanation": "Il grano è il frumento, il cereale del pane e della pasta: o trigo. Il «grão» portoghese (di caffè, di riso) in italiano è il «chicco».",
+    "translation": "trigo"}},
+  {"id": "v-bagnato", "action": "fix", "set": {
+    "options": ["umido di pioggia", "sporco di colla", "appena dipinto", "rotto in due"],
+    "answers": ["umido di pioggia"],
+    "explanation": "Bagnato = con acqua sopra o dentro: molhado. Viene da «bagnare»; il «bagno» è il banho, e anche il banheiro."}},
+  {"id": "v-sedici", "action": "fix", "set": {
+    "answers": ["dieci più sei"],
+    "explanation": "Sedici = 16. Attenzione all'ordine: da 11 a 16 l'unità viene prima (undici, quindici, sedici); da 17 viene dopo (diciassette, diciotto)."}},
+  {"id": "v-fetta", "action": "fix", "set": {
+    "options": ["pezzo tagliato", "ricetta scritta", "confezione intera", "foto ricordo"],
+    "answers": ["pezzo tagliato"],
+    "explanation": "La fetta è un pezzo tagliato, di solito sottile: una fetta di pane, di torta, di prosciutto. Le «fette biscottate» sono as torradas."}},
+  {"id": "v-cuoco", "action": "drop", "why": "frase entrega (preparou um risoto) e cuoco ~ cozinheiro; a opção certa tinha a raiz «cucina»"},
+  {"id": "v-gabinetto", "action": "fix", "set": {
+    "answers": ["toilette"],
+    "explanation": "Il gabinetto è il bagno, il water. Il «gabinete» portoghese (ufficio) in italiano è «studio» o «ufficio»: con quel senso «gabinetto» resta solo in politica (il gabinetto del ministro)."}},
+  {"id": "v-casco", "action": "fix", "set": {
+    "options": ["protezione per la testa", "giubbotto riflettente", "paio di guanti", "assicurazione della moto"],
+    "answers": ["protezione per la testa"],
+    "explanation": "Il casco protegge la testa di chi va in moto, in bici o nei cantieri: o capacete. Non c'entra con il «casco» portoghese (di nave, di cavallo)."}},
+  {"id": "v-tata", "action": "fix", "set": {
+    "options": ["babysitter", "nonna", "vicina di casa", "zia"],
+    "answers": ["babysitter"],
+    "explanation": "La tata è la babysitter, la donna pagata per stare con i bambini. Parola affettuosa del parlato."}},
+  {"id": "v-riva", "action": "fix", "set": {
+    "options": ["bordo dell'acqua", "pontile di legno", "isola in mezzo", "barca a remi"],
+    "answers": ["bordo dell'acqua"],
+    "explanation": "La riva è il bordo di un lago, di un fiume o del mare: «in riva al mare» = à beira-mar."}},
+  {"id": "v-scattare", "action": "fix", "set": {
+    "answers": ["fare"]}},
+  {"id": "v-cecchino", "action": "fix", "set": {
+    "options": ["tiratore scelto", "drone armato", "carro armato", "pilota di caccia"],
+    "answers": ["tiratore scelto"]}},
+  {"id": "v-pallone", "action": "fix", "set": {
+    "options": ["palla da calcio", "gioco a nascondersi", "gioco di carte", "gioco della campana"],
+    "answers": ["palla da calcio"],
+    "explanation": "Il pallone è la palla grande, soprattutto di calcio: «giocare a pallone» = jogar bola. Non è il «balão» portoghese: quello è il «palloncino»."}},
+  {"id": "v-ricercato", "action": "fix", "set": {
+    "options": ["cercato dalla polizia", "molto elegante", "di grande successo", "sconosciuto a tutti"],
+    "answers": ["cercato dalla polizia"]}},
+  {"id": "v-reggiseno", "action": "fix", "set": {
+    "options": ["capo intimo femminile", "maglia termica", "fascia per capelli", "costume da bagno"],
+    "answers": ["capo intimo femminile"]}},
+  {"id": "v-sottile", "action": "fix", "set": {
+    "options": ["molto alto", "molto vecchio", "poco spesso", "molto umido"],
+    "answers": ["poco spesso"],
+    "explanation": "Sottile = poco spesso, fino: un muro sottile, una fetta sottile. Può voler dire anche «sutil» (una differenza sottile), ma il senso più comune è quello fisico."}}
+]}

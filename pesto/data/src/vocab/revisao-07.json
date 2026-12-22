@@ -1,0 +1,314 @@
+{"changes": [
+  {"id": "v-rimediare", "action": "drop", "why": "transparente na frase (remediar = dar um jeito); o sentido que engana (rimediare un passaggio = arranjar) não aparece"},
+  {"id": "v-bambola", "action": "fix", "set": {
+    "options": ["coperta di lana morbida", "giocattolo a forma di persona", "cuscino a forma di cuore", "libro con le figure"],
+    "answers": ["giocattolo a forma di persona"]}},
+  {"id": "v-portafoglio", "action": "fix", "set": {
+    "options": ["raccolta dei propri lavori", "custodia per soldi e carte", "telefono cellulare", "mazzo di chiavi"],
+    "answers": ["custodia per soldi e carte"],
+    "explanation": "Il portafoglio è la custodia per soldi e carte: «carteira». Il «portfólio» di lavori in italiano si dice portfolio."}},
+  {"id": "v-siccome", "action": "fix", "set": {
+    "options": ["anche se", "dopo che", "mentre", "dato che"],
+    "answers": ["dato che"],
+    "explanation": "Siccome = dato che, poiché: introduce la causa, di solito all'inizio della frase, come il «como» di «como chovia, ficamos»."}},
+  {"id": "v-beneficenza", "action": "drop", "why": "transparente (beneficência)"},
+  {"id": "v-gettare", "action": "fix", "set": {
+    "options": ["raccogliere", "buttare", "appoggiare", "nascondere"],
+    "answers": ["buttare"],
+    "explanation": "Gettare = buttare, lanciare: «jogar», anche «jogar fora». «Gettare la spugna» = arrendersi.",
+    "translation": "jogar; jogar fora; lançar"}},
+  {"id": "v-genitore", "action": "drop", "why": "transparente na frase (firma di un genitore = assinatura de um genitor); a explicação dizia que «genitores» não existe em português"},
+  {"id": "v-altrettanto", "action": "fix", "set": {
+    "options": ["volentieri", "non ho fame", "è buonissimo", "lo stesso a te"],
+    "answers": ["lo stesso a te"],
+    "explanation": "«Altrettanto!» = «igualmente!»: si risponde a un augurio (buon appetito, buon viaggio) con lo stesso augurio. Come aggettivo vuol dire «tanto quanto»."}},
+  {"id": "v-anziano", "action": "drop", "why": "transparente (ancião), e a frase do ônibus entrega"},
+  {"id": "v-merce", "action": "drop", "why": "transparente na frase (merc- de mercadoria/mercado, porto ai negozi); o falso amigo «mercê» é arcaico e o distrator não cabia"},
+  {"id": "v-cacca", "action": "drop", "why": "transparente (caca/cacá infantil, e «di cane sul marciapiede» entrega)"},
+  {"id": "v-regalare", "action": "drop", "why": "transparente com o aniversário (regalo = presente também em português); a explicação dizia que «regalar» português não é presentear"},
+  {"id": "v-fratello", "action": "fix", "set": {
+    "options": ["cugino di primo grado", "figlio degli stessi genitori", "amico d'infanzia", "collega di lavoro"],
+    "answers": ["figlio degli stessi genitori"],
+    "explanation": "Fratello = «irmão»; sorella = «irmã». «I fratelli» possono essere anche irmãos e irmãs insieme."}},
+  {"id": "v-vedova", "action": "fix", "set": {
+    "options": ["donna che ha divorziato", "donna che non ha figli", "donna che ha perso il marito", "donna che vive lontano dal marito"],
+    "answers": ["donna che ha perso il marito"]}},
+  {"id": "v-guanto", "action": "fix", "set": {
+    "options": ["calzino pesante", "cappello di lana", "stivale di gomma", "copertura per la mano"],
+    "answers": ["copertura per la mano"],
+    "explanation": "Il guanto copre la mano: «luva». Un paio di guanti = um par de luvas."}},
+  {"id": "v-fascicolo", "action": "fix", "set": {
+    "options": ["cartella di atti", "dibattito pubblico", "udienza in aula", "conferenza stampa"],
+    "answers": ["cartella di atti"],
+    "explanation": "Il fascicolo è la cartella con gli atti di una pratica o di un'indagine: «aprire un fascicolo» = abrir um procedimento, uma investigação.",
+    "translation": "pasta; dossiê; autos (do processo)"}},
+  {"id": "v-caramella", "action": "fix", "set": {
+    "options": ["piccolo dolce da succhiare", "budino al caramello", "biscotto da inzuppare", "fetta di torta"],
+    "answers": ["piccolo dolce da succhiare"],
+    "explanation": "Caramella = «bala», il dolcetto da succhiare. Il «caramelo» portoghese, lo zucchero bruciato, in italiano è il caramello.",
+    "translation": "bala (doce)"}},
+  {"id": "v-spina", "action": "fix", "set": {
+    "options": ["presa nel muro", "cavo di ricarica", "parte che entra nella presa", "batteria portatile"],
+    "answers": ["parte che entra nella presa"],
+    "explanation": "La spina è il «plugue» che si infila nella presa (la presa è a «tomada»). Spina vuol dire anche «espinho», quello della rosa; la «espinha» del pesce si dice lisca.",
+    "translation": "plugue; espinho"}},
+  {"id": "v-fango", "action": "fix", "set": {
+    "options": ["polvere secca", "neve sciolta", "sabbia fine", "terra bagnata"],
+    "answers": ["terra bagnata"],
+    "explanation": "Fango = terra mescolata con l'acqua: «lama». Attenzione: la lama italiana è quella del coltello («lâmina»)."}},
+  {"id": "v-schiavo", "action": "drop", "why": "transparente (escravo), e o museu das plantações entrega"},
+  {"id": "v-ehila", "action": "drop", "why": "transparente (soa como «olá» numa frase de cumprimento); e a resposta «ehi, salve!» repetia a palavra"},
+  {"id": "v-rientrare", "action": "fix", "set": {
+    "options": ["tornare a casa", "uscire dall'ufficio", "andare a una cena", "passare in palestra"],
+    "answers": ["tornare a casa"],
+    "explanation": "Rientrare = tornare (a casa, in ufficio, in patria) o entrare di nuovo. «Rientro tardi» = «chego tarde em casa»."}},
+  {"id": "v-accomodarsi", "action": "drop", "why": "transparente («acomode-se» é a mesma fórmula em português); e a resposta «mettersi comodo» repetia a raiz"},
+  {"id": "v-asilo", "action": "fix", "set": {
+    "options": ["scuola per i piccoli", "casa dei nonni", "piscina comunale", "studio del pediatra"],
+    "answers": ["scuola per i piccoli"],
+    "explanation": "L'asilo è la scuola dei bambini piccoli (3-6 anni); l'asilo nido è la «creche». Non è l'«asilo» brasiliano per anziani, che in italiano è la casa di riposo.",
+    "translation": "escola infantil; creche"}},
+  {"id": "v-acciaio", "action": "fix", "set": {
+    "options": ["legno massiccio", "lega di ferro", "vetro temperato", "plastica rigida"],
+    "answers": ["lega di ferro"],
+    "explanation": "L'acciaio è una lega di ferro molto resistente: «aço». Acciaio inox = aço inoxidável."}},
+  {"id": "v-pietra", "action": "drop", "why": "transparente (pedra); a explicação dizia que não tem parente em português"},
+  {"id": "v-cucciolo", "action": "fix", "set": {
+    "options": ["piccolo di un animale", "incrocio tra razze", "cane anziano", "cane da guardia"],
+    "answers": ["piccolo di un animale"]}},
+  {"id": "v-bentornato", "action": "drop", "why": "transparente (bem + tornado/retornado; «Com'è andato il viaggio?» entrega)"},
+  {"id": "v-macchia", "action": "drop", "why": "transparente (mancha de café na camisa); a explicação comparava com «máquina»"},
+  {"id": "v-cifra", "action": "drop", "why": "transparente: «cifra altíssima» = quantia também em português; a explicação era confusa"},
+  {"id": "v-lama", "action": "drop", "why": "transparente na frase (lâmina da faca afiada); o distrator «fango» não cabe e não há outro que caiba"},
+  {"id": "v-cacciatore", "action": "drop", "why": "transparente (caçador, com bosco e «senza aver preso nulla»)"},
+  {"id": "v-sollievo", "action": "fix", "set": {
+    "options": ["rabbia improvvisa", "calma dopo la paura", "vergogna profonda", "invidia nascosta"],
+    "answers": ["calma dopo la paura"],
+    "explanation": "Sollievo = la calma che si prova quando passano un'ansia o un dolore: «alívio». «Che sollievo!» = «que alívio!»."}},
+  {"id": "v-schifoso", "action": "fix", "set": {
+    "options": ["abbandonato", "disgustoso", "umidissimo", "minuscolo"],
+    "answers": ["disgustoso"],
+    "explanation": "Schifoso = che fa schifo, che disgusta: «nojento». «Che schifo!» = «que nojo!»."}},
+  {"id": "v-armadietto", "action": "drop", "why": "transparente (armário pequeno, com palestra e chave)"},
+  {"id": "v-tramonto", "action": "fix", "set": {
+    "options": ["sole che scende", "sole che sorge", "luna piena", "cielo stellato"],
+    "answers": ["sole che scende"]}},
+  {"id": "v-fidanzamento", "action": "fix", "set": {
+    "options": ["lunga amicizia", "convivenza", "promessa di nozze", "relazione a distanza"],
+    "answers": ["promessa di nozze"],
+    "explanation": "Il fidanzamento è l'impegno (e il periodo) tra due fidanzati prima del matrimonio: «noivado». Attenzione: il fidanzato è anche il «namorado», non solo il noivo.",
+    "translation": "noivado; namoro sério"}},
+  {"id": "v-baciare", "action": "fix", "set": {
+    "options": ["abbracciarsi forte", "salutarsi da lontano", "darsi un bacio", "fotografarsi insieme"],
+    "answers": ["darsi un bacio"],
+    "explanation": "Baciare = dare un bacio: «beijar»; baciarsi = beijar-se. Il bacio = o beijo."}},
+  {"id": "v-chiacchierata", "action": "fix", "set": {
+    "options": ["litigio tra amici", "riunione di lavoro", "intervista formale", "conversazione rilassata"],
+    "answers": ["conversazione rilassata"],
+    "explanation": "Chiacchierata = una conversazione tranquilla: «bate-papo». Chiacchierare = bater papo; le chiacchiere = a conversa fiada."}},
+  {"id": "v-li", "action": "drop", "why": "transparente («È lì, davanti alla fontana» = ali); e o distrator «più tardi stasera» não cabia"},
+  {"id": "v-dipendente", "action": "fix", "set": {
+    "options": ["clienti abituali", "lavoratori assunti", "soci fondatori", "fornitori esterni"],
+    "answers": ["lavoratori assunti"],
+    "explanation": "Come sostantivo, il dipendente è chi lavora per un'azienda o un ente: «funcionário». In portoghese «dependente» fa pensare soprattutto al familiare a carico."}},
+  {"id": "v-allontanare", "action": "fix", "set": {
+    "options": ["avvicinare di più", "spostare via", "tenere in braccio", "sgridare forte"],
+    "answers": ["spostare via"],
+    "explanation": "Allontanare = mettere a distanza, far andare lontano: «afastar». Allontanarsi = afastar-se, ir embora."}},
+  {"id": "v-cartella", "action": "fix", "set": {
+    "options": ["custodia piatta per fogli", "scatola di cartone", "sacchetto di plastica", "borsa della spesa"],
+    "answers": ["custodia piatta per fogli"],
+    "explanation": "La cartella è la «pasta» per i documenti; è anche la «pasta» o mochila della scuola. Non è la «cartela» portoghese dei remédios o del bingo."}},
+  {"id": "v-manette", "action": "fix", "set": {
+    "options": ["anelli che bloccano i polsi", "bende sugli occhi", "coperte termiche", "catene ai piedi"],
+    "answers": ["anelli che bloccano i polsi"],
+    "explanation": "Le manette sono gli anelli di metallo che bloccano i polsi di un arrestato: «algemas». Si usa quasi sempre al plurale."}},
+  {"id": "v-preghiera", "action": "fix", "set": {
+    "options": ["canzone per bambini", "invocazione a Dio", "favola della buonanotte", "poesia a memoria"],
+    "answers": ["invocazione a Dio"],
+    "explanation": "Preghiera = parole rivolte a Dio: «oração, prece». Pregare = rezar, ma anche pedir: «ti prego» = «por favor, te peço»."}},
+  {"id": "v-tuta", "action": "fix", "set": {
+    "options": ["camicia da notte", "completo da ginnastica", "accappatoio di spugna", "vestaglia da casa"],
+    "answers": ["completo da ginnastica"],
+    "explanation": "La tuta (da ginnastica) è il completo comodo per lo sport o per stare in casa: «moletom, agasalho». La tuta da lavoro è il «macacão».",
+    "translation": "moletom; agasalho; macacão (de trabalho)"}},
+  {"id": "v-attrezzo", "action": "fix", "set": {
+    "options": ["pezzo di ricambio", "manuale di istruzioni", "strumento di lavoro", "consiglio di un esperto"],
+    "answers": ["strumento di lavoro"],
+    "explanation": "Attrezzo = strumento per un lavoro: «ferramenta». Gli attrezzi della palestra sono os aparelhos."}},
+  {"id": "v-allenatore", "action": "fix", "set": {
+    "options": ["chi guida la squadra", "chi arbitra la partita", "chi presiede il club", "chi fa da capitano"],
+    "answers": ["chi guida la squadra"],
+    "explanation": "L'allenatore prepara e guida una squadra o un atleta: «treinador, técnico». Allenarsi = treinar.",
+    "translation": "treinador; técnico"}},
+  {"id": "v-martedi", "action": "fix", "set": {
+    "options": ["giorno dopo lunedì", "giorno prima di lunedì", "giorno dopo mercoledì", "giorno dopo venerdì"],
+    "answers": ["giorno dopo lunedì"],
+    "explanation": "Martedì = terça-feira. I giorni italiani hanno nomi di pianeti: lunedì (Luna), martedì (Marte), mercoledì (Mercurio)."}},
+  {"id": "v-leggero", "action": "fix", "set": {
+    "options": ["che pesa poco", "che costa poco", "molto capiente", "molto resistente"],
+    "answers": ["che pesa poco"],
+    "explanation": "Leggero = che pesa poco: «leve»; un caffè leggero è «fraco». Non è il «ligeiro» di «seja ligeiro»: rapido si dice veloce o svelto."}},
+  {"id": "v-prenotare", "action": "fix", "set": {
+    "options": ["pagare in contanti", "disdire all'ultimo", "cercare online", "riservare in anticipo"],
+    "answers": ["riservare in anticipo"],
+    "explanation": "Prenotare = riservare un posto, una camera, un tavolo: «reservar». La prenotazione = a reserva."}},
+  {"id": "v-stufo", "action": "fix", "set": {
+    "options": ["esasperato", "contento", "capace", "orgoglioso"],
+    "answers": ["esasperato"],
+    "explanation": "Stufo (di) = che non ne può più: «farto, de saco cheio». «Sono stufo di aspettare» = «cansei de esperar»."}},
+  {"id": "v-sviluppare", "action": "fix", "set": {
+    "options": ["vendere all'estero", "creare e far crescere", "comprare da altri", "copiare dai concorrenti"],
+    "answers": ["creare e far crescere"],
+    "explanation": "Sviluppare = «desenvolver» (un progetto, un'app, un'idea); per le foto è «revelar». Lo sviluppo = o desenvolvimento."}},
+  {"id": "v-bara", "action": "fix", "set": {
+    "options": ["corona di fiori", "cassa del defunto", "statua del santo", "foto del defunto"],
+    "answers": ["cassa del defunto"]}},
+  {"id": "v-mela", "action": "fix", "set": {
+    "explanation": "La mela è la «maçã». Attenzione: non è il melão, che in italiano è il melone."}},
+  {"id": "v-tessuto", "action": "fix", "set": {
+    "options": ["stoffa", "carta", "plastica", "pelle"],
+    "answers": ["stoffa"],
+    "explanation": "Tessuto = stoffa, materiale fatto di fili intrecciati: «tecido». Attenzione: morbido vuol dire «macio», non «mórbido»."}},
+  {"id": "v-sconvolto", "action": "fix", "set": {
+    "options": ["molto felice", "molto turbato", "molto arrabbiato", "molto offeso"],
+    "answers": ["molto turbato"],
+    "explanation": "Sconvolto = molto scosso, sotto shock per un fatto improvviso: «transtornado, abalado»."}},
+  {"id": "v-riparare", "action": "drop", "why": "transparente: «reparou o carro» = consertou também em português; a explicação dizia que «reparar» é só notar"},
+  {"id": "v-sbattere", "action": "drop", "why": "transparente («não bata a porta»)"},
+  {"id": "v-rapire", "action": "drop", "why": "transparente (raptar/raptado); a explicação era vazia"},
+  {"id": "v-modulo", "action": "fix", "set": {
+    "options": ["foglio da riempire", "assegno bancario", "ricevuta fiscale", "lettera di reclamo"],
+    "answers": ["foglio da riempire"],
+    "explanation": "Modulo = foglio con spazi da compilare: «formulário». «Compilare un modulo» = preencher um formulário; il «módulo» portoghese (unità) in italiano è raro nel parlato."}},
+  {"id": "v-mandare", "action": "drop", "why": "transparente: «te mando a foto» é igual em português; a explicação negava isso"},
+  {"id": "v-spacciatore", "action": "fix", "set": {
+    "explanation": "Lo spacciatore vende droga al dettaglio, per strada; lo spaccio = a venda de droga. «Spacciarsi per» = fingir ser.",
+    "translation": "traficante (de rua)"}},
+  {"id": "v-scontro", "action": "fix", "set": {
+    "options": ["urto violento", "sorpasso rischioso", "frenata improvvisa", "deragliamento"],
+    "answers": ["urto violento"],
+    "explanation": "Scontro = urto tra veicoli o lotta tra persone: «colisão, confronto»; «scontro frontale» = batida de frente. Non è l'«encontro»: quello è l'incontro."}},
+  {"id": "v-gonna", "action": "fix", "set": {
+    "options": ["camicetta di seta", "giacca elegante", "scarpa col tacco", "capo dalla vita in giù"],
+    "answers": ["capo dalla vita in giù"],
+    "explanation": "La gonna è la «saia», il capo da donna che va dalla vita in giù. Minigonna = minissaia."}},
+  {"id": "v-pallottola", "action": "fix", "set": {
+    "explanation": "La pallottola è il proiettile di un'arma da fuoco: «bala». Attenzione: la «bala» dolce in italiano è la caramella."}},
+  {"id": "v-gita", "action": "fix", "set": {
+    "options": ["breve viaggio di piacere", "grigliata all'aperto", "festa di compleanno", "gara di pesca"],
+    "answers": ["breve viaggio di piacere"]}},
+  {"id": "v-cuscino", "action": "fix", "set": {
+    "options": ["lenzuolo di cotone", "coperta di lana", "appoggio per la testa", "materasso nuovo"],
+    "answers": ["appoggio per la testa"],
+    "explanation": "Il cuscino è il «travesseiro» del letto e anche l'«almofada» del divano.",
+    "translation": "travesseiro; almofada"}},
+  {"id": "v-laurea", "action": "fix", "set": {
+    "options": ["titolo universitario", "tirocinio pratico", "esame di ammissione", "borsa di studio"],
+    "answers": ["titolo universitario"],
+    "explanation": "La laurea è il titolo che si prende alla fine dell'università: «formatura, diploma de graduação». Laurearsi = formar-se; un laureato = um formado.",
+    "translation": "graduação; diploma universitário; formatura"}},
+  {"id": "v-trascorrere", "action": "fix", "set": {
+    "options": ["passare", "organizzare", "rimandare", "prenotare"],
+    "answers": ["passare"],
+    "explanation": "Trascorrere = passare un periodo in un posto o facendo qualcosa: «trascorrere le vacanze» = passar as férias. Il portoghese «transcorrer» si usa per il tempo che passa da solo."}},
+  {"id": "v-spasso", "action": "fix", "set": {
+    "options": ["in bicicletta", "a passeggio", "a fare spese", "a mangiare"],
+    "answers": ["a passeggio"],
+    "topic": "viaggio"}},
+  {"id": "v-scaricare", "action": "fix", "set": {
+    "options": ["eliminare dalla memoria", "condividere con un amico", "salvare dalla rete", "comprare online"],
+    "answers": ["salvare dalla rete"],
+    "explanation": "Scaricare = tirare giù un carico (da un camion) o fare il download: «descarregar, baixar». «Il telefono è scarico» = está sem bateria."}},
+  {"id": "v-scordare", "action": "fix", "set": {
+    "word": "scordarsi",
+    "pos": "v. pron.",
+    "options": ["ricordarsi", "dimenticarsi", "rifiutarsi", "preoccuparsi"],
+    "answers": ["dimenticarsi"],
+    "explanation": "Scordarsi (di) = dimenticarsi, molto usato nel parlato: «esquecer(-se)». Uno strumento scordato è «desafinado».",
+    "translation": "esquecer(-se)"}},
+  {"id": "v-spedire", "action": "drop", "why": "transparente (expedir o pacote); a explicação dizia que não é «expedir»"},
+  {"id": "v-seminterrato", "action": "fix", "set": {
+    "options": ["stanza sotto il tetto", "piano mezzo sotto terra", "terrazza coperta sul retro", "box per l'auto"],
+    "answers": ["piano mezzo sotto terra"]}},
+  {"id": "v-rissa", "action": "fix", "set": {
+    "options": ["festa improvvisata", "protesta pacifica", "lite violenta", "coro di gruppo"],
+    "answers": ["lite violenta"],
+    "explanation": "Rissa = lite violenta, con botte, tra più persone: «briga, pancadaria». Non c'entra con il riso: la «risada» è la risata.",
+    "translation": "briga; pancadaria"}},
+  {"id": "v-stufa", "action": "fix", "set": {
+    "options": ["serra riscaldata", "forno per il pane", "griglia per la carne", "apparecchio che scalda casa"],
+    "answers": ["apparecchio che scalda casa"],
+    "explanation": "La stufa è l'apparecchio che scalda la casa (a legna, a gas, elettrica): «aquecedor». Non è la «estufa» delle piante, che in italiano è la serra.",
+    "translation": "aquecedor (a lenha, a gás)"}},
+  {"id": "v-campanello", "action": "drop", "why": "transparente (campainha, «vai ad aprire»)"},
+  {"id": "v-svelto", "action": "fix", "set": {
+    "explanation": "Svelto = veloce, rapido nel fare le cose. «Sii svelto!» = «Anda logo!». Non è «esbelto»: magro e slanciato si dice snello."}},
+  {"id": "v-squalo", "action": "fix", "set": {
+    "options": ["mammifero marino", "medusa urticante", "pesce predatore", "granchio gigante"],
+    "answers": ["pesce predatore"],
+    "explanation": "Lo squalo è il grande pesce predatore del mare: «tubarão»."}},
+  {"id": "v-mazza", "action": "fix", "set": {
+    "options": ["guanto imbottito", "bastone di legno", "racchetta con rete", "casco protettivo"],
+    "answers": ["bastone di legno"],
+    "explanation": "La mazza è un grosso bastone per colpire: la mazza da baseball o da golf è il «taco»; quella del muratore è a «marreta»."}},
+  {"id": "v-custode", "action": "fix", "set": {
+    "options": ["chi sorveglia l'edificio", "chi possiede l'edificio", "chi ripara i tubi", "chi abita accanto"],
+    "answers": ["chi sorveglia l'edificio"],
+    "explanation": "Il custode sorveglia e cura un edificio: «zelador, porteiro». Al museo, il custode sorveglia le sale.",
+    "translation": "zelador; porteiro; guarda"}},
+  {"id": "v-cassetto", "action": "fix", "set": {
+    "options": ["armadio a muro", "mensola sul muro", "scomparto da tirare", "scaffale alto"],
+    "answers": ["scomparto da tirare"]}},
+  {"id": "v-presso", "action": "fix", "set": {
+    "explanation": "Presso = vicino a; vuol dire anche «na casa de, na empresa»: «lavora presso una banca». È una parola un po' formale, frequente negli indirizzi e nelle notizie."}},
+  {"id": "v-cenare", "action": "fix", "set": {
+    "options": ["mangiare la sera", "fare colazione", "andare a teatro", "andare a letto"],
+    "answers": ["mangiare la sera"],
+    "explanation": "Cenare = mangiare la cena, il pasto della sera: «jantar». Attenzione: la «cena» portoghese di un film o di uno spettacolo in italiano è la scena."}},
+  {"id": "v-dovunque", "action": "fix", "set": {
+    "options": ["in qualunque momento", "in qualunque luogo", "in nessun luogo", "per qualche motivo"],
+    "answers": ["in qualunque luogo"]}},
+  {"id": "v-tacchino", "action": "fix", "set": {
+    "options": ["maiale arrosto", "pesce al forno", "grosso volatile", "agnello arrosto"],
+    "answers": ["grosso volatile"],
+    "explanation": "Il tacchino è il «peru», il grosso volatile che si cucina anche a Natale."}},
+  {"id": "v-risparmiare", "action": "fix", "set": {
+    "options": ["guadagnare di più", "spendere di meno", "pagare di più", "vincere in premio"],
+    "answers": ["spendere di meno"],
+    "explanation": "Risparmiare = spendere meno, mettere da parte i soldi: «economizar, poupar». Anche evitare una fatica: «risparmiami i dettagli» = «me poupe dos detalhes»."}},
+  {"id": "v-zaino", "action": "fix", "set": {
+    "options": ["borsa da portare in spalla", "valigia con le ruote", "borsa termica", "cestino da picnic"],
+    "answers": ["borsa da portare in spalla"]}},
+  {"id": "v-colpire", "action": "fix", "set": {
+    "options": ["sfiorare appena", "raggiungere con un pugno", "mancare di poco", "spingere via"],
+    "answers": ["raggiungere con un pugno"],
+    "explanation": "Colpire = dare un colpo, raggiungere un bersaglio: «atingir, golpear». Vuol dire anche impressionare: «mi ha colpito» = «me impressionou»."}},
+  {"id": "v-sprecare", "action": "fix", "set": {
+    "options": ["bere troppo", "scaldare troppo", "consumare inutilmente", "sporcare col dentifricio"],
+    "answers": ["consumare inutilmente"]}},
+  {"id": "v-sentiero", "action": "fix", "set": {
+    "options": ["percorso a piedi", "strada asfaltata", "binario del trenino", "linea della funivia"],
+    "answers": ["percorso a piedi"]}},
+  {"id": "v-bagagliaio", "action": "drop", "why": "transparente (bagageiro, «metti le valigie»)"},
+  {"id": "v-incidente", "action": "drop", "why": "transparente: «incidente na estrada» é usado no Brasil para acidente; a explicação dizia o contrário"},
+  {"id": "v-pulizia", "action": "fix", "set": {
+    "options": ["lavaggio e riordino", "acquisti e spese", "piccole riparazioni", "conti e bollette"],
+    "answers": ["lavaggio e riordino"],
+    "explanation": "Le pulizie = a faxina, a limpeza della casa; pulire = limpar. Attenzione: la «polícia» in italiano è la polizia, con la o.",
+    "translation": "limpeza; faxina"}},
+  {"id": "v-evvai", "action": "fix", "set": {
+    "options": ["che noia!", "peccato!", "che strano!", "urrà!"],
+    "answers": ["urrà!"],
+    "explanation": "Evvai! è un'esclamazione di gioia o di vittoria: «eba!, isso aí!»."}},
+  {"id": "v-copione", "action": "fix", "set": {
+    "options": ["testo da recitare", "canzone del film", "regolamento del teatro", "contratto di lavoro"],
+    "answers": ["testo da recitare"],
+    "explanation": "Il copione è il testo che gli attori recitano: «roteiro, script». Nel parlato, un copione è anche chi copia a scuola."}},
+  {"id": "v-talpa", "action": "fix", "set": {
+    "options": ["mammifero quasi cieco", "coniglio selvatico", "verme di terra", "formica rossa"],
+    "answers": ["mammifero quasi cieco"],
+    "explanation": "La talpa è la «toupeira», che vive sotto terra e vede pochissimo. Nelle notizie, una talpa è anche l'informatore infiltrato."}},
+  {"id": "v-maglia", "action": "drop", "why": "transparente («malha de lã» no Brasil)"},
+  {"id": "v-costoso", "action": "drop", "why": "transparente: «custoso demais» = caro também em português; a explicação dizia que «custoso» é só difícil"}
+]}

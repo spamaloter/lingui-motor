@@ -1,0 +1,328 @@
+{
+  "changes": [
+    {
+      "id": "v-casaque",
+      "action": "drop",
+      "why": "cognato transparente: casaque = casaca (até «tourner casaque» = virar a casaca); a certa se acha pelo português"
+    },
+    {
+      "id": "v-interrupteur",
+      "action": "drop",
+      "why": "derivado transparente de interrompre (= interruptor/quem interrompe); a frase «s'écria l'interrupteur» entrega a resposta"
+    },
+    {
+      "id": "v-fauvette",
+      "action": "drop",
+      "why": "definição quase igual à de pinson (pequeno pássaro canoro) e as duas questões não ensinam a diferença; fica pinson, mais útil por «gai comme un pinson»"
+    },
+    {
+      "id": "v-abonnement",
+      "action": "drop",
+      "why": "palavra básica (assinatura), mesmo sentido moderno que qualquer B2 conhece"
+    },
+    {
+      "id": "v-coloris",
+      "action": "drop",
+      "why": "cognato transparente: coloris = colorido, mesmo sentido"
+    },
+    {
+      "id": "v-levain",
+      "action": "drop",
+      "why": "contexto único e fraco («galette au levain de maïs»): o distrator «farine grossière» serve igualmente na frase; palavra também próxima do básico"
+    },
+    {
+      "id": "v-apres-diner",
+      "action": "drop",
+      "why": "composto transparente (après + dîner); os distratores se eliminam pela morfologia"
+    },
+    {
+      "id": "v-poupe",
+      "action": "drop",
+      "why": "cognato transparente: poupe = popa"
+    },
+    {
+      "id": "v-altier",
+      "action": "drop",
+      "why": "cognato transparente: altier = altivo, mesmo sentido"
+    },
+    {
+      "id": "v-flegme",
+      "action": "drop",
+      "why": "cognato transparente: flegme = fleuma («fleuma britânica»)"
+    },
+    {
+      "id": "v-depite",
+      "action": "drop",
+      "why": "cognato transparente: dépité = despeitado (dépit = despeito)"
+    },
+    {
+      "id": "v-defection",
+      "action": "drop",
+      "why": "cognato transparente para leitora de política: défection = defecção, mesmo sentido"
+    },
+    {
+      "id": "v-attenter",
+      "action": "drop",
+      "why": "cognato transparente: attenter à = atentar contra (a vida); o falso amigo «atentar para» não engana com «à la vie»"
+    },
+    {
+      "id": "v-archer",
+      "action": "fix",
+      "set": {
+        "options": [
+          "domestique en livrée d'une grande maison",
+          "valet qui porte les armes d'un chevalier",
+          "homme d'armes chargé de la garde et de la police",
+          "huissier qui lit à voix haute les ordonnances"
+        ],
+        "answers": [
+          "homme d'armes chargé de la garde et de la police"
+        ]
+      },
+      "why": "distratores (confraria de mercadores, cavalariço) não cabiam em «capitaine des gardes amenant cinquante archers»; agora há opções plausíveis de gente de serviço/armas; a certa cobre guarda e polícia (Phoebus, guardas do buffet)"
+    },
+    {
+      "id": "v-chape",
+      "action": "fix",
+      "set": {
+        "options": [
+          "long manteau d'église agrafé sur la poitrine",
+          "aube de lin blanc serrée à la taille",
+          "tunique à courtes manches portée par le diacre",
+          "bonnet carré des ecclésiastiques"
+        ],
+        "answers": [
+          "long manteau d'église agrafé sur la poitrine"
+        ]
+      },
+      "why": "o distrator descrevia algo que a chape também é (sem mangas, litúrgica); a distinção chape × chasuble era injusta; troca pela dalmática"
+    },
+    {
+      "id": "v-depareille",
+      "action": "fix",
+      "set": {
+        "options": [
+          "de très grande valeur",
+          "abîmé par un long usage",
+          "isolé de sa série ou rendu incomplet",
+          "copié sur un modèle ancien"
+        ],
+        "answers": [
+          "isolé de sa série ou rendu incomplet"
+        ],
+        "translation": "avulso, desfalcado"
+      },
+      "why": "a 3ª frase («dépareillé une de ses douzaines») é a série que ficou incompleta, não a peça separada; a certa agora cobre as duas frases"
+    },
+    {
+      "id": "v-cordialement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "profondément, sans aucune réserve",
+          "par simple habitude",
+          "pour des motifs obscurs",
+          "à demi, sans grande conviction"
+        ],
+        "answers": [
+          "profondément, sans aucune réserve"
+        ],
+        "synonym": "de tout coeur"
+      },
+      "why": "«en secret» servia na 1ª frase (ódio escondido atrás dos cumprimentos) e quase na 2ª; trocado por um distrator que não serve"
+    },
+    {
+      "id": "v-futaille",
+      "action": "fix",
+      "set": {
+        "options": [
+          "estrade de planches dressée pour les orateurs",
+          "récipient de bois fait de douves cerclées",
+          "caisse de bois où l'on range les vivres",
+          "cruche de grès"
+        ],
+        "answers": [
+          "récipient de bois fait de douves cerclées"
+        ]
+      },
+      "why": "«cerclé de bois» é impreciso (o tonel é de madeira, cintado de ferro); definição exata"
+    },
+    {
+      "id": "v-affaissement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "fait de s'enfoncer ou de plier peu à peu",
+          "soulèvement brusque du sol",
+          "fissure ouverte dans une paroi",
+          "infiltration des eaux"
+        ],
+        "answers": [
+          "fait de s'enfoncer ou de plier peu à peu"
+        ]
+      },
+      "why": "a 1ª frase (affaissements souterrains) é afundamento do terreno, não só ceder sob um peso; a certa cobre as duas"
+    },
+    {
+      "id": "v-caparacon",
+      "action": "fix",
+      "set": {
+        "options": [
+          "plaque de métal qui protège la tête du cheval",
+          "selle à haut dossier pour les longs voyages",
+          "harnais de trait",
+          "housse d'apparat posée sur une monture"
+        ],
+        "answers": [
+          "housse d'apparat posée sur une monture"
+        ]
+      },
+      "why": "a frase isolada não diz que «le» é o cavalo; com a armadura do cavaleiro o distrator poderia servir à leitura; agora todas as opções são arreios do cavalo e «riche» aponta a de aparato"
+    },
+    {
+      "id": "v-cuisant",
+      "action": "fix",
+      "set": {
+        "options": [
+          "vif et âpre, qui pique comme une brûlure",
+          "sourd et diffus, à peine perceptible au corps",
+          "passager, qui s'apaise très vite",
+          "ancien, devenu presque oublié avec le temps"
+        ],
+        "answers": [
+          "vif et âpre, qui pique comme une brûlure"
+        ],
+        "translation": "ardente, lancinante"
+      },
+      "why": "«brûle comme une morsure» é imagem incoerente"
+    },
+    {
+      "id": "v-intenter",
+      "action": "fix",
+      "set": {
+        "options": [
+          "rejeter une plainte sans examen",
+          "engager contre quelqu'un",
+          "retirer une accusation portée",
+          "juger et trancher un litige"
+        ],
+        "answers": [
+          "engager contre quelqu'un"
+        ]
+      },
+      "why": "o objeto de intenter é o processo («procès intentés aux bohémiennes»): engager (une action), não «porter en justice» (que pede pessoa/caso)"
+    },
+    {
+      "id": "v-alternative",
+      "action": "fix",
+      "set": {
+        "options": [
+          "succession d'états opposés, tour à tour",
+          "élan soudain et violent de passion",
+          "mélange confus de sentiments simultanés",
+          "retour brusque à un état antérieur"
+        ],
+        "answers": [
+          "succession d'états opposés, tour à tour"
+        ]
+      },
+      "why": "o sentido moderno (escolha entre dois partidos) não fica claramente excluído na 2ª frase («les secousses, les alternatives, la vie»); trocado; a certa encurtada (era a mais longa por larga margem)"
+    },
+    {
+      "id": "v-fange",
+      "action": "fix",
+      "set": {
+        "options": [
+          "boue épaisse et souillée",
+          "eau trouble et croupissante des marais",
+          "neige à demi fondue",
+          "poussière de charbon"
+        ],
+        "answers": [
+          "boue épaisse et souillée"
+        ]
+      },
+      "why": "a certa era a única com dois sentidos («; au figuré…») e a mais longa por 20 caracteres: se denunciava pelo formato"
+    },
+    {
+      "id": "v-froncement",
+      "action": "fix",
+      "set": {
+        "options": [
+          "léger clignement d'yeux complice",
+          "haussement brusque qui trahit l'étonnement",
+          "plissement qui marque souci ou déplaisir",
+          "battement nerveux de la paupière"
+        ],
+        "answers": [
+          "plissement qui marque souci ou déplaisir"
+        ]
+      },
+      "why": "as frases falam de «froncement de sourcil(s)», não do front; a certa agora não contradiz a frase nem repete «sourcil»"
+    },
+    {
+      "id": "v-seant",
+      "action": "fix",
+      "set": {
+        "options": [
+          "bord du lit, côté où l'on dort",
+          "dos, partie arrière du buste",
+          "derrière, postérieur",
+          "genoux repliés sous le corps"
+        ],
+        "answers": [
+          "derrière, postérieur"
+        ]
+      },
+      "why": "era a única opção com artigos «le», o que a destacava pelo formato"
+    },
+    {
+      "id": "v-beffroi",
+      "action": "fix",
+      "set": {
+        "options": [
+          "horloge à automates qui frappe les heures",
+          "tour qui abrite des cloches",
+          "porte fortifiée d'une ville",
+          "chapelle de couvent avec son clocheton"
+        ],
+        "answers": [
+          "tour qui abrite des cloches"
+        ]
+      },
+      "why": "com frase única («laissa tomber dix coups»), só a certa podia soar as horas: os distratores se eliminavam sozinhos"
+    },
+    {
+      "id": "v-polisson",
+      "action": "fix",
+      "set": {
+        "options": [
+          "jeune garnement insolent et turbulent",
+          "enfant de chœur qui chante à la paroisse",
+          "élève appliqué, sage et très studieux",
+          "enfant abandonné, sans famille ni foyer"
+        ],
+        "answers": [
+          "jeune garnement insolent et turbulent"
+        ]
+      },
+      "why": "na 1ª frase o «polisson» tem «la plus belle voix de basse»: não é criança; a certa agora serve às duas"
+    },
+    {
+      "id": "v-nourricier",
+      "action": "fix",
+      "set": {
+        "translation": "nutriz, que alimenta"
+      },
+      "why": "«nutridor» é pouco natural; «terra nutriz»"
+    },
+    {
+      "id": "v-lingere",
+      "action": "fix",
+      "set": {
+        "translation": "costureira de roupa branca"
+      },
+      "why": "lingère faz/vende roupa branca (lençóis, camisas), não costura em geral"
+    }
+  ]
+}

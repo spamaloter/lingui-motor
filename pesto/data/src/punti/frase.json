@@ -1,0 +1,67 @@
+{
+ "topics": {
+  "connettivi": {
+   "connettivi-contrasto": "Però, invece, eppure, comunque",
+   "connettivi-causa": "Causa e conseguenza: siccome, quindi, infatti, allora",
+   "connettivi-tempo": "Appena, mentre, finché non",
+   "connettivi-precisare": "Anzi, cioè, insomma, magari"
+  },
+  "infinito-gerundio": {
+   "infinito-gerundio-prima-dopo": "Prima di, dopo aver, senza + infinito",
+   "infinito-gerundio-modo": "Il gerundio: come e perché",
+   "infinito-gerundio-a-di": "Verbo + a / di + infinito"
+  },
+  "registro-parlato": {
+   "registro-parlato-dislocazione": "Il caffè lo prendo dopo: l'oggetto all'inizio",
+   "registro-parlato-segnali": "Figurati, boh, mica, eccolo",
+   "registro-parlato-tu-lei": "Tu o Lei?",
+   "registro-parlato-risposte": "Risposte brevi: lo so, penso di sì, ce l'ho"
+  }
+ },
+ "map": {
+  "connettivi-01": "connettivi-contrasto",
+  "connettivi-02": "connettivi-contrasto",
+  "connettivi-03": "connettivi-contrasto",
+  "connettivi-04": "connettivi-contrasto",
+  "connettivi-05": "connettivi-contrasto",
+  "connettivi-06": "connettivi-causa",
+  "connettivi-07": "connettivi-causa",
+  "connettivi-08": "connettivi-causa",
+  "connettivi-09": "connettivi-causa",
+  "connettivi-10": "connettivi-causa",
+  "connettivi-11": "connettivi-tempo",
+  "connettivi-12": "connettivi-tempo",
+  "connettivi-13": "connettivi-tempo",
+  "connettivi-14": "connettivi-tempo",
+  "connettivi-15": "connettivi-precisare",
+  "connettivi-16": "connettivi-precisare",
+  "connettivi-17": "connettivi-precisare",
+  "connettivi-18": "connettivi-precisare",
+  "infinito-gerundio-01": "infinito-gerundio-prima-dopo",
+  "infinito-gerundio-02": "infinito-gerundio-prima-dopo",
+  "infinito-gerundio-03": "infinito-gerundio-prima-dopo",
+  "infinito-gerundio-04": "infinito-gerundio-prima-dopo",
+  "infinito-gerundio-05": "infinito-gerundio-prima-dopo",
+  "infinito-gerundio-06": "infinito-gerundio-modo",
+  "infinito-gerundio-07": "infinito-gerundio-modo",
+  "infinito-gerundio-08": "infinito-gerundio-modo",
+  "infinito-gerundio-09": "infinito-gerundio-modo",
+  "infinito-gerundio-10": "infinito-gerundio-a-di",
+  "infinito-gerundio-11": "infinito-gerundio-a-di",
+  "infinito-gerundio-12": "infinito-gerundio-a-di",
+  "registro-parlato-01": "registro-parlato-dislocazione",
+  "registro-parlato-02": "registro-parlato-dislocazione",
+  "registro-parlato-03": "registro-parlato-dislocazione",
+  "registro-parlato-04": "registro-parlato-dislocazione",
+  "registro-parlato-05": "registro-parlato-segnali",
+  "registro-parlato-06": "registro-parlato-segnali",
+  "registro-parlato-07": "registro-parlato-segnali",
+  "registro-parlato-08": "registro-parlato-segnali",
+  "registro-parlato-09": "registro-parlato-tu-lei",
+  "registro-parlato-10": "registro-parlato-tu-lei",
+  "registro-parlato-11": "registro-parlato-tu-lei",
+  "registro-parlato-12": "registro-parlato-risposte",
+  "registro-parlato-13": "registro-parlato-risposte",
+  "registro-parlato-14": "registro-parlato-risposte"
+ }
+}

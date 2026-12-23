@@ -1,7 +1,7 @@
-import {addDays} from './srs.js';
+import {addDays, RETRY} from './srs.js';
 import {buildTesto} from './testi.js';
 
-// Monta treinos: vencidas primeiro, depois novas puxando pelos tópicos fracos,
+// Monta treinos: uma parte de vencidas, depois novas puxando pelos tópicos fracos,
 // depois as de revisão mais próxima. Ordem final evita repetir tópico em sequência.
 
 export function topicStats(questions, progress, key = 'topic') {
@@ -92,12 +92,22 @@ export function mixFor(level) {
   return {base: 0.8, frequente: 0.2, raro: 0};
 }
 
+// Parte do treino que a revisão pode ocupar enquanto houver novas. Sem esse limite, quem
+// faz 40 palavras num dia só revê essas 40 quando elas vencem, todas juntas.
+export const REVIEW = {daily: 1 / 2, more: 1 / 3};
+
+// opts.review = parte de revisão (padrão: REVIEW.more).
 // opts.order = 'freq': as novas entram da mais frequente para a menos frequente (vocabulário).
 export function buildDaily(questions, progress, today, n = 15, rand = Math.random, opts = {}) {
   const stats = topicStats(questions, progress);
   const seen = questions.filter(q => progress[q.id]);
   const byDue = (a, b) => progress[a.id].due.localeCompare(progress[b.id].due);
-  const due = seen.filter(q => progress[q.id].due <= today).sort(byDue).slice(0, n);
+  // Vencimento mais antigo primeiro; no mesmo dia, as erradas antes das acertadas.
+  const byNeed = (a, b) => byDue(a, b) || (progress[a.id].streak ?? 0) - (progress[b.id].streak ?? 0);
+  let room = Math.ceil(n * (opts.review ?? REVIEW.more));
+  // Gêmea agendada e nunca feita é novidade para a pessoa: não gasta vaga de revisão.
+  const due = seen.filter(q => progress[q.id].due <= today).sort(byNeed)
+    .filter(q => !(progress[q.id].seen > 0) || room-- > 0).slice(0, n);
   const k = n - due.length;
   const unseen = questions.filter(q => !progress[q.id]);
   const byFreq = (a, b) => (b.freq ?? 0) - (a.freq ?? 0);
@@ -111,7 +121,7 @@ export function buildDaily(questions, progress, today, n = 15, rand = Math.rando
     ? [...first, ...pick(unseen.filter(q => !opts.levels.has(q.level)), k - first.length)]
     : first;
   const taken = new Set([...due, ...fresh].map(q => q.id));
-  const fill = seen.filter(q => !taken.has(q.id)).sort(byDue).slice(0, n - due.length - fresh.length);
+  const fill = seen.filter(q => !taken.has(q.id)).sort(byNeed).slice(0, n - due.length - fresh.length);
   return spread([...due, ...fresh, ...fill], rand);
 }
 
@@ -120,13 +130,13 @@ export function buildTopic(questions, progress, topic, today, n = 15, rand = Mat
 }
 
 // Gêmea de uma questão errada: mesma regra (point), senão mesmo tema.
-// Prefere nunca vista; senão a vista cuja revisão vem primeiro depois de amanhã.
+// Prefere nunca vista; senão a vista cuja revisão vem primeiro depois do prazo da gêmea.
 export function pickTwin(questions, progress, q, today, rand = Math.random) {
-  const tomorrow = addDays(today, 1);
+  const soon = addDays(today, RETRY);
   const choose = pool => {
     const unseen = pool.filter(x => !progress[x.id]);
     if (unseen.length) return unseen[Math.floor(rand() * unseen.length)];
-    const later = pool.filter(x => progress[x.id].due > tomorrow)
+    const later = pool.filter(x => progress[x.id].due > soon)
       .sort((a, b) => progress[a.id].due.localeCompare(progress[b.id].due));
     return later[0] ?? null;
   };
@@ -161,11 +171,12 @@ export function mixSummary(items, progress) {
 }
 
 export function buildMix(banks, progress, today, rand = Math.random, opts = {}) {
+  const vOpts = {review: REVIEW.daily, ...opts.vocab}, gOpts = {review: REVIEW.daily, ...opts.grammatica};
   const t = buildTesto(banks.testi ?? [], progress, today, opts.testi).slice(0, MIX.testi);
   const c = buildCulture(banks.cultura ?? [], progress, MIX.cultura, rand);
-  let v = buildDaily(banks.vocab ?? [], progress, today, MIX.vocab, rand, opts.vocab);
+  let v = buildDaily(banks.vocab ?? [], progress, today, MIX.vocab, rand, vOpts);
   const gWant = MIX.grammatica + (MIX.testi - t.length) + (MIX.cultura - c.length) + (MIX.vocab - v.length);
-  const g = buildDaily(banks.grammatica ?? [], progress, today, gWant, rand, opts.grammatica);
-  if (g.length < gWant) v = buildDaily(banks.vocab ?? [], progress, today, MIX.vocab + gWant - g.length, rand, opts.vocab);
+  const g = buildDaily(banks.grammatica ?? [], progress, today, gWant, rand, gOpts);
+  if (g.length < gWant) v = buildDaily(banks.vocab ?? [], progress, today, MIX.vocab + gWant - g.length, rand, vOpts);
   return [...t, ...g, ...v, ...c];
 }

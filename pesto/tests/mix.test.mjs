@@ -58,3 +58,12 @@ test('progresso de ids que saíram do banco não quebra nem conta', () => {
   assert.equal(st.reduce((a, t) => a + t.mastered, 0), 0);
   assert.equal(st.reduce((a, t) => a + t.seen, 0), 1);
 });
+
+test('treino do dia: no máximo metade de revisão em gramática e vocabulário', () => {
+  const past = Object.fromEntries([...gram.slice(0, 20), ...voc.slice(0, 20)].map(q => [q.id, {streak: 1, due: TODAY, seen: 1, right: 1, mastered: false}]));
+  const out = buildMix({grammatica: gram, vocab: voc, cultura: cult}, past, TODAY, seeded(6));
+  const count = k => out.filter(q => q.id[0] === k && past[q.id]).length;
+  assert.equal(out.length, 15);
+  assert.equal(count('v'), 3);
+  assert.equal(count('g'), 4);
+});

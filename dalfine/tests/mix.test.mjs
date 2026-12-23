@@ -52,3 +52,12 @@ test('cultura: registro conta vista e acerto, sem domínio nem vencimento', () =
   assert.deepEqual(b, {seen: 2, right: 1, last: '2026-12-22', culture: true});
   assert.equal(b.mastered, undefined);
 });
+
+test('treino do dia: no máximo metade de revisão em gramática e vocabulário', () => {
+  const past = Object.fromEntries([...gram.slice(0, 20), ...voc.slice(0, 20)].map(q => [q.id, {streak: 1, due: TODAY, seen: 1, right: 1, mastered: false}]));
+  const out = buildMix({grammaire: gram, vocab: voc, culture: cult}, past, TODAY, seeded(6));
+  const count = k => out.filter(q => q.id[0] === k && past[q.id]).length;
+  assert.equal(out.length, 15);
+  assert.equal(count('v'), 3);
+  assert.equal(count('g'), 4);
+});

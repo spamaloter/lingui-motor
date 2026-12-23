@@ -172,3 +172,33 @@ test('vocabulário: mistura as três faixas, mais frequentes de cada faixa prime
 
 test('mistura do B2 tem mais palavras frequentes que a do C1', () =>
   assert.ok(mixFor('B2').frequent > mixFor('C1').frequent));
+
+// Quem fez 40 palavras ontem tem 40 vencidas hoje: a revisão não pode tomar o treino inteiro.
+const many = Array.from({length: 80}, (_, i) => ({id: `w${i}`, topic: TOPICS[i % 4], freq: 80 - i}));
+const yesterday = Object.fromEntries(many.slice(0, 40).map((q, i) => [q.id, P({streak: i % 2, right: i % 2})]));
+const old = (qs, progress) => qs.filter(q => progress[q.id]?.seen > 0);
+
+test('mais 15: no máximo um terço de revisão enquanto houver novas', () => {
+  const out = buildDaily(many, yesterday, TODAY, 15, seeded(1), {order: 'freq'});
+  assert.equal(out.length, 15);
+  assert.equal(old(out, yesterday).length, 5);
+});
+
+test('revisão: vencimento mais antigo primeiro; no mesmo dia, as erradas antes', () => {
+  const pr = {...yesterday, w1: P({streak: 1, right: 1, due: '2026-12-10'})};
+  const got = old(buildDaily(many, pr, TODAY, 15, seeded(2), {order: 'freq'}), pr);
+  assert.ok(got.some(q => q.id === 'w1'));
+  assert.ok(got.filter(q => q.id !== 'w1').every(q => pr[q.id].streak === 0));
+});
+
+test('sem novas, a revisão ocupa o treino todo', () => {
+  const seenOnly = many.slice(0, 40);
+  assert.equal(old(buildDaily(seenOnly, yesterday, TODAY, 15, seeded(3)), yesterday).length, 15);
+});
+
+test('gêmea marcada para hoje, nunca feita, não gasta vaga de revisão', () => {
+  const pr = {...yesterday, w70: P({seen: 0, twinOf: 'w0'})};
+  const out = buildDaily(many, pr, TODAY, 15, seeded(4));
+  assert.ok(ids(out).includes('w70'));
+  assert.equal(old(out, pr).length, 5);
+});

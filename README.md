@@ -12,8 +12,8 @@ O código e o conteúdo estão abertos: use, corrija, traduza ou faça o app de 
 ## O que eles fazem
 
 - Um treino por dia, de 15 questões, que mistura as seções.
-- Repetição espaçada: o que se acerta volta em 1, 3, 7 e 14 dias. Três acertos seguidos, em dias diferentes, e a questão conta como aprendida.
-- Quem erra uma regra encontra no dia seguinte outra questão da mesma regra, não a mesma frase.
+- Repetição espaçada: o que se erra volta em 3 dias; o que se acerta, em 7, 14, 30 e 60. Três acertos seguidos, em dias diferentes, e a questão conta como aprendida. Enquanto houver questões novas, a revisão ocupa no máximo metade do treino do dia e um terço dos treinos extras.
+- Quem erra uma regra encontra três dias depois outra questão da mesma regra, não a mesma frase.
 - Funcionam sem internet, instalam no celular e, com conta, guardam o progresso em todos os aparelhos.
 
 ## Rodar no seu computador

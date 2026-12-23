@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {tally, lessonSteps} from '../js/progresso.js';
-import {record, recordCulture, markKnown, scheduleTwin} from '../js/srs.js';
+import {addDays, record, recordCulture, markKnown, scheduleTwin} from '../js/srs.js';
 import {recordTesto} from '../js/testi.js';
 
 const T = '2026-12-22';
@@ -15,8 +15,8 @@ test('depois da primeira lição o placar não é zero: acertos contam e as acer
 });
 
 test('imparata só com três acertos em dias diferentes; «La conosco già» conta na hora', () => {
-  let g = record(undefined, true, '2026-12-18');
-  g = record(g, true, '2026-12-19');
+  let g = record(undefined, true, addDays(T, -21));
+  g = record(g, true, addDays(T, -14));
   assert.equal(tally(study, [], {g1: g}).learned, 0);
   g = record(g, true, T);
   assert.deepEqual(tally(study, [], {g1: g, v1: markKnown(undefined, T)}), {answers: 4, right: 4, learned: 2, moving: 0, again: 0});

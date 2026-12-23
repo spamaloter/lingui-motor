@@ -1,5 +1,5 @@
 import {check} from './check.js';
-import {markKnown, record, recordCulture, scheduleTwin, todayLocal} from './srs.js';
+import {markKnown, record, recordCulture, respace, RETRY, scheduleTwin, todayLocal} from './srs.js';
 import {allowedLevels, buildCulture, buildDaily, buildMix, buildTopic, LEVELS, MIX, mixFor, mixSummary, pickTwin, topicStats} from './session.js';
 import {buildTesto, isStarted, recordTesto, testQuestions} from './testi.js';
 import {openStore} from './store.js';
@@ -121,7 +121,7 @@ function tallyHtml() {
   return `<div class="tally"><b>${t.right}</b> ${t.right === 1 ? 'risposta giusta' : 'risposte giuste'}<small>su ${t.answers}</small>
     ${t.learned + t.moving + t.again ? `<div class="path" aria-hidden="true">${parts.filter(p => p[1]).map(([k, n]) => `<i class="${k}" style="flex-grow:${n}"></i>`).join('')}</div>
     <p class="legend">${parts.map(([k, n, label]) => `<span class="${k}">${n} ${label}</span>`).join('')}</p>
-    <details class="when"><summary>Quando una cosa è imparata?</summary><p>Quando rispondi bene tre volte di fila, in giorni diversi: oggi, domani e tre giorni dopo. Se sbagli, si ricomincia. Vale per la grammatica e per le parole.</p></details>` : ''}</div>`;
+    <details class="when"><summary>Quando una cosa è imparata?</summary><p>Quando rispondi bene tre volte di fila, in giorni distanti: oggi, una settimana dopo e altre due settimane dopo. Se sbagli, si ricomincia. Vale per la grammatica e per le parole.</p></details>` : ''}</div>`;
 }
 
 function renderLevelChoice(first) {
@@ -183,7 +183,7 @@ async function reloadProgress() {
   warn = false;
   store?.close?.();
   store = await openProgress();
-  progress = await store.all();
+  progress = respace(await store.all(), id => byId[id]?.track === 'vocab');
   level = savedLevel();
 }
 const AUTH_ERR = {
@@ -305,7 +305,7 @@ function renderLanding() {
     <section class="how"><h2 class="doors-title">Come funziona</h2>
       <ol class="steps">
         <li><b>Ogni giorno, quindici domande</b>: un testo da leggere e ascoltare, poi grammatica, parole e cultura, al tuo livello.</li>
-        <li><b>Quello che sbagli torna</b>: domani una domanda gemella sulla stessa regola, poi a intervalli sempre più lunghi, finché non è tuo.</li>
+        <li><b>Quello che sbagli torna</b>: dopo tre giorni una domanda gemella sulla stessa regola, poi a intervalli sempre più lunghi, finché non è tuo.</li>
         <li><b>Vuoi fare di più?</b> Continua al tuo ritmo, per sezione o per tema.</li>
       </ol>
     </section>
@@ -430,14 +430,16 @@ function renderSection() {
     const left = qs.length - done;
     line = left ? plural(Math.min(N, left), 'scoperta', 'scoperte') : 'Hai visto tutto: tornano le più vecchie';
   } else {
-    const due = known.filter(q => progress[q.id].due <= today).length;
-    const review = Math.min(due, N);
-    const fresh = Math.min(N - review, qs.length - known.length);
+    // Conta num sorteio de verdade, para a frase dizer o que o treino traz.
+    const sample = buildDaily(qs, progress, today, N, Math.random, drawOpts(track));
+    const seenIn = sample.filter(q => progress[q.id]?.seen > 0);
+    const fresh = sample.length - seenIn.length;
+    const review = seenIn.filter(q => progress[q.id].due <= today).length;
     const [one, many, newOne, newMany] = track === 'vocab'
       ? ['parola', 'parole', 'parola nuova', 'parole nuove']
       : ['domanda', 'domande', 'domanda nuova', 'domande nuove'];
     line = review
-      ? `${plural(review, `${one} da ripassare`, `${many} da ripassare`)}${fresh ? ', poi delle nuove' : ''}`
+      ? `${plural(review, `${one} da ripassare`, `${many} da ripassare`)}${fresh ? ` e ${plural(fresh, newOne.split(' ')[1], newMany.split(' ')[1])}` : ''}`
       : fresh ? plural(fresh, newOne, newMany) : 'Ripasso libero';
   }
   const unit = {vocab: ['parola vista', 'parole viste'], grammatica: ['domanda fatta', 'domande fatte'], cultura: ['domanda vista', 'domande viste']}[track];
@@ -691,9 +693,9 @@ function answer(q, given) {
     state.results[state.i] = {id: q.id, given, ok: r.ok, before: before ?? null};
     return render();
   }
-  // Grammatica: sbagliata → domani un'altra domanda della stessa regola; questa torna fra una settimana.
+  // Grammatica: sbagliata → fra 3 giorni un'altra domanda della stessa regola; questa torna fra una settimana.
   const twin = !r.ok && trackOf(q) === 'grammatica' ? pickTwin(banks.grammatica.questions, progress, q, today) : null;
-  save(record(before, r.ok, today, twin ? 7 : 1));
+  save(record(before, r.ok, today, twin ? 7 : RETRY));
   if (twin) {
     const t = scheduleTwin(progress[twin.id], today, q.id);
     progress[twin.id] = t;
@@ -730,8 +732,8 @@ function renderDone() {
   const wrong = res.filter(r => !r.ok).map(r => [byId[r.id], r]).filter(([q]) => q);
   const tracks = new Set(wrong.map(([q]) => trackOf(q)));
   const notes = [];
-  if (tracks.has('grammatica')) notes.push('Per ogni errore di grammatica, domani ti aspetta un’altra domanda sulla stessa regola; questa tornerà fra una settimana.');
-  if (tracks.has('vocab')) notes.push('Le parole sbagliate torneranno domani, in un’altra frase.');
+  if (tracks.has('grammatica')) notes.push('Per ogni errore di grammatica, fra tre giorni ti aspetta un’altra domanda sulla stessa regola; questa tornerà fra una settimana.');
+  if (tracks.has('vocab')) notes.push('Le parole sbagliate torneranno fra tre giorni, in un’altra frase.');
   if (tracks.has('testi')) notes.push('Il testo tornerà fra tre giorni con le domande sbagliate.');
   const {steps, learned} = lessonSteps(res, progress);
   const gains = [learned && `${plural(learned, 'cosa imparata', 'cose imparate')}`, steps && `${plural(steps, 'cosa', 'cose')} in cammino: un passo in più verso «imparata»`].filter(Boolean).join(' · ');

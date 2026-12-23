@@ -1,5 +1,7 @@
-// Repetição espaçada: errou → amanhã; acertos seguidos espaçam 1, 3, 7, 14 dias.
-const INTERVALS = [1, 3, 7, 14];
+// Repetição espaçada: errou → 3 dias; acertos seguidos espaçam 7, 14, 30, 60 dias.
+// Nada volta de um dia para o outro.
+const INTERVALS = [7, 14, 30, 60];
+export const RETRY = 3;
 const MASTERED_AT = 3;
 
 export function addDays(date, n) {
@@ -14,8 +16,8 @@ export function todayLocal() {
   return `${t.getFullYear()}-${p(t.getMonth() + 1)}-${p(t.getDate())}`;
 }
 
-// retry: dias até a questão errada voltar (7 quando uma gêmea da mesma regra volta amanhã).
-export function record(prev, ok, today, retry = 1) {
+// retry: dias até a questão errada voltar (7 quando uma gêmea da mesma regra volta antes).
+export function record(prev, ok, today, retry = RETRY) {
   const p = prev ?? {streak: 0, due: today, seen: 0, right: 0, mastered: false};
   // Acerto antes do vencimento não conta como passo do intervalo.
   if (ok && today < p.due) return {...p, seen: p.seen + 1, right: p.right + 1};
@@ -27,7 +29,22 @@ export function record(prev, ok, today, retry = 1) {
     seen: p.seen + 1,
     right: p.right + (ok ? 1 : 0),
     mastered: streak >= MASTERED_AT,
+    last: today,
   };
+}
+
+// Respostas gravadas sem « last » são de quando o intervalo era 1, 3, 7, 14 (e 1 para erro):
+// acha o dia da resposta e remarca pelo intervalo de hoje. Gramática errada fica como está
+// (já voltava em 7 dias, por causa da gêmea).
+const OLD_INTERVALS = [1, 3, 7, 14];
+export function respace(progress, isVocab) {
+  return Object.fromEntries(Object.entries(progress).map(([id, p]) => {
+    if (!(p?.seen > 0) || !p.due || p.last || p.known || p.twinOf || p.streak === undefined) return [id, p];
+    if (!p.streak && !isVocab(id)) return [id, p];
+    const step = (list, wrong) => p.streak ? list[Math.min(p.streak, list.length) - 1] : wrong;
+    const last = addDays(p.due, -step(OLD_INTERVALS, 1));
+    return [id, {...p, last, due: addDays(last, step(INTERVALS, RETRY))}];
+  }));
 }
 
 // « Je connais » : a palavra sai do treino por 180 dias, contada como vista, acertada e dominada.
@@ -37,10 +54,10 @@ export function markKnown(prev, today) {
   return {streak: 3, due: addDays(today, KNOWN_DAYS), seen: p.seen + 1, right: p.right + 1, mastered: true, known: true};
 }
 
-// Gêmea: outra questão da mesma regra, marcada para amanhã; não conta como vista.
+// Gêmea: outra questão da mesma regra, marcada para daqui a 3 dias; não conta como vista.
 export function scheduleTwin(prev, today, from) {
   const p = prev ?? {streak: 0, due: today, seen: 0, right: 0, mastered: false};
-  return {...p, due: addDays(today, 1), twinOf: from};
+  return {...p, due: addDays(today, RETRY), twinOf: from};
 }
 
 // Cultura: descoberta, não repetição — só conta vista e acerto, sem vencimento nem domínio.

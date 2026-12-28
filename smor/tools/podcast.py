@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""Acha trechos de podcast para o exercício «Hvilke ord hører du?».
+"""Finds podcast clips for the exercise "Hvilke ord hører du?".
 
-O app NÃO guarda áudio nem frases do programa: só o endereço do episódio, início, fim e palavras soltas.
-Este programa baixa o episódio para uma pasta temporária, reconhece a fala com dois modelos, fica só com as
-palavras em que os dois concordam (e que estão na transcrição do programa, se houver) e apaga o áudio.
+The app stores NO audio and no sentences from the programme: only the episode's address, start, end and single words.
+This program downloads the episode to a temporary folder, recognises the speech with two models, keeps only the
+words both agree on (and that are in the programme's own transcript, if there is one) and deletes the audio.
 
-Precisa de um ambiente à parte, fora do repositório (Mac com Apple Silicon):
+Needs a separate environment outside the repository (Mac with Apple Silicon):
   python3 -m venv ~/smor-venv && ~/smor-venv/bin/pip install mlx-whisper imageio-ffmpeg
-Uso:
-  ~/smor-venv/bin/python tools/podcast.py --feed URL --match "título" --from 60 --seconds 600 --out rascunho.json
+Usage:
+  ~/smor-venv/bin/python tools/podcast.py --feed URL --match "title" --from 60 --seconds 600 --out draft.json
 
-Antes de usar um programa: leia as condições dele. Não use a DR: as condições de dr.dk reservam a mineração
-de texto e dados e só permitem o RSS em páginas privadas. Antes de publicar, peça autorização a quem o produz.
+Before using a programme, read its terms. Do not use DR: the dr.dk terms reserve text and data mining and allow
+RSS only on private pages. Before publishing, ask the programme's makers for permission.
 """
 import argparse, difflib, html, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
 

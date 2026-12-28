@@ -1,4 +1,4 @@
-# Ícones do Smør: «ø» sobre amarelo-manteiga. Uso: python3 tools/icons.py  (precisa de Pillow e da fonte Didot, do macOS)
+# Smør icons: "ø" on butter yellow. Usage: python3 tools/icons.py  (needs Pillow and the Didot font from macOS)
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 

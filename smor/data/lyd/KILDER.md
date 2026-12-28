@@ -1,11 +1,11 @@
-# Fontes das gravações
+# Sources of the recordings
 
-Convertidas para AAC, sem outra mudança.
+Converted to AAC, otherwise unchanged.
 
-- `saet-*.m4a` e `ur-*.m4a`: [CoRal TTS](https://huggingface.co/datasets/CoRal-project/coral-tts), do Alexandra Institute, gravado pela Nota. [CC0](https://creativecommons.org/publicdomain/zero/1.0/). O número é a linha do conjunto `train`.
-- `ord-*.m4a`: Wikimedia Commons, domínio público ou CC0:
+- `saet-*.m4a` e `ur-*.m4a`: [CoRal TTS](https://huggingface.co/datasets/CoRal-project/coral-tts), by the Alexandra Institute, recorded by Nota. [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The number is the row in the `train` split.
+- `ord-*.m4a`: Wikimedia Commons, public domain or CC0:
 
-| Arquivo | Autor | Licença | Página |
+| File | Author | Licence | Page |
 |---|---|---|---|
 | `ord-uge.m4a` | Speaker: EskildDood Recorder: EskildDood | CC0 | https://commons.wikimedia.org/wiki/File:LL-Q9035_(dan)-EskildDood-uge.wav |
 | `ord-oeje.m4a` | — | Public domain | https://commons.wikimedia.org/wiki/File:Da-%C3%B8je.ogg |

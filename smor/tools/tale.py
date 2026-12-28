@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Voz do app: grava com o Røst (Alexandra Institute) as frases que não têm gravação humana, em data/tale/.
+"""The app's voice: records with Røst (Alexandra Institute) the sentences that have no human recording, into data/tale/.
 
-O que o reconhecimento de fala não confirma é descartado, e o app usa a voz do aparelho no lugar.
-Modelo: https://huggingface.co/CoRal-project/roest-v3-chatterbox-500m (OpenRAIL; cerca de 3 GB). Vozes: Mic e Nic.
-Precisa de dois ambientes fora do repositório, num Mac com Apple Silicon:
-  Python 3.11 com chatterbox-tts e 'setuptools<80';   Python 3 com mlx-whisper, imageio-ffmpeg e soundfile.
-Uso, na pasta smor/:
-  node tools/build.mjs --ord frases.json
-  <ambiente 1>/bin/python tools/tale.py lav frases.json PASTA_WAV      # cerca de 10 s por frase; pode parar e continuar
-  <ambiente 2>/bin/python tools/tale.py tjek frases.json PASTA_WAV
-  <ambiente 2>/bin/python tools/tale.py om frases.json PASTA_WAV       # apaga as recusadas; depois repita lav e tjek
+Whatever speech recognition does not confirm is discarded, and the app uses the device's voice instead.
+Model: https://huggingface.co/CoRal-project/roest-v3-chatterbox-500m (OpenRAIL; about 3 GB). Voices: Mic and Nic.
+Needs two environments outside the repository, on a Mac with Apple Silicon:
+  Python 3.11 with chatterbox-tts and 'setuptools<80';   Python 3 with mlx-whisper, imageio-ffmpeg and soundfile.
+Usage, in the smor/ folder:
+  node tools/build.mjs --ord sentences.json
+  <env 1>/bin/python tools/tale.py lav sentences.json WAV_FOLDER      # about 10 s per sentence; can stop and resume
+  <env 2>/bin/python tools/tale.py tjek sentences.json WAV_FOLDER
+  <env 2>/bin/python tools/tale.py om sentences.json WAV_FOLDER       # deletes the rejected ones; then repeat lav and tjek
   node tools/build.mjs && npm run build
 """
 import difflib, glob, hashlib, json, os, re, subprocess, sys

@@ -1,24 +1,24 @@
 # Smør
 
-Dinamarquês para quem fala alemão (A1 a B2). *Smør* quer dizer «manteiga». Tudo está em dinamarquês simples; o alemão só aparece no botão «På tysk». É feito sobre o motor do Pesto: conta, repetição espaçada e uso sem internet funcionam igual.
+Danish for German speakers (A1 to B2). *Smør* means "butter". Everything is in simple Danish; German appears only behind the "På tysk" button and in one line on the start page. It is built on Pesto's engine: accounts, spaced repetition and offline use work the same way.
 
-## O que se treina
+## What you practise
 
-O treino do dia tem 15 questões: 8 de escuta, 4 de gramática e um texto com 3 perguntas.
+The daily session has 15 questions: 8 listening, 4 grammar and one text with 3 questions.
 
-| Seção | Exercício | No dia |
+| Section | Exercise | Per day |
 |---|---|---|
-| Diktat | ouvir uma frase e escrevê-la (nas longas, só uma palavra); «Vis nogle ord» mostra as palavrinhas de ligação, e o acerto com ajuda volta em 3 dias | 4 |
-| Lyde | ouvir uma frase e dizer qual de duas ou três palavras parecidas estava nela | 2 |
-| Ord | ouvir a palavra numa frase e escolher a explicação em dinamarquês | 1 |
-| Tal | escrever o número ou a hora | 1 |
-| Grammatik | completar, escolher ou achar o erro; as regras em que o alemão engana | 4 |
-| Læsning | notícias da TV SYD, Wikipédia, um conto de Andersen e, no A1, textos escritos para o app | 3 |
-| Podcast | recomendações com uma tarefa; os trechos com perguntas esperam a autorização dos programas | à parte |
+| Diktat | hear a sentence and write it (in long ones, only one word); "Vis nogle ord" shows the small linking words, and an answer that was right with help comes back in 3 days | 4 |
+| Lyde | hear a sentence and say which of two or three similar words was in it | 2 |
+| Ord | hear the word in a sentence and choose the explanation in Danish | 1 |
+| Tal | write the number or the time | 1 |
+| Grammatik | fill in, choose or find the mistake; the rules where German misleads you | 4 |
+| Læsning | TV SYD news, Wikipedia, an Andersen tale and, at A1, texts written for the app | 3 |
+| Podcast | recommendations with a task; the clips with questions are waiting for the makers' permission | separate |
 
-As questões novas vêm só do nível escolhido. O seguinte abre quando 70% dele já foi visto.
+New questions come only from the chosen level. In each section, the next level opens once 70% of the current one has been seen.
 
-## Rodar
+## Running it
 
 ```
 cd smor
@@ -27,29 +27,30 @@ npm test
 npm run dev         # http://localhost:8788
 ```
 
-## Mudar o conteúdo
+## Changing the content
 
-Edite `data/src/` e rode `node tools/build.mjs`, que junta tudo em `data/bank.json` e recusa erros. A primeira linha de cada arquivo de questões diz o formato.
+Edit `data/src/` and run `node tools/build.mjs`, which combines everything into `data/bank.json` and rejects errors. Most files describe their format in a `_format` field at the top.
 
-- **Sons:** cada palavra vem numa frase, e a frase não pode conter a outra palavra do par. Palavras de som igual (`tre`/`træ`, `går`/`gård`) não podem ser opções da mesma questão.
-- **Textos de terceiros:** só com licença aberta ou em domínio público, e com o campo `kilde` completo. O app mostra o crédito.
-- **Gramática:** `kilde` aponta a página que sustenta a regra. As regras sem fonte precisam de atenção extra na revisão.
+- **Sounds:** every word comes in a sentence, and the sentence must not contain the other word of the pair. Words that sound the same (`tre`/`træ`, `går`/`gård`) cannot be options in the same question.
+- **Third-party texts:** only with an open licence or in the public domain, and with a complete `kilde` field. The app shows the credit.
+- **Grammar:** `kilde` points to the page that supports the rule. Rules without a source need extra care in review.
+- **Translations:** every question except those in Tal needs a German translation.
 
-## A voz
+## The voice
 
-As frases sem gravação humana são lidas pelo [Røst](https://huggingface.co/CoRal-project/roest-v3-chatterbox-500m), do Alexandra Institute. `tools/tale.py` grava e confere cada frase com reconhecimento de fala; as recusadas ficam com a voz do aparelho até serem regravadas (`om`). O modelo falha com palavras soltas muito curtas: use sempre frases. Se mudar uma frase, grave de novo: as instruções estão no começo do arquivo.
+Sentences without a human recording are read by [Røst](https://huggingface.co/CoRal-project/roest-v3-chatterbox-500m), from the Alexandra Institute. `tools/tale.py` records each sentence and checks it with speech recognition; rejected ones use the device's voice until they are recorded again (`om`). The model fails on very short single words, so always use sentences. If you change a sentence, record it again: the instructions are at the top of the file.
 
 ## Podcasts
 
-Sem trechos em `data/src/podcast.json`, a seção mostra só as recomendações, com uma tarefa para cada programa.
+With no clips in `data/src/podcast.json`, the section shows only the recommendations, with a task for each programme.
 
-O app não guarda áudio nem transcrição: só o endereço do episódio, o início, o fim e palavras soltas. `tools/podcast.py` ajuda a achar os trechos.
+The app stores no audio and no transcript: only the episode's address, the start, the end and single words. `tools/podcast.py` helps to find the clips.
 
-- Leia antes as condições do programa e peça autorização a quem o produz.
-- Os da DR (*Sara & Monopolet*, *Genstart*) entram só como link. As [condições da DR](https://www.dr.dk/om-dr/vilkaar-paa-drdk) reservam a mineração de texto e dados, permitem o RSS só em páginas privadas e não aceitam coleções sistemáticas de links.
-- Evite programas com anúncios inseridos na hora: eles deslocam os tempos.
-- Um servidor novo precisa entrar em `media-src`, no arquivo `site/_headers`. Inclua também os endereços para onde ele redireciona e teste no navegador.
+- Read the programme's terms first and ask its makers for permission.
+- DR's programmes (*Sara & Monopolet*, *Genstart*) are links only. [DR's terms](https://www.dr.dk/om-dr/vilkaar-paa-drdk) reserve text and data mining, allow RSS only on private pages and do not accept systematic collections of links.
+- Avoid programmes that insert adverts on the fly: they shift the times.
+- A new server must be added to `media-src` in `site/_headers`. Include the addresses it redirects to, and test in the browser.
 
-## Antes de publicar
+## Before publishing
 
-Os passos no Cloudflare estão no [README principal](../README.md#publicar-o-seu). Falta também que alguém fluente em dinamarquês leia e ouça o conteúdo: ele foi feito com IA e testado por programas.
+The Cloudflare steps are in the [main README](../README.md#publicar-o-seu) (in Portuguese). Someone fluent in Danish still has to read and listen to the content: it was made with AI and tested by programs.

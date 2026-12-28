@@ -1,0 +1,139 @@
+{
+ "stoed": {
+  "label": "Stød",
+  "hoer": "Stød er ikke en lyd for sig selv. Stemmen knirker eller stopper kort i en stavelse med tryk.",
+  "tip": "Hør på slutningen af vokalen: løber stemmen videre, eller stopper den?",
+  "eksempler": [
+   ["hun", "Hun kommer lidt senere."],
+   ["hund", "Vi har fået en stor hund."],
+   ["mor", "Jeg ringer til min mor."],
+   ["mord", "Politiet taler om et mord."]
+  ],
+  "kilde": {
+   "tekst": "Peña (2022), Languages 7(1), 50.",
+   "doi": "10.3390/languages7010050"
+  }
+ },
+ "bloedt-d": {
+  "label": "Det bløde d",
+  "hoer": "Efter en vokal bliver d blødt. Det er hverken tysk d eller engelsk th. Mange synes, det lyder lidt som l.",
+  "tip": "Hører du et mærkeligt l til sidst i et ord, så tænk på d: mad, tid, gade.",
+  "eksempler": [
+   ["mad", "Vi skal købe mad til i aften."],
+   ["tid", "Har du tid i morgen?"],
+   ["gade", "Hun bor i en stille gade."],
+   ["hvide", "Hun har de hvide sko på."]
+  ],
+  "kilde": {
+   "tekst": "Brotherton & Block (2020), Proc. LSA 5(1).",
+   "doi": "10.3765/plsa.v5i1.4739"
+  }
+ },
+ "i-e-ae": {
+  "label": "i, e, æ, a",
+  "hoer": "Mellem i og a har dansk flere trin end tysk. Et dansk a lyder tit næsten som tysk ä.",
+  "tip": "Hør, hvor meget munden åbner sig: i, e, æ, a.",
+  "eksempler": [
+   ["hvid", "Skjorten er hvid."],
+   ["hved", "Brødet er bagt af hved."],
+   ["lide", "Jeg kan godt lide musik."],
+   ["lede", "Vi må lede efter nøglen."]
+  ]
+ },
+ "runde": {
+  "label": "y og ø",
+  "hoer": "y er som tysk ü, og ø er som tysk ö.",
+  "tip": "Her har du en fordel som tysktalende: tænk på ü og ö.",
+  "eksempler": [
+   ["by", "Aarhus er en stor by."],
+   ["bi", "Jeg er blevet stukket af en bi."],
+   ["læse", "Jeg vil læse avisen."],
+   ["løse", "Vi må løse problemet."]
+  ]
+ },
+ "o-aa": {
+  "label": "o, å og r",
+  "hoer": "o er tit næsten som u, og å er mere åben. Foran r bliver vokalen ekstra åben, og r bliver selv til en vokal.",
+  "tip": "Efter en vokal hører du ikke et r, kun en mere åben vokal.",
+  "eksempler": [
+   ["sol", "I dag er der sol."],
+   ["sål", "Skoen har fået en ny sål."],
+   ["har", "Vi har ikke mere kaffe."],
+   ["hår", "Du skal vaske dit hår."]
+  ]
+ },
+ "stum": {
+  "label": "Stumme bogstaver",
+  "hoer": "Mange bogstaver hører man ikke: d efter l, n og r, og h foran v og j. g og v efter en vokal bliver tit til en kort i- eller u-lyd.",
+  "tip": "Led ikke efter det, du ser på papiret. bog lyder næsten som bou.",
+  "eksempler": [
+   ["bog", "Jeg læser en god bog."],
+   ["tog", "Jeg skal med et tidligt tog."],
+   ["hvor", "Hvor er min taske?"],
+   ["gulv", "Drengen sidder på et koldt gulv."]
+  ],
+  "kilde": {
+   "tekst": "Trecca et al. (2021), Language Learning 71(3), 799–833.",
+   "doi": "10.1111/lang.12450"
+  }
+ },
+ "endelse": {
+  "label": "Endelser",
+  "hoer": "-e, -er, -en og -et er korte og uden tryk, men de er vigtige for grammatikken.",
+  "tip": "-er lyder som i tysk Lehrer, -en som et n, og -et som et blødt d.",
+  "eksempler": [
+   ["huse", "De bygger nye huse her."],
+   ["huset", "Vi har solgt huset."],
+   ["biler", "Der holder mange biler på vejen."],
+   ["bilen", "Jeg har vasket bilen."]
+  ]
+ },
+ "b-p": {
+  "label": "b og p",
+  "hoer": "b, d og g er uden stemme på dansk. p, t og k har luft efter sig.",
+  "tip": "Hører du luft, er det p.",
+  "eksempler": [
+   ["bil", "Han har købt en ny bil."],
+   ["pil", "Følg den røde pil."],
+   ["bære", "Kan du bære min taske?"],
+   ["pære", "Vil du have et æble eller en pære?"]
+  ]
+ },
+ "tal": {
+  "label": "Tal",
+  "hoer": "femogtyve er fem og tyve, som på tysk. Fra 50 tæller man i tyvere: 50 halvtreds, 60 tres, 70 halvfjerds, 80 firs, 90 halvfems.",
+  "tip": "tres er tre gange tyve, firs er fire gange tyve. halvtreds er to en halv gange tyve.",
+  "eksempler": [
+   ["halvtreds", "Det koster halvtreds kroner."],
+   ["tres", "Det koster tres kroner."],
+   ["halvfjerds", "Det koster halvfjerds kroner."],
+   ["firs", "Det koster firs kroner."],
+   ["halvfems", "Det koster halvfems kroner."]
+  ]
+ },
+ "klokken": {
+  "label": "Klokken",
+  "hoer": "halv ni er 8.30, som på tysk. over er efter, og i er før: kvart i otte er 7.45.",
+  "tip": "I højttalere hører du tit kun to tal: først timen, så minutterne.",
+  "eksempler": [
+   ["halv ni", "Klokken er halv ni."],
+   ["kvart i otte", "Klokken er kvart i otte."],
+   ["kvart over syv", "Klokken er kvart over syv."]
+  ]
+ },
+ "tale": {
+  "label": "Ord i sætninger",
+  "hoer": "I en sætning bliver ordene kortere: jeg lyder som jaj eller ja, det som de, og ikke som ik.",
+  "tip": "Find først de ord, der har tryk, og gæt resten ud fra sammenhængen.",
+  "eksempler": [
+   ["jeg", "Jeg bor i København."],
+   ["det", "Det er lige meget."],
+   ["ikke", "Jeg kan ikke huske, hvad han hedder."],
+   ["også", "Det synes jeg også."]
+  ],
+  "kilde": {
+   "tekst": "Trecca et al. (2021), Language Learning 71(3), 799–833.",
+   "doi": "10.1111/lang.12450"
+  }
+ }
+}

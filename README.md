@@ -5,6 +5,8 @@ O Lingui Motor é uma base simples para criar apps de treino de línguas. Este r
 - **[Dalfine](https://dalfine.pages.dev)**, de francês (B1 a C1): 957 questões de gramática, 1.712 palavras tiradas de sete clássicos e 148 perguntas de cultura.
 - **[Pesto](https://pesto-italiano.pages.dev)**, de italiano (A1 a C1): 727 questões de gramática, 789 palavras do italiano falado, 52 textos para interpretar e 99 perguntas de cultura.
 
+Há também o **Smør** (pasta `smor/`), feito sobre o mesmo motor para quem fala alemão e aprende dinamarquês (A1 a B2): ditado, sons, gramática, leitura e podcasts. Veja o [README do Smør](smor/README.md).
+
 O código e o conteúdo estão abertos: use, corrija, traduza ou faça o app de outra língua.
 
 *English: Lingui Motor is a small engine for language-practice PWAs, shipped here with two free, ad-free apps (French and Italian) for Portuguese speakers. Plain JavaScript with no framework, on Cloudflare Pages + D1. Code is MIT; content is CC BY-SA 4.0, except for some third-party texts (see [LICENCA-CONTEUDO.md](LICENCA-CONTEUDO.md)).*

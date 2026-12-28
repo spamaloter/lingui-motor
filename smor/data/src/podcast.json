@@ -1,0 +1,57 @@
+{
+ "shows": {},
+ "episodes": {},
+ "links": [
+  {
+   "url": "https://hergaardetgodt.dk/",
+   "name": "Her Går Det Godt",
+   "who": "Esben Bjerre og Peter Falktoft",
+   "about": "To venner taler om nyheder og alt muligt andet. De taler hurtigt og naturligt.",
+   "task": "Hør fem minutter. Hvilke emner taler de om? Skriv tre."
+  },
+  {
+   "url": "https://danskforbegyndere.dk/",
+   "name": "Dansk for Begyndere",
+   "who": "Emilie Bradtberg",
+   "about": "Lavet til folk, der lærer dansk. Alt er på dansk.",
+   "task": "Vælg et afsnit, og hør det to gange. Fortæl så højt, hvad det handler om."
+  },
+  {
+   "url": "https://www.dr.dk/lyd/p4/sara-og-monopolet-podcast-1090358387000",
+   "name": "Sara & Monopolet",
+   "who": "DR",
+   "about": "Tre gæster taler om dilemmaer fra hverdagen. Mange taler i munden på hinanden.",
+   "task": "Hør kun ét dilemma. Hvad er problemet, og hvad siger gæsterne?"
+  },
+  {
+   "url": "https://www.dr.dk/lyd/special-radio/genstart-2642056922000",
+   "name": "Genstart",
+   "who": "DR",
+   "about": "Nyheder: ét emne i hvert afsnit, fortalt som en samtale.",
+   "task": "Læs titlen, og skriv fem ord, du tror, du vil høre. Hvilke hører du i de første tre minutter?"
+  },
+  {
+   "url": "https://podcasts.apple.com/dk/podcast/b%C3%A5lsnak/id1765317711",
+   "name": "Bålsnak",
+   "who": "Rasmus Brohave",
+   "about": "Lange, rolige samtaler.",
+   "task": "Hør to minutter uden pause. Skriv så alle de ord, du kan huske."
+  },
+  {
+   "url": "https://danskioererne.dk/",
+   "name": "Dansk i ørerne",
+   "who": "Dansk i ørerne",
+   "about": "Lavet til folk, der lærer dansk. Langsom tale.",
+   "task": "Hør et stykke to gange: først kun lytte, så sige hver sætning højt."
+  },
+  {
+   "url": "https://denmarkandme.com/",
+   "name": "Simple Danish Podcast",
+   "who": "Denmark and Me",
+   "about": "Korte afsnit på let dansk.",
+   "task": "Hør et afsnit, og skriv tre sætninger om det."
+  }
+ ],
+ "de": {},
+ "clips": []
+}
